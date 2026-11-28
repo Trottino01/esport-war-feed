@@ -60,16 +60,16 @@ class AttackIndex:
         (root / "feats").mkdir(parents=True, exist_ok=True)
         (root / "thumbs").mkdir(parents=True, exist_ok=True)
         p = root / "meta.json"
-        self.meta = json.loads(p.read_text()) if p.exists() else {"version": 2, "videos": {}, "segments": {}}
+        self.meta = json.loads(p.read_text()) if p.exists() else {"version": 4, "videos": {}, "segments": {}}
         self.changed = False
-        if self.meta.get("version", 1) < 2:          # prima versione: non distingueva le guerre, si rifà
+        if self.meta.get("version", 1) < 4:          # versioni vecchie: altre regole per le guerre, si rifà
             for f in list((root / "feats").glob("*.npz")) + list((root / "thumbs").glob("*.jpg")):
                 f.unlink()
             self.meta["segments"] = {}
             for v in self.meta["videos"].values():
                 if v.get("status") in ("done", "partial", "error"):
                     v.update(status="todo", pos=0, segments=0, dropped=0, tries=0)
-            self.meta["version"] = 2
+            self.meta["version"] = 4
             self.changed = True
         (root / "CHANGED").unlink(missing_ok=True)
 
@@ -522,6 +522,62 @@ def is_war_frame(img):
     return dots >= 2 and paper >= 0.3
 
 
+def has_replay_controls(im):
+    """Pulsanti verdi ▶/❚❚ e "1x" in basso a destra: c'è solo nelle repliche VECCHIE (non in diretta)."""
+    H, W = im.shape[:2]
+    y0, x0 = int(H * 0.62), int(W * 0.55)
+    hsv = cv2.cvtColor(im[y0:, x0:], cv2.COLOR_BGR2HSV)
+    g = ((hsv[..., 0] >= 35) & (hsv[..., 0] <= 85) & (hsv[..., 1] >= 120) & (hsv[..., 2] >= 140)).astype(np.uint8)
+    n, _, st, _ = cv2.connectedComponentsWithStats(g, 8)
+    sq = [st[i] for i in range(1, n)
+          if H * 0.04 <= st[i][3] <= H * 0.14 and 0.6 <= st[i][2] / st[i][3] <= 1.4 and st[i][4] >= 0.45 * st[i][2] * st[i][3]]
+    for i in range(len(sq)):
+        for j in range(i + 1, len(sq)):
+            a, b = sq[i], sq[j]
+            if abs(a[1] - b[1]) <= 0.3 * a[3] and abs(a[3] - b[3]) <= 0.3 * a[3] and abs(a[0] - b[0]) <= 3 * a[2]:
+                return True                              # due pulsanti uguali uno accanto all'altro
+    return False
+
+
+def is_live_frame(img):
+    """C'è la scritta rossa "Replica in diretta" ("Live Replay", "Repetición en directo", "ライブリプレイ"...)
+    in basso a destra del gioco? Vuol dire che si sta guardando un attacco di guerra MENTRE avviene:
+    non un attacco dello streamer, non una replica vecchia."""
+    h, w = img.shape[:2]
+    im = cv2.resize(img, (1280, round(h * 1280 / w)), interpolation=cv2.INTER_AREA)
+    H = im.shape[0]
+    hsv = cv2.cvtColor(im[int(H * 0.55):int(H * 0.95), int(1280 * 0.40):int(1280 * 0.90)], cv2.COLOR_BGR2HSV)
+    # il rosso vivo della scritta
+    red = (((hsv[..., 0] <= 8) | (hsv[..., 0] >= 168)) & (hsv[..., 1] >= 100) & (hsv[..., 2] >= 100)).astype(np.uint8)
+    # parole vicine unite in una riga (anche con lo spazio tra le parole)
+    line = cv2.morphologyEx(red, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (25, 3)))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(line, 8)
+    for i in range(1, n):
+        x, y, bw, bh, a = st[i]
+        if bw < 1280 * 0.04:                          # anche scritte corte, tipo "实时回放"
+            continue
+        if y == 0 or y + bh >= red.shape[0]:           # tagliata dal bordo della zona: è un oggetto, non la scritta
+            continue
+        box = red[y:y + bh, x:x + bw]
+        if H * 0.008 <= bh <= H * 0.045:
+            band = box
+        else:
+            # macchia troppo alta (truppe vicine attaccate alla scritta): tengo la fascia di righe più piena
+            rows = box.mean(1)
+            core = np.where(rows >= 0.2 * rows.max())[0]
+            if len(core) == 0:
+                continue
+            band = box[core.min():core.max() + 1]
+        th = band.shape[0]
+        if not (H * 0.008 <= th <= H * 0.045 and bw / max(th, 1) >= 3.5):
+            continue
+        fill = band.mean()
+        letters = cv2.connectedComponents(band, 8)[0] - 1
+        if 0.2 <= fill <= 0.8 and letters >= 4:      # una riga di lettere, non una macchia rossa
+            return not has_replay_controls(im)       # "Replay" con i pulsanti = replica vecchia
+    return False
+
+
 # ═════════════════════════════ Dai fotogrammi ai "momenti" ═════════════════════════════
 
 def base_box(img):
@@ -542,50 +598,152 @@ def same_base(a, b):
     return s >= SAME_BASE
 
 
-class Segmenter:
-    """Riceve i fotogrammi in ordine e salva un "momento" per ogni tratto in cui si vede la stessa base."""
+MERGE_GAP = 60               # due pezzi della stessa base a meno di 60 s = stesso attacco
+MIN_LIVE_FRAMES = 3          # fotogrammi "in diretta" minimi per contare un attacco
 
-    def __init__(self, ai: AttackIndex, vkey, step, only_war=True):
-        self.ai, self.vkey, self.step, self.only_war = ai, vkey, step, only_war
-        self.cur = None
+
+class Segmenter:
+    """Riceve i fotogrammi in ordine e salva un "momento" per ogni attacco.
+    In modalità diretta (predefinita): un attacco = tratto continuo con la scritta "Replica in diretta";
+    dentro il tratto si cambia attacco solo quando compare con sicurezza un'altra base
+    (zoom, truppe e incantesimi non bastano a spezzarlo)."""
+
+    SAME = 20                    # punteggio oltre cui due fotogrammi mostrano la stessa base
+    DIFFERENT = 12               # sotto questo, probabilmente un'altra base (le basi diverse stanno sotto 12)
+    MAX_ATTACK = 225             # un attacco in diretta dura al massimo 3:30 (30 s di ricognizione + 3 min)
+
+    def __init__(self, ai: AttackIndex, vkey, step, only_war=False, require_live=True):
+        self.ai, self.vkey, self.step = ai, vkey, step
+        self.only_war, self.require_live = only_war, require_live
+        self.cur = self.pending = None
         self.saved = self.dropped = 0
         self.debug = {"kept": [], "dropped": []}        # campioni per il controllo (report scaricabile)
+        self.gap = 0                                    # fotogrammi di fila senza scritta/base
+
+    @staticmethod
+    def _whole(box, img):
+        """La base si vede tutta (il rombo non tocca i bordi): buona come immagine dell'attacco."""
+        H, W = img.shape[:2]
+        x0, y0, x1, y1 = box
+        a = (x1 - x0) * (y1 - y0) / float(W * H)
+        return x0 > W * 0.02 and x1 < W * 0.98 and y0 > H * 0.02 and y1 < H * 0.98 and 0.15 <= a <= 0.85
+
+    def _new(self, t, f, img, box, war, live):
+        whole = self._whole(box, img)
+        return {"t0": t, "t1": t, "n": 1, "last": f, "anchors": [f], "rep": f, "img": img, "box": box,
+                "rep_whole": whole, "war": int(war), "live": int(live), "pieces": 1, "unsure": []}
+
+    def _add(self, c, t, f, img, box, war, live):
+        c["t1"], c["n"], c["last"] = t, c["n"] + 1, f
+        c["war"] += war
+        c["live"] += live
+        c["anchors"] = (c["anchors"] + [f])[-4:]
+        if not c["rep_whole"] and t - c["t0"] <= 60 and self._whole(box, img):
+            c.update(rep=f, img=img, box=box, rep_whole=True)     # prima immagine con la base intera
+
+    def _best(self, c, f):
+        return max(cb.score(a, f, fast=True)[0] for a in c["anchors"] + [c["rep"]])
 
     def feed(self, t, img):
         box = base_box(img) if img is not None else None
-        if box is None:
-            self.close()
+        f = cb.feats(img, n=SEG_FEATURES) if box is not None else None
+        if f is None or len(f[0]) < 80:
+            self._miss()
             return
-        f = cb.feats(img, n=SEG_FEATURES)
-        if len(f[0]) < 80:
-            self.close()
+        war, live = is_war_frame(img), is_live_frame(img)
+        if not self.require_live:
+            return self._feed_simple(t, img, f, box, war, live)
+        if not live:
+            # per il report: un esempio al minuto di ciò che viene saltato (attacchi suoi, repliche, mappa...)
+            if t - getattr(self, "_last_skip", -999) >= 60:
+                self._last_skip = t
+                self.dropped += 1
+                self._sample("dropped", img, f"{hms(t)} saltato: non in diretta"
+                             + (" (pulsante guerra si)" if war else ""))
+            self._miss()
             return
-        area = (box[2] - box[0]) * (box[3] - box[1])
-        war = is_war_frame(img)
+        c = self.cur
+        # pausa lunga: 2+ fotogrammi senza scritta, oppure un buco di tempo (fotogrammi non letti);
+        # pausa corta (1 fotogramma, magari la scritta coperta da un effetto): conta solo se il confronto
+        # è affidabile, cioè base intera in entrambe le immagini
+        long_pause = self.gap >= 2 or bool(c and t - c["t1"] > 2.5 * self.step)
+        short_pause = self.gap == 1
+        self.gap = 0
+        if not c:
+            self.cur = self._new(t, f, img, box, war, live)
+            return
+        s = self._best(c, f)
+        if ((long_pause and s < self.DIFFERENT)
+                or (short_pause and s < self.DIFFERENT and c["rep_whole"] and self._whole(box, img))
+                or (t - c["t0"] > self.MAX_ATTACK and s < self.SAME)):
+            # dopo una pausa (mappa, telecronisti) con un'altra base, o attacco già troppo lungo: nuovo attacco
+            for x in c["unsure"]:
+                self._add(c, *x)
+            c["unsure"] = []
+            self.close()
+            self.cur = self._new(t, f, img, box, war, live)
+            return
+        # stesso tratto continuo "in diretta", senza pause: è lo stesso attacco anche se la base sembra
+        # diversa (zoom forti, truppe e incantesimi). Si divide solo dopo una pausa o se dura troppo (sopra).
+        self._add(c, t, f, img, box, war, live)
+
+    def _miss(self):
+        """Fotogramma senza scritta o senza base: una pausa breve non chiude l'attacco."""
+        self.gap += 1
+        if self.gap >= 2 or not self.require_live:
+            if self.cur:
+                for x in self.cur["unsure"]:
+                    self._add(self.cur, *x)
+                self.cur["unsure"] = []
+            self.close()
+
+    def _feed_simple(self, t, img, f, box, war, live):
+        """Modalità senza scritta "in diretta" (catena di fotogrammi simili)."""
         c = self.cur
         if c and t - c["t1"] <= self.step * 2.5 and same_base(c["last"], f):
-            c["t1"], c["n"], c["last"] = t, c["n"] + 1, f
-            c["war"] += war
-            # immagine migliore: la più "larga" (meno zoom) nei primi 45 s, prima che la base venga distrutta
-            if t - c["t0"] <= 45 and area > c["area_px"] * 1.1:
-                c.update(rep=f, img=img, box=box, area_px=area)
+            self._add(c, t, f, img, box, war, live)
             return
         self.close()
-        self.cur = {"t0": t, "t1": t, "n": 1, "last": f, "rep": f, "img": img, "box": box, "area_px": area,
-                    "war": int(war)}
+        self.cur = self._new(t, f, img, box, war, live)
+
+    def close(self):
+        """Fine di un tratto: se è la stessa base del tratto appena prima (telecamera, zoom, distruzione
+        l'avevano spezzato), si unisce a quello; altrimenti il tratto precedente è un attacco finito."""
+        c, self.cur = self.cur, None
+        if not c:
+            return
+        for x in c.get("unsure", []):                    # i dubbi rimasti in coda appartengono a questo attacco
+            self._add(c, *x)
+        c["unsure"] = []
+        p = self.pending
+        lone = p and (p["n"] == 1 or c["n"] == 1) and c["t0"] - p["t1"] <= 2 * self.step
+        if p and (lone or (c["t0"] - p["t1"] <= MERGE_GAP and (cb.score(p["rep"], c["rep"])[0] >= Segmenter.SAME
+                                                               or cb.score(p["last"], c["rep"])[0] >= Segmenter.SAME))):
+            p["t1"], p["last"] = c["t1"], c["last"]
+            for k in ("n", "war", "live", "pieces"):
+                p[k] += c[k]
+            return
+        self.flush()
+        self.pending = c
 
     def _sample(self, kind, img, label):
         lst = self.debug[kind]
         if len(lst) < 24:
             lst.append((cv2.resize(img, (480, round(img.shape[0] * 480 / img.shape[1])), interpolation=cv2.INTER_AREA), label))
 
-    def close(self):
-        c, self.cur = self.cur, None
+    def flush(self):
+        c, self.pending = self.pending, None
         if not c:
             return
-        # guerra se il pulsante "Mappa di guerra" si vede in almeno un quarto dei fotogrammi
-        label = f"{hms(c['t0'])}-{hms(c['t1'])}  pulsante guerra {c['war']}/{c['n']}"
-        if self.only_war and not (c["war"] >= 1 and c["war"] >= 0.25 * c["n"]):
+        label = (f"{hms(c['t0'])}-{hms(c['t1'])} guerra {c['war']}/{c['n']} diretta {c['live']}/{c['n']}"
+                 + (f" ({c['pieces']} pezzi)" if c["pieces"] > 1 else ""))
+        # guerra se il pulsante "Mappa di guerra" si vede in almeno un quarto dei fotogrammi,
+        # in diretta se c'è la scritta "Replica in diretta" in almeno un quarto
+        ok_war = c["war"] >= 1 and c["war"] >= 0.25 * c["n"]
+        # in diretta: la scritta in almeno 3 fotogrammi (un attacco dura ~3 minuti = una dozzina di fotogrammi;
+        # un fotogramma isolato "in diretta" in mezzo ad altro è un falso allarme)
+        ok_live = c["live"] >= MIN_LIVE_FRAMES and c["live"] >= 0.25 * c["n"]
+        if (self.only_war and not ok_war) or (self.require_live and not ok_live):
             self.dropped += 1
             self._sample("dropped", c["img"], label)
             return
@@ -603,7 +761,7 @@ class Segmenter:
         except Exception:
             pass
         skey = self.ai.add_segment(self.vkey, c["t0"], c["t1"], c["n"], c["rep"], thumb, c["box"])
-        self.ai.meta["segments"][skey]["war"] = round(c["war"] / c["n"], 2)
+        self.ai.meta["segments"][skey].update(war=round(c["war"] / c["n"], 2), live=round(c["live"] / c["n"], 2))
         self.saved += 1
 
 
@@ -631,17 +789,18 @@ def write_debug(vkey, title, seg):
         cv2.imwrite(str(DEBUG_DIR / f"{vkey}_{kind}.jpg"), np.vstack([head, sheet]), [cv2.IMWRITE_JPEG_QUALITY, 80])
 
 
-def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4, only_war=True):
+def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4, only_war=False, require_live=True):
     """Analizza un video dal punto in cui si era fermato. Ritorna True se l'ha finito."""
     dur = info["duration"]
     pos = float(v.get("pos", 0))
-    seg = Segmenter(ai, vkey, step, only_war)
+    seg = Segmenter(ai, vkey, step, only_war, require_live)
     times = list(np.arange(pos, max(dur - 1, 0), step))
     misses = read = 0
     with ThreadPoolExecutor(workers) as ex:
         for i in range(0, len(times), workers * 3):
             if time.time() > deadline:
                 seg.close()
+                seg.flush()
                 v["pos"] = float(times[i])
                 v["segments"] = v.get("segments", 0) + seg.saved
                 v["dropped"] = v.get("dropped", 0) + seg.dropped
@@ -655,11 +814,13 @@ def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4, only_
                 seg.feed(float(t), img)
             if misses >= 40:                              # l'indirizzo è scaduto o il video non si legge più
                 seg.close()
+                seg.flush()
                 v["pos"] = float(batch[-1])
                 v["segments"] = v.get("segments", 0) + seg.saved
                 v["dropped"] = v.get("dropped", 0) + seg.dropped
                 raise RuntimeError(f"troppi fotogrammi non letti: {grab.last_err}")
     seg.close()
+    seg.flush()
     try:
         write_debug(vkey, info.get("title", ""), seg)
     except Exception as e:
@@ -775,7 +936,8 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             if acfg.get("download", True) or not info["src"]:
                 info["src"], info["headers"] = download_video(v["url"], cookies, workdir), {}
                 log(f"⬇️  {info['title'][:60]}: scaricato in {time.time() - t0:.0f}s")
-            finished = index_video(ai, k, v, info, step, t_end - 30, only_war=acfg.get("only_war", True))
+            finished = index_video(ai, k, v, info, step, t_end - 30, only_war=acfg.get("only_war", False),
+                                   require_live=acfg.get("require_live", True))
         except Blocked:
             shutil.rmtree(workdir, ignore_errors=True)
             log("⛔ YouTube ha bloccato il download: riprovo al prossimo giro.")
@@ -793,8 +955,8 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
         v["status"] = "done" if finished else "partial"
         ai.save()
         done += finished
-        log(f"🎬 {info['title'][:70]} ({hms(info['duration'])}): {v.get('segments', 0)} basi di guerra"
-            + (f", {v['dropped']} momenti scartati (non erano guerre)" if v.get("dropped") else "")
+        log(f"🎬 {info['title'][:70]} ({hms(info['duration'])}): {v.get('segments', 0)} attacchi di guerra in diretta"
+            + (f", {v['dropped']} momenti scartati (non guerra o non in diretta)" if v.get("dropped") else "")
             + ("" if finished else f", continuo da {hms(v['pos'])} al prossimo giro")
             + f" [{time.time() - t0:.0f}s]")
     # pulizia: i video più vecchi di keep_days escono dall'archivio
