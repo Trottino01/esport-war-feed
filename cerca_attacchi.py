@@ -549,6 +549,7 @@ class Segmenter:
         self.ai, self.vkey, self.step, self.only_war = ai, vkey, step, only_war
         self.cur = None
         self.saved = self.dropped = 0
+        self.debug = {"kept": [], "dropped": []}        # campioni per il controllo (report scaricabile)
 
     def feed(self, t, img):
         box = base_box(img) if img is not None else None
@@ -573,14 +574,22 @@ class Segmenter:
         self.cur = {"t0": t, "t1": t, "n": 1, "last": f, "rep": f, "img": img, "box": box, "area_px": area,
                     "war": int(war)}
 
+    def _sample(self, kind, img, label):
+        lst = self.debug[kind]
+        if len(lst) < 24:
+            lst.append((cv2.resize(img, (480, round(img.shape[0] * 480 / img.shape[1])), interpolation=cv2.INTER_AREA), label))
+
     def close(self):
         c, self.cur = self.cur, None
         if not c:
             return
         # guerra se il pulsante "Mappa di guerra" si vede in almeno un quarto dei fotogrammi
+        label = f"{hms(c['t0'])}-{hms(c['t1'])}  pulsante guerra {c['war']}/{c['n']}"
         if self.only_war and not (c["war"] >= 1 and c["war"] >= 0.25 * c["n"]):
             self.dropped += 1
+            self._sample("dropped", c["img"], label)
             return
+        self._sample("kept", c["img"], label)
         thumb = None
         try:
             x0, y0, x1, y1 = c["box"]
@@ -596,6 +605,30 @@ class Segmenter:
         skey = self.ai.add_segment(self.vkey, c["t0"], c["t1"], c["n"], c["rep"], thumb, c["box"])
         self.ai.meta["segments"][skey]["war"] = round(c["war"] / c["n"], 2)
         self.saved += 1
+
+
+DEBUG_DIR = BASE_DIR / "attack_debug"
+
+
+def write_debug(vkey, title, seg):
+    """Fogli di controllo: i momenti tenuti e quelli scartati, con orario e quante volte si è visto il pulsante."""
+    DEBUG_DIR.mkdir(exist_ok=True)
+    for kind, lst in seg.debug.items():
+        if not lst:
+            continue
+        tiles = []
+        for img, label in lst:
+            t = cv2.copyMakeBorder(img, 34, 0, 0, 0, cv2.BORDER_CONSTANT, value=(20, 20, 20))
+            cv2.putText(t, label, (6, 24), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 1, cv2.LINE_AA)
+            tiles.append(cv2.resize(t, (480, 304)))
+        while len(tiles) % 4:
+            tiles.append(np.zeros_like(tiles[0]))
+        sheet = np.vstack([np.hstack(tiles[i:i + 4]) for i in range(0, len(tiles), 4)])
+        head = np.zeros((44, sheet.shape[1], 3), np.uint8)
+        name = {"kept": "TENUTI (guerre)", "dropped": "SCARTATI (non guerre)"}[kind]
+        cv2.putText(head, f"{name} - {re.sub(r'[^ -~]', '', title)[:90]}", (8, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.8,
+                    (0, 255, 255), 2, cv2.LINE_AA)
+        cv2.imwrite(str(DEBUG_DIR / f"{vkey}_{kind}.jpg"), np.vstack([head, sheet]), [cv2.IMWRITE_JPEG_QUALITY, 80])
 
 
 def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4, only_war=True):
@@ -627,6 +660,10 @@ def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4, only_
                 v["dropped"] = v.get("dropped", 0) + seg.dropped
                 raise RuntimeError(f"troppi fotogrammi non letti: {grab.last_err}")
     seg.close()
+    try:
+        write_debug(vkey, info.get("title", ""), seg)
+    except Exception as e:
+        log(f"⚠️  report di controllo non scritto: {e}")
     if times and not read:
         raise RuntimeError(f"nessun fotogramma letto: {grab.last_err}")
     v["pos"] = dur
@@ -668,9 +705,32 @@ def collect(ai: AttackIndex, acfg, state_path: Path):
     return added
 
 
+def redo_videos(ai: AttackIndex, spec):
+    """Rianalizza da capo i video indicati ("all" = tutti; oppure link o ID separati da virgole/spazi)."""
+    spec = (spec or "").strip()
+    if not spec:
+        return 0
+    keys = list(ai.meta["videos"]) if spec.lower() == "all" else [video_key(x) for x in re.split(r"[,\s]+", spec) if x]
+    n = 0
+    for k in keys:
+        v = ai.meta["videos"].get(k)
+        if not v:
+            continue
+        for skey in [s for s, sg in ai.meta["segments"].items() if sg["video"] == k]:
+            (ai.root / "feats" / f"{skey}.npz").unlink(missing_ok=True)
+            (ai.root / "thumbs" / f"{skey}.jpg").unlink(missing_ok=True)
+            del ai.meta["segments"][skey]
+        v.update(status="todo", pos=0, segments=0, dropped=0, tries=0)
+        n += 1
+    ai.changed = ai.changed or bool(n)
+    log(f"🔁 Da rianalizzare da capo: {n} video")
+    return n
+
+
 def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     t_end = time.time() + minutes * 60
     n_new = collect(ai, acfg, state_path)
+    redo_videos(ai, os.environ.get("REDO", ""))
     step = float(acfg.get("step_seconds", 15))
     max_min = float(acfg.get("max_video_minutes", 480))
     cookies = None
