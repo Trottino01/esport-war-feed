@@ -6,7 +6,12 @@ name: War Video Archive
 on:
   schedule:
     - cron: "41 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      redo:
+        description: "Analyse again from scratch: 'all', or video links/IDs separated by commas (leave empty normally)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -46,7 +51,16 @@ jobs:
       - name: Analyse new war videos
         env:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          REDO: ${{ inputs.redo }}
         run: python cerca_attacchi.py --index --max-minutes 40
+
+      - name: Upload check report (kept and discarded moments)
+        if: always() && hashFiles('attack_debug/*') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: war-video-check
+          path: attack_debug
+          retention-days: 5
 
       - name: Save war-video archive
         if: always() && hashFiles('attack_index/CHANGED') != ''
