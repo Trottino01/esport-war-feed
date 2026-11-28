@@ -175,6 +175,37 @@ def stream_info(url, cookies=None):
             "live": bool(live), "date": info.get("upload_date") or ""}
 
 
+YTDL_FORMAT = "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]/bv*/b"
+
+
+def download_video(url, cookies, workdir):
+    """Scarica il video (solo immagine, max 720p) sul server di GitHub. È più affidabile che leggerlo
+    a pezzi da YouTube: yt-dlp gestisce tutti i controlli di YouTube. Il file si cancella subito dopo."""
+    if os.path.exists(url):                               # file locale (prove)
+        return url
+    import yt_dlp
+    opts = {"quiet": True, "no_warnings": True, "noplaylist": True, "format": YTDL_FORMAT,
+            "outtmpl": str(Path(workdir) / "%(id)s.%(ext)s"), "noprogress": True,
+            "concurrent_fragment_downloads": 8, "retries": 5, "fragment_retries": 10, "socket_timeout": 30}
+    if cookies:
+        opts["cookiefile"] = cookies
+    try:
+        with yt_dlp.YoutubeDL(opts) as ydl:
+            info = ydl.extract_info(url, download=True)
+    except Exception as e:
+        msg = str(e)
+        if ("confirm you" in msg and "bot" in msg) or "Sign in to confirm" in msg:
+            raise Blocked(msg) from None
+        raise
+    for d in info.get("requested_downloads") or []:
+        if d.get("filepath") and os.path.exists(d["filepath"]):
+            return d["filepath"]
+    files = sorted(Path(workdir).glob("*"), key=lambda f: f.stat().st_size, reverse=True)
+    if not files:
+        raise RuntimeError("download non riuscito")
+    return str(files[0])
+
+
 def grab(src, t, headers=None):
     """Un fotogramma al secondo t (ffmpeg salta lì: scarica solo un pezzetto del video)."""
     cmd = ["ffmpeg", "-nostdin", "-loglevel", "error", "-ss", f"{t:.2f}"]
@@ -183,12 +214,17 @@ def grab(src, t, headers=None):
     cmd += ["-i", src, "-frames:v", "1", "-vf", f"scale=-2:'min({FRAME_H},ih)'",
             "-f", "image2pipe", "-vcodec", "bmp", "-"]
     try:
-        out = subprocess.run(cmd, capture_output=True, timeout=90).stdout
+        r = subprocess.run(cmd, capture_output=True, timeout=90)
     except subprocess.TimeoutExpired:
+        grab.last_err = "ffmpeg: tempo scaduto"
         return None
-    if not out:
+    if not r.stdout:
+        grab.last_err = (r.stderr.decode("utf-8", "replace").strip().splitlines() or ["nessun fotogramma"])[-1][:160]
         return None
-    return cv2.imdecode(np.frombuffer(out, np.uint8), cv2.IMREAD_COLOR)
+    return cv2.imdecode(np.frombuffer(r.stdout, np.uint8), cv2.IMREAD_COLOR)
+
+
+grab.last_err = ""
 
 
 # ═════════════════════════════ Dai fotogrammi ai "momenti" ═════════════════════════════
@@ -265,7 +301,7 @@ def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4):
     pos = float(v.get("pos", 0))
     seg = Segmenter(ai, vkey, step)
     times = list(np.arange(pos, max(dur - 1, 0), step))
-    misses = 0
+    misses = read = 0
     with ThreadPoolExecutor(workers) as ex:
         for i in range(0, len(times), workers * 3):
             if time.time() > deadline:
@@ -278,13 +314,16 @@ def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4):
             frames = list(ex.map(lambda t: grab(info["src"], t, info["headers"]), batch))
             for t, img in zip(batch, frames):
                 misses = misses + 1 if img is None else 0
+                read += img is not None
                 seg.feed(float(t), img)
             if misses >= 40:                              # l'indirizzo è scaduto o il video non si legge più
                 seg.close()
                 v["pos"] = float(batch[-1])
                 v["segments"] = v.get("segments", 0) + seg.saved
-                raise RuntimeError("troppi fotogrammi non letti")
+                raise RuntimeError(f"troppi fotogrammi non letti: {grab.last_err}")
     seg.close()
+    if times and not read:
+        raise RuntimeError(f"nessun fotogramma letto: {grab.last_err}")
     v["pos"] = dur
     v["segments"] = v.get("segments", 0) + seg.saved
     ai.changed = True
@@ -360,14 +399,23 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             v["status"] = "live"                          # diretta in corso: si analizza quando è finita
             ai.changed = True
             continue
-        if info["duration"] <= 0 or info["duration"] > max_min * 60 or not info["src"]:
+        if info["duration"] <= 0 or info["duration"] > max_min * 60:
             v["status"] = "skipped"
             ai.changed = True
             continue
         t0 = time.time()
+        workdir = tempfile.mkdtemp(prefix="vod_")
         try:
+            if acfg.get("download", True) or not info["src"]:
+                info["src"], info["headers"] = download_video(v["url"], cookies, workdir), {}
+                log(f"⬇️  {info['title'][:60]}: scaricato in {time.time() - t0:.0f}s")
             finished = index_video(ai, k, v, info, step, t_end - 30)
+        except Blocked:
+            shutil.rmtree(workdir, ignore_errors=True)
+            log("⛔ YouTube ha bloccato il download: riprovo al prossimo giro.")
+            break
         except Exception as e:
+            shutil.rmtree(workdir, ignore_errors=True)
             v["tries"] = v.get("tries", 0) + 1
             v["status"] = "error" if v["tries"] >= 3 else "partial"
             v["error"] = str(e)[:200]
@@ -375,6 +423,7 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             ai.save()
             log(f"⚠️  {info['title'][:60]}: interrotto ({e})")
             continue
+        shutil.rmtree(workdir, ignore_errors=True)
         v["status"] = "done" if finished else "partial"
         ai.save()
         done += finished
