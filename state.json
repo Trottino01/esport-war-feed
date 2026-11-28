@@ -2,7 +2,7 @@
  "channel_ids": {},
  "filter_hash": "3a1fc2187366",
  "heartbeat": "2026-11-24",
- "last_search": "2026-11-28T17:44:38Z",
+ "last_search": "2026-11-28T22:57:40Z",
  "pending": {},
  "seen": {
   "--biqJeAjYk": [
@@ -301,6 +301,10 @@
    "skip",
    "2026-11-25"
   ],
+  "9mXHqlLCBrs": [
+   "skip",
+   "2026-11-28"
+  ],
   "9tI1rnXy56k": [
    "short",
    "2026-11-26"
@@ -444,6 +448,10 @@
   "DhqURzV82-0": [
    "old",
    "2026-11-25"
+  ],
+  "DtxIxSGZ954": [
+   "skip",
+   "2026-11-28"
   ],
   "E9v6Caiw51k": [
    "skip",
@@ -845,6 +853,10 @@
    "old",
    "2026-11-25"
   ],
+  "S86_QTNqJpM": [
+   "skip",
+   "2026-11-28"
+  ],
   "SAvfWh4tLvA": [
    "skip",
    "2026-11-25"
@@ -1000,6 +1012,10 @@
   "WpyL2rv3OfY": [
    "skip",
    "2026-11-25"
+  ],
+  "X7p0wijXF_4": [
+   "skip",
+   "2026-11-28"
   ],
   "XDS7hdANHTM": [
    "skip",
@@ -1380,6 +1396,10 @@
   "hqspWppf1Yw": [
    "skip",
    "2026-11-25"
+  ],
+  "hsuUrem8oXQ": [
+   "skip",
+   "2026-11-28"
   ],
   "hvmC2yPNjCA": [
    "skip",
