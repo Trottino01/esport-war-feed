@@ -42,3 +42,15 @@ keep_days         = 180    # i video più vecchi escono dall'archivio
 # YouTube sta bloccando i server di GitHub. Si può aggiungere il secret
 # YT_COOKIES con i cookie (formato "Netscape") di un account YouTube
 # SECONDARIO, non quello principale: usarlo per un bot può portare a blocchi.
+
+# ═══════════════════════════════════════════════════════════════════
+#  Statistiche degli eserciti (tabella generale su Discord)
+#  Per ogni attacco di guerra in diretta il bot legge le carte della barra
+#  delle truppe all'inizio e la percentuale/stelle alla fine.
+# ═══════════════════════════════════════════════════════════════════
+[statistiche]
+enabled     = true
+channel_id  = "1576332159814336612"   # canale dove arriva la tabella (il bot deve poter scrivere e allegare file)
+days        = 30                      # attacchi degli ultimi N giorni
+min_attacks = 3                       # un esercito entra in tabella se è stato usato almeno N volte
+max_rows    = 10                      # eserciti mostrati al massimo
