@@ -81,10 +81,107 @@ def _side(gx, gy, x, y, w, h):
     return min(lb, rb, tb, bb) / 40.0
 
 
+def _side_map(gx, gy, w, h):
+    """Per ogni punto (angolo in alto a sinistra): forza del lato più debole di un rettangolo w x h."""
+    r = max(2, int(w * 0.2))
+    vlen, hlen = h - 2 * r, w - 2 * r
+    V = cv2.boxFilter(gx, -1, (3, vlen), anchor=(0, 0), normalize=True, borderType=cv2.BORDER_CONSTANT)
+    Hm = cv2.boxFilter(gy, -1, (hlen, 3), anchor=(0, 0), normalize=True, borderType=cv2.BORDER_CONSTANT)
+    H, W = gx.shape
+    out = np.zeros((H, W), np.float32)
+    ys, xs = H - h - 2, W - w - 2
+    if ys <= 2 or xs <= 2:
+        return out
+    left = V[r:r + ys - 1, 0:xs - 1]
+    right = V[r:r + ys - 1, w - 1:w - 1 + xs - 1]
+    top = Hm[0:ys - 1, r:r + xs - 1]
+    bot = Hm[h - 1:h - 1 + ys - 1, r:r + xs - 1]
+    out[1:ys, 1:xs] = np.minimum(np.minimum(left, right), np.minimum(top, bot)) / 40.0
+    return out
+
+
+def bar_from_label(im, lb):
+    """Quando il pulsante "Mappa di guerra" è coperto (loghi dello streamer): la fila di carte sta poco sotto
+    la scritta "Live Replay", a sinistra. Si cerca la fila di 8 carte uguali a passo regolare più netta.
+    Ritorna (x, y, scala, punteggio) come war_button, o None."""
+    x, y, bw, th = lb
+    g = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32), (3, 3), 0)
+    gx = np.abs(cv2.Sobel(g, cv2.CV_32F, 1, 0, ksize=3))
+    gy = np.abs(cv2.Sobel(g, cv2.CV_32F, 0, 1, ksize=3))
+    best = None
+    for sc in np.arange(0.6, 1.31, 0.05):
+        w, h = int(round(CARD_W * sc)), int(round(CARD_H * sc))
+        M = _side_map(gx, gy, w, h)
+        y_exp = int(round(y + 38 * sc))
+        for yy in range(max(0, y_exp - 5), min(M.shape[0] - 1, y_exp + 6)):
+            row = M[yy]
+            for p in np.arange(35.0, 38.01, 0.5) * sc:
+                n = int(x + bw - 8 * p)                  # le carte iniziano a sinistra della scritta
+                if n <= 0:
+                    continue
+                tot = np.zeros(n, np.float32)
+                for k in range(8):
+                    off = int(round(k * p))
+                    seg = row[off:off + n]
+                    tot[:len(seg)] += seg
+                j = int(tot.argmax())
+                if tot[j] / 8 < 0.8:
+                    continue
+                # la fila si allunga a sinistra e a destra finché ci sono carte (un buco al massimo)
+                lim = max(0.5, 0.6 * float(tot[j]) / 8)
+                cells, miss, k = [], 0, 0
+                while True:
+                    xx = int(round(j + k * p))
+                    if xx < 0 or miss > 1:
+                        break
+                    v = float(row[xx])
+                    if v >= lim:
+                        cells.append((xx, v)); miss = 0
+                    else:
+                        miss += 1
+                    k -= 1
+                # inizio della fila: la carta più a sinistra prima di un buco
+                xs_ = sorted(c[0] for c in cells if c[0] <= j)
+                first = j
+                for xx in reversed(xs_):
+                    if first - xx <= 1.6 * p:
+                        first = xx
+                    else:
+                        break
+                miss, k = 0, 1
+                while miss <= 1:
+                    xx = int(round(j + k * p))
+                    if xx >= len(row):
+                        break
+                    v = float(row[xx])
+                    if v >= lim:
+                        cells.append((xx, v)); miss = 0
+                    else:
+                        miss += 1
+                    k += 1
+                val = sum(v for _, v in cells)
+                if best is None or val > best[0]:
+                    best = (val, first, yy, sc, len(cells))
+    if best is None or best[4] < 6:                      # niente fila di carte chiara
+        return None
+    val, x0, y0, sc, n = best
+    return x0 - 113 * sc, y0 - 18 * sc, sc, val / n
+
+
+def find_bar(im):
+    """Ancora per la barra delle truppe: il pulsante "Mappa di guerra" o, se non c'è, la scritta "Live Replay"."""
+    btn = war_button(im)
+    if btn is not None:
+        return btn + ("pulsante",)
+    lb = ca.live_label_box(im)
+    alt = bar_from_label(im, lb) if lb else None
+    return alt + ("scritta",) if alt else None
+
+
 def army_cells(im, btn):
     """Le carte delle due righe della barra. La griglia parte dal pulsante; passo e inizio si regolano
     sui bordi delle prime carte (le truppe, una attaccata all'altra). Ritorna [[carta, ...], [...]]."""
-    bx, by, s, _ = btn
+    bx, by, s = btn[:3]
     g = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32), (3, 3), 0)
     gx = np.abs(cv2.Sobel(g, cv2.CV_32F, 1, 0, ksize=3))
     gy = np.abs(cv2.Sobel(g, cv2.CV_32F, 0, 1, ksize=3))
@@ -221,45 +318,90 @@ def _grab_all(src, headers, times):
     return [(t, norm(f)) for t, f in zip(times, frames) if f is not None]
 
 
+def _colorfulness(im, anchor):
+    """Quanto è colorata la prima riga di carte (le truppe già usate diventano grigie)."""
+    bx, by, sc = anchor[:3]
+    x0, y0 = int(bx + 113 * sc), int(by + 18 * sc)
+    band = im[max(0, y0):int(y0 + 42 * sc), max(0, x0):min(im.shape[1], int(x0 + 20 * 36.4 * sc))]
+    if band.size == 0:
+        return 0.0
+    hsv = cv2.cvtColor(band, cv2.COLOR_BGR2HSV)
+    m = hsv[..., 2] > 60
+    return float(hsv[..., 1][m].mean()) if m.any() else 0.0
+
+
+def best_result(reads):
+    """Percentuale finale: la più alta letta durante l'attacco, se confermata da un'altra lettura vicina
+    (o 100% con tre stelle). Una lettura isolata molto più alta delle altre è quasi sempre un errore."""
+    vals = sorted((r["pct"] for _, r in reads if r["pct"] is not None), reverse=True)
+    if not vals:
+        return None, max((r["stars"] for _, r in reads), default=None)
+    stars_at = {}
+    for _, r in reads:
+        if r["pct"] is not None:
+            stars_at.setdefault(r["pct"], []).append(r["stars"])
+    pct = None
+    for v in vals:
+        if v == 100 and any(s == 3 for s in stars_at.get(100, [])):
+            pct = 100
+            break
+        if sum(1 for w in vals if v - 3 <= w <= v) >= 2:
+            pct = v
+            break
+    if pct is None:
+        pct = vals[0] if len(vals) == 1 else vals[1]
+    stars = max((r["stars"] for _, r in reads if r["pct"] is not None and r["pct"] <= pct + 2), default=0)
+    if pct == 100:
+        stars = 3
+    return pct, min(stars, 3)
+
+
 def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
     """Esercito all'inizio e risultato alla fine di un attacco; salva in attack_index/armies."""
     sg = ai.meta["segments"][skey]
     t0, t1 = sg["t0"], sg["t1"]
     info = {"army_t": None, "pct": None, "stars": None}
-    # esercito: il primo fotogramma in diretta con il pulsante e la barra (prima che le truppe si consumino)
-    times = [t for t in (t0 + d for d in (-12, -8, -4, 0, 4, 8)) if t >= 0 and (prev_t1 is None or t > prev_t1 + 3)]
-    for t, im in _grab_all(src, headers, times):
-        btn = war_button(im)
-        if btn is None or ca.live_label_box(im) is None:
+    lo = (prev_t1 + 3) if prev_t1 is not None else -1
+    hi = (next_t0 - 3) if next_t0 is not None else t1 + 30
+    # esercito: tra i fotogrammi in diretta vicino all'inizio, quello con la barra più colorata
+    # (prima che le truppe vengano usate e diventino grigie)
+    cand = []
+    for t, im in _grab_all(src, headers, [t for t in (t0 + d for d in range(-24, 9, 4)) if lo < t < hi and t >= 0]):
+        if ca.live_label_box(im) is None:
             continue
-        rows = army_cells(im, btn)
-        if sum(c is not None for r in rows for c in r) >= 4:
-            (ai.root / "armies").mkdir(exist_ok=True)
-            cv2.imwrite(str(ai.root / "armies" / f"{skey}.jpg"), cells_image(rows), [cv2.IMWRITE_JPEG_QUALITY, 92])
-            info["army_t"] = int(t)
-            break
-    # risultato: alla fine dell'attacco (prima che inizi il successivo) la percentuale è la più alta:
-    # si guarda dall'ultimo fotogramma all'indietro e ci si ferma alla prima lettura buona
-    times = [t for t in (t1 + d for d in range(-6, 24, 3)) if next_t0 is None or t < next_t0 - 3]
+        anchor = find_bar(im)
+        if anchor is None:
+            continue
+        cand.append((_colorfulness(im, anchor), t, im, anchor))
+    if cand:
+        top = max(c[0] for c in cand)
+        for col, t, im, anchor in sorted(cand, key=lambda c: c[1]):   # il primo quasi colorato come il migliore
+            if col < 0.9 * top:
+                continue
+            rows = army_cells(im, anchor)
+            if sum(c is not None for r in rows for c in r) >= 4:
+                (ai.root / "armies").mkdir(exist_ok=True)
+                cv2.imwrite(str(ai.root / "armies" / f"{skey}.jpg"), cells_image(rows), [cv2.IMWRITE_JPEG_QUALITY, 92])
+                info["army_t"] = int(t)
+                info["army_how"] = anchor[-1]
+                break
+    # risultato: la percentuale più alta letta durante tutto l'attacco (non scende mai), fino a poco
+    # prima dell'attacco successivo
+    start = int(t0 + min(10, max(0, t1 - t0) / 2))
+    times = [t for t in range(start, int(min(t1 + 24, hi)) + 1, 5) if t > lo]
     reads = []
-    for t, im in sorted(_grab_all(src, headers, times), key=lambda x: -x[0]):
+    for t, im in _grab_all(src, headers, times):
         r = read_result(im)
         if r and (r["pct"] is not None or r["stars"]):
             reads.append((t, r))
-            if r["pct"] is not None:
-                break
     if reads:
-        pcts = [r["pct"] for _, r in reads if r["pct"] is not None]
-        info["pct"] = max(pcts) if pcts else None
-        info["stars"] = max(r["stars"] for _, r in reads)
-        if info["pct"] == 100:
-            info["stars"] = 3
-        elif info["stars"] == 3 and info["pct"] is None:
-            info["pct"] = 100
-        tbest, rbest = max(reads, key=lambda x: (x[1]["pct"] or -1, x[1]["stars"]))
+        info["pct"], info["stars"] = best_result(reads)
+        cand_r = [x for x in reads if x[1]["pct"] == info["pct"]] or reads
+        tbest, rbest = max(cand_r, key=lambda x: x[0])
         (ai.root / "armies").mkdir(exist_ok=True)
         cv2.imwrite(str(ai.root / "armies" / f"{skey}_end.jpg"), rbest["crop"], [cv2.IMWRITE_JPEG_QUALITY, 85])
         info["res_t"] = int(tbest)
+        info["reads"] = [r["pct"] for _, r in reads if r["pct"] is not None][-12:]
     sg.update(info)
     ai.changed = True
     return info
@@ -329,8 +471,17 @@ def _art(c, size):
     return cv2.resize(c[int(h * 0.20):int(h * 0.72), int(w * 0.08):int(w * 0.96)], size, interpolation=cv2.INTER_AREA)
 
 
+def _hue_hist(hsv):
+    sat = (hsv[..., 1] > 90) & (hsv[..., 2] > 80)
+    hue = np.bincount((hsv[..., 0][sat] // 10).astype(int), minlength=18).astype(np.float32)[:18]
+    if hue.sum():
+        hue = cv2.GaussianBlur(hue.reshape(1, -1), (3, 1), 0).ravel()
+    return hue / (np.linalg.norm(hue) + 1e-6), float(sat.mean())
+
+
 def card_feat(c):
-    """Forma (gradienti, 9 piccoli spostamenti) + colore (istogramma tinta/saturazione)."""
+    """Forma (gradienti, 9 piccoli spostamenti) + colore (istogramma tinta/saturazione, tinta dei punti
+    ben colorati nel disegno e in basso a destra: negli incantesimi il liquido sta in fondo alla bottiglia)."""
     a = _art(c, (24, 19))
     g = cv2.cvtColor(a, cv2.COLOR_BGR2GRAY).astype(np.float32)
     G = np.dstack([cv2.Sobel(g, cv2.CV_32F, 1, 0), cv2.Sobel(g, cv2.CV_32F, 0, 1)])
@@ -339,41 +490,80 @@ def card_feat(c):
         for dx in (0, 2, 4):
             v = G[dy:dy + 15, dx:dx + 20].ravel().copy()
             sh.append(v / (np.linalg.norm(v) + 1e-6))
-    hst = cv2.calcHist([cv2.cvtColor(a, cv2.COLOR_BGR2HSV)], [0, 1], None, [18, 4], [0, 180, 40, 256]).ravel()
+    hsv = cv2.cvtColor(a, cv2.COLOR_BGR2HSV)
+    hst = cv2.calcHist([hsv], [0, 1], None, [18, 4], [0, 180, 40, 256]).ravel()
     hst = hst - hst.mean()
     hst /= (np.linalg.norm(hst) + 1e-6)
-    return np.array(sh, np.float32), hst.astype(np.float32)
+    grey = bool(hsv[..., 1].mean() < 45)               # truppa già usata ("x0"): carta grigia
+    h, w = c.shape[:2]
+    low = cv2.cvtColor(c[int(h * 0.62):int(h * 0.92), int(w * 0.45):int(w * 0.95)], cv2.COLOR_BGR2HSV)
+    hue_a, sat_a = _hue_hist(hsv)
+    hue_b, _ = _hue_hist(low)
+    col = np.concatenate([hst * np.sqrt(1 / 3), hue_a * np.sqrt(1 / 3), hue_b * np.sqrt(1 / 3)])
+    return np.array(sh, np.float32), col.astype(np.float32), grey, sat_a
+
+
+def card_sim(fa, fb):
+    """Somiglianza tra due carte: forma + colore; se una delle due è grigia conta solo la forma."""
+    shape = max(float((fa[0][4][None, :] * fb[0]).sum(1).max()), float((fb[0][4][None, :] * fa[0]).sum(1).max()))
+    if fa[2] or fb[2]:
+        return shape
+    colr = float(fa[1] @ fb[1])
+    if colr < SAME_COLOR:
+        return -1.0
+    return 0.5 * shape + 0.5 * colr - 0.6 * max(0.0, abs(fa[3] - fb[3]) - 0.12)
 
 
 SAME_CARD = 0.62
 
 
+SAME_COLOR = 0.55       # somiglianza minima dei colori tra due carte colorate
+MAX_EXAMPLES = 4
+SAME_GREY = 0.72        # carta grigia (truppa già usata): conta solo la forma, quindi serve più somiglianza
+
+
 def group_cards(cards):
     """cards: [(id, img)]. Raggruppa le carte uguali. Ritorna {id: tipo} e {tipo: immagine}.
-    Ogni tipo tiene fino a 4 esempi (la stessa carta può apparire un po' diversa da uno stream all'altro)."""
-    ex_shift, ex_center, ex_hist, ex_type = [], [], [], []
-    rep_img, n_ex = [], []
+    Ogni tipo tiene fino a 4 esempi (la stessa carta può apparire un po' diversa da uno stream all'altro).
+    Le carte grigie si confrontano solo per forma e non fanno da esempio ai tipi colorati
+    (sennò due incantesimi diversi, che hanno la stessa bottiglia, finirebbero insieme)."""
+    ex_shift, ex_center, ex_hist, ex_grey, ex_type, ex_sat = [], [], [], [], [], []
+    rep_img, rep_grey, rep_feat, n_ex = [], [], [], []
     out = {}
     for cid, img in cards:
-        sh, hs = card_feat(img)
+        sh, hs, grey, satf = card_feat(img)
         t, best = None, -1.0
         if ex_center:
             C = np.array(ex_center)                      # (E, D)
             S = np.array(ex_shift)                       # (E, 9, D)
             Hh = np.array(ex_hist)
-            s1 = (S @ sh[4]).max(1)                      # carta (centro) contro gli esempi spostati
-            s2 = (sh @ C.T).max(0)                       # carta spostata contro gli esempi (centro)
-            sim = 0.5 * np.maximum(s1, s2) + 0.5 * (Hh @ hs)
+            G = np.array(ex_grey)
+            shape = np.maximum((S @ sh[4]).max(1), (sh @ C.T).max(0))
+            if grey:
+                sim = shape                              # grigia: contro tutti, solo forma
+                thr = SAME_GREY
+            else:
+                pen = 0.6 * np.maximum(0.0, np.abs(np.array(ex_sat) - satf) - 0.12)   # una molto più colorata dell'altra
+                colr = Hh @ hs
+                # colorata: solo contro esempi colorati, e i colori devono somigliare (gli incantesimi hanno
+                # tutti la stessa bottiglia: li distingue solo il colore)
+                sim = np.where(G | (colr < SAME_COLOR), -1.0, 0.5 * shape + 0.5 * colr - pen)
+                thr = SAME_CARD
             j = int(sim.argmax())
             best = float(sim[j])
-            if best >= SAME_CARD:
+            if best >= thr:
                 t = ex_type[j]
         if t is None:
             t = len(rep_img)
             rep_img.append(img)
+            rep_grey.append(grey)
+            rep_feat.append((sh, hs, grey, satf))
             n_ex.append(0)
-        if (best < SAME_CARD + 0.12) and n_ex[t] < 4:   # esempio nuovo per questo tipo
-            ex_shift.append(sh); ex_center.append(sh[4]); ex_hist.append(hs); ex_type.append(t)
+        # nuovo esempio per il tipo solo se somiglia bene anche al primo (sennò il tipo "scivola" da una carta all'altra)
+        if (n_ex[t] < MAX_EXAMPLES and grey == rep_grey[t] and best < (SAME_GREY if grey else SAME_CARD) + 0.12
+                and (n_ex[t] == 0 or card_sim((sh, hs, grey, satf), rep_feat[t]) >= (SAME_GREY if grey else SAME_CARD) + 0.04)):
+            ex_shift.append(sh); ex_center.append(sh[4]); ex_hist.append(hs); ex_grey.append(grey); ex_type.append(t)
+            ex_sat.append(satf)
             n_ex[t] += 1
         out[cid] = t
     return out, dict(enumerate(rep_img))
@@ -409,8 +599,7 @@ def merge_split_types(types, rep):
                 continue
             fa = feats.setdefault(a, card_feat(rep[a]))
             fb = feats.setdefault(b, card_feat(rep[b]))
-            shape = max(float((fa[0][4][None, :] * fb[0]).sum(1).max()), float((fb[0][4][None, :] * fa[0]).sum(1).max()))
-            if 0.5 * shape + 0.5 * float(fa[1] @ fb[1]) >= SAME_CARD - 0.12:
+            if card_sim(fa, fb) >= ((SAME_GREY + 0.03) if (fa[2] or fb[2]) else SAME_CARD - 0.03):
                 parent[root(b)] = root(a)
     return {cid: root(t) for cid, t in types.items()}
 
@@ -443,6 +632,10 @@ def collect_attacks(ai, days):
     return out
 
 
+SAME_ARMY = 0.5         # due eserciti con almeno metà delle truppe principali in comune = stesso tipo di esercito
+MAIN_CARDS = 8          # le prime 8 carte della barra: sempre truppe (eroi e incantesimi vengono dopo)
+
+
 def build_table(ai, cfg):
     days = float(cfg.get("days", 30))
     min_att = int(cfg.get("min_attacks", 3))
@@ -465,24 +658,28 @@ def build_table(ai, cfg):
     valid = {t for t, occ in seen.items() if len(occ) >= 3}
     for i, a in enumerate(atts):
         a["types"] = {t for (j, r, k), t in types.items() if j == i and t in valid}
+        # truppe principali: le prime carte della prima riga (gli eroi e gli incantesimi vengono dopo)
+        a["main"] = {t for (j, r, k), t in types.items() if j == i and r == 0 and k < MAIN_CARDS and t in valid}
         a["order"], a["shown"] = [], []                 # carte da mostrare: quelle vere dell'attacco, senza doppioni
         for (j, r, k), t in sorted(types.items(), key=lambda x: (x[0][1], x[0][2])):
             if j == i and t in valid and t not in a["order"]:
                 a["order"].append(t)
-                a["shown"].append(a["cells"][(r, k)])
+                c = a["cells"][(r, k)]
+                a["shown"].append(rep[t] if card_feat(c)[2] else c)     # se è grigia, la versione colorata
     # eserciti simili (≥ 60% di carte in comune) → stesso tipo di esercito
     def jacc(a, b):
         return len(a & b) / max(1, len(a | b))
+    # stesso tipo di esercito = stesse truppe principali (eroi con skin diverse e incantesimi diventano varianti)
     groups = []
-    for a in sorted(atts, key=lambda a: -len(a["types"])):
-        if len(a["types"]) < 3:
+    for a in sorted(atts, key=lambda a: -len(a["main"])):
+        if len(a["main"]) < 3:
             continue
         for g in groups:
-            if jacc(a["types"], g["core"]) >= 0.6:
+            if jacc(a["main"], g["core_main"]) >= SAME_ARMY:
                 g["atts"].append(a)
                 break
         else:
-            groups.append({"core": set(a["types"]), "atts": [a]})
+            groups.append({"core_main": set(a["main"]), "atts": [a]})
     for g in groups:                                     # il "cuore" del gruppo: le carte che usano quasi tutti
         cnt = {}
         for a in g["atts"]:
@@ -501,11 +698,11 @@ def build_table(ai, cfg):
         withst = [a["stars"] for a in A if a["stars"] is not None]
         g["avg_stars"] = sum(withst) / len(withst) if withst else 0
         # esempio: l'attacco più simile a tutti gli altri del gruppo
-        g["example"] = max(A, key=lambda a: sum(jacc(a["types"], b["types"]) for b in A))
+        g["example"] = max(A, key=lambda a: sum(jacc(a["main"], b["main"]) + 0.5 * jacc(a["types"], b["types"]) for b in A))
         # varianti: carte usate solo da una parte del gruppo (es. con o senza un incantesimo)
         var = []
         for t, c in g["count"].items():
-            if 0.2 * len(A) <= c <= 0.8 * len(A) and c >= 2 and len(A) - c >= 2:
+            if 0.2 * len(A) <= c <= 0.8 * len(A) and c >= 3 and len(A) - c >= 3:
                 w = [a for a in A if t in a["types"]]
                 wo = [a for a in A if t not in a["types"]]
                 tw = 100 * sum(a["pct"] == 100 for a in w) / len(w)
@@ -517,11 +714,17 @@ def build_table(ai, cfg):
         for x in var:
             for y in var:
                 if x[1] < y[1] and x[6] == keys_all - y[6]:
-                    fa, fb = card_feat(rep[x[1]]), card_feat(rep[y[1]])
-                    shape = max(float((fa[0][4][None, :] * fb[0]).sum(1).max()), float((fb[0][4][None, :] * fa[0]).sum(1).max()))
-                    if 0.5 * shape + 0.5 * float(fa[1] @ fb[1]) >= 0.4:
+                    if card_sim(card_feat(rep[x[1]]), card_feat(rep[y[1]])) >= 0.4:
                         drop.update((x[1], y[1]))
-        g["variants"] = [v[:6] for v in sorted(var, key=lambda v: -v[0]) if v[1] not in drop][:2]
+                    else:
+                        drop.add(y[1])                     # scambio di una carta con un'altra: basta mostrarlo una volta
+        out_v, seen_sets = [], set()
+        for v in sorted(var, key=lambda v: -v[0]):
+            if v[1] in drop or v[6] in seen_sets:          # stessa divisione degli attacchi = stessa variante
+                continue
+            seen_sets.add(v[6])
+            out_v.append(v[:6])
+        g["variants"] = out_v[:2]
     return {"groups": groups, "rep": rep, "n_att": len(atts), "n_vid": len({a["video"] for a in atts}), "days": days}, None
 
 
@@ -553,7 +756,8 @@ def render_table(tab, th=19):
     img = Image.new("RGB", (W, H), (24, 26, 33))
     d = ImageDraw.Draw(img)
     d.text((24, 18), f"TH{th} esports war armies", font=_font(34, True), fill=(255, 255, 255))
-    d.text((24, 62), f"Last {int(tab['days'])} days · {tab['n_att']} live war attacks from {tab['n_vid']} videos"
+    d.text((24, 62), f"Last {int(tab['days'])} days · {tab['n_att']} live war attacks from {tab['n_vid']} "
+                     f"video{'s' if tab['n_vid'] != 1 else ''}"
                      f" · 3★ = 100% destruction", font=_font(19), fill=(170, 176, 190))
     x_cols = 60 + army_w + 30
     y = 100
@@ -622,7 +826,7 @@ def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
         log("❌ Mancano DISCORD_BOT_TOKEN o channel_id ([statistiche] in cerca_attacchi.toml)")
         return 2
     content = (f"📊 **TH{th} esports war armies** · last {int(tab['days'])} days · "
-               f"{tab['n_att']} live war attacks from {tab['n_vid']} videos")
+               f"{tab['n_att']} live war attacks from {tab['n_vid']} video{'s' if tab['n_vid'] != 1 else ''}")
     try:
         post_table(token, channel, Path(out).read_bytes(), content)
     except cb.DiscordError as e:
