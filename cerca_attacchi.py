@@ -1064,8 +1064,8 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
 
 # ═════════════════════════════ Ricerca ═════════════════════════════
 
-def find_attacks(ai: AttackIndex, qf, top=4):
-    """Video in cui compare la base dello screenshot, con i minuti."""
+def find_attacks(ai: AttackIndex, qf, top=10):
+    """Tutti gli attacchi a questa base nei video delle guerre (non solo i migliori): video, minuti, risultato."""
     feats_all = ai.load_feats()
     keys = list(feats_all)
     if not keys:
@@ -1087,31 +1087,65 @@ def find_attacks(ai: AttackIndex, qf, top=4):
             continue
         lst = sorted(by_video[vkey], key=lambda x: -x[0])
         hits = sorted([x for x in lst if x[0] >= max(25, 0.5 * s)], key=lambda x: segs[x[2]]["t0"])
-        times = []
+        attacks = []
         for sc_, how, k in hits:                         # momenti vicini (stesso attacco spezzato) = uno solo
             t = segs[k]["t0"]
-            if not times or t - times[-1][0] > 90:
-                times.append((t, k, sc_))
+            if not attacks or t - attacks[-1]["t"] > 90:
+                attacks.append({"t": t, "seg": k, "url": None})
         v = ai.meta["videos"].get(vkey, {})
+        for a in attacks:
+            a["url"] = jump_url(vkey, v, a["t"] - STEP_BACK)
+            sg = segs[a["seg"]]
+            a["stars"], a["pct"] = sg.get("stars"), sg.get("pct")     # risultato, se letto dal video
         results.append({"video": vkey, "title": v.get("title") or vkey, "channel": v.get("channel", ""),
-                        "pct": pct, "score": s, "how": lst[0][1], "best_seg": lst[0][2],
-                        "times": [(t, jump_url(vkey, v, t - STEP_BACK)) for t, _, _ in times[:6]]})
+                        "pct": pct, "score": s, "how": lst[0][1], "best_seg": lst[0][2], "attacks": attacks[:8],
+                        "times": [(a["t"], a["url"]) for a in attacks[:8]]})
     return results, len(keys)
 
 
+def result_text(a):
+    """⭐⭐☆ 87% se il risultato dell'attacco è stato letto dal video, altrimenti niente."""
+    st, pc = a.get("stars"), a.get("pct")
+    if st is None and pc is None:
+        return ""
+    out = ("⭐" * st + "☆" * (3 - st)) if st is not None else ""
+    return out + (f" {pc}%" if pc is not None else "")
+
+
 def build_reply(ai: AttackIndex, results, n_seg, n_videos):
+    """Testo con TUTTI gli attacchi e i loro link (cliccabili anche da telefono), pulsanti, anteprime."""
+    foot = f"-# Archive: {n_videos} war videos, {n_seg} bases seen"
     if not results:
-        return ("⚪ **I couldn't find this base in the war videos yet.**\n"
-                f"-# Archive: {n_videos} war videos, {n_seg} bases seen", [], [])
+        return ("⚪ **I couldn't find this base in the war videos yet.**\n" + foot, [], [], [])
+    n_att = sum(len(r["attacks"]) for r in results)
     p = results[0]["pct"]
-    head = ("⚔️ **Found in " + (f"{len(results)} videos**" if len(results) > 1 else "1 video**")
-            if p >= 50 else "🟠 **Possible matches**: compare the picture before trusting them")
-    embeds, files = [], []
-    for i, r in enumerate(results):
-        when = " · ".join(f"[{hms(t)}]({u})" for t, u in r["times"])
+    if p >= 50:
+        head = (f"⚔️ **{n_att} attack{'s' if n_att != 1 else ''} on this base** in "
+                f"{len(results)} video{'s' if len(results) != 1 else ''}")
+    else:
+        head = "🟠 **Possible matches**: compare the picture before trusting them"
+    lines, buttons, n = [head], [], 0
+    for i, r in enumerate(results, 1):
         kind = {"A": "", "M": " · mirrored"}.get(r["how"], " · rotated/mirrored")
-        emb = {"title": f"{r['pct']}% · {r['title']}"[:250], "url": r["times"][0][1] if r["times"] else "",
-               "description": (f"▶️ On screen at: {when}{kind}" + (f"\n{r['channel']}" if r["channel"] else ""))[:4000],
+        lines.append(f"**{i}. {r['title'][:70]}**" + (f" · {r['channel'][:30]}" if r["channel"] else "")
+                     + f" · {r['pct']}% match{kind}")
+        for a in r["attacks"]:
+            n += 1
+            res = result_text(a)
+            lines.append(f"> ▶️ [Watch at {hms(a['t'])}](<{a['url']}>)" + (f" · {res}" if res else ""))
+            if len(buttons) < 20:
+                buttons.append({"type": 2, "style": 5, "url": a["url"],
+                                "label": (f"{n}. {hms(a['t'])}" + (f" {res}" if res else ""))[:80]})
+    lines.append(foot)
+    content = ""
+    for ln in lines:                                     # Discord: massimo 2000 caratteri
+        if len(content) + len(ln) + 1 > 1950:
+            content += "\n…"
+            break
+        content += ("\n" if content else "") + ln
+    embeds, files = [], []
+    for i, r in enumerate(results[:4]):                 # anteprime delle basi (le prime 4)
+        emb = {"title": f"{i + 1}. {r['title']}"[:250], "url": r["attacks"][0]["url"],
                "color": cb.COLORS[cb.level(r["pct"])]}
         thumb = ai.root / "thumbs" / f"{r['best_seg']}.jpg"
         if thumb.exists():
@@ -1119,9 +1153,18 @@ def build_reply(ai: AttackIndex, results, n_seg, n_videos):
             files.append((name, thumb.read_bytes()))
             emb["image"] = {"url": f"attachment://{name}"}
         embeds.append(emb)
-    embeds[-1]["footer"] = {"text": f"Archive: {n_videos} war videos, {n_seg} bases seen"}
-    return head, embeds, files
+    rows = [{"type": 1, "components": buttons[j:j + 5]} for j in range(0, len(buttons), 5)]
+    return content, embeds, files, rows
 
+
+def reply_with_buttons(app_id, token, content, embeds, files, rows):
+    url = f"https://discord.com/api/v10/webhooks/{app_id}/{token}/messages/@original"
+    payload = {"content": content, "embeds": embeds, "components": rows, "allowed_mentions": {"parse": []}}
+    try:
+        cb.discord_multipart("PATCH", url, payload, list(files))
+    except cb.DiscordError:                              # se i pulsanti danno problemi, almeno il testo con i link
+        payload.pop("components")
+        cb.discord_multipart("PATCH", url, payload, list(files))
 
 
 def run_interaction(ai: AttackIndex):
@@ -1149,8 +1192,8 @@ def run_interaction(ai: AttackIndex):
         t = time.time()
         res, n_seg = find_attacks(ai, cb.feats(img))
         log(f"🔎 /findattacks: " + ", ".join(f"{r['pct']}% {r['video']}" for r in res) + f" in {time.time() - t:.0f}s")
-        content, embeds, files = build_reply(ai, res, n_seg, n_videos)
-        cb.interaction_reply(app_id, token, content, embeds, files)
+        content, embeds, files, rows = build_reply(ai, res, n_seg, n_videos)
+        reply_with_buttons(app_id, token, content, embeds, files, rows)
     except Exception as e:
         log(f"❌ Errore: {e}")
         try:
@@ -1195,7 +1238,7 @@ def main():
         res, n = find_attacks(ai, cb.feats(cv2.imread(args.image)))
         print(f"Basi viste nei video: {n}")
         for r in res:
-            print(f"  {r['pct']:3d}%  {r['title']}  " + ", ".join(hms(t) for t, _ in r["times"]))
+            print(f"  {r['pct']:3d}%  {r['title']}  " + ", ".join(hms(a["t"]) + " " + result_text(a) for a in r["attacks"]))
         return 0
     if args.index:
         if not acfg.get("enabled", True):
