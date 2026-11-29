@@ -181,7 +181,7 @@ def stream_info(url, cookies=None):
         src = info["requested_formats"][0].get("url")
     return {"src": src, "headers": info.get("http_headers") or {}, "duration": float(info.get("duration") or 0),
             "title": info.get("title") or "", "channel": info.get("channel") or info.get("uploader") or "",
-            "live": bool(live), "date": info.get("upload_date") or ""}
+            "live": bool(live), "date": info.get("upload_date") or "", "description": info.get("description") or ""}
 
 
 YTDL_FORMAT = "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]/bv*/b"
@@ -836,6 +836,78 @@ def index_video(ai: AttackIndex, vkey, v, info, step, deadline, workers=4, only_
 
 # ═════════════════════════════ Raccolta dei video ═════════════════════════════
 
+# ── Quali video tenere ───────────────────────────────────────────────
+# Il livello del municipio scritto nel titolo (o, se il titolo non lo dice, nella descrizione):
+# "TH18", "TH 19", "Town Hall 18", "AYUNTAMIENTO 18", "HDV 18", "Rathaus 18", "ТХ18", "19本", "19홀"...
+TH_LEVEL_RE = re.compile(
+    r"(?<![A-Za-zÀ-ÿА-Яа-я])(?:th|town\s*hall|hdv|h[oô]tel\s*de\s*ville|ayuntamiento|rathaus|cv|centro\s*de\s*vila"
+    r"|belediye\s*binas[ıi]|тх|ратуша|タウンホール|大本[营營])\s*[-:]?\s*(1\d|20)(?!\d)"
+    r"|(?<!\d)(1\d|20)\s*(?:本|홀|레벨)", re.I)
+
+# Parole che nel TITOLO indicano che non è una guerra (allenamenti per conto proprio, leghe...).
+# Non contano se il titolo dice anche che c'è un avversario o una guerra (WAR_HINTS).
+DEFAULT_NOT_WAR = [
+    "practice", "práctica", "practica", "pratica", "entrenamiento", "allenamento", "training", "treino",
+    "entraînement", "entrainement", "тренировка", "練習", "연습", "antrenman", "latihan",
+    "friendly challenge", "desafío amistoso", "desafio amistoso", "sfida amichevole", "défi amical",
+    "legend league", "legends league", "liga de leyendas", "lega leggende", "ranked", "trophy push",
+]
+WAR_HINTS = re.compile(r"\bvs\b|\bv\.?s\.?\b|🆚|versus|\bwar\b|\bwars\b|guerra|guerre|krieg|война|savaş|perang"
+                       r"|scrim|скрим|試合|対戦|クラン戦|전쟁|스크림|部落战|部落戰", re.I)
+
+
+def th_levels(text):
+    return sorted({int(a or b) for a, b in TH_LEVEL_RE.findall(text or "")})
+
+
+def not_wanted(v, th, not_war):
+    """Motivo per non analizzare il video (None = va bene). v = voce dell'archivio con title e desc_th."""
+    title = v.get("title") or ""
+    low = title.lower()
+    for w in not_war:
+        w = w.lower()
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", w):
+            hit = w in low                                # cinese/giapponese/coreano: parole attaccate
+        else:
+            hit = re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", low)
+        if hit and not WAR_HINTS.search(title):
+            return f"non è una guerra: nel titolo c'è “{w}”"
+    lv = th_levels(title) or v.get("desc_th") or []
+    if lv and th not in lv:
+        return f"è TH{max(lv)}, non TH{th}"
+    return None
+
+
+def clear_segments(ai, vkey):
+    for skey in [s for s, sg in ai.meta["segments"].items() if sg["video"] == vkey]:
+        (ai.root / "feats" / f"{skey}.npz").unlink(missing_ok=True)
+        (ai.root / "thumbs" / f"{skey}.jpg").unlink(missing_ok=True)
+        del ai.meta["segments"][skey]
+
+
+def apply_filters(ai, acfg):
+    """Toglie dall'archivio i video che non vanno (TH sbagliato, non guerre, esclusi a mano) e
+    rimette in coda quelli esclusi prima se le regole sono cambiate."""
+    th = int(acfg.get("town_hall", 19))
+    not_war = acfg.get("not_war_words", DEFAULT_NOT_WAR)
+    manual = {video_key(x) for x in acfg.get("exclude_videos", []) if str(x).strip()}
+    n_out = 0
+    for k, v in ai.meta["videos"].items():
+        why = "escluso a mano in cerca_attacchi.toml" if k in manual else not_wanted(v, th, not_war)
+        if why and v.get("status") != "excluded":
+            clear_segments(ai, k)
+            v.update(status="excluded", why=why, segments=0, pos=0, dropped=0)
+            ai.changed = True
+            n_out += 1
+            log(f"🚫 {v.get('title') or v['url']}: tolto dall'archivio ({why})")
+        elif not why and v.get("status") == "excluded":
+            v.update(status="todo", pos=0, tries=0)
+            v.pop("why", None)
+            ai.changed = True
+            log(f"↩️  {v.get('title') or v['url']}: di nuovo in coda (le regole sono cambiate)")
+    return n_out
+
+
 def war_feed_videos(state_path: Path):
     """Video pubblicati dal bot delle guerre (state.json, nello stesso repository)."""
     try:
@@ -892,6 +964,9 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     t_end = time.time() + minutes * 60
     n_new = collect(ai, acfg, state_path)
     redo_videos(ai, os.environ.get("REDO", ""))
+    apply_filters(ai, acfg)
+    th = int(acfg.get("town_hall", 19))
+    not_war = acfg.get("not_war_words", DEFAULT_NOT_WAR)
     step = float(acfg.get("step_seconds", 15))
     max_min = float(acfg.get("max_video_minutes", 480))
     cookies = None
@@ -902,9 +977,9 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     order = sorted([k for k, v in vids.items() if v["status"] in ("todo", "partial", "live", "retry")],
                    key=lambda k: (vids[k]["status"] != "partial", -vids[k].get("added", 0)))
     log(f"⚔️  Video delle guerre: {len(vids)} in archivio, {n_new} nuovi, {len(order)} da analizzare")
-    done = 0
+    done = started = 0
     for k in order:
-        if time.time() > t_end - 60:
+        if time.time() > t_end - 6 * 60:                  # meno di 6 minuti: non vale la pena scaricare
             break
         v = vids[k]
         try:
@@ -921,7 +996,14 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             log(f"⚠️  {v['url']}: non leggibile ({str(e)[:120]})")
             continue
         v.update(title=info["title"] or v.get("title", ""), channel=info["channel"], duration=info["duration"],
-                 date=info["date"])
+                 date=info["date"], desc_th=th_levels(info.get("description", "")))
+        why = not_wanted(v, th, not_war)
+        if why:                                           # TH sbagliato o non è una guerra: niente download
+            clear_segments(ai, k)
+            v.update(status="excluded", why=why, segments=0, pos=0, dropped=0)
+            ai.changed = True
+            log(f"🚫 {v['title'] or v['url']}: saltato ({why})")
+            continue
         if info["live"]:
             v["status"] = "live"                          # diretta in corso: si analizza quando è finita
             ai.changed = True
@@ -930,6 +1012,14 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             v["status"] = "skipped"
             ai.changed = True
             continue
+        # tempo stimato: ~4 min di download + ~100 s di analisi per ogni ora di video.
+        # Se non basta, lo lascio al prossimo giro invece di scaricarlo per niente
+        # (il primo video del giro parte comunque, sennò un video lunghissimo non partirebbe mai)
+        need = 240 + info["duration"] / 3600 * 100
+        if started and t_end - time.time() < need:
+            log(f"⏭️  {info['title'][:60]}: non c'è abbastanza tempo in questo giro, lo faccio al prossimo")
+            break
+        started += 1
         t0 = time.time()
         workdir = tempfile.mkdtemp(prefix="vod_")
         try:
@@ -966,7 +1056,9 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     ai.save()
     n_seg = len(ai.meta["segments"])
     n_done = sum(1 for v in vids.values() if v["status"] == "done")
-    log(f"📚 Archivio attacchi: {n_done} video analizzati, {n_seg} basi viste (+{done} video finiti in questo giro)")
+    n_excl = sum(1 for v in vids.values() if v["status"] == "excluded")
+    log(f"📚 Archivio attacchi: {n_done} video analizzati, {n_seg} basi viste (+{done} video finiti in questo giro)"
+        + (f", {n_excl} video esclusi (non TH{th} o non guerre)" if n_excl else ""))
     return 0
 
 
