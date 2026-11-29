@@ -1,0 +1,50 @@
+name: Army Stats
+
+# Every day: general table of the armies used in the live war attacks
+# (troop cards, attacks, 3-star rate, average %), posted in the Discord channel
+# set in cerca_attacchi.toml ([statistiche] channel_id).
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: army-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: pip install --quiet --upgrade opencv-python-headless numpy pillow
+
+      - name: Restore war-video archive
+        uses: actions/cache/restore@v4
+        with:
+          path: attack_index
+          key: attack-index-v1-${{ github.run_id }}
+          restore-keys: attack-index-v1-
+
+      - name: Build and post the table
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: python statistiche.py --post
+
+      - name: Upload the table image
+        if: always() && hashFiles('army_stats.png') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: army-stats
+          path: army_stats.png
+          retention-days: 5
