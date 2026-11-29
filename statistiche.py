@@ -36,7 +36,7 @@ import cerca_attacchi as ca
 import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
-STATS_VERSION = 2
+STATS_VERSION = 3
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -67,6 +67,13 @@ def war_button(im):
     if ml is None or mv < 0.6:
         return None
     return ml[0], ml[1] + ry, sh[1] / 90.0, float(mv)
+
+
+def _top(gy, x, y, w):
+    r = max(2, int(w * 0.2))
+    if y - 1 < 0 or y + 1 >= gy.shape[0] or x + w >= gy.shape[1]:
+        return 0.0
+    return max(gy[y + d, x + r:x + w - r].mean() for d in (-1, 0, 1)) / 40.0
 
 
 def _side(gx, gy, x, y, w, h):
@@ -178,14 +185,20 @@ def find_bar(im):
     return alt + ("scritta",) if alt else None
 
 
-def army_cells(im, btn):
-    """Le carte delle due righe della barra. La griglia parte dal pulsante; passo e inizio si regolano
-    sui bordi delle prime carte (le truppe, una attaccata all'altra). Ritorna [[carta, ...], [...]]."""
+PET_H = 0.76            # la carta dell'animale è più bassa (allineata in basso) e dopo c'è uno spazio in più
+
+
+def bar_boxes(im, btn):
+    """Riquadri delle carte della barra, riga per riga: [[(x, y, w, h), ...], [...]].
+    Le truppe sono a passo fisso; con eroi e animali il passo cambia (animale più basso, spazio dopo la coppia),
+    quindi ogni carta si cerca a partire dalla fine della precedente."""
     bx, by, s = btn[:3]
     g = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32), (3, 3), 0)
     gx = np.abs(cv2.Sobel(g, cv2.CV_32F, 1, 0, ksize=3))
     gy = np.abs(cv2.Sobel(g, cv2.CV_32F, 0, 1, ksize=3))
+    H, W = g.shape
     w, h = int(round(CARD_W * s)), int(round(CARD_H * s))
+    hp = int(round(h * PET_H))
     x0, y0 = bx + 113 * s, by + 18 * s
     best = (-1.0, 0, 36.4 * s, 0)
     for dy in range(-3, 4):
@@ -194,24 +207,74 @@ def army_cells(im, btn):
                 sc = sum(_side(gx, gy, int(round(x0 + dx + k * p)), int(round(y0 + dy)), w, h) for k in range(8))
                 if sc > best[0]:
                     best = (sc, dx, p, dy)
-    _, dx, pitch, dy = best
+    ref, dx, pitch, dy = best
+    ref /= 8
+
+    def low_sides(x, y):
+        """Bordi sinistro, destro e in basso della parte bassa della carta: vanno bene anche per gli animali,
+        che hanno la carta più bassa (sopra c'è lo sfondo)."""
+        r_ = max(2, int(w * 0.2))
+        if x - 2 < 0 or y + h + 2 >= H or x + w + 2 >= W or y + h - hp < 0:
+            return 0.0
+        ys = slice(y + h - hp + r_, y + h - r_)
+        lb = max(gx[ys, x + d].mean() for d in (-1, 0, 1))
+        rb = max(gx[ys, x + w + d].mean() for d in (-1, 0, 1))
+        bb = max(gy[y + h + d, x + r_:x + w - r_].mean() for d in (-1, 0, 1))
+        return min(lb, rb, bb) / 40.0
+
+    def search(x, y_row, regular):
+        """La carta che inizia vicino a x: (punteggio, x, y). Truppe: 4 bordi, griglia quasi fissa.
+        Eroi, animali e incantesimi: bordi laterali e in basso, e la carta può essere un po' più a destra
+        (dopo la coppia eroe-animale c'è uno spazio in più)."""
+        cand = None
+        # (anche tra le truppe una carta può essere un po' spostata: quella selezionata è più grande)
+        exs = range(-3, int(0.3 * w) + 1) if regular else range(-2, int(0.45 * w) + 1)
+        for ex in exs:
+            xx = int(round(x + ex))
+            for ddy in (-2, -1, 0, 1, 2):
+                yy = int(round(y_row + ddy))
+                sc = (_side(gx, gy, xx, yy, w, h) if regular else low_sides(xx, yy)) - 0.03 * abs(ex)
+                if cand is None or sc > cand[0]:
+                    cand = (sc, xx, yy)
+        return cand
+
     rows = []
     for r in range(2):
-        row, empty = [], 0
+        y_row = y0 + dy + r * 48 * s
+        boxes, x, weak, regular = [], x0 + dx, 0, True
         for k in range(NCOL):
-            ex, ey = x0 + dx + k * pitch, y0 + dy + r * 48 * s
-            if ex + w >= im.shape[1] - 3 or ey + h >= im.shape[0] - 3:
+            if x + w >= W - 3 or y_row + h >= H - 3:
                 break
-            gxs, gys = int(round(ex)), int(round(ey))
-            base = _side(gx, gy, gxs, gys, w, h)
-            cand = (base, gxs, gys)
-            for ddx in (-3, -2, -1, 1, 2, 3):              # eroi e animali a volte un po' spostati
-                for ddy in (-1, 0, 1):
-                    sc = _side(gx, gy, gxs + ddx, gys + ddy, w, h)
-                    if sc > cand[0] * 1.3:
-                        cand = (sc, gxs + ddx, gys + ddy)
-            _, x, y = cand
-            crop = cv2.resize(im[y:y + h, x:x + w], (CARD_W, CARD_H), interpolation=cv2.INTER_AREA)
+            # prima le truppe a passo fisso; quando la griglia non torna più (eroi e animali) si cerca carta per carta
+            cand = search(x, y_row, regular)
+            if regular and cand[0] < 0.5 * ref:
+                regular = False
+                cand = search(x, y_row, False)
+            sc, xx, yy = cand
+            if sc < 0.35 * ref:                          # nessun bordo chiaro: casella prevista, senza spostamenti
+                weak += 1
+                if weak >= 2:
+                    break
+                xx, yy = int(round(x)), int(round(y_row))
+            else:
+                weak = 0
+            boxes.append((xx, yy, w, h))
+            x = xx + pitch                                # la prossima parte da dove è finita questa
+        rows.append(boxes)
+    return rows
+
+
+def crop_boxes(im, rows):
+    """Le carte ritagliate (None = casella vuota). Le carte basse (animali) vengono stirate come le altre."""
+    out = []
+    for boxes in rows:
+        row, empty = [], 0
+        for x, y, w, h in boxes:
+            c = im[max(0, y):y + h, max(0, x):x + w]
+            if c.size == 0:
+                row.append(None)
+                continue
+            crop = cv2.resize(c, (CARD_W, CARD_H), interpolation=cv2.INTER_AREA)
             if cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY).std() < 24:     # sfondo uniforme: niente carta
                 empty += 1
                 if empty >= 2:
@@ -222,8 +285,27 @@ def army_cells(im, btn):
             row.append(crop)
         while row and row[-1] is None:
             row.pop()
-        rows.append(row)
-    return rows
+        out.append(row)
+    return out
+
+
+def _crop(im, box):
+    """Una carta ritagliata e portata alla misura standard (None se fuori dal fotogramma o vuota)."""
+    x, y, w, h = box
+    c = im[max(0, y):y + h, max(0, x):x + w]
+    if c.size == 0 or c.shape[0] < h * 0.8 or c.shape[1] < w * 0.8:
+        return None
+    crop = cv2.resize(c, (CARD_W, CARD_H), interpolation=cv2.INTER_AREA)
+    return None if cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY).std() < 24 else crop
+
+
+def _saturation(c):
+    return float(cv2.cvtColor(_art(c, (24, 19)), cv2.COLOR_BGR2HSV)[..., 1].mean())
+
+
+def army_cells(im, btn):
+    """Le carte delle due righe della barra: [[carta, ...], [...]]."""
+    return crop_boxes(im, bar_boxes(im, btn))
 
 
 def cells_image(rows):
@@ -408,10 +490,11 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
     info = {"army_t": None, "pct": None, "stars": None}
     lo = (prev_t1 + 3) if prev_t1 is not None else -1
     hi = (next_t0 - 3) if next_t0 is not None else t1 + 30
-    # esercito: tra i fotogrammi in diretta vicino all'inizio, quello con la barra più colorata
-    # (prima che le truppe vengano usate e diventino grigie)
+    # esercito: i fotogrammi in diretta intorno all'inizio dell'attacco. Le caselle si trovano una volta
+    # (sul fotogramma più colorato), poi per ogni casella si prende la versione più colorata tra tutti i
+    # fotogrammi: così gli incantesimi già usati e gli animali morti (grigi) tornano a colori.
     cand = []
-    for t, im in _grab_all(src, headers, [t for t in (t0 + d for d in range(-24, 9, 4)) if lo < t < hi and t >= 0]):
+    for t, im in _grab_all(src, headers, [t for t in (t0 + d for d in range(-30, 9, 3)) if lo < t < hi and t >= 0]):
         if ca.live_label_box(im) is None:
             continue
         anchor = find_bar(im)
@@ -419,19 +502,31 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
             continue
         cand.append((_colorfulness(im, anchor), t, im, anchor))
     if cand:
-        top = max(c[0] for c in cand)
-        for col, t, im, anchor in sorted(cand, key=lambda c: c[1]):   # il primo quasi colorato come il migliore
-            if col < 0.9 * top:
-                continue
-            rows = army_cells(im, anchor)
-            # una barra vera ha tante carte nella prima riga (truppe, eroi, incantesimi): con poche carte è
-            # un'inquadratura ingrandita o un'altra schermata
-            if sum(c is not None for c in rows[0]) >= MIN_ROW_CARDS:
-                (ai.root / "armies").mkdir(exist_ok=True)
-                cv2.imwrite(str(ai.root / "armies" / f"{skey}.jpg"), cells_image(rows), [cv2.IMWRITE_JPEG_QUALITY, 92])
-                info["army_t"] = int(t)
-                info["army_how"] = anchor[-1]
-                break
+        col, t_ref, im_ref, anchor = max(cand, key=lambda c: (c[0], -c[1]))
+        boxes = bar_boxes(im_ref, anchor)
+        rows = crop_boxes(im_ref, boxes)
+        # una barra vera ha tante carte nella prima riga (truppe, eroi, incantesimi): con poche carte è
+        # un'inquadratura ingrandita o un'altra schermata
+        if sum(c is not None for c in rows[0]) >= MIN_ROW_CARDS:
+            ref_feats = [card_feat(c) for c in rows[0][:8] if c is not None]
+            for _, t, im, an in cand:
+                if t == t_ref or abs(an[2] - anchor[2]) > 0.03:      # stessa inquadratura della barra
+                    continue
+                other = [[_crop(im, b) for b in row] for row in boxes]
+                # stesso esercito? le prime carte devono avere la stessa forma
+                sims = [max(float((f[0][4][None, :] * card_feat(o)[0]).sum(1).max()), 0)
+                        for f, o in zip(ref_feats, [c for c in other[0][:8]]) if o is not None]
+                if not sims or np.median(sims) < 0.55:
+                    continue
+                for r, row in enumerate(rows):
+                    for k in range(len(row)):
+                        o = other[r][k] if k < len(other[r]) else None
+                        if o is not None and row[k] is not None and _saturation(o) > _saturation(row[k]) + 8:
+                            row[k] = o
+            (ai.root / "armies").mkdir(exist_ok=True)
+            cv2.imwrite(str(ai.root / "armies" / f"{skey}.jpg"), cells_image(rows), [cv2.IMWRITE_JPEG_QUALITY, 92])
+            info["army_t"] = int(t_ref)
+            info["army_how"] = anchor[-1]
     # risultato: la percentuale più alta letta durante tutto l'attacco (non scende mai), fino a poco
     # prima dell'attacco successivo
     # ogni 5 s durante l'attacco, ogni 2 s dopo la fine (la schermata finale con le stelle dura poco)
