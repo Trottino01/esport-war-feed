@@ -15,6 +15,24 @@ extra_videos = [
   # "https://www.twitch.tv/videos/1234567890",
 ]
 
+# Solo le guerre di questo municipio. Se il titolo (o, se il titolo non lo dice, la descrizione)
+# indica un altro municipio, es. "AYUNTAMIENTO 18" o "TH18", il video viene saltato.
+town_hall = 19
+
+# Video da NON analizzare, anche se il bot delle guerre li ha pubblicati (link o ID, uno per riga).
+# Se erano già nell'archivio, i loro attacchi vengono tolti.
+exclude_videos = [
+  # "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+]
+
+# Parole che nel TITOLO indicano che non è una guerra (allenamenti, leghe...).
+# Non contano se il titolo dice anche "vs", "war", "guerra", "scrim", "試合"...
+# Se togli il # e scrivi la tua lista, sostituisce quella predefinita, che è:
+# not_war_words = ["practice", "práctica", "practica", "pratica", "entrenamiento", "allenamento", "training",
+#                  "treino", "entraînement", "entrainement", "тренировка", "練習", "연습", "antrenman", "latihan",
+#                  "friendly challenge", "desafío amistoso", "desafio amistoso", "sfida amichevole", "défi amical",
+#                  "legend league", "legends league", "liga de leyendas", "lega leggende", "ranked", "trophy push"]
+
 step_seconds      = 15     # ogni quanti secondi guardare un fotogramma (più basso = più preciso ma più lento)
 max_video_minutes = 480    # salta i video più lunghi di 8 ore
 keep_days         = 180    # i video più vecchi escono dall'archivio
