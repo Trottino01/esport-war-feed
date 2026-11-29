@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python3
 """
 Cerca Attacchi — trova nei video delle guerre (VOD esports) i momenti in cui
@@ -1050,11 +1051,11 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             v["status"] = "skipped"
             ai.changed = True
             continue
-        # tempo stimato: ~4 min di download + ~100 s di analisi per ogni ora di video (+ eserciti: ~5 s ad attacco).
+        # tempo stimato: ~4 min di download + ~100 s di analisi per ogni ora di video (+ eserciti: ~10 s ad attacco).
         # Se non basta, lo lascio al prossimo giro invece di scaricarlo per niente
         # (il primo video del giro parte comunque, sennò un video lunghissimo non partirebbe mai)
         n_att = v.get("segments") or info["duration"] / 3600 * 8
-        need = 240 + (0 if stats_only else info["duration"] / 3600 * 100) + (n_att * 5 if st else 0)
+        need = 240 + (0 if stats_only else info["duration"] / 3600 * 100) + (n_att * 10 if st else 0)
         if started and t_end - time.time() < need:
             log(f"⏭️  {info['title'][:60]}: non c'è abbastanza tempo in questo giro, lo faccio al prossimo")
             break
