@@ -39,7 +39,10 @@ jobs:
       - name: Install tools
         run: |
           pip install --quiet --upgrade opencv-python-headless numpy "yt-dlp[default]"
-          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          # ffmpeg reads the frames, tesseract reads the attack percentage (army stats)
+          if ! which ffmpeg || ! which tesseract; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg tesseract-ocr
+          fi
 
       - name: Restore war-video archive
         uses: actions/cache/restore@v4
@@ -54,7 +57,7 @@ jobs:
           REDO: ${{ inputs.redo }}
         run: python cerca_attacchi.py --index --max-minutes 40
 
-      - name: Upload check report (kept and discarded moments)
+      - name: Upload check report (kept and discarded moments, armies and results)
         if: always() && hashFiles('attack_debug/*') != ''
         uses: actions/upload-artifact@v4
         with:
