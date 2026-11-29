@@ -63,7 +63,7 @@ class AttackIndex:
         self.meta = json.loads(p.read_text()) if p.exists() else {"version": 4, "videos": {}, "segments": {}}
         self.changed = False
         if self.meta.get("version", 1) < 4:          # versioni vecchie: altre regole per le guerre, si rifà
-            for f in list((root / "feats").glob("*.npz")) + list((root / "thumbs").glob("*.jpg")):
+            for f in list((root / "feats").glob("*.npz")) + list((root / "thumbs").glob("*.jpg")) + list((root / "armies").glob("*")):
                 f.unlink()
             self.meta["segments"] = {}
             for v in self.meta["videos"].values():
@@ -93,6 +93,7 @@ class AttackIndex:
         for skey in [k for k, s in self.meta["segments"].items() if s["video"] == vkey]:
             (self.root / "feats" / f"{skey}.npz").unlink(missing_ok=True)
             (self.root / "thumbs" / f"{skey}.jpg").unlink(missing_ok=True)
+            _unlink_army(self.root, skey)
             del self.meta["segments"][skey]
         self.meta["videos"].pop(vkey, None)
         self.changed = True
@@ -111,6 +112,12 @@ class AttackIndex:
 
 YT_ID_RE = re.compile(r"(?:v=|youtu\.be/|/live/|/shorts/|/embed/)([A-Za-z0-9_-]{11})")
 TW_ID_RE = re.compile(r"twitch\.tv/videos/(\d+)")
+
+
+def _unlink_army(root, skey):
+    """Esercito e risultato salvati da statistiche.py per questo attacco."""
+    (root / "armies" / f"{skey}.jpg").unlink(missing_ok=True)
+    (root / "armies" / f"{skey}_end.jpg").unlink(missing_ok=True)
 
 
 def video_key(s):
@@ -892,6 +899,7 @@ def clear_segments(ai, vkey):
     for skey in [s for s, sg in ai.meta["segments"].items() if sg["video"] == vkey]:
         (ai.root / "feats" / f"{skey}.npz").unlink(missing_ok=True)
         (ai.root / "thumbs" / f"{skey}.jpg").unlink(missing_ok=True)
+        _unlink_army(ai.root, skey)
         del ai.meta["segments"][skey]
 
 
@@ -962,7 +970,9 @@ def redo_videos(ai: AttackIndex, spec):
         for skey in [s for s, sg in ai.meta["segments"].items() if sg["video"] == k]:
             (ai.root / "feats" / f"{skey}.npz").unlink(missing_ok=True)
             (ai.root / "thumbs" / f"{skey}.jpg").unlink(missing_ok=True)
+            _unlink_army(ai.root, skey)
             del ai.meta["segments"][skey]
+        v.pop("stats", None)
         v.update(status="todo", pos=0, segments=0, dropped=0, tries=0)
         n += 1
     ai.changed = ai.changed or bool(n)
@@ -987,11 +997,29 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     order = sorted([k for k, v in vids.items() if v["status"] in ("todo", "partial", "live", "retry")],
                    key=lambda k: (vids[k]["status"] != "partial", -vids[k].get("added", 0)))
     log(f"⚔️  Video delle guerre: {len(vids)} in archivio, {n_new} nuovi, {len(order)} da analizzare")
+    # statistiche degli eserciti: anche i video già analizzati prima che ci fossero
+    stats_on = acfg.get("_stats", {}).get("enabled", True)
+    st = None
+    if stats_on:
+        try:
+            import statistiche as st
+            if not shutil.which("tesseract"):
+                log("⚠️  Manca tesseract: le percentuali degli attacchi non si possono leggere")
+        except Exception as e:
+            log(f"⚠️  Statistiche degli eserciti non disponibili: {e}")
+            st = None
+    if st:
+        todo_stats = sorted([k for k, v in vids.items() if v["status"] == "done" and v.get("segments")
+                             and v.get("stats") != st.STATS_VERSION], key=lambda k: -vids[k].get("added", 0))
+        if todo_stats:
+            log(f"📊 Eserciti da leggere nei video già analizzati: {len(todo_stats)}")
+        order += todo_stats
     done = started = 0
     for k in order:
         if time.time() > t_end - 6 * 60:                  # meno di 6 minuti: non vale la pena scaricare
             break
         v = vids[k]
+        stats_only = v["status"] == "done"                # attacchi già trovati: si leggono solo gli eserciti
         try:
             info = stream_info(v["url"], cookies)
         except Blocked:
@@ -1022,10 +1050,11 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             v["status"] = "skipped"
             ai.changed = True
             continue
-        # tempo stimato: ~4 min di download + ~100 s di analisi per ogni ora di video.
+        # tempo stimato: ~4 min di download + ~100 s di analisi per ogni ora di video (+ eserciti: ~5 s ad attacco).
         # Se non basta, lo lascio al prossimo giro invece di scaricarlo per niente
         # (il primo video del giro parte comunque, sennò un video lunghissimo non partirebbe mai)
-        need = 240 + info["duration"] / 3600 * 100
+        n_att = v.get("segments") or info["duration"] / 3600 * 8
+        need = 240 + (0 if stats_only else info["duration"] / 3600 * 100) + (n_att * 5 if st else 0)
         if started and t_end - time.time() < need:
             log(f"⏭️  {info['title'][:60]}: non c'è abbastanza tempo in questo giro, lo faccio al prossimo")
             break
@@ -1036,14 +1065,31 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             if acfg.get("download", True) or not info["src"]:
                 info["src"], info["headers"] = download_video(v["url"], cookies, workdir), {}
                 log(f"⬇️  {info['title'][:60]}: scaricato in {time.time() - t0:.0f}s")
+            if stats_only:
+                st.analyze_video(ai, k, v, info["src"], info["headers"], deadline=t_end - 30)
+                shutil.rmtree(workdir, ignore_errors=True)
+                ai.save()
+                continue
             finished = index_video(ai, k, v, info, step, t_end - 30, only_war=acfg.get("only_war", False),
                                    require_live=acfg.get("require_live", True))
+            if finished and st:
+                try:                                      # eserciti e risultati, finché il video è sul disco
+                    st.analyze_video(ai, k, v, info["src"], info["headers"], deadline=t_end - 30)
+                except Exception as e:
+                    log(f"⚠️  {info['title'][:60]}: eserciti non letti ({e})")
         except Blocked:
             shutil.rmtree(workdir, ignore_errors=True)
             log("⛔ YouTube ha bloccato il download: riprovo al prossimo giro.")
             break
         except Exception as e:
             shutil.rmtree(workdir, ignore_errors=True)
+            if stats_only:                                # gli attacchi restano: si riprova solo la lettura degli eserciti
+                v["stats_tries"] = v.get("stats_tries", 0) + 1
+                if v["stats_tries"] >= 3 and st:
+                    v["stats"] = st.STATS_VERSION
+                ai.changed = True
+                log(f"⚠️  {info['title'][:60]}: eserciti non letti ({e})")
+                continue
             v["tries"] = v.get("tries", 0) + 1
             v["status"] = "error" if v["tries"] >= 3 else "partial"
             v["error"] = str(e)[:200]
@@ -1074,7 +1120,10 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
 
 # ═════════════════════════════ Ricerca ═════════════════════════════
 
-def find_attacks(ai: AttackIndex, qf, top=10):
+MIN_MATCH = 40                 # sotto questa percentuale la base trovata è quasi sempre un'altra
+
+
+def find_attacks(ai: AttackIndex, qf, top=10, min_match=MIN_MATCH):
     """Tutti gli attacchi a questa base nei video delle guerre (non solo i migliori): video, minuti, risultato."""
     feats_all = ai.load_feats()
     keys = list(feats_all)
@@ -1093,7 +1142,7 @@ def find_attacks(ai: AttackIndex, qf, top=10):
         # percentuale: quanto spicca rispetto ai video che NON mostrano questa base
         bg = [x for x in all_best if x < 0.5 * s]
         pct = cb.match_percent(sorted([s] + bg, reverse=True), 0) if s > 0 else 0
-        if pct < 25:
+        if pct < min_match:
             continue
         lst = sorted(by_video[vkey], key=lambda x: -x[0])
         # sempre almeno il momento migliore (anche quando la somiglianza è bassa, come nei "possibili")
@@ -1179,7 +1228,7 @@ def reply_with_buttons(app_id, token, content, embeds, files, rows):
         cb.discord_multipart("PATCH", url, payload, list(files))
 
 
-def run_interaction(ai: AttackIndex):
+def run_interaction(ai: AttackIndex, acfg=None):
     app_id = os.environ.get("INTERACTION_APP_ID", "").strip()
     token = os.environ.get("INTERACTION_TOKEN", "").strip()
     try:
@@ -1187,7 +1236,8 @@ def run_interaction(ai: AttackIndex):
     except json.JSONDecodeError:
         urls = []
     try:
-        n_videos = sum(1 for v in ai.meta["videos"].values() if v.get("segments"))
+        apply_filters(ai, acfg or {})                  # video TH sbagliati o non guerre: mai nei risultati
+        n_videos = sum(1 for v in ai.meta["videos"].values() if v.get("segments") and v.get("status") != "excluded")
         if not ai.meta["segments"]:
             cb.interaction_reply(app_id, token, "⏳ The war-video archive is still being built. "
                                                 "Please try again later.", [])
@@ -1202,7 +1252,7 @@ def run_interaction(ai: AttackIndex):
             cb.interaction_reply(app_id, token, "⚠️ I couldn't open that picture.", [])
             return 0
         t = time.time()
-        res, n_seg = find_attacks(ai, cb.feats(img))
+        res, n_seg = find_attacks(ai, cb.feats(img), min_match=int((acfg or {}).get("min_match", MIN_MATCH)))
         log(f"🔎 /findattacks: " + ", ".join(f"{r['pct']}% {r['video']}" for r in res) + f" in {time.time() - t:.0f}s")
         content, embeds, files, rows = build_reply(ai, res, n_seg, n_videos)
         reply_with_buttons(app_id, token, content, embeds, files, rows)
@@ -1232,10 +1282,11 @@ def main():
     acfg = {}
     if Path(args.config).exists():
         with open(args.config, "rb") as f:
-            acfg = tomllib.load(f).get("attacchi", {})
+            cfg = tomllib.load(f)
+        acfg = dict(cfg.get("attacchi", {}), _stats=cfg.get("statistiche", {}))
     ai = AttackIndex(Path(args.archive))
     if args.interaction:
-        return run_interaction(ai)
+        return run_interaction(ai, acfg)
     if args.video:
         k = video_key(args.video)
         v = ai.meta["videos"].setdefault(k, {"url": args.video, "status": "todo", "added": time.time(), "tries": 0})
