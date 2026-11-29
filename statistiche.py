@@ -371,10 +371,14 @@ def _colorfulness(im, anchor):
     return float(hsv[..., 1][m].mean()) if m.any() else 0.0
 
 
+MIN_ROW_CARDS = 8       # carte minime nella prima riga della barra per fidarsi dell'esercito
+MIN_FINAL_PCT = 15      # sotto il 15% finale un attacco di guerra esports non finisce mai: lettura sbagliata
+
+
 def best_result(reads):
     """Percentuale finale: la più alta letta durante l'attacco, se confermata da un'altra lettura vicina
     (o 100% con tre stelle). Una lettura isolata molto più alta delle altre è quasi sempre un errore."""
-    vals = sorted((r["pct"] for _, r in reads if r["pct"] is not None), reverse=True)
+    vals = sorted((r["pct"] for _, r in reads if r["pct"] is not None and r["pct"] >= MIN_FINAL_PCT), reverse=True)
     if not vals:
         return None, max((r["stars"] for _, r in reads), default=None)
     stars_at = {}
@@ -420,7 +424,9 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
             if col < 0.9 * top:
                 continue
             rows = army_cells(im, anchor)
-            if sum(c is not None for r in rows for c in r) >= 4:
+            # una barra vera ha tante carte nella prima riga (truppe, eroi, incantesimi): con poche carte è
+            # un'inquadratura ingrandita o un'altra schermata
+            if sum(c is not None for c in rows[0]) >= MIN_ROW_CARDS:
                 (ai.root / "armies").mkdir(exist_ok=True)
                 cv2.imwrite(str(ai.root / "armies" / f"{skey}.jpg"), cells_image(rows), [cv2.IMWRITE_JPEG_QUALITY, 92])
                 info["army_t"] = int(t)
@@ -679,6 +685,8 @@ def collect_attacks(ai, days):
         img = cv2.imread(str(p))
         if img is None:
             continue
+        if sg["pct"] < MIN_FINAL_PCT or sum(1 for r, _, _ in split_cells(img) if r == 0) < MIN_ROW_CARDS:
+            continue                                     # risultato o barra non credibili
         out.append({"key": k, "video": sg["video"], "pct": sg["pct"], "stars": sg.get("stars"), "img": img})
     return out
 
@@ -758,7 +766,11 @@ def build_table(ai, cfg):
                 wo = [a for a in A if t not in a["types"]]
                 tw = 100 * sum(a["pct"] == 100 for a in w) / len(w)
                 two = 100 * sum(a["pct"] == 100 for a in wo) / len(wo)
-                var.append((abs(tw - two), t, len(w), tw, len(wo), two, frozenset(a["key"] for a in w)))
+                aw = sum(a["pct"] for a in w) / len(w)
+                awo = sum(a["pct"] for a in wo) / len(wo)
+                if abs(tw - two) < 10 and abs(aw - awo) < 5:   # nessuna differenza: non interessa
+                    continue
+                var.append((abs(tw - two) + abs(aw - awo), t, len(w), tw, len(wo), two, frozenset(a["key"] for a in w), aw, awo))
         # due carte che si escludono a vicenda e si somigliano: è la stessa carta letta in due modi, non una variante
         keys_all = frozenset(a["key"] for a in A)
         drop = set()
@@ -774,7 +786,7 @@ def build_table(ai, cfg):
             if v[1] in drop or v[6] in seen_sets:          # stessa divisione degli attacchi = stessa variante
                 continue
             seen_sets.add(v[6])
-            out_v.append(v[:6])
+            out_v.append(v[:6] + v[7:9])
         g["variants"] = out_v[:2]
     return {"groups": groups, "rep": rep, "n_att": len(atts), "n_vid": len({a["video"] for a in atts}), "days": days}, None
 
@@ -838,10 +850,10 @@ def render_table(tab, th=19):
             vy = y + ((len(g["example"]["order"]) + per_row - 1) // per_row) * (chh + 4) + 4
             vx = 60
             sc = 0.75
-            for diff, t, nw, tw, nwo, two in g["variants"]:
+            for diff, t, nw, tw, nwo, two, aw, awo in g["variants"]:
                 small = cv2.cvtColor(cv2.resize(rep[t], (int(cw * sc), int(chh * sc))), cv2.COLOR_BGR2RGB)
-                txt_w = f"with  → 3★ {tw:.0f}% ({nw})"
-                txt_wo = f"   without → 3★ {two:.0f}% ({nwo})"
+                txt_w = f"with ({nw}): 3★ {tw:.0f}%, avg {aw:.0f}%"
+                txt_wo = f"   without ({nwo}): 3★ {two:.0f}%, avg {awo:.0f}%"
                 img.paste(Image.fromarray(small), (vx, vy))
                 vx += int(cw * sc) + 6
                 d.text((vx, vy + 4), txt_w + txt_wo, font=_font(16), fill=(185, 190, 205))
