@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """
 Cerca Attacchi — trova nei video delle guerre (VOD esports) i momenti in cui
@@ -1116,6 +1115,18 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     n_excl = sum(1 for v in vids.values() if v["status"] == "excluded")
     log(f"📚 Archivio attacchi: {n_done} video analizzati, {n_seg} basi viste (+{done} video finiti in questo giro)"
         + (f", {n_excl} video esclusi (non TH{th} o non guerre)" if n_excl else ""))
+    # ancora lavoro da fare? Il workflow fa partire subito il giro dopo, senza aspettare l'orario
+    # (GitHub a volte salta per ore i giri programmati). Solo se questo giro ha fatto qualcosa.
+    left = sum(1 for v in vids.values() if v["status"] in ("todo", "partial", "retry"))
+    if st:
+        left += sum(1 for v in vids.values() if v["status"] == "done" and v.get("segments")
+                    and v.get("stats") != st.STATS_VERSION)
+    more = Path("more_work.txt")
+    if left and started:
+        more.write_text(f"{left}\n")
+        log(f"⏩ Restano {left} video: parte subito un altro giro")
+    else:
+        more.unlink(missing_ok=True)
     return 0
 
 
