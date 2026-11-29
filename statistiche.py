@@ -36,7 +36,7 @@ import cerca_attacchi as ca
 import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
-STATS_VERSION = 1
+STATS_VERSION = 2
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -310,6 +310,47 @@ def read_result(im):
     return {"pct": pct, "stars": stars, "crop": reg}
 
 
+def end_screen_triple(im):
+    """Schermata di fine attacco della replica in diretta ("Total damage 100%" in verde con le stelle sopra):
+    True se mostra tre stelle bianche. Serve per i tripli: a 100% l'attacco finisce subito e il riquadro
+    "Danno totale" in basso sparisce prima di arrivare a 100."""
+    H, W = im.shape[:2]
+    y0, y1, x0, x1 = int(H * 0.12), int(H * 0.72), int(W * 0.10), int(W * 0.85)
+    hsv = cv2.cvtColor(im[y0:y1, x0:x1], cv2.COLOR_BGR2HSV)
+    green = ((hsv[..., 0] >= 38) & (hsv[..., 0] <= 75) & (hsv[..., 1] >= 85) & (hsv[..., 2] >= 140)).astype(np.uint8)
+    white = ((hsv[..., 1] <= 80) & (hsv[..., 2] >= 150)).astype(np.uint8)
+    lines = cv2.morphologyEx(green, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_RECT, (7, 3)))
+    n, _, st, _ = cv2.connectedComponentsWithStats(lines, 8)
+    for i in range(1, n):
+        x, y, w, h, a = st[i]
+        if not (H * 0.010 <= h <= H * 0.06 and 1.5 <= w / h <= 6 and 0.25 <= green[y:y + h, x:x + w].mean() <= 0.8):
+            continue
+        # tre stelle bianche, uguali e in fila, poco sopra la scritta verde
+        cx = x + w / 2
+        sy0, sy1 = max(0, int(y - 7 * h)), max(0, int(y - 0.6 * h))
+        sx0, sx1 = max(0, int(cx - 5 * h)), min(white.shape[1], int(cx + 5 * h))
+        reg = white[sy0:sy1, sx0:sx1]
+        if reg.size == 0:
+            continue
+        m, _, ss, cc = cv2.connectedComponentsWithStats(reg, 8)
+        stars = [(ss[j], cc[j]) for j in range(1, m)
+                 if 0.9 * h <= ss[j][3] <= 3.2 * h and 0.75 <= ss[j][2] / ss[j][3] <= 1.5
+                 and 0.35 <= ss[j][4] / (ss[j][2] * ss[j][3]) <= 0.75]
+        if len(stars) < 3:
+            continue
+        # le tre più grandi: stessa misura, quasi sulla stessa riga (quella in mezzo un po' più in alto),
+        # a distanze uguali e centrate sopra la percentuale
+        big = sorted(sorted(stars, key=lambda z: -z[0][4])[:3], key=lambda z: z[1][0])
+        hs = [z[0][3] for z in big]
+        xs = [z[1][0] + sx0 for z in big]
+        ys = [z[1][1] for z in big]
+        gaps = (xs[1] - xs[0], xs[2] - xs[1])
+        if (max(hs) <= 1.4 * min(hs) and max(ys) - min(ys) <= 1.2 * h and min(gaps) > 0.6 * max(hs)
+                and abs(gaps[0] - gaps[1]) <= 0.25 * max(gaps) and abs(xs[1] - cx) <= 1.2 * h):
+            return True
+    return False
+
+
 # ═════════════════════════════ Analisi degli attacchi di un video ═════════════════════════════
 
 def _grab_all(src, headers, times):
@@ -387,20 +428,30 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
                 break
     # risultato: la percentuale più alta letta durante tutto l'attacco (non scende mai), fino a poco
     # prima dell'attacco successivo
+    # ogni 5 s durante l'attacco, ogni 2 s dopo la fine (la schermata finale con le stelle dura poco)
     start = int(t0 + min(10, max(0, t1 - t0) / 2))
-    times = [t for t in range(start, int(min(t1 + 24, hi)) + 1, 5) if t > lo]
-    reads = []
+    end = int(min(t1 + 24, hi))
+    times = sorted({t for t in list(range(start, int(t1) - 2, 5)) + list(range(int(t1) - 3, end + 1, 2)) if t > lo and t <= end})
+    reads, triple_t = [], None
     for t, im in _grab_all(src, headers, times):
         r = read_result(im)
         if r and (r["pct"] is not None or r["stars"]):
             reads.append((t, r))
+        elif triple_t is None and end_screen_triple(im):
+            triple_t = t
+    if triple_t is not None:                             # schermata finale con tre stelle: triplo
+        info["pct"], info["stars"], info["triple_screen"] = 100, 3, int(triple_t)
+        reads.append((triple_t, {"pct": 100, "stars": 3, "crop": None}))
     if reads:
-        info["pct"], info["stars"] = best_result(reads)
-        cand_r = [x for x in reads if x[1]["pct"] == info["pct"]] or reads
-        tbest, rbest = max(cand_r, key=lambda x: x[0])
-        (ai.root / "armies").mkdir(exist_ok=True)
-        cv2.imwrite(str(ai.root / "armies" / f"{skey}_end.jpg"), rbest["crop"], [cv2.IMWRITE_JPEG_QUALITY, 85])
-        info["res_t"] = int(tbest)
+        if triple_t is None:
+            info["pct"], info["stars"] = best_result(reads)
+        cand_r = [x for x in reads if x[1]["pct"] == info["pct"] and x[1].get("crop") is not None] or \
+            [x for x in reads if x[1].get("crop") is not None]
+        if cand_r:
+            tbest, rbest = max(cand_r, key=lambda x: x[0])
+            (ai.root / "armies").mkdir(exist_ok=True)
+            cv2.imwrite(str(ai.root / "armies" / f"{skey}_end.jpg"), rbest["crop"], [cv2.IMWRITE_JPEG_QUALITY, 85])
+            info["res_t"] = int(tbest)
         info["reads"] = [r["pct"] for _, r in reads if r["pct"] is not None][-12:]
     sg.update(info)
     ai.changed = True
