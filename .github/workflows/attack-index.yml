@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: read
+  actions: write      # to start the next run right away while videos are still waiting
 
 concurrency:
   group: attack-index
@@ -71,3 +72,11 @@ jobs:
         with:
           path: attack_index
           key: attack-index-v1-${{ github.run_id }}
+
+      # GitHub sometimes skips scheduled runs for hours: while there are still videos
+      # waiting, start the next run as soon as this one has saved the archive
+      - name: Start the next run (videos still waiting)
+        if: success() && hashFiles('more_work.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run attack-index.yml --ref "${{ github.ref_name }}"
