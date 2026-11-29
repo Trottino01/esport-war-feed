@@ -539,14 +539,11 @@ def has_replay_controls(im):
     return False
 
 
-def is_live_frame(img):
-    """C'è la scritta rossa "Replica in diretta" ("Live Replay", "Repetición en directo", "ライブリプレイ"...)
-    in basso a destra del gioco? Vuol dire che si sta guardando un attacco di guerra MENTRE avviene:
-    non un attacco dello streamer, non una replica vecchia."""
-    h, w = img.shape[:2]
-    im = cv2.resize(img, (1280, round(h * 1280 / w)), interpolation=cv2.INTER_AREA)
+def live_label_box(im):
+    """Riquadro (x, y, larghezza, altezza) della scritta rossa "Live Replay" in un fotogramma largo 1280, o None."""
     H = im.shape[0]
-    hsv = cv2.cvtColor(im[int(H * 0.55):int(H * 0.95), int(1280 * 0.40):int(1280 * 0.90)], cv2.COLOR_BGR2HSV)
+    ry, rx = int(H * 0.55), int(1280 * 0.40)
+    hsv = cv2.cvtColor(im[ry:int(H * 0.95), rx:int(1280 * 0.90)], cv2.COLOR_BGR2HSV)
     # il rosso vivo della scritta
     red = (((hsv[..., 0] <= 8) | (hsv[..., 0] >= 168)) & (hsv[..., 1] >= 100) & (hsv[..., 2] >= 100)).astype(np.uint8)
     # parole vicine unite in una riga (anche con lo spazio tra le parole)
@@ -559,6 +556,7 @@ def is_live_frame(img):
         if y == 0 or y + bh >= red.shape[0]:           # tagliata dal bordo della zona: è un oggetto, non la scritta
             continue
         box = red[y:y + bh, x:x + bw]
+        top = 0
         if H * 0.008 <= bh <= H * 0.045:
             band = box
         else:
@@ -568,14 +566,26 @@ def is_live_frame(img):
             if len(core) == 0:
                 continue
             band = box[core.min():core.max() + 1]
+            top = int(core.min())
         th = band.shape[0]
         if not (H * 0.008 <= th <= H * 0.045 and bw / max(th, 1) >= 3.5):
             continue
         fill = band.mean()
         letters = cv2.connectedComponents(band, 8)[0] - 1
         if 0.2 <= fill <= 0.8 and letters >= 4:      # una riga di lettere, non una macchia rossa
-            return not has_replay_controls(im)       # "Replay" con i pulsanti = replica vecchia
-    return False
+            return (int(x + rx), int(y + ry + top), int(bw), int(th))
+    return None
+
+
+def is_live_frame(img):
+    """C'è la scritta rossa "Replica in diretta" ("Live Replay", "Repetición en directo", "ライブリプレイ"...)
+    in basso a destra del gioco? Vuol dire che si sta guardando un attacco di guerra MENTRE avviene:
+    non un attacco dello streamer, non una replica vecchia."""
+    h, w = img.shape[:2]
+    im = cv2.resize(img, (1280, round(h * 1280 / w)), interpolation=cv2.INTER_AREA) if w != 1280 else img
+    if live_label_box(im) is None:
+        return False
+    return not has_replay_controls(im)               # "Replay" con i pulsanti = replica vecchia
 
 
 # ═════════════════════════════ Dai fotogrammi ai "momenti" ═════════════════════════════
@@ -1086,7 +1096,8 @@ def find_attacks(ai: AttackIndex, qf, top=10):
         if pct < 25:
             continue
         lst = sorted(by_video[vkey], key=lambda x: -x[0])
-        hits = sorted([x for x in lst if x[0] >= max(25, 0.5 * s)], key=lambda x: segs[x[2]]["t0"])
+        # sempre almeno il momento migliore (anche quando la somiglianza è bassa, come nei "possibili")
+        hits = sorted([x for x in lst if x[0] >= max(25, 0.5 * s)] or lst[:1], key=lambda x: segs[x[2]]["t0"])
         attacks = []
         for sc_, how, k in hits:                         # momenti vicini (stesso attacco spezzato) = uno solo
             t = segs[k]["t0"]
@@ -1133,7 +1144,7 @@ def build_reply(ai: AttackIndex, results, n_seg, n_videos):
             n += 1
             res = result_text(a)
             lines.append(f"> ▶️ [Watch at {hms(a['t'])}](<{a['url']}>)" + (f" · {res}" if res else ""))
-            if len(buttons) < 20:
+            if len(buttons) < 20 and a["url"]:
                 buttons.append({"type": 2, "style": 5, "url": a["url"],
                                 "label": (f"{n}. {hms(a['t'])}" + (f" {res}" if res else ""))[:80]})
     lines.append(foot)
@@ -1145,8 +1156,9 @@ def build_reply(ai: AttackIndex, results, n_seg, n_videos):
         content += ("\n" if content else "") + ln
     embeds, files = [], []
     for i, r in enumerate(results[:4]):                 # anteprime delle basi (le prime 4)
-        emb = {"title": f"{i + 1}. {r['title']}"[:250], "url": r["attacks"][0]["url"],
-               "color": cb.COLORS[cb.level(r["pct"])]}
+        emb = {"title": f"{i + 1}. {r['title']}"[:250], "color": cb.COLORS[cb.level(r["pct"])]}
+        if r["attacks"] and r["attacks"][0]["url"]:
+            emb["url"] = r["attacks"][0]["url"]
         thumb = ai.root / "thumbs" / f"{r['best_seg']}.jpg"
         if thumb.exists():
             name = f"attack_{i + 1}.jpg"
