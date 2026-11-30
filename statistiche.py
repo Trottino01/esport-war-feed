@@ -3,13 +3,16 @@
 Statistiche degli eserciti — dai video delle guerre (TH19 esports)
 ══════════════════════════════════════════════════════════════════
 Per ogni attacco in diretta trovato da cerca_attacchi.py:
-  • ESERCITO: all'inizio dell'attacco, le carte della barra in basso ("Truppe disponibili"):
-    la barra si trova a partire dal pulsante "Mappa di guerra", che c'è sempre nelle guerre.
+  • ESERCITO: all'inizio dell'attacco, le carte della barra in basso ("Truppe disponibili"), trovata a
+    partire dal pulsante "Mappa di guerra". Ogni carta si riconosce confrontandola con le carte di
+    riferimento (cartella carte_barra/) e se ne legge la quantità "x3" (cifre del gioco in cifre/).
+  • EQUIPAGGIAMENTI: quando nella live si tocca la "i" di un eroe si apre un riquadro con i suoi due
+    equipaggiamenti; si riconoscono con le icone della cartella equipaggiamenti/.
   • RISULTATO: alla fine, il riquadro "Danno totale" sopra la scritta "Live Replay":
     percentuale (letta con tesseract) e stelle (forme bianche accanto alla percentuale).
 
-Le carte non hanno un nome: il bot raggruppa da solo le carte uguali di tutti gli attacchi
-(stesso disegno = stessa truppa/incantesimo) e nella tabella le mostra come immagini.
+Nella tabella ogni riga è un esercito: quelli quasi uguali stanno insieme, eroi o equipaggiamenti
+diversi fanno righe diverse ([statistiche.raggruppamento] in cerca_attacchi.toml).
 
 Comandi:
   python statistiche.py --post       tabella generale nel canale di Discord (GitHub Actions, ogni giorno)
@@ -36,7 +39,7 @@ import cerca_attacchi as ca
 import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
-STATS_VERSION = 4
+STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
 COUNT_READER = 2               # cambia quando cambia il modo di leggere le quantità
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
@@ -217,6 +220,9 @@ def card_kind(name):
     return "troop"
 
 
+RENAMED = {"Unknown Siege C": "Log Launcher"}   # carte che prima non avevano un nome
+
+
 def load_refs():
     global _REFS
     if _REFS is None:
@@ -224,7 +230,8 @@ def load_refs():
         for f in sorted(REF_DIR.glob("*.png")):
             img = cv2.imread(str(f))
             if img is not None:
-                _REFS.setdefault(f.stem.split("__")[0], []).append(img)
+                name = f.stem.split("__")[0]
+                _REFS.setdefault(RENAMED.get(name, name), []).append(img)
     return _REFS
 
 
@@ -321,6 +328,7 @@ BASE_DX = 20                   # dove inizia la cifra nell'intestazione di base 
 MAX_COUNT = 60
 TWO_DIGIT_MARGIN = 0.06        # seconda cifra solo se somiglia quasi quanto la prima
 MIN_COUNT_SCORE = 0.45
+DIGIT_INK_TOL = 60             # differenza di colore massima tra le due cifre di "x12"
 _DIGITS = None
 _COUNT_TPL = {}
 
@@ -362,21 +370,30 @@ def read_count(im, d, bx, by):
         return None, 0.0
 
     def best_digit(x0):
-        best = (-2.0, None, 0)
+        best = (-2.0, None, 0, None)
         for c, g in dg.items():
-            R = T[max(0, py - 2):min(T.shape[0], py + g.shape[0] + 2), max(0, x0 - 2):min(T.shape[1], x0 + g.shape[1] + 2)]
+            ry, rx = max(0, py - 2), max(0, x0 - 2)
+            R = T[ry:min(T.shape[0], py + g.shape[0] + 2), rx:min(T.shape[1], x0 + g.shape[1] + 2)]
             if R.shape[0] < g.shape[0] or R.shape[1] < g.shape[1]:
                 continue
-            v = float(cv2.matchTemplate(R, g, cv2.TM_CCOEFF_NORMED).max())
+            _, v, _, (lx, ly) = cv2.minMaxLoc(cv2.matchTemplate(R, g, cv2.TM_CCOEFF_NORMED))
             if v > best[0]:
-                best = (v, c, g.shape[1])
+                best = (float(v), c, g.shape[1], (rx + lx, ry + ly, g))
         return best
+
+    def ink(at):
+        """Colore medio dei tratti della cifra trovata (le cifre del gioco sono tutte dello stesso colore)."""
+        lx, ly, g = at
+        gg = g.mean(axis=2)
+        m = gg > gg.min() + 0.6 * (gg.max() - gg.min())
+        return T[ly:ly + g.shape[0], lx:lx + g.shape[1]][m].mean(axis=0)
     dx0 = px + xg.shape[1] - int(round(key))             # la cifra parte subito dopo la "x"
-    v1, c1, w1 = best_digit(dx0)
+    v1, c1, w1, at1 = best_digit(dx0)
     if c1 is None or c1 == "0" or v1 < MIN_COUNT_SCORE:
         return None, 0.0
-    v2, c2, _ = best_digit(dx0 + w1 - int(round(2 * key)))
-    if c2 is not None and v2 > max(0.55, v1 - TWO_DIGIT_MARGIN):
+    v2, c2, _, at2 = best_digit(dx0 + w1 - int(round(2 * key)))
+    if c2 is not None and v2 > max(0.55, v1 - TWO_DIGIT_MARGIN) \
+            and np.linalg.norm(ink(at1) - ink(at2)) < DIGIT_INK_TOL:   # non un pezzo del disegno della carta
         n = int(c1 + c2)
         if n <= MAX_COUNT:
             return n, (v1 + v2) / 2
@@ -585,7 +602,7 @@ def refs_version():
     o il modo di leggere le quantità: allora gli attacchi già letti vengono riletti dalle barre salvate."""
     import hashlib
     h = hashlib.sha1(f"conteggi{COUNT_READER};".encode())
-    for d in (REF_DIR, DIGIT_DIR):
+    for d in (REF_DIR, DIGIT_DIR, EQUIP_DIR):
         for f in sorted(d.glob("*.png")):
             h.update(f"{d.name}/{f.name}:{f.stat().st_size};".encode())
     return h.hexdigest()[:10]
@@ -655,6 +672,8 @@ def refresh_cards(ai, deadline=None):
             done += 1
         else:
             sg["refs"] = ver
+        if sg.get("eq_strips"):
+            recognise_equip(ai, k)
     if done:
         log(f"🔄 Carte riconosciute di nuovo in {done} attacchi (carte di riferimento cambiate)")
     return done
@@ -679,12 +698,15 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
             continue
         cand.append((_colorfulness(im, anchor), t, im, anchor))
     if cand:
+        # l'ancora giusta è quella trovata più volte (un riquadro aperto sopra il pulsante "Mappa di guerra"
+        # può far trovare un'ancora sbagliata in qualche fotogramma); a parità, la più somigliante
+        same = lambda a, b: abs(a[2] - b[2]) <= 0.03 and abs(a[0] - b[0]) <= 6 * a[2] and abs(a[1] - b[1]) <= 6 * a[2]
+        anchor = max((c[3] for c in cand), key=lambda a: (sum(1 for c in cand if same(a, c[3])), a[3]))
+        cand = [c for c in cand if same(anchor, c[3])]
         cand.sort(key=lambda c: (-c[0], c[1]))
-        anchor = cand[0][3]
         bars = []
-        for _, t, im, an in cand[:ARMY_FRAMES]:
-            if abs(an[2] - anchor[2]) <= 0.03:           # stessa inquadratura della barra
-                bars.append(bar_crop(im, an))
+        for _, t, im, an in cand[:ARMY_FRAMES]:          # stessa inquadratura della barra
+            bars.append(bar_crop(im, an))
         # le barre si tengono nell'archivio: con nuove carte di riferimento si riconoscono di nuovo
         # senza riscaricare il video
         (ai.root / "armies").mkdir(exist_ok=True)
@@ -695,7 +717,13 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
         info["army_how"] = anchor[-1]
         sg.update(info)
         recognise(ai, skey, bars)
-        info = {k: sg.get(k) for k in ("army_t", "army_how", "bars", "cards", "unknown", "refs", "pct", "stars")}
+        # equipaggiamenti: il riquadro che si apre toccando la "i" di un eroe, durante la ricognizione
+        try:
+            scan_equipment(ai, skey, src, headers, max(lo + 1, t0 - 30, 0), min(hi, t0 + 40), anchor)
+        except Exception as e:
+            log(f"⚠️  equipaggiamenti di {skey}: {e}")
+        info = {k: sg.get(k) for k in ("army_t", "army_how", "bars", "cards", "unknown", "refs", "counts",
+                                       "eq_strips", "equip", "pct", "stars")}
         info["pct"] = info["stars"] = None
     # risultato: la percentuale più alta letta durante tutto l'attacco (non scende mai), fino a poco
     # prima dell'attacco successivo
@@ -759,6 +787,31 @@ def analyze_video(ai, vkey, v, src, headers=None, deadline=None):
     return True
 
 
+def _equip_panel(ai, skey):
+    """Riquadri degli equipaggiamenti visti nell'attacco, con i nomi riconosciuti (per il foglio di controllo)."""
+    sg = ai.meta["segments"][skey]
+    rows = []
+    for i in range(len(sg.get("eq_strips") or [])):
+        strip = cv2.imread(str(ai.root / "armies" / f"{skey}_eq{i}.jpg"))
+        if strip is None:
+            continue
+        S = strip.shape[0]
+        names = []
+        for j in range(strip.shape[1] // S):
+            h, e, v = match_equip(strip[:, j * S:(j + 1) * S])
+            names.append(f"{e} {v:.2f}" if e else f"? {v:.2f}")
+        hero = next((h for h, _, _ in (match_equip(strip[:, j * S:(j + 1) * S]) for j in range(strip.shape[1] // S)) if h), "?")
+        lab = np.zeros((S, 230, 3), np.uint8)
+        cv2.putText(lab, hero[:22], (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 255), 1, cv2.LINE_AA)
+        for j, n in enumerate(names):
+            cv2.putText(lab, n[:26], (6, 40 + 20 * j), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (0, 255, 0), 1, cv2.LINE_AA)
+        rows.append(np.hstack([strip, lab]))
+    if not rows:
+        return None
+    H = max(r.shape[0] for r in rows)                    # gli eroi uno accanto all'altro
+    return np.hstack([cv2.copyMakeBorder(r, 0, H - r.shape[0], 0, 8, cv2.BORDER_CONSTANT) for r in rows])
+
+
 def write_army_debug(ai, vkey, title, keys):
     """Foglio di controllo: per ogni attacco le carte lette e il riquadro del risultato."""
     rows = []
@@ -772,9 +825,14 @@ def write_army_debug(ai, vkey, title, keys):
         res = ("?" if sg.get("pct") is None else f"{sg['pct']}%") + " " + ("*" * (sg.get("stars") or 0))
         if sg.get("cards") is not None:
             res += f"   carte riconosciute {len(sg['cards'])}" + (f", non riconosciute {sg['unknown']}" if sg.get("unknown") else "")
-        head = np.zeros((26, army.shape[1] + end.shape[1] + 10, 3), np.uint8)
-        cv2.putText(head, f"{ca.hms(sg['t0'])}  -> {res}", (6, 19), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 1, cv2.LINE_AA)
         body = np.hstack([army, np.zeros((army.shape[0], 10, 3), np.uint8), end])
+        eqp = _equip_panel(ai, k)                        # sotto: gli equipaggiamenti visti
+        if eqp is not None:
+            W0 = max(body.shape[1], eqp.shape[1])
+            body = np.vstack([cv2.copyMakeBorder(body, 0, 4, 0, W0 - body.shape[1], cv2.BORDER_CONSTANT),
+                              cv2.copyMakeBorder(eqp, 0, 0, 0, W0 - eqp.shape[1], cv2.BORDER_CONSTANT)])
+        head = np.zeros((26, body.shape[1], 3), np.uint8)
+        cv2.putText(head, f"{ca.hms(sg['t0'])}  -> {res}", (6, 19), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 1, cv2.LINE_AA)
         rows.append(np.vstack([head, body]))
     if not rows:
         return
@@ -787,7 +845,209 @@ def write_army_debug(ai, vkey, title, keys):
     cv2.imwrite(str(ca.DEBUG_DIR / f"{vkey}_armies.jpg"), np.vstack([top] + rows), [cv2.IMWRITE_JPEG_QUALITY, 80])
 
 
+# ═════════════════════════════ Equipaggiamenti degli eroi ═════════════════════════════
+# Nella barra non si vedono. Si vedono solo quando chi guarda la guerra tocca la "i" di un eroe (di solito
+# durante i 30 secondi di ricognizione): sopra la carta si apre un riquadro bianco con le due icone degli
+# equipaggiamenti. Il bot guarda i fotogrammi prima dell'attacco 8 volte al secondo, cerca quel riquadro e
+# confronta le icone con quelle della cartella equipaggiamenti/ ("<Eroe>__<Equipaggiamento>.png").
+# Gli attacchi in cui nessuno ha toccato la "i" restano con l'equipaggiamento sconosciuto.
+
+EQUIP_DIR = BASE_DIR / "equipaggiamenti"
+POP_W, POP_H = 200, 123          # riquadro bianco con la punta, a scala 1 (fotogramma largo 1280)
+EQ_SLOTS = ((21.5, 20.0), (103.5, 20.0))   # angolo in alto a sinistra delle due icone nel riquadro
+EQ_SIZE = 76                     # lato delle icone nel riquadro
+EQ_PAD = 4                       # margine intorno all'icona ritagliata (l'icona può essere spostata di poco)
+EQUIP_FPS = 8                    # fotogrammi al secondo guardati: il riquadro a volte resta aperto solo 1/4 di secondo
+MIN_EQUIP_SCORE = 0.60           # somiglianza minima per riconoscere un'icona
+EQUIP_MARGIN = 0.04              # distacco minimo dal secondo equipaggiamento più simile
+_EQUIPS = None
+_EQ_TPL = {}
+
+
+def load_equips():
+    """[(eroe, equipaggiamento, icona)] dalla cartella equipaggiamenti/."""
+    global _EQUIPS
+    if _EQUIPS is None:
+        _EQUIPS = []
+        if EQUIP_DIR.exists():
+            for f in sorted(EQUIP_DIR.glob("*.png")):
+                parts = f.stem.split("__")
+                img = cv2.imread(str(f))
+                if len(parts) >= 2 and img is not None:
+                    _EQUIPS.append((parts[0], parts[1], img))
+    return _EQUIPS
+
+
+def equip_icon(hero, equip):
+    for h, e, img in load_equips():
+        if h == hero and e == equip:
+            return img
+    return None
+
+
+def find_popups(im, anchor):
+    """Riquadri bianchi degli equipaggiamenti vicino alla barra: [(x, y, k, area)], k = scala del riquadro.
+    Il riquadro può essere scurito in basso dalla fascia scura dietro la barra: basta la parte alta bianca."""
+    bx, by, s = anchor[:3]
+    y0 = max(0, int(by - 260 * s))
+    y1 = min(im.shape[0], int(by + 90 * s))
+    if y1 - y0 < 40:
+        return []
+    hsv = cv2.cvtColor(im[y0:y1], cv2.COLOR_BGR2HSV)
+    m = ((hsv[..., 1] < 30) & (hsv[..., 2] > 215)).astype(np.uint8)
+    n, lab, stt, _ = cv2.connectedComponentsWithStats(m, 8)
+    out = []
+    for k in range(1, n):
+        x, y, w, h, a = (int(v) for v in stt[k])
+        if not (0.85 * POP_W * s <= w <= 1.15 * POP_W * s and 0.45 * POP_H * s <= h <= 1.15 * POP_H * s):
+            continue
+        if a < 0.3 * w * h:
+            continue
+        top = (lab[y + 2, x:x + w] == k).mean()          # bordo in alto dritto e pieno
+        if top < 0.75:
+            continue
+        out.append((x, y0 + y, w / POP_W, a))
+    return out
+
+
+def equip_crops(im, pop):
+    """Le due icone del riquadro (con EQ_PAD px di margine)."""
+    x, y, k = pop[:3]
+    out = []
+    for ox, oy in EQ_SLOTS:
+        X, Y = int(round(x + ox * k)) - EQ_PAD, int(round(y + oy * k)) - EQ_PAD
+        S = int(round(EQ_SIZE * k)) + 2 * EQ_PAD
+        if X < 0 or Y < 0 or X + S > im.shape[1] or Y + S > im.shape[0]:
+            continue
+        out.append(im[Y:Y + S, X:X + S].copy())
+    return out
+
+
+def _equip_templates(size):
+    """Icone di riferimento alla misura del riquadro, senza la parte bassa (livello e fascia scura)."""
+    if size not in _EQ_TPL:
+        out = []
+        for hero, eq, img in load_equips():
+            side = min(img.shape[:2])
+            y0, x0 = (img.shape[0] - side) // 2, (img.shape[1] - side) // 2
+            t = cv2.resize(img[y0:y0 + side, x0:x0 + side], (size, size), interpolation=cv2.INTER_AREA)
+            out.append((hero, eq, t[:int(size * 0.68)].astype(np.float32)))
+        _EQ_TPL.clear()
+        _EQ_TPL[size] = out
+    return _EQ_TPL[size]
+
+
+def match_equip(crop):
+    """(eroe, equipaggiamento, somiglianza) per un'icona ritagliata, o (None, None, somiglianza) se incerta."""
+    size = crop.shape[0] - 2 * EQ_PAD
+    if size < 12 or not load_equips():
+        return None, None, 0.0
+    c = crop.astype(np.float32)
+    best = {}
+    for hero, eq, t in _equip_templates(size):
+        if t.shape[0] > c.shape[0] or t.shape[1] > c.shape[1]:
+            continue
+        v = float(cv2.matchTemplate(c[:t.shape[0] + 2 * EQ_PAD], t, cv2.TM_CCOEFF_NORMED).max())
+        if v > best.get((hero, eq), -2):
+            best[(hero, eq)] = v
+    if not best:
+        return None, None, 0.0
+    ranked = sorted(best.items(), key=lambda kv: -kv[1])
+    (hero, eq), v1 = ranked[0]
+    v2 = ranked[1][1] if len(ranked) > 1 else -1
+    if v1 < MIN_EQUIP_SCORE or v1 - v2 < EQUIP_MARGIN:
+        return None, None, v1
+    return hero, eq, v1
+
+
+def _grab_span(src, headers, ta, tb, fps):
+    """Fotogrammi da ta a tb, `fps` al secondo, con un solo ffmpeg (più veloce di un salto per fotogramma)."""
+    if tb <= ta:
+        return
+    cmd = ["ffmpeg", "-nostdin", "-loglevel", "error", "-ss", f"{max(0.0, ta):.2f}"]
+    if headers:
+        cmd += ["-headers", "".join(f"{k}: {v}\r\n" for k, v in headers.items())]
+    cmd += ["-i", src, "-t", f"{tb - max(0.0, ta):.2f}", "-vf", f"fps={fps},scale=-2:'min({ca.FRAME_H},ih)'",
+            "-f", "image2pipe", "-vcodec", "bmp", "-"]
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    i = 0
+    try:
+        while True:
+            head = p.stdout.read(6)
+            if len(head) < 6 or head[:2] != b"BM":
+                break
+            size = int.from_bytes(head[2:6], "little")
+            rest = p.stdout.read(size - 6)
+            if len(rest) < size - 6:
+                break
+            img = cv2.imdecode(np.frombuffer(head + rest, np.uint8), cv2.IMREAD_COLOR)
+            if img is not None:
+                yield max(0.0, ta) + i / fps, norm(img)
+            i += 1
+    finally:
+        p.kill()
+        p.wait()
+
+
+def scan_equipment(ai, skey, src, headers, ta, tb, anchor):
+    """Cerca i riquadri degli equipaggiamenti tra ta e tb e salva le icone (una striscia per eroe)."""
+    seen = {}                                            # posizione del riquadro -> (area, icone)
+    for t, im in _grab_span(src, headers, ta, tb, EQUIP_FPS):
+        for pop in find_popups(im, anchor):
+            crops = equip_crops(im, pop)
+            if not crops:
+                continue
+            key = int(round((pop[0] + POP_W * pop[2] / 2) / (20 * anchor[2])))   # carta sotto la punta
+            if key not in seen or pop[3] > seen[key][0]:  # il fotogramma col riquadro più bianco (non a metà)
+                seen[key] = (pop[3], crops, t)
+    sg = ai.meta["segments"][skey]
+    (ai.root / "armies").mkdir(exist_ok=True)
+    strips = []
+    for i, (key, (_, crops, t)) in enumerate(sorted(seen.items())):
+        S = max(c.shape[0] for c in crops)
+        strip = np.hstack([cv2.resize(c, (S, S)) for c in crops])
+        cv2.imwrite(str(ai.root / "armies" / f"{skey}_eq{i}.jpg"), strip, [cv2.IMWRITE_JPEG_QUALITY, 92])
+        strips.append(int(t))
+    sg["eq_strips"] = strips
+    recognise_equip(ai, skey)
+
+
+def recognise_equip(ai, skey):
+    """Equipaggiamenti dalle strisce salvate: sg["equip"] = {eroe: [equipaggiamento, ...]}."""
+    sg = ai.meta["segments"][skey]
+    equip = {}
+    for i in range(len(sg.get("eq_strips") or [])):
+        strip = cv2.imread(str(ai.root / "armies" / f"{skey}_eq{i}.jpg"))
+        if strip is None:
+            continue
+        S = strip.shape[0]
+        found = [match_equip(strip[:, j * S:(j + 1) * S]) for j in range(strip.shape[1] // S)]
+        heroes = [h for h, _, _ in found if h]
+        if not heroes:
+            continue
+        hero = max(set(heroes), key=heroes.count)
+        equip[hero] = sorted(e if h == hero else "?" for h, e, _ in found)   # "?" = icona non riconosciuta
+    sg["equip"] = equip
+    ai.changed = True
+
+
 # ═════════════════════════════ Tabella ═════════════════════════════
+
+def video_date(v):
+    """Data del video (quella di YouTube se c'è, altrimenti quando è entrato nell'archivio)."""
+    when = v.get("added", time.time())
+    if v.get("date"):
+        try:
+            when = time.mktime(time.strptime(v["date"], "%Y%m%d"))
+        except ValueError:
+            pass
+    return when
+
+
+def video_recent(v, days):
+    """Video degli ultimi `days` giorni: solo questi vale la pena di riscaricare per rileggere gli eserciti."""
+    return not days or time.time() - video_date(v) <= days * 86400
+
 
 def collect_attacks(ai, days):
     """Attacchi con esercito (carte riconosciute) e risultato letti, degli ultimi `days` giorni."""
@@ -799,77 +1059,199 @@ def collect_attacks(ai, days):
             continue
         if sg["pct"] < MIN_FINAL_PCT or len(sg["cards"]) < MIN_CARDS:
             continue                                     # risultato o barra non credibili
-        when = v.get("added", now)
-        if v.get("date"):
-            try:
-                when = time.mktime(time.strptime(v["date"], "%Y%m%d"))
-            except ValueError:
-                pass
-        if days and now - when > days * 86400:
+        if not video_recent(v, days):
             continue
         counts = {}
         for c, n in zip(sg["cards"], sg.get("counts") or [None] * len(sg["cards"])):
             if c not in counts or counts[c] is None:
                 counts[c] = n
         cards = list(counts)                             # senza doppioni, nell'ordine della barra
+        heroes = {c for c in cards if card_kind(c) == "hero"}
+        equip = {h: e for h, e in (sg.get("equip") or {}).items() if h in heroes}
         out.append({"key": k, "video": sg["video"], "pct": sg["pct"], "stars": sg.get("stars"), "cards": cards,
-                    "counts": counts, "unknown": sg.get("unknown") or 0})
+                    "counts": counts, "unknown": sg.get("unknown") or 0, "equip": equip})
     return out
 
 
 KIND_ORDER = {"troop": 0, "siege": 1, "hero": 2, "pet": 2, "spell": 3}
-MAX_COUNT_DIFF = 2      # quantità diverse tollerate tra due attacchi dello stesso esercito (letture sbagliate)
+
+# ── Eserciti quasi uguali nella stessa riga ──
+# Ogni differenza tra due eserciti vale dei punti; da 1 punto in su sono eserciti diversi.
+#  • truppe: quanto spazio dell'esercito cambia (un arciere in più non conta quasi niente, cinque super
+#    bowler sì); • incantesimi: quanto spazio degli incantesimi cambia; • macchina d'assedio e animali:
+#    punti fissi; • eroi: eroi diversi = sempre eserciti diversi; • equipaggiamenti: punti per ognuno
+#    diverso (di base 1 = sempre eserciti diversi). Tutto si può cambiare in [statistiche.raggruppamento].
+GROUPING = {"truppe": 0.10, "incantesimi": 0.25, "assedio": 0.6, "animali": 0.3, "equipaggiamento": 1.0}
+HOUSING = {                      # spazio nell'esercito (TH19, novembre 2026)
+    "Barbarian": 1, "Archer": 1, "Giant": 5, "Goblin": 1, "Wall Breaker": 2, "Balloon": 5, "Wizard": 4,
+    "Healer": 14, "Dragon": 20, "P.E.K.K.A": 25, "Baby Dragon": 10, "Miner": 6, "Electro Dragon": 30, "Yeti": 18,
+    "Dragon Rider": 25, "Electro Titan": 32, "Root Rider": 20, "Throwers": 16, "Meteor Golem": 40, "Ruin Witch": 26,
+    "Minion": 2, "Hog Rider": 5, "Valkyrie": 8, "Golem": 30, "Witch": 12, "Lava Hound": 30, "Bowler": 6,
+    "Ice Golem": 15, "Headhunter": 6, "Apprentice Warden": 20, "Druid": 16, "Furnace": 18,
+    "Super Barbarian": 5, "Super Archer": 12, "Super Giant": 10, "Sneaky Goblin": 3, "Super Wall Breaker": 8,
+    "Rocket Balloon": 8, "Super Wizard": 10, "Super Dragon": 40, "Inferno Dragon": 15, "Super Minion": 12,
+    "Super Valkyrie": 20, "Super Witch": 40, "Ice Hound": 40, "Super Bowler": 30, "Super Miner": 24,
+    "Super Hog Rider": 12, "Super Yeti": 35,
+    "Barch Squad": 15, "Giant Wizard Squad": 25, "Wall Breaker Squad": 8, "Minion Squad": 12, "Balloon Squad": 16,
+    "Golem Witch Squad": 55, "Hog Rider Squad": 30, "Miner Squad": 48, "Healer Squad": 70, "Pekka Titan Squad": 46,
+    "Dragons Squad": 85, "Baby Dragon Squad": 26,
+    "Lightning Spell": 1, "Heal Spell": 2, "Rage Spell": 2, "Jump Spell": 2, "Freeze Spell": 1, "Clone Spell": 3,
+    "Invisibility Spell": 1, "Recall Spell": 2, "Revive Spell": 2, "Overgrowth Spell": 2, "Totem Spell": 1,
+    "Heroic Spell": 2, "Poison Spell": 1, "Earthquake Spell": 1, "Haste Spell": 1, "Skeleton Spell": 1,
+    "Bat Spell": 1, "Ice Block Spell": 1, "Angry Spell": 1,
+}
+
+
+def grouping_cfg(cfg):
+    g = dict(GROUPING)
+    r = cfg.get("raggruppamento", {}) or {}
+    for k in GROUPING:
+        if k in r:
+            g[k] = float(r[k])
+    g["peso"] = {str(k): float(v) for k, v in (r.get("peso", {}) or {}).items()}
+    g["spazio"] = {str(k): float(v) for k, v in (r.get("spazio", {}) or {}).items()}
+    return g
+
+
+def _space(name, g):
+    if name in g["spazio"]:
+        return g["spazio"][name]
+    return HOUSING.get(name, 1 if card_kind(name) == "spell" else 5)
+
+
+def _part_points(a, b, kind, g):
+    """Spazio cambiato (pesato) diviso lo spazio medio dei due eserciti, per truppe o incantesimi."""
+    na = {c: n for c, n in a["counts"].items() if card_kind(c) == kind}
+    nb = {c: n for c, n in b["counts"].items() if card_kind(c) == kind}
+    tot = lambda d: sum((n or 1) * _space(c, g) for c, n in d.items())
+    avg = max(1.0, (tot(na) + tot(nb)) / 2)
+    diff = 0.0
+    for c in set(na) | set(nb):
+        if c in na and c in nb and (na[c] is None or nb[c] is None):
+            continue                                     # quantità non letta: la carta c'è in tutti e due, uguale
+        x = (na[c] if na[c] is not None else 1) if c in na else 0
+        y = (nb[c] if nb[c] is not None else 1) if c in nb else 0
+        diff += abs(x - y) * _space(c, g) * g["peso"].get(c, 1.0)
+    return diff / avg
+
+
+def army_points(a, b, g):
+    """Punti di differenza tra due eserciti (senza equipaggiamenti); infinito se gli eroi sono diversi."""
+    kinds = lambda x, k: {c for c in x["counts"] if card_kind(c) == k}
+    if kinds(a, "hero") != kinds(b, "hero"):
+        return float("inf")
+    p = _part_points(a, b, "troop", g) / max(g["truppe"], 1e-6)
+    p += _part_points(a, b, "spell", g) / max(g["incantesimi"], 1e-6)
+    for k, w in (("siege", g["assedio"]), ("pet", g["animali"])):
+        d = kinds(a, k) ^ kinds(b, k)
+        if d:
+            p += w * max(g["peso"].get(c, 1.0) for c in d) * ((len(d) + 1) // 2)
+    return p
+
+
+def equip_points(ea, eb, g):
+    """Punti per gli equipaggiamenti diversi, solo per gli eroi visti in tutti e due gli attacchi."""
+    p = 0.0
+    for hero in set(ea) & set(eb):
+        x = {e for e in ea[hero] if e != "?"}
+        y = {e for e in eb[hero] if e != "?"}
+        if len(x) < len(ea[hero]) or len(y) < len(eb[hero]):   # un'icona non riconosciuta: si confronta il resto
+            if not (x - y) and not (y - x):
+                continue
+        for e in (x ^ y):
+            p += g["equipaggiamento"] * g["peso"].get(e, 1.0) / 2
+    return p
+
+
+def _army_key(a):
+    return tuple(sorted(a["counts"].items(), key=lambda kv: (kv[0], kv[1] if kv[1] is not None else -1)))
+
+
+def _cluster(items, dist, key):
+    """Raggruppamento semplice: dagli elementi più frequenti; ognuno va nel gruppo più vicino sotto 1 punto."""
+    by_key = {}
+    for it in items:
+        by_key.setdefault(key(it), []).append(it)
+    clusters = []
+    for k, lst in sorted(by_key.items(), key=lambda kv: -len(kv[1])):
+        best, bd = None, 1.0
+        for cl in clusters:
+            d = dist(cl["rep"], lst[0])
+            if d < bd:
+                best, bd = cl, d
+        if best is None:
+            clusters.append({"rep": lst[0], "items": list(lst)})
+        else:
+            best["items"] += lst
+    return clusters
+
+
+def _row(A, equip, label=None):
+    """Una riga della tabella dagli attacchi A: l'esercito più frequente, quantità più frequenti, risultati."""
+    keys = {}
+    for a in A:
+        keys.setdefault(_army_key(a), []).append(a)
+    main = max(keys.values(), key=len)[0]
+    pos = {}
+    for a in A:                                          # ordine della barra (quello più frequente)
+        for i, c in enumerate(a["cards"]):
+            pos.setdefault(c, []).append(i)
+    shown = sorted(main["cards"], key=lambda c: float(np.median(pos[c])))
+    nums = {}
+    for c in shown:                                      # quantità: la più frequente tra gli attacchi
+        vals = [a["counts"].get(c) for a in A if a["counts"].get(c) is not None]
+        nums[c] = max(set(vals), key=vals.count) if vals else None
+    withst = [a["stars"] for a in A if a["stars"] is not None]
+    return {"shown": shown, "nums": nums, "n": len(A), "atts": A, "equip": equip, "label": label,
+            "eq_seen": sum(1 for a in A if a["equip"]), "variants": len(keys),
+            "triple": 100 * sum(1 for a in A if a["pct"] == 100) / len(A),
+            "avg": sum(a["pct"] for a in A) / len(A),
+            "avg_stars": sum(withst) / len(withst) if withst else 0,
+            "videos": len({a["video"] for a in A})}
 
 
 def build_table(ai, cfg):
-    """Un esercito per riga: stesse identiche carte (truppe, macchina d'assedio, eroi, animali, incantesimi).
-    Gli attacchi con carte non riconosciute restano fuori: il loro esercito non si conosce per intero."""
+    """Un esercito per riga. Eserciti quasi uguali (un arciere in più, un incantesimo diverso...) stanno
+    nella stessa riga; equipaggiamenti diversi fanno righe diverse. Gli attacchi con carte non riconosciute
+    restano fuori: il loro esercito non si conosce per intero."""
     days = float(cfg.get("days", 30))
     min_att = int(cfg.get("min_attacks", 3))
+    g = grouping_cfg(cfg)
     atts = collect_attacks(ai, days)
     if not atts:
-        return None, "nessun attacco con esercito e risultato letti"
+        return None, f"no attack with both army and result read in the last {int(days)} days yet"
     full = [a for a in atts if a["unknown"] == 0]
-    by_cards = {}
-    for a in full:
-        by_cards.setdefault(frozenset(a["cards"]), []).append(a)
-    # stesse carte: poi stesse quantità. Una quantità letta male non deve creare un esercito nuovo, quindi
-    # due attacchi sono lo stesso esercito se le quantità lette sono diverse al massimo su una carta
-    by_army = {}
-    for cards, A in by_cards.items():
-        clusters = []
-        for a in A:
-            for cl in clusters:
-                ref = cl["counts"]
-                diff = sum(1 for c in cards if a["counts"].get(c) is not None and ref.get(c) is not None
-                           and a["counts"][c] != ref[c])
-                if diff <= MAX_COUNT_DIFF:
-                    cl["atts"].append(a)
+    groups = []
+    for cl in _cluster(full, lambda x, y: army_points(x, y, g), _army_key):
+        A = cl["items"]
+        known = [a for a in A if a["equip"]]
+        # equipaggiamenti visti: varianti con gli stessi equipaggiamenti (gli eroi non visti non contano)
+        variants = []
+        for a in sorted(known, key=lambda a: -len(a["equip"])):
+            for v in variants:
+                if equip_points(v["equip"], a["equip"], g) < 1:
+                    v["atts"].append(a)
+                    for h, e in a["equip"].items():      # si completano gli eroi visti
+                        if h not in v["equip"] or "?" in v["equip"][h]:
+                            v["equip"][h] = e
                     break
             else:
-                clusters.append({"counts": dict(a["counts"]), "atts": [a]})
-        for i, cl in enumerate(clusters):
-            by_army[(cards, i)] = cl["atts"]
-    groups = []
-    for (cards, _), A in by_army.items():
-        if len(A) < min_att:
-            continue
-        pos = {}
-        for a in A:                                      # ordine della barra (quello più frequente)
-            for i, c in enumerate(a["cards"]):
-                pos.setdefault(c, []).append(i)
-        shown = sorted(cards, key=lambda c: float(np.median(pos[c])))
-        nums = {}
-        for c in shown:                                  # quantità: la più frequente tra gli attacchi
-            vals = [a["counts"].get(c) for a in A if a["counts"].get(c) is not None]
-            nums[c] = max(set(vals), key=vals.count) if vals else None
-        withst = [a["stars"] for a in A if a["stars"] is not None]
-        groups.append({"shown": shown, "nums": nums, "n": len(A), "atts": A,
-                       "triple": 100 * sum(1 for a in A if a["pct"] == 100) / len(A),
-                       "avg": sum(a["pct"] for a in A) / len(A),
-                       "avg_stars": sum(withst) / len(withst) if withst else 0,
-                       "videos": len({a["video"] for a in A})})
-    groups.sort(key=lambda g: (-g["n"], -g["triple"]))
+                variants.append({"equip": {h: list(e) for h, e in a["equip"].items()}, "atts": [a]})
+        if len(variants) <= 1:                           # un solo modo di equipaggiare: una riga
+            groups.append(_row(A, variants[0]["equip"] if variants else {}))
+        else:                                            # più modi: una riga ciascuno, più quelli non visti
+            for v in variants:
+                groups.append(_row(v["atts"], v["equip"]))
+            rest = [a for a in A if not a["equip"]]
+            if rest:
+                groups.append(_row(rest, {}, label="equipment not seen"))
+    n_rows = len(groups)
+    groups = [r for r in groups if r["n"] >= min_att]
+    if not groups:
+        return None, (f"{len(atts)} attacks with army and result in the last {int(days)} days, "
+                      f"{len(atts) - len(full)} of them with cards not recognised yet; "
+                      f"{n_rows} different armies, none used at least {min_att} times yet")
+    groups.sort(key=lambda r: (-r["n"], -r["triple"]))
     groups = groups[:int(cfg.get("max_rows", 10))]
     return {"groups": groups, "n_att": len(full), "n_vid": len({a["video"] for a in full}), "days": days,
             "n_partial": len(atts) - len(full)}, None
@@ -897,20 +1279,55 @@ def _icon(name, w, h):
     return Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
 
 
+def _equip_img(hero, eq, side):
+    from PIL import Image
+    img = equip_icon(hero, eq) if eq != "?" else None
+    if img is None:
+        img = np.full((side, side, 3), 70, np.uint8)
+        cv2.putText(img, "?", (side // 3, int(side * 0.75)), cv2.FONT_HERSHEY_SIMPLEX, side / 40, (200, 200, 200), 2)
+    m = min(img.shape[:2])
+    y0, x0 = (img.shape[0] - m) // 2, (img.shape[1] - m) // 2
+    img = cv2.resize(img[y0:y0 + m, x0:x0 + m], (side, side), interpolation=cv2.INTER_AREA)
+    return Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
+
+
 def render_table(tab, th=19):
-    """Immagine PNG della tabella: un esercito per riga, con le carte e i numeri."""
+    """Immagine PNG della tabella: un esercito per riga, con le carte, i numeri e gli equipaggiamenti visti."""
     from PIL import Image, ImageDraw
     groups = tab["groups"]
-    cw, chh = 62, 62
-    per_row = 13
-    army_w = per_row * (cw + 4)
+    cw, chh, gap = 62, 62, 4
+    eqs = (chh - 2) // 2                                 # icone degli equipaggiamenti: due, una sopra l'altra
+    army_w = 13 * (cw + gap)
     cols = [("Attacks", 110), ("3★", 110), ("Avg %", 110), ("Avg ★", 100)]
     W = 60 + army_w + 30 + sum(w for _, w in cols) + 20
-    heights = []
-    for g in groups:
-        lines = max(1, (len(g["shown"]) + per_row - 1) // per_row)
-        heights.append(lines * (chh + 6) + 22)
-    H = 130 + sum(heights) + 56
+
+    def layout(g):
+        """Posizione di ogni carta (x, riga) andando a capo quando la riga è piena."""
+        out, x, r = [], 0, 0
+        for c in g["shown"]:
+            w = cw + ((gap + eqs) if card_kind(c) == "hero" and c in g["equip"] else 0)
+            if x + w > army_w:
+                x, r = 0, r + 1
+            out.append((c, x, r))
+            x += w + gap
+        return out, r + 1
+
+    def note(g):
+        bits = []
+        if g.get("label"):
+            bits.append(g["label"].capitalize())
+        elif any(card_kind(c) == "hero" for c in g["shown"]):
+            if g["eq_seen"] == 0:
+                bits.append("Equipment not seen yet")
+            elif g["eq_seen"] < g["n"]:
+                bits.append(f"Equipment seen in {g['eq_seen']} of {g['n']} attacks")
+        if g["variants"] > 1:
+            bits.append(f"{g['variants']} slightly different armies counted together")
+        return " · ".join(bits)
+
+    plans = [layout(g) for g in groups]
+    heights = [lines * (chh + 6) + 22 + (20 if note(g) else 0) for g, (_, lines) in zip(groups, plans)]
+    H = 130 + sum(heights) + 62
     img = Image.new("RGB", (W, H), (24, 26, 33))
     d = ImageDraw.Draw(img)
     d.text((24, 18), f"TH{th} esports war armies", font=_font(34, True), fill=(255, 255, 255))
@@ -923,18 +1340,22 @@ def render_table(tab, th=19):
         d.text((cx + w - 10 - d.textlength(name, font=_font(18, True)), y), name, font=_font(18, True), fill=(200, 205, 215))
         cx += w
     y += 30
-    for gi, (g, hh) in enumerate(zip(groups, heights)):
+    for gi, (g, hh, (plan, lines)) in enumerate(zip(groups, heights, plans)):
         if gi % 2 == 0:
             d.rectangle([10, y - 6, W - 10, y + hh - 12], fill=(31, 34, 43))
         d.text((20, y + 14), f"{gi + 1}", font=_font(26, True), fill=(255, 210, 80))
-        for j, c in enumerate(g["shown"]):
-            r, k = divmod(j, per_row)
-            X, Y = 60 + k * (cw + 4), y + r * (chh + 6)
+        for c, x, r in plan:
+            X, Y = 60 + x, y + r * (chh + 6)
             img.paste(_icon(c, cw, chh), (X, Y))
             n = g["nums"].get(c)
             if n is not None and card_kind(c) not in ("hero", "pet"):
-                f = _font(17, True)
-                d.text((X + 3, Y + 1), f"x{n}", font=f, fill=(255, 120, 150), stroke_width=2, stroke_fill=(40, 20, 30))
+                d.text((X + 3, Y + 1), f"x{n}", font=_font(17, True), fill=(255, 120, 150), stroke_width=2,
+                       stroke_fill=(40, 20, 30))
+            if card_kind(c) == "hero" and c in g["equip"]:
+                for j, e in enumerate((g["equip"][c] + ["?", "?"])[:2]):
+                    img.paste(_equip_img(c, e, eqs), (X + cw + gap, Y + j * (eqs + 2)))
+        if note(g):
+            d.text((60, y + lines * (chh + 6) - 2), note(g), font=_font(14), fill=(150, 156, 170))
         vals = [str(g["n"]), f"{g['triple']:.0f}%", f"{g['avg']:.0f}%", f"{g['avg_stars']:.1f}"]
         cx = x_cols
         for (name, w), val in zip(cols, vals):
@@ -945,12 +1366,14 @@ def render_table(tab, th=19):
             d.text((cx + w - 10 - d.textlength(val, font=f), y + 12), val, font=f, fill=col)
             cx += w
         y += hh
-    note = ("Each row is one complete army (same troops, siege machine, heroes, pets and spells), "
-            "read from the troop bar at the start of each live war attack.")
-    d.text((24, H - 44), note, font=_font(14), fill=(120, 126, 140))
+    lines_txt = ["Each row is one army read from the troop bar at the start of each live war attack. Attacks with small "
+                 "differences (a few troops, one spell) are counted together;",
+                 "different heroes or different hero equipment make a different row. Equipment is known only when "
+                 "the stream opens a hero's equipment."]
     if tab.get("n_partial"):
-        d.text((24, H - 24), f"{tab['n_partial']} attacks left out because some of their cards are not recognised yet.",
-               font=_font(14), fill=(120, 126, 140))
+        lines_txt.append(f"{tab['n_partial']} attacks left out because some of their cards are not recognised yet.")
+    for j, t in enumerate(lines_txt):
+        d.text((24, H - 62 + j * 18), t, font=_font(13), fill=(120, 126, 140))
     return img
 
 
@@ -965,7 +1388,19 @@ def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
     tab, why = build_table(ai, scfg)
     th = int(acfg.get("town_hall", 19))
     if not tab or not tab["groups"]:
-        log(f"ℹ️  Tabella degli eserciti non ancora possibile: {why or 'pochi attacchi con esercito e risultato letti'}")
+        why = why or "not enough attacks with army and result yet"
+        log(f"ℹ️  Tabella degli eserciti non ancora possibile: {why}")
+        # avviato a mano (Run workflow): si risponde comunque nel canale, così si sa perché manca la tabella
+        if post and os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+            token = os.environ.get("DISCORD_BOT_TOKEN", "").strip()
+            channel = str(scfg.get("channel_id", "")).strip()
+            if token and channel:
+                try:
+                    cb.discord_multipart("POST", f"https://discord.com/api/v10/channels/{channel}/messages",
+                                         {"content": f"📊 No army table yet: {why}.", "allowed_mentions": {"parse": []}},
+                                         [], headers={"Authorization": f"Bot {token}"})
+                except Exception as e:
+                    log(f"❌ Discord non accetta il messaggio ({e})")
         return 0
     img = render_table(tab, th)
     img.save(out)
