@@ -18,7 +18,7 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
 
@@ -41,10 +41,13 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
         run: python statistiche.py --post
 
-      - name: Upload the table image
-        if: always() && hashFiles('army_stats.png') != ''
+      - name: Upload the table image and the check sheets
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: army-stats
-          path: army_stats.png
+          path: |
+            army_stats.png
+            army_debug/
+          if-no-files-found: ignore
           retention-days: 5
