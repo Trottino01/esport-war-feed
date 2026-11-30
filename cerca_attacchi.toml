@@ -55,15 +55,20 @@ days        = 30                      # attacchi degli ultimi N giorni
 min_attacks = 3                       # un esercito entra in tabella se è stato usato almeno N volte
 max_rows    = 10                      # eserciti mostrati al massimo
 
-# Eserciti quasi uguali finiscono nella stessa riga della tabella. Ogni differenza tra due eserciti vale
-# dei punti: da 1 punto in su sono eserciti diversi. Eroi diversi = sempre eserciti diversi.
+# Come si raggruppano gli attacchi nella tabella. Ogni differenza tra due eserciti vale dei punti:
+# da 1 punto in su sono eserciti diversi.
 [statistiche.raggruppamento]
-truppe          = 0.10   # 1 punto quando cambia il 10% dello spazio delle truppe (circa 34 posti su 340):
-                         # un arciere in più non conta quasi niente, un super bowler in più quasi un punto
+modo             = "principali"  # "principali": contano solo eroi e truppe principali (incantesimi, truppe
+                                 # piccole, assedio e animali possono cambiare); "esercito": conta tutto
+quota_principale = 0.12   # truppa principale = occupa almeno il 12% dello spazio delle truppe
+principali       = 0.25   # 1 punto quando cambia il 25% dello spazio tra le truppe principali
+eroi             = 0.8    # punti per ogni eroe diverso (due eroi scambiati = 1,6)
+equipaggiamento  = 1.0    # punti per ogni equipaggiamento diverso (1 = sempre eserciti diversi)
+# Solo con modo = "esercito":
+truppe          = 0.10   # 1 punto quando cambia il 10% dello spazio delle truppe
 incantesimi     = 0.25   # 1 punto quando cambia un quarto dello spazio degli incantesimi
 assedio         = 0.6    # punti per una macchina d'assedio diversa
 animali         = 0.3    # punti per ogni animale diverso
-equipaggiamento = 1.0    # punti per ogni equipaggiamento diverso (1 = sempre eserciti diversi)
 
 # Quanto conta una truppa, un incantesimo, un animale o un equipaggiamento rispetto al normale (1):
 # 2 = il doppio, 0.5 = la metà, 0 = non conta. Togli il # davanti per usarli. Esempi:
