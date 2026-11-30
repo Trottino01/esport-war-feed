@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
-COUNT_READER = 2               # cambia quando cambia il modo di leggere le quantità
+COUNT_READER = 3               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -430,17 +430,25 @@ def best_count(reads):
     return max(tot, key=tot.get) if tot else None
 
 
-def unknown_slots(cards, scale):
-    """Buchi tra due carte riconosciute nella stessa riga: carte che non sono tra quelle di riferimento."""
+def unknown_positions(cards, scale):
+    """Buchi tra due carte riconosciute nella stessa riga: carte che non sono tra quelle di riferimento.
+    Ritorna la posizione di ognuna [x, y, w, h] (rispetto all'ancora, come le carte riconosciute)."""
     pitch = 36.4 * scale
-    n, prev = 0, None
+    out, prev = [], None
     for d in cards:
         if prev is not None and abs((d["y"] + d["h"]) - (prev["y"] + prev["h"])) <= 0.3 * d["h"]:
             gap = d["x"] - prev["x"]
             if gap > 1.75 * pitch:
-                n += int(round(gap / pitch)) - 1
+                m = int(round(gap / pitch)) - 1
+                for k in range(1, m + 1):
+                    out.append([round(float(prev["x"] + k * gap / (m + 1)), 1), round(float(prev["y"]), 1),
+                                int(prev["w"]), int(prev["h"])])
         prev = d
-    return n
+    return out
+
+
+def unknown_slots(cards, scale):
+    return len(unknown_positions(cards, scale))
 
 
 # ═════════════════════════════ Risultato: percentuale e stelle ═════════════════════════════
@@ -633,7 +641,8 @@ def recognise(ai, skey, bars):
         sg["cards"], sg["unknown"], sg["counts"] = None, None, None
     else:
         sg["cards"] = [d["name"] for d in cards]
-        sg["unknown"] = unknown_slots(cards, s)
+        sg["unk_at"] = unknown_positions(cards, s)
+        sg["unknown"] = len(sg["unk_at"])
         sg["counts"] = [best_count(d.get("counts", [])) for d in cards]
     # foglio di controllo: la barra con le carte riconosciute
     crop, (bx, by, sc, _) = bars[0]
@@ -646,10 +655,20 @@ def recognise(ai, skey, bars):
         if n is not None:
             cv2.putText(vis, f"x{n}", (X + 2, Y + int(d["h"] * 1.5) - 3), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (0, 0, 0), 3, cv2.LINE_AA)
             cv2.putText(vis, f"x{n}", (X + 2, Y + int(d["h"] * 1.5) - 3), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (0, 255, 0), 1, cv2.LINE_AA)
+    for ux, uy, uw, uh in sg.get("unk_at") or []:      # carte non riconosciute: riquadro rosso
+        X, Y = int((ux + bx) * 1.5), int((uy + by) * 1.5)
+        cv2.rectangle(vis, (X, Y), (X + int(uw * 1.5), Y + int(uh * 1.5)), (0, 0, 255), 2)
+        cv2.putText(vis, "?", (X + 4, Y + int(uh * 1.5) - 6), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 2, cv2.LINE_AA)
     vis = cv2.copyMakeBorder(vis, 0, 14, 0, 0, cv2.BORDER_CONSTANT)
     (ai.root / "armies").mkdir(exist_ok=True)
     cv2.imwrite(str(ai.root / "armies" / f"{skey}.jpg"), vis, [cv2.IMWRITE_JPEG_QUALITY, 85])
     ai.changed = True
+
+
+def refresh_pending(ai):
+    """Attacchi con la barra salvata non ancora riletti con le carte di riferimento attuali."""
+    ver = refs_version()
+    return sum(1 for sg in ai.meta["segments"].values() if sg.get("bars") and sg.get("refs") != ver)
 
 
 def refresh_cards(ai, deadline=None):
@@ -1384,8 +1403,84 @@ def post_table(token, channel_id, png_bytes, content):
                                 headers={"Authorization": f"Bot {token}"})
 
 
+DEBUG_OUT = BASE_DIR / "army_debug"     # fogli di controllo di Army Stats (caricati come artifact)
+
+
+def unknown_sheet(ai, days, out):
+    """Tutte le carte non riconosciute degli ultimi giorni, raggruppate quando sono la stessa carta:
+    ogni riquadro ha un numero e quanti attacchi la contengono. Serve per aggiungere le carte che mancano."""
+    tiles = []                                           # (ritaglio, chiave dell'attacco)
+    ver = refs_version()
+    for k, sg in ai.meta["segments"].items():
+        v = ai.meta["videos"].get(sg.get("video"), {})
+        if not sg.get("unk_at") or not sg.get("bars") or not video_recent(v, days) or sg.get("refs") != ver:
+            continue
+        bar = cv2.imread(str(ai.root / "armies" / f"{k}_bar0.jpg"))
+        if bar is None:
+            continue
+        bx, by = sg["bars"][0][0], sg["bars"][0][1]
+        for ux, uy, uw, uh in sg["unk_at"]:
+            x0, y0 = int(round(ux + bx)), int(round(uy + by))
+            c = bar[max(0, y0):y0 + int(uh), max(0, x0):x0 + int(uw)]
+            if c.shape[0] >= uh * 0.8 and c.shape[1] >= uw * 0.8:
+                tiles.append((cv2.resize(c, (66, 84), interpolation=cv2.INTER_CUBIC), k))
+    if not tiles:
+        return 0
+    groups = []                                          # stessa carta: disegno molto simile
+    for img, k in tiles:
+        art = img[22:80, 4:62].astype(np.float32)
+        for g in groups:
+            if float(cv2.matchTemplate(g["art"], art[3:-3, 3:-3], cv2.TM_CCOEFF_NORMED).max()) > 0.72:
+                g["keys"].add(k)
+                g["n"] += 1
+                break
+        else:
+            groups.append({"img": img, "art": art, "keys": {k}, "n": 1})
+    groups.sort(key=lambda g: -len(g["keys"]))
+    groups = groups[:80]
+    per_row = 10
+    W, H = 66 * 2 + 12, 84 * 2 + 30
+    sheet = np.full((H * ((len(groups) + per_row - 1) // per_row) + 40, per_row * W, 3), 30, np.uint8)
+    cv2.putText(sheet, f"Unrecognised cards, last {int(days)} days: {len(tiles)} cards in "
+                       f"{len({k for _, k in tiles})} attacks", (8, 26), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 1, cv2.LINE_AA)
+    lines = []
+    for i, g in enumerate(groups):
+        r, c = divmod(i, per_row)
+        X, Y = c * W + 6, 40 + r * H
+        sheet[Y:Y + 168, X:X + 132] = cv2.resize(g["img"], (132, 168), interpolation=cv2.INTER_CUBIC)
+        cv2.putText(sheet, f"{i + 1}) in {len(g['keys'])}", (X, Y + 188), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 1, cv2.LINE_AA)
+        ex = sorted(g["keys"])[:3]
+        lines.append(f"{i + 1}) {len(g['keys'])} attacks, e.g. " + ", ".join(
+            f"{ai.meta['videos'].get(ai.meta['segments'][k]['video'], {}).get('url', k)} at {ca.hms(ai.meta['segments'][k]['t0'])}"
+            for k in ex))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    cv2.imwrite(str(out), sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])
+    out.with_suffix(".txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return len(groups)
+
+
+def write_debug(ai, acfg, scfg):
+    """Fogli di controllo: carte non riconosciute e tutti gli eserciti letti (anche quelli usati una volta)."""
+    try:
+        days = float(scfg.get("days", 30))
+        n = unknown_sheet(ai, days, DEBUG_OUT / "carte_sconosciute.jpg")
+        log(f"🔎 Carte non riconosciute: {n} diverse → {DEBUG_OUT / 'carte_sconosciute.jpg'}")
+        tab, _ = build_table(ai, dict(scfg, min_attacks=1, max_rows=60))
+        if tab and tab["groups"]:
+            render_table(tab, int(acfg.get("town_hall", 19))).save(DEBUG_OUT / "eserciti_letti.png")
+    except Exception as e:
+        log(f"⚠️  Fogli di controllo non creati: {e}")
+
+
 def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
+    # le barre salvate si rileggono in War Video Archive (ci vuole tempo): qui si dice solo se ne mancano
+    pending = refresh_pending(ai)
+    if pending:
+        log(f"🔄 {pending} attacchi non ancora riletti con le carte nuove (lo fa War Video Archive)")
+    write_debug(ai, acfg, scfg)
     tab, why = build_table(ai, scfg)
+    if pending and why:
+        why += f"; {pending} attacks still waiting to be re-read with the new cards"
     th = int(acfg.get("town_hall", 19))
     if not tab or not tab["groups"]:
         why = why or "not enough attacks with army and result yet"
