@@ -118,6 +118,8 @@ def _unlink_army(root, skey):
     """Esercito e risultato salvati da statistiche.py per questo attacco."""
     (root / "armies" / f"{skey}.jpg").unlink(missing_ok=True)
     (root / "armies" / f"{skey}_end.jpg").unlink(missing_ok=True)
+    for f in (root / "armies").glob(f"{skey}_bar*.jpg"):
+        f.unlink(missing_ok=True)
 
 
 def video_key(s):
@@ -1009,8 +1011,14 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             log(f"⚠️  Statistiche degli eserciti non disponibili: {e}")
             st = None
     if st:
+        try:                                              # nuove carte di riferimento: si rileggono le barre salvate
+            st.refresh_cards(ai, deadline=time.time() + 12 * 60)
+        except Exception as e:
+            log(f"⚠️  Carte non riconosciute di nuovo: {e}")
+        stats_days = float(acfg.get("_stats", {}).get("days", 30)) + 7
         todo_stats = sorted([k for k, v in vids.items() if v["status"] == "done" and v.get("segments")
-                             and v.get("stats") != st.STATS_VERSION], key=lambda k: -vids[k].get("added", 0))
+                             and v.get("stats") != st.STATS_VERSION and st.video_recent(v, stats_days)],
+                            key=lambda k: -vids[k].get("added", 0))
         if todo_stats:
             log(f"📊 Eserciti da leggere nei video già analizzati: {len(todo_stats)}")
         order += todo_stats
@@ -1054,7 +1062,7 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
         # Se non basta, lo lascio al prossimo giro invece di scaricarlo per niente
         # (il primo video del giro parte comunque, sennò un video lunghissimo non partirebbe mai)
         n_att = v.get("segments") or info["duration"] / 3600 * 8
-        need = 240 + (0 if stats_only else info["duration"] / 3600 * 100) + (n_att * 10 if st else 0)
+        need = 240 + (0 if stats_only else info["duration"] / 3600 * 100) + (n_att * 16 if st else 0)
         if started and t_end - time.time() < need:
             log(f"⏭️  {info['title'][:60]}: non c'è abbastanza tempo in questo giro, lo faccio al prossimo")
             break
@@ -1120,7 +1128,7 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     left = sum(1 for v in vids.values() if v["status"] in ("todo", "partial", "retry"))
     if st:
         left += sum(1 for v in vids.values() if v["status"] == "done" and v.get("segments")
-                    and v.get("stats") != st.STATS_VERSION)
+                    and v.get("stats") != st.STATS_VERSION and st.video_recent(v, stats_days))
     more = Path("more_work.txt")
     if left and started:
         more.write_text(f"{left}\n")
