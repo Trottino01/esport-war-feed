@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
-COUNT_READER = 5               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
+COUNT_READER = 6               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -414,6 +414,33 @@ def read_count(im, d, bx, by):
     return int(c1), v1
 
 
+def card_rows(cards, scale):
+    """Carte divise per riga (fondo allineato), ogni riga da sinistra a destra, righe dall'alto in basso."""
+    ch = CARD_H * scale
+    rows = []
+    for d in sorted(cards, key=lambda d: d["y"] + d["h"]):
+        b = d["y"] + d["h"]
+        if rows and abs(b - float(np.median([c["y"] + c["h"] for c in rows[-1]]))) <= 0.3 * ch:
+            rows[-1].append(d)
+        else:
+            rows.append([d])
+    return [sorted(r, key=lambda d: d["x"]) for r in rows]
+
+
+def order_cards(cards, scale):
+    return [d for r in card_rows(cards, scale) for d in r]
+
+
+def same_layout(base, other):
+    """Quanto le carte di un fotogramma stanno negli stessi posti del fotogramma di base (0-1)."""
+    common = [d for d in other if any(b["name"] == d["name"] for b in base)]
+    if not common:
+        return 0.0
+    ok = sum(1 for d in common if any(b["name"] == d["name"] and abs(b["x"] - d["x"]) <= 0.5 * d["w"]
+                                      and abs((b["y"] + b["h"]) - (d["y"] + d["h"])) <= 0.4 * d["h"] for b in base))
+    return ok / len(common)
+
+
 def merge_detections(dets_list, scale):
     """Stesso attacco, fotogrammi diversi: per ogni posto la carta riconosciuta meglio
     (una truppa già usata o un animale morto diventano grigi e si riconoscono peggio)."""
@@ -429,9 +456,18 @@ def merge_detections(dets_list, scale):
                     break
             else:
                 best.append(dict(d))
-    ch = CARD_H * scale
-    best.sort(key=lambda d: (round((d["y"] + d["h"]) / (0.5 * ch)), d["x"]))
-    return best
+    return order_cards(best, scale)
+
+
+def checked_count(name, n):
+    """Quantità impossibile per lo spazio dell'esercito ("x12" su una truppa da 55 posti): era "x1"."""
+    if n is None or n < 10:
+        return n
+    k = card_kind(name)
+    space = HOUSING.get(name, 1 if k == "spell" else 5)
+    if (k == "spell" and n * space > MAX_SPELL_SPACE) or (k == "troop" and n * space > MAX_ARMY_SPACE) or k == "siege":
+        return int(str(n)[0])
+    return n
 
 
 def best_count(reads):
@@ -448,16 +484,17 @@ def unknown_positions(cards, scale):
     """Buchi tra due carte riconosciute nella stessa riga: carte che non sono tra quelle di riferimento.
     Ritorna la posizione di ognuna [x, y, w, h] (rispetto all'ancora, come le carte riconosciute)."""
     pitch = 36.4 * scale
-    out, prev = [], None
-    for d in cards:
-        if prev is not None and abs((d["y"] + d["h"]) - (prev["y"] + prev["h"])) <= 0.3 * d["h"]:
+    out = []
+    for row in card_rows(cards, scale):
+        for prev, d in zip(row, row[1:]):
             gap = d["x"] - prev["x"]
             if gap > 1.75 * pitch:
                 m = int(round(gap / pitch)) - 1
                 for k in range(1, m + 1):
-                    out.append([round(float(prev["x"] + k * gap / (m + 1)), 1), round(float(prev["y"]), 1),
-                                int(prev["w"]), int(prev["h"])])
-        prev = d
+                    x = prev["x"] + k * gap / (m + 1)
+                    if any(abs(c["x"] - x) < 0.5 * c["w"] for c in row):
+                        continue                         # lì c'è già una carta
+                    out.append([round(float(x), 1), round(float(prev["y"]), 1), int(prev["w"]), int(prev["h"])])
     return out
 
 
@@ -527,8 +564,7 @@ def check_unknowns(bars, cards, scale):
         if d["name"] not in seen:
             seen[d["name"]] = 1
             cards2.append(d)
-    ch = CARD_H * scale
-    cards2.sort(key=lambda d: (round((d["y"] + d["h"]) / (0.5 * ch)), d["x"]))
+    cards2 = order_cards(cards2, scale)
     holes, found = [], []
     for pos in unknown_positions(cards2, scale):
         r = classify_slot(bars, pos)
@@ -538,9 +574,7 @@ def check_unknowns(bars, cards, scale):
                           "h": int(pos[3]), "counts": [], "grey": True})
         elif r[0] != "none":
             holes.append(pos)
-    out = cards2 + found
-    out.sort(key=lambda d: (round((d["y"] + d["h"]) / (0.5 * ch)), d["x"]))
-    return out, holes
+    return order_cards(cards2 + found, scale), holes
 
 
 # ═════════════════════════════ Risultato: percentuale e stelle ═════════════════════════════
@@ -666,7 +700,11 @@ def _colorfulness(im, anchor):
     return float(hsv[..., 1][m].mean()) if m.any() else 0.0
 
 
-MIN_CARDS = 6           # carte riconosciute minime per fidarsi dell'esercito
+MIN_CARDS = 12          # carte riconosciute minime per fidarsi dell'esercito (un esercito TH19 ne ha 20-30)
+MIN_TROOPS = 3          # truppe minime: una barra con soli incantesimi o eroi è letta male
+LAYOUT_AGREE = 0.7      # fotogrammi dello stesso attacco: almeno il 70% delle carte comuni nello stesso posto
+MAX_ARMY_SPACE = 400    # una quantità che supera lo spazio dell'esercito è letta male (es. "x12" invece di "x1")
+MAX_SPELL_SPACE = 14
 ARMY_FRAMES = 3         # fotogrammi della barra confrontati per ogni attacco
 MIN_FINAL_PCT = 15      # sotto il 15% finale un attacco di guerra esports non finisce mai: lettura sbagliata
 
@@ -723,20 +761,28 @@ def recognise(ai, skey, bars):
     if not bars:
         return
     dets = [detect_cards(crop, an) for crop, an in bars]
+    # la barra può essere disposta diversamente nei vari fotogrammi (carte su una o due righe, spostate):
+    # si parte dal fotogramma con più carte e si uniscono solo quelli con la stessa disposizione
+    base = max(range(len(dets)), key=lambda i: (len(dets[i]), -i))
+    keep = [base] + [i for i in range(len(dets)) if i != base and same_layout(dets[base], dets[i]) >= LAYOUT_AGREE]
+    bars, dets = [bars[i] for i in keep], [dets[i] for i in keep]
+    sg["base_bar"] = base
     for (crop, an), ds in zip(bars, dets):               # quantità lette in ogni fotogramma
         for d in ds:
             d["counts"] = [read_count(crop, d, an[0], an[1])] if card_kind(d["name"]) not in ("hero", "pet") else []
     s = bars[0][1][2]
     cards = merge_detections(dets, s)
     sg["refs"] = refs_version()
-    if len(cards) < MIN_CARDS:
-        sg["cards"], sg["unknown"], sg["counts"] = None, None, None
+    cards, holes = check_unknowns(bars, cards, s) if len(cards) >= MIN_CARDS else (cards, [])
+    n_troops = sum(1 for d in cards if card_kind(d["name"]) == "troop")
+    n_heroes = sum(1 for d in cards if card_kind(d["name"]) == "hero")
+    if len(cards) < MIN_CARDS or n_troops < MIN_TROOPS or n_heroes < 1:
+        sg["cards"], sg["unknown"], sg["counts"], sg["unk_at"] = None, None, None, []
     else:
-        cards, holes = check_unknowns(bars, cards, s)
         sg["cards"] = [d["name"] for d in cards]
         sg["unk_at"] = holes
         sg["unknown"] = len(holes)
-        sg["counts"] = [best_count(d.get("counts", [])) for d in cards]
+        sg["counts"] = [checked_count(d["name"], best_count(d.get("counts", []))) for d in cards]
     # foglio di controllo: la barra con le carte riconosciute
     crop, (bx, by, sc, _) = bars[0]
     vis = cv2.resize(crop, None, fx=1.5, fy=1.5, interpolation=cv2.INTER_CUBIC)
@@ -807,7 +853,7 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
     # fotogrammi più colorati (prima che le truppe vengano usate) e per ogni posto si tiene la carta
     # riconosciuta meglio: così incantesimi già usati e animali morti (grigi) si prendono da un altro fotogramma.
     cand = []
-    for t, im in _grab_all(src, headers, [t for t in (t0 + d for d in range(-30, 9, 3)) if lo < t < hi and t >= 0]):
+    for t, im in _grab_all(src, headers, [t for t in (t0 + d for d in range(-45, 9, 3)) if lo < t < hi and t >= 0]):
         if ca.live_label_box(im) is None:
             continue
         anchor = find_bar(im)
@@ -1183,10 +1229,12 @@ def collect_attacks(ai, days):
             if c not in counts or counts[c] is None:
                 counts[c] = n
         cards = list(counts)                             # senza doppioni, nell'ordine della barra
+        troops = [c for c in cards if card_kind(c) == "troop"]
+        late = bool(troops) and sum(1 for c in troops if counts[c] is None) >= 0.5 * len(troops)
         heroes = {c for c in cards if card_kind(c) == "hero"}
         equip = {h: e for h, e in (sg.get("equip") or {}).items() if h in heroes}
         out.append({"key": k, "video": sg["video"], "pct": sg["pct"], "stars": sg.get("stars"), "cards": cards,
-                    "counts": counts, "unknown": sg.get("unknown") or 0, "equip": equip})
+                    "counts": counts, "unknown": sg.get("unknown") or 0, "equip": equip, "late": late})
     return out
 
 
@@ -1367,7 +1415,8 @@ def build_table(ai, cfg):
     atts = collect_attacks(ai, days)
     if not atts:
         return None, f"no attack with both army and result read in the last {int(days)} days yet"
-    full = [a for a in atts if a["unknown"] == 0]
+    late = [a for a in atts if a["late"]]               # barra vista solo dopo aver schierato le truppe
+    full = [a for a in atts if a["unknown"] == 0 and not a["late"]]
     groups = []
     for cl in _cluster(full, lambda x, y: army_points(x, y, g), _army_key):
         A = cl["items"]
@@ -1396,12 +1445,14 @@ def build_table(ai, cfg):
     groups = [r for r in groups if r["n"] >= min_att]
     if not groups:
         return None, (f"{len(atts)} attacks with army and result in the last {int(days)} days, "
-                      f"{len(atts) - len(full)} of them with cards not recognised yet; "
+                      f"{sum(1 for a in atts if a['unknown'] and not a['late'])} of them with cards not recognised yet, "
+                      f"{len(late)} seen only after the troops were deployed; "
                       f"{n_rows} different armies, none used at least {min_att} times yet")
     groups.sort(key=lambda r: (-r["n"], -r["triple"]))
     groups = groups[:int(cfg.get("max_rows", 10))]
     return {"groups": groups, "n_att": len(full), "n_vid": len({a["video"] for a in full}), "days": days,
-            "n_partial": len(atts) - len(full), "mode": g["modo"], "quota": g["quota_principale"]}, None
+            "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late),
+            "mode": g["modo"], "quota": g["quota_principale"]}, None
 
 
 def _font(size, bold=False):
@@ -1526,8 +1577,13 @@ def render_table(tab, th=19):
                      "differences (a few troops, one spell) are counted together;",
                      "different heroes or different hero equipment make a different row. Equipment is known only when "
                      "the stream opens a hero's equipment."]
+    left = []
     if tab.get("n_partial"):
-        lines_txt.append(f"{tab['n_partial']} attacks left out because some of their cards are not recognised yet.")
+        left.append(f"{tab['n_partial']} because some of their cards are not recognised yet")
+    if tab.get("n_late"):
+        left.append(f"{tab['n_late']} because the stream showed the troop bar only after the troops were deployed")
+    if left:
+        lines_txt.append("Attacks left out: " + "; ".join(left) + ".")
     for j, t in enumerate(lines_txt):
         d.text((24, H - 62 + j * 18), t, font=_font(13), fill=(120, 126, 140))
     return img
@@ -1552,10 +1608,11 @@ def unknown_sheet(ai, days, out):
         v = ai.meta["videos"].get(sg.get("video"), {})
         if not sg.get("unk_at") or not sg.get("bars") or not video_recent(v, days) or sg.get("refs") != ver:
             continue
-        bar = cv2.imread(str(ai.root / "armies" / f"{k}_bar0.jpg"))
+        b0 = sg.get("base_bar", 0) if sg.get("base_bar", 0) < len(sg["bars"]) else 0
+        bar = cv2.imread(str(ai.root / "armies" / f"{k}_bar{b0}.jpg"))
         if bar is None:
             continue
-        bx, by = sg["bars"][0][0], sg["bars"][0][1]
+        bx, by = sg["bars"][b0][0], sg["bars"][b0][1]
         for ux, uy, uw, uh in sg["unk_at"]:
             x0, y0 = int(round(ux + bx)), int(round(uy + by))
             c = bar[max(0, y0):y0 + int(uh), max(0, x0):x0 + int(uw)]
