@@ -54,3 +54,24 @@ channel_id  = "1576332159814336612"   # canale dove arriva la tabella (il bot de
 days        = 30                      # attacchi degli ultimi N giorni
 min_attacks = 3                       # un esercito entra in tabella se è stato usato almeno N volte
 max_rows    = 10                      # eserciti mostrati al massimo
+
+# Eserciti quasi uguali finiscono nella stessa riga della tabella. Ogni differenza tra due eserciti vale
+# dei punti: da 1 punto in su sono eserciti diversi. Eroi diversi = sempre eserciti diversi.
+[statistiche.raggruppamento]
+truppe          = 0.10   # 1 punto quando cambia il 10% dello spazio delle truppe (circa 34 posti su 340):
+                         # un arciere in più non conta quasi niente, un super bowler in più quasi un punto
+incantesimi     = 0.25   # 1 punto quando cambia un quarto dello spazio degli incantesimi
+assedio         = 0.6    # punti per una macchina d'assedio diversa
+animali         = 0.3    # punti per ogni animale diverso
+equipaggiamento = 1.0    # punti per ogni equipaggiamento diverso (1 = sempre eserciti diversi)
+
+# Quanto conta una truppa, un incantesimo, un animale o un equipaggiamento rispetto al normale (1):
+# 2 = il doppio, 0.5 = la metà, 0 = non conta. Togli il # davanti per usarli. Esempi:
+[statistiche.raggruppamento.peso]
+# "Wall Breaker" = 0.5
+# "Healer" = 2
+# "Spiky Ball" = 0.5
+
+# Spazio nell'esercito di una truppa o di un incantesimo, se quello del bot è sbagliato (nuove truppe):
+[statistiche.raggruppamento.spazio]
+# "Hog Rider Squad" = 30
