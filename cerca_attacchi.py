@@ -1010,9 +1010,13 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
         except Exception as e:
             log(f"⚠️  Statistiche degli eserciti non disponibili: {e}")
             st = None
+    refreshed = refresh_left = 0
     if st:
         try:                                              # nuove carte di riferimento: si rileggono le barre salvate
-            st.refresh_cards(ai, deadline=time.time() + 12 * 60)
+            refreshed = st.refresh_cards(ai, deadline=time.time() + 12 * 60)
+            refresh_left = st.refresh_pending(ai)
+            if refresh_left:
+                log(f"🔄 Restano {refresh_left} attacchi da rileggere con le carte nuove (giro dopo)")
         except Exception as e:
             log(f"⚠️  Carte non riconosciute di nuovo: {e}")
         stats_days = float(acfg.get("_stats", {}).get("days", 30)) + 7
@@ -1130,9 +1134,9 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
         left += sum(1 for v in vids.values() if v["status"] == "done" and v.get("segments")
                     and v.get("stats") != st.STATS_VERSION and st.video_recent(v, stats_days))
     more = Path("more_work.txt")
-    if left and started:
-        more.write_text(f"{left}\n")
-        log(f"⏩ Restano {left} video: parte subito un altro giro")
+    if (left and started) or (refresh_left and refreshed):
+        more.write_text(f"{left + refresh_left}\n")
+        log(f"⏩ Restano {left} video e {refresh_left} attacchi da rileggere: parte subito un altro giro")
     else:
         more.unlink(missing_ok=True)
     return 0
