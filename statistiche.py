@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
-COUNT_READER = 3               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
+COUNT_READER = 4               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -352,6 +352,20 @@ def _count_parts(key):
     return _COUNT_TPL[key]
 
 
+def x_score(im, d, bx, by):
+    """Quanto in alto a sinistra della carta c'è la "x" rosa delle quantità (0-1): c'è su tutte le carte di
+    truppe, incantesimi e macchine d'assedio, anche grigie ("x0"), e mai sullo sfondo."""
+    digits, base = _digits()
+    if base is None:
+        return 0.0
+    x, y, w, h = int(round(d["x"] + bx)), int(round(d["y"] + by)), d["w"], d["h"]
+    T = im[max(0, y - 3):max(0, y) + int(h * 0.36), max(0, x - 3):max(0, x) + int(w * 1.0)].astype(np.float32)
+    xg, _ = _count_parts(round(w / 76.0, 2))
+    if T.shape[0] < xg.shape[0] or T.shape[1] * 0.6 < xg.shape[1]:
+        return 0.0
+    return float(cv2.matchTemplate(T[:, :int(T.shape[1] * 0.6)], xg, cv2.TM_CCOEFF_NORMED).max())
+
+
 def read_count(im, d, bx, by):
     """Quantità scritta sulla carta trovata (d, posizione relativa all'ancora bx, by): (n, somiglianza).
     Prima si trova la "x" rosa, poi si riconosce la cifra subito dopo (e la seconda, se c'è)."""
@@ -449,6 +463,89 @@ def unknown_positions(cards, scale):
 
 def unknown_slots(cards, scale):
     return len(unknown_positions(cards, scale))
+
+
+# Buchi tra le carte riconosciute: possono essere
+#  • carte già usate (grigie, "x0") o eroi già schierati: si riconoscono in bianco e nero;
+#  • carte vere che il bot non conosce ancora: hanno la "x" delle quantità (o sembrano un eroe/animale);
+#  • niente: sfondo, sottotitoli, scritte della diretta tra due carte trovate. Non contano come carte.
+GREY_SAT = 45                  # sotto questa saturazione la carta è grigia (già usata)
+GREY_MIN, GREY_MARGIN = 0.75, 0.05
+HERO_MIN, HERO_MARGIN = 0.62, 0.06
+CARD_X_MIN = 0.60              # "x" trovata: è una carta
+HERO_LIKE = 0.55               # niente "x" ma somiglia a un eroe o animale: è una carta
+_GRAY_CACHE = {}
+
+
+def _gray_templates(scale):
+    key = round(scale, 2)
+    if key not in _GRAY_CACHE:
+        _GRAY_CACHE.clear()
+        _GRAY_CACHE[key] = [(n, cv2.cvtColor(t.astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32), w, h)
+                            for n, t, w, h in _templates(scale)]
+    return _GRAY_CACHE[key]
+
+
+def classify_slot(bars, pos):
+    """Buco in posizione pos ([x, y, w, h] rispetto all'ancora): ("card", nome, somiglianza) se è una carta
+    grigia riconosciuta, ("unknown",) se è una carta sconosciuta, ("none",) se non è una carta."""
+    best, xs, sats = {}, 0.0, []
+    for crop, an in bars:
+        bx, by, s = an[:3]
+        d = {"x": pos[0], "y": pos[1], "w": int(pos[2]), "h": int(pos[3])}
+        xs = max(xs, x_score(crop, d, bx, by))
+        x, y, w, h = int(round(pos[0] + bx)), int(round(pos[1] + by)), int(pos[2]), int(pos[3])
+        art = crop[max(0, y + int(h * ART_Y0)):max(0, y + int(h * ART_Y1)), max(0, x + int(w * ART_X0)):max(0, x + int(w * ART_X1))]
+        if art.size:
+            sats.append(float(cv2.cvtColor(art, cv2.COLOR_BGR2HSV)[..., 1].mean()))
+        R = crop[max(0, y - int(0.25 * h)):y + int(1.25 * h), max(0, x - int(0.3 * w)):x + int(1.3 * w)]
+        if R.size == 0:
+            continue
+        G = cv2.cvtColor(R, cv2.COLOR_BGR2GRAY).astype(np.float32)
+        for name, t, tw, th in _gray_templates(s):
+            if t.shape[0] >= G.shape[0] or t.shape[1] >= G.shape[1]:
+                continue
+            v = float(cv2.matchTemplate(G, t, cv2.TM_CCOEFF_NORMED).max())
+            if v > best.get(name, -1):
+                best[name] = v
+    ranked = sorted(best.items(), key=lambda kv: -kv[1])
+    grey = bool(sats) and float(np.mean(sats)) < GREY_SAT
+    if ranked and grey:
+        (n1, v1), v2 = ranked[0], (ranked[1][1] if len(ranked) > 1 else -1)
+        hp = card_kind(n1) in ("hero", "pet")
+        if (hp and v1 >= HERO_MIN and v1 - v2 >= HERO_MARGIN) or (not hp and v1 >= GREY_MIN and v1 - v2 >= GREY_MARGIN):
+            return ("card", n1, v1)
+    if xs >= CARD_X_MIN:
+        return ("unknown",)
+    if max((v for n, v in ranked if card_kind(n) in ("hero", "pet")), default=0) >= HERO_LIKE:
+        return ("unknown",)
+    return ("none",)
+
+
+def check_unknowns(bars, cards, scale):
+    """Controlla i buchi tra le carte: aggiunge le carte grigie riconosciute e ritorna (carte, buchi veri)."""
+    # la stessa carta non può comparire due volte nella barra: la meno somigliante è sbagliata (buco)
+    seen, cards2, extra = {}, [], []
+    for d in sorted(cards, key=lambda d: -d["score"]):
+        if d["name"] in seen:
+            extra.append([round(float(d["x"]), 1), round(float(d["y"]), 1), int(d["w"]), int(d["h"])])
+        else:
+            seen[d["name"]] = 1
+            cards2.append(d)
+    ch = CARD_H * scale
+    cards2.sort(key=lambda d: (round((d["y"] + d["h"]) / (0.5 * ch)), d["x"]))
+    holes, found = [], []
+    for pos in unknown_positions(cards2, scale) + extra:
+        r = classify_slot(bars, pos)
+        if r[0] == "card" and r[1] not in seen:
+            seen[r[1]] = 1
+            found.append({"name": r[1], "score": round(r[2], 3), "x": pos[0], "y": pos[1], "w": int(pos[2]),
+                          "h": int(pos[3]), "counts": [], "grey": True})
+        elif r[0] != "none":
+            holes.append(pos)
+    out = cards2 + found
+    out.sort(key=lambda d: (round((d["y"] + d["h"]) / (0.5 * ch)), d["x"]))
+    return out, holes
 
 
 # ═════════════════════════════ Risultato: percentuale e stelle ═════════════════════════════
@@ -640,9 +737,10 @@ def recognise(ai, skey, bars):
     if len(cards) < MIN_CARDS:
         sg["cards"], sg["unknown"], sg["counts"] = None, None, None
     else:
+        cards, holes = check_unknowns(bars, cards, s)
         sg["cards"] = [d["name"] for d in cards]
-        sg["unk_at"] = unknown_positions(cards, s)
-        sg["unknown"] = len(sg["unk_at"])
+        sg["unk_at"] = holes
+        sg["unknown"] = len(holes)
         sg["counts"] = [best_count(d.get("counts", [])) for d in cards]
     # foglio di controllo: la barra con le carte riconosciute
     crop, (bx, by, sc, _) = bars[0]
@@ -1159,18 +1257,21 @@ def _part_points(a, b, kind, g):
     return diff / avg
 
 
+def points_detail(a, b, g):
+    """Punti di differenza tra due eserciti, per voce (eroi diversi = infinito)."""
+    kinds = lambda x, k: {c for c in x["counts"] if card_kind(c) == k}
+    out = {"eroi": 0.0 if kinds(a, "hero") == kinds(b, "hero") else float("inf"),
+           "truppe": _part_points(a, b, "troop", g) / max(g["truppe"], 1e-6),
+           "incantesimi": _part_points(a, b, "spell", g) / max(g["incantesimi"], 1e-6)}
+    for k, w, lab in (("siege", g["assedio"], "assedio"), ("pet", g["animali"], "animali")):
+        d = kinds(a, k) ^ kinds(b, k)
+        out[lab] = w * max(g["peso"].get(c, 1.0) for c in d) * ((len(d) + 1) // 2) if d else 0.0
+    return out
+
+
 def army_points(a, b, g):
     """Punti di differenza tra due eserciti (senza equipaggiamenti); infinito se gli eroi sono diversi."""
-    kinds = lambda x, k: {c for c in x["counts"] if card_kind(c) == k}
-    if kinds(a, "hero") != kinds(b, "hero"):
-        return float("inf")
-    p = _part_points(a, b, "troop", g) / max(g["truppe"], 1e-6)
-    p += _part_points(a, b, "spell", g) / max(g["incantesimi"], 1e-6)
-    for k, w in (("siege", g["assedio"]), ("pet", g["animali"])):
-        d = kinds(a, k) ^ kinds(b, k)
-        if d:
-            p += w * max(g["peso"].get(c, 1.0) for c in d) * ((len(d) + 1) // 2)
-    return p
+    return sum(points_detail(a, b, g).values())
 
 
 def equip_points(ea, eb, g):
@@ -1474,6 +1575,18 @@ def write_debug(ai, acfg, scfg):
         tab, _ = build_table(ai, dict(scfg, min_attacks=1, max_rows=60))
         if tab and tab["groups"]:
             render_table(tab, int(acfg.get("town_hall", 19))).save(DEBUG_OUT / "eserciti_letti.png")
+            # per ogni esercito, il più simile tra gli altri e perché sono diversi (per regolare i punti)
+            g = grouping_cfg(scfg)
+            reps = [r["atts"][0] for r in tab["groups"]]
+            lines = []
+            for i, a in enumerate(reps):
+                near = sorted(((sum(points_detail(a, b, g).values()), j, points_detail(a, b, g))
+                               for j, b in enumerate(reps) if j != i), key=lambda z: z[0])
+                if near:
+                    tot, j, det = near[0]
+                    lines.append(f"{i + 1} -> {j + 1}: {tot:.2f} points (" +
+                                 ", ".join(f"{k} {v:.2f}" for k, v in det.items() if v) + ")")
+            (DEBUG_OUT / "eserciti_vicini.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     except Exception as e:
         log(f"⚠️  Fogli di controllo non creati: {e}")
 
