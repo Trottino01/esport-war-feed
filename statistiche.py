@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
-COUNT_READER = 4               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
+COUNT_READER = 5               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -471,9 +471,8 @@ def unknown_slots(cards, scale):
 #  • niente: sfondo, sottotitoli, scritte della diretta tra due carte trovate. Non contano come carte.
 GREY_SAT = 45                  # sotto questa saturazione la carta è grigia (già usata)
 GREY_MIN, GREY_MARGIN = 0.75, 0.05
-HERO_MIN, HERO_MARGIN = 0.62, 0.06
-CARD_X_MIN = 0.60              # "x" trovata: è una carta
-HERO_LIKE = 0.55               # niente "x" ma somiglia a un eroe o animale: è una carta
+HERO_MIN, HERO_MARGIN = 0.66, 0.08
+CARD_X_MIN = 0.62              # "x" trovata: è una carta (sullo sfondo e sui sottotitoli arriva al massimo a 0,55)
 _GRAY_CACHE = {}
 
 
@@ -517,25 +516,21 @@ def classify_slot(bars, pos):
             return ("card", n1, v1)
     if xs >= CARD_X_MIN:
         return ("unknown",)
-    if max((v for n, v in ranked if card_kind(n) in ("hero", "pet")), default=0) >= HERO_LIKE:
-        return ("unknown",)
-    return ("none",)
+    return ("none",)                                     # sfondo, scritte della diretta, sottotitoli
 
 
 def check_unknowns(bars, cards, scale):
     """Controlla i buchi tra le carte: aggiunge le carte grigie riconosciute e ritorna (carte, buchi veri)."""
-    # la stessa carta non può comparire due volte nella barra: la meno somigliante è sbagliata (buco)
-    seen, cards2, extra = {}, [], []
+    # la stessa carta non può comparire due volte nella barra: si tiene la più somigliante
+    seen, cards2 = {}, []
     for d in sorted(cards, key=lambda d: -d["score"]):
-        if d["name"] in seen:
-            extra.append([round(float(d["x"]), 1), round(float(d["y"]), 1), int(d["w"]), int(d["h"])])
-        else:
+        if d["name"] not in seen:
             seen[d["name"]] = 1
             cards2.append(d)
     ch = CARD_H * scale
     cards2.sort(key=lambda d: (round((d["y"] + d["h"]) / (0.5 * ch)), d["x"]))
     holes, found = [], []
-    for pos in unknown_positions(cards2, scale) + extra:
+    for pos in unknown_positions(cards2, scale):
         r = classify_slot(bars, pos)
         if r[0] == "card" and r[1] not in seen:
             seen[r[1]] = 1
@@ -1201,9 +1196,11 @@ KIND_ORDER = {"troop": 0, "siege": 1, "hero": 2, "pet": 2, "spell": 3}
 # Ogni differenza tra due eserciti vale dei punti; da 1 punto in su sono eserciti diversi.
 #  • truppe: quanto spazio dell'esercito cambia (un arciere in più non conta quasi niente, cinque super
 #    bowler sì); • incantesimi: quanto spazio degli incantesimi cambia; • macchina d'assedio e animali:
-#    punti fissi; • eroi: eroi diversi = sempre eserciti diversi; • equipaggiamenti: punti per ognuno
+#    punti fissi; • eroi: punti per ogni eroe diverso; • equipaggiamenti: punti per ognuno
 #    diverso (di base 1 = sempre eserciti diversi). Tutto si può cambiare in [statistiche.raggruppamento].
-GROUPING = {"truppe": 0.10, "incantesimi": 0.25, "assedio": 0.6, "animali": 0.3, "equipaggiamento": 1.0}
+GROUPING = {"truppe": 0.10, "incantesimi": 0.25, "assedio": 0.6, "animali": 0.3, "eroi": 0.8, "equipaggiamento": 1.0,
+            "quota_principale": 0.12, "principali": 0.25}
+GROUPING_MODE = "principali"   # "principali": truppe principali + eroi; "esercito": tutto l'esercito
 HOUSING = {                      # spazio nell'esercito (TH19, novembre 2026)
     "Barbarian": 1, "Archer": 1, "Giant": 5, "Goblin": 1, "Wall Breaker": 2, "Balloon": 5, "Wizard": 4,
     "Healer": 14, "Dragon": 20, "P.E.K.K.A": 25, "Baby Dragon": 10, "Miner": 6, "Electro Dragon": 30, "Yeti": 18,
@@ -1232,7 +1229,21 @@ def grouping_cfg(cfg):
             g[k] = float(r[k])
     g["peso"] = {str(k): float(v) for k, v in (r.get("peso", {}) or {}).items()}
     g["spazio"] = {str(k): float(v) for k, v in (r.get("spazio", {}) or {}).items()}
+    g["modo"] = str(r.get("modo", GROUPING_MODE)).strip().lower()
     return g
+
+
+def troop_shares(a, g):
+    """Parte dello spazio delle truppe occupata da ogni truppa (quantità non letta = 1)."""
+    sp = {c: (n or 1) * _space(c, g) * g["peso"].get(c, 1.0) for c, n in a["counts"].items() if card_kind(c) == "troop"}
+    tot = sum(sp.values()) or 1.0
+    return {c: v / tot for c, v in sp.items()}
+
+
+def main_troops(a, g):
+    """Truppe principali: quelle che occupano almeno quota_principale dello spazio delle truppe."""
+    sh = troop_shares(a, g)
+    return {c for c, v in sh.items() if v >= g["quota_principale"]}
 
 
 def _space(name, g):
@@ -1258,9 +1269,17 @@ def _part_points(a, b, kind, g):
 
 
 def points_detail(a, b, g):
-    """Punti di differenza tra due eserciti, per voce (eroi diversi = infinito)."""
+    """Punti di differenza tra due eserciti, per voce."""
     kinds = lambda x, k: {c for c in x["counts"] if card_kind(c) == k}
-    out = {"eroi": 0.0 if kinds(a, "hero") == kinds(b, "hero") else float("inf"),
+    if g.get("modo", GROUPING_MODE) == "principali":
+        # solo le truppe principali (di tutti e due) e gli eroi: incantesimi, truppe piccole, assedio e
+        # animali non separano. 1 punto quando cambia "principali" (25%) dello spazio
+        sa, sb = troop_shares(a, g), troop_shares(b, g)
+        main = main_troops(a, g) | main_troops(b, g)
+        diff = sum(abs(sa.get(c, 0.0) - sb.get(c, 0.0)) for c in main)
+        return {"eroi": g["eroi"] * len(kinds(a, "hero") ^ kinds(b, "hero")),
+                "truppe principali": diff / max(g["principali"], 1e-6)}
+    out = {"eroi": g["eroi"] * len(kinds(a, "hero") ^ kinds(b, "hero")),
            "truppe": _part_points(a, b, "troop", g) / max(g["truppe"], 1e-6),
            "incantesimi": _part_points(a, b, "spell", g) / max(g["incantesimi"], 1e-6)}
     for k, w, lab in (("siege", g["assedio"], "assedio"), ("pet", g["animali"], "animali")):
@@ -1270,7 +1289,7 @@ def points_detail(a, b, g):
 
 
 def army_points(a, b, g):
-    """Punti di differenza tra due eserciti (senza equipaggiamenti); infinito se gli eroi sono diversi."""
+    """Punti di differenza tra due eserciti (senza equipaggiamenti)."""
     return sum(points_detail(a, b, g).values())
 
 
@@ -1311,7 +1330,7 @@ def _cluster(items, dist, key):
     return clusters
 
 
-def _row(A, equip, label=None):
+def _row(A, equip, label=None, g=None):
     """Una riga della tabella dagli attacchi A: l'esercito più frequente, quantità più frequenti, risultati."""
     keys = {}
     for a in A:
@@ -1327,7 +1346,10 @@ def _row(A, equip, label=None):
         vals = [a["counts"].get(c) for a in A if a["counts"].get(c) is not None]
         nums[c] = max(set(vals), key=vals.count) if vals else None
     withst = [a["stars"] for a in A if a["stars"] is not None]
-    return {"shown": shown, "nums": nums, "n": len(A), "atts": A, "equip": equip, "label": label,
+    main_set = set()
+    if g is not None and g.get("modo", GROUPING_MODE) == "principali":
+        main_set = main_troops({"counts": {c: nums.get(c) for c in shown}}, g)
+    return {"shown": shown, "nums": nums, "n": len(A), "atts": A, "equip": equip, "label": label, "main": main_set,
             "eq_seen": sum(1 for a in A if a["equip"]), "variants": len(keys),
             "triple": 100 * sum(1 for a in A if a["pct"] == 100) / len(A),
             "avg": sum(a["pct"] for a in A) / len(A),
@@ -1363,13 +1385,13 @@ def build_table(ai, cfg):
             else:
                 variants.append({"equip": {h: list(e) for h, e in a["equip"].items()}, "atts": [a]})
         if len(variants) <= 1:                           # un solo modo di equipaggiare: una riga
-            groups.append(_row(A, variants[0]["equip"] if variants else {}))
+            groups.append(_row(A, variants[0]["equip"] if variants else {}, g=g))
         else:                                            # più modi: una riga ciascuno, più quelli non visti
             for v in variants:
-                groups.append(_row(v["atts"], v["equip"]))
+                groups.append(_row(v["atts"], v["equip"], g=g))
             rest = [a for a in A if not a["equip"]]
             if rest:
-                groups.append(_row(rest, {}, label="equipment not seen"))
+                groups.append(_row(rest, {}, label="equipment not seen", g=g))
     n_rows = len(groups)
     groups = [r for r in groups if r["n"] >= min_att]
     if not groups:
@@ -1379,7 +1401,7 @@ def build_table(ai, cfg):
     groups.sort(key=lambda r: (-r["n"], -r["triple"]))
     groups = groups[:int(cfg.get("max_rows", 10))]
     return {"groups": groups, "n_att": len(full), "n_vid": len({a["video"] for a in full}), "days": days,
-            "n_partial": len(atts) - len(full)}, None
+            "n_partial": len(atts) - len(full), "mode": g["modo"], "quota": g["quota_principale"]}, None
 
 
 def _font(size, bold=False):
@@ -1447,7 +1469,8 @@ def render_table(tab, th=19):
             elif g["eq_seen"] < g["n"]:
                 bits.append(f"Equipment seen in {g['eq_seen']} of {g['n']} attacks")
         if g["variants"] > 1:
-            bits.append(f"{g['variants']} slightly different armies counted together")
+            bits.append(f"{g['variants']} armies with the same main troops counted together" if tab.get("mode") == "principali"
+                        else f"{g['variants']} slightly different armies counted together")
         return " · ".join(bits)
 
     plans = [layout(g) for g in groups]
@@ -1472,6 +1495,8 @@ def render_table(tab, th=19):
         for c, x, r in plan:
             X, Y = 60 + x, y + r * (chh + 6)
             img.paste(_icon(c, cw, chh), (X, Y))
+            if c in g.get("main", ()):                    # truppa principale: riga dorata sotto la carta
+                d.rectangle([X + 2, Y + chh + 1, X + cw - 3, Y + chh + 4], fill=(255, 196, 60))
             n = g["nums"].get(c)
             if n is not None and card_kind(c) not in ("hero", "pet"):
                 d.text((X + 3, Y + 1), f"x{n}", font=_font(17, True), fill=(255, 120, 150), stroke_width=2,
@@ -1491,10 +1516,16 @@ def render_table(tab, th=19):
             d.text((cx + w - 10 - d.textlength(val, font=f), y + 12), val, font=f, fill=col)
             cx += w
         y += hh
-    lines_txt = ["Each row is one army read from the troop bar at the start of each live war attack. Attacks with small "
-                 "differences (a few troops, one spell) are counted together;",
-                 "different heroes or different hero equipment make a different row. Equipment is known only when "
-                 "the stream opens a hero's equipment."]
+    if tab.get("mode") == "principali":
+        lines_txt = [f"Attacks are grouped by heroes and main troops (gold line: troops filling at least "
+                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space); the cards shown are the army used most in the group.",
+                     "Spells, small troops, siege and pets can differ inside a row; different hero equipment makes a "
+                     "different row. Equipment is known only when the stream opens it."]
+    else:
+        lines_txt = ["Each row is one army read from the troop bar at the start of each live war attack. Attacks with small "
+                     "differences (a few troops, one spell) are counted together;",
+                     "different heroes or different hero equipment make a different row. Equipment is known only when "
+                     "the stream opens a hero's equipment."]
     if tab.get("n_partial"):
         lines_txt.append(f"{tab['n_partial']} attacks left out because some of their cards are not recognised yet.")
     for j, t in enumerate(lines_txt):
@@ -1572,6 +1603,17 @@ def write_debug(ai, acfg, scfg):
         days = float(scfg.get("days", 30))
         n = unknown_sheet(ai, days, DEBUG_OUT / "carte_sconosciute.jpg")
         log(f"🔎 Carte non riconosciute: {n} diverse → {DEBUG_OUT / 'carte_sconosciute.jpg'}")
+        # le barre (con le carte trovate in verde e i buchi in rosso) degli attacchi con più buchi
+        bdir = DEBUG_OUT / "barre"
+        bdir.mkdir(exist_ok=True)
+        ver = refs_version()
+        worst = sorted(((sg.get("unknown") or 0, k) for k, sg in ai.meta["segments"].items()
+                        if sg.get("unknown") and sg.get("refs") == ver
+                        and video_recent(ai.meta["videos"].get(sg.get("video"), {}), days)), reverse=True)[:30]
+        for u, k in worst:
+            src = ai.root / "armies" / f"{k}.jpg"
+            if src.exists():
+                shutil.copy(src, bdir / f"{u:02d}buchi_{k}.jpg")
         tab, _ = build_table(ai, dict(scfg, min_attacks=1, max_rows=60))
         if tab and tab["groups"]:
             render_table(tab, int(acfg.get("town_hall", 19))).save(DEBUG_OUT / "eserciti_letti.png")
