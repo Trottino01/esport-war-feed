@@ -665,17 +665,22 @@ def recognise(ai, skey, bars):
     ai.changed = True
 
 
-def refresh_pending(ai):
-    """Attacchi con la barra salvata non ancora riletti con le carte di riferimento attuali."""
+def refresh_pending(ai, days=None):
+    """Attacchi con la barra salvata non ancora riletti con le carte di riferimento attuali
+    (solo quelli degli ultimi `days` giorni, se indicato)."""
     ver = refs_version()
-    return sum(1 for sg in ai.meta["segments"].values() if sg.get("bars") and sg.get("refs") != ver)
+    vids = ai.meta["videos"]
+    return sum(1 for sg in ai.meta["segments"].values() if sg.get("bars") and sg.get("refs") != ver
+               and (not days or video_recent(vids.get(sg.get("video"), {}), days)))
 
 
 def refresh_cards(ai, deadline=None):
     """Riconosce di nuovo le carte degli attacchi già letti quando le carte di riferimento sono cambiate
     (dalle barre salvate, senza riscaricare i video). Ritorna quanti attacchi ha aggiornato."""
     ver = refs_version()
-    todo = [k for k, sg in ai.meta["segments"].items() if sg.get("bars") and sg.get("refs") != ver]
+    vids = ai.meta["videos"]
+    todo = sorted((k for k, sg in ai.meta["segments"].items() if sg.get("bars") and sg.get("refs") != ver),
+                  key=lambda k: -video_date(vids.get(ai.meta["segments"][k].get("video"), {})))   # i più recenti prima
     done = 0
     for k in todo:
         if deadline and time.time() > deadline:
@@ -1462,6 +1467,7 @@ def unknown_sheet(ai, days, out):
 def write_debug(ai, acfg, scfg):
     """Fogli di controllo: carte non riconosciute e tutti gli eserciti letti (anche quelli usati una volta)."""
     try:
+        DEBUG_OUT.mkdir(parents=True, exist_ok=True)
         days = float(scfg.get("days", 30))
         n = unknown_sheet(ai, days, DEBUG_OUT / "carte_sconosciute.jpg")
         log(f"🔎 Carte non riconosciute: {n} diverse → {DEBUG_OUT / 'carte_sconosciute.jpg'}")
@@ -1474,7 +1480,7 @@ def write_debug(ai, acfg, scfg):
 
 def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
     # le barre salvate si rileggono in War Video Archive (ci vuole tempo): qui si dice solo se ne mancano
-    pending = refresh_pending(ai)
+    pending = refresh_pending(ai, float(scfg.get("days", 30)))
     if pending:
         log(f"🔄 {pending} attacchi non ancora riletti con le carte nuove (lo fa War Video Archive)")
     write_debug(ai, acfg, scfg)
