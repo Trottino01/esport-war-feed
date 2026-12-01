@@ -719,6 +719,7 @@ MIN_TROOPS = 3          # truppe minime: una barra con soli incantesimi o eroi �
 LAYOUT_AGREE = 0.7      # fotogrammi dello stesso attacco: almeno il 70% delle carte comuni nello stesso posto
 MAX_ARMY_SPACE = 400    # una quantità che supera lo spazio dell'esercito è letta male (es. "x12" invece di "x1")
 MAX_SPELL_SPACE = 14
+LATE_MATCH = 0.75       # barra vista tardi: almeno il 75% delle truppe uguali a quelle di una riga
 ARMY_FRAMES = 3         # fotogrammi della barra confrontati per ogni attacco
 MIN_FINAL_PCT = 15      # sotto il 15% finale un attacco di guerra esports non finisce mai: lettura sbagliata
 
@@ -1252,6 +1253,24 @@ def collect_attacks(ai, days):
     return out
 
 
+def funnel(ai, days):
+    """Quanti attacchi in diretta degli ultimi giorni arrivano a ogni passo, in tutto e per video."""
+    tot, per = {}, {}
+    steps = ("live attacks", "army read", "result read", "army and result")
+    for k, sg in ai.meta["segments"].items():
+        v = ai.meta["videos"].get(sg.get("video"), {})
+        if v.get("status") != "done" or not video_recent(v, days):
+            continue
+        army = bool(sg.get("cards")) and len(sg["cards"]) >= MIN_CARDS
+        res = sg.get("pct") is not None and sg["pct"] >= MIN_FINAL_PCT
+        row = per.setdefault(sg["video"], dict.fromkeys(steps, 0))
+        for name, ok in zip(steps, (True, army, res, army and res)):
+            if ok:
+                row[name] += 1
+                tot[name] = tot.get(name, 0) + 1
+    return tot, per
+
+
 KIND_ORDER = {"troop": 0, "siege": 1, "hero": 2, "pet": 2, "spell": 3}
 
 # ── Eserciti quasi uguali nella stessa riga ──
@@ -1455,6 +1474,36 @@ def build_table(ai, cfg):
             rest = [a for a in A if not a["equip"]]
             if rest:
                 groups.append(_row(rest, {}, label="equipment not seen", g=g))
+    # attacchi con la barra vista solo dopo aver schierato le truppe: le quantità non si leggono più, ma le
+    # carte sì. Vanno nella riga con gli stessi eroi e quasi le stesse truppe, se ce n'è una chiara
+    placed = 0
+    troopset = lambda a: {c for c in a["counts"] if card_kind(c) in ("troop", "siege")}
+    heroset = lambda a: {c for c in a["counts"] if card_kind(c) == "hero"}
+    for a in late:
+        if a["unknown"]:
+            continue
+        best, bj = None, LATE_MATCH
+        for r in groups:
+            if r.get("label"):
+                continue
+            ref = r["atts"][0]
+            if len(heroset(a) ^ heroset(ref)) > 1:
+                continue
+            ta, tr = troopset(a), {c for c in r["shown"] if card_kind(c) in ("troop", "siege")}
+            j = len(ta & tr) / max(1, len(ta | tr))
+            if j > bj and all(c in ta for c in r.get("main", ())):   # le truppe principali ci devono essere
+                best, bj = r, j
+        if best is not None:
+            best["atts"].append(a)
+            best["late_in"] = best.get("late_in", 0) + 1
+            placed += 1
+    for r in groups:                                     # risultati ricalcolati con gli attacchi aggiunti
+        if r.get("late_in"):
+            A = r["atts"]
+            withst = [a["stars"] for a in A if a["stars"] is not None]
+            r.update(n=len(A), triple=100 * sum(1 for a in A if a["pct"] == 100) / len(A),
+                     avg=sum(a["pct"] for a in A) / len(A), avg_stars=sum(withst) / len(withst) if withst else 0,
+                     videos=len({a["video"] for a in A}))
     n_rows = len(groups)
     groups = [r for r in groups if r["n"] >= min_att]
     if not groups:
@@ -1464,9 +1513,11 @@ def build_table(ai, cfg):
                       f"{n_rows} different armies, none used at least {min_att} times yet")
     groups.sort(key=lambda r: (-r["n"], -r["triple"]))
     groups = groups[:int(cfg.get("max_rows", 10))]
-    return {"groups": groups, "n_att": len(full), "n_vid": len({a["video"] for a in full}), "days": days,
-            "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late),
-            "mode": g["modo"], "quota": g["quota_principale"]}, None
+    tot, _ = funnel(ai, days)
+    return {"groups": groups, "n_att": len(full) + placed, "n_vid": len({a["video"] for a in full}), "days": days,
+            "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late) - placed,
+            "n_placed": placed, "n_shown": sum(r["n"] for r in groups), "n_live": tot.get("live attacks", 0),
+            "n_both": tot.get("army and result", 0), "min_att": min_att, "mode": g["modo"], "quota": g["quota_principale"]}, None
 
 
 def _font(size, bold=False):
@@ -1536,11 +1587,13 @@ def render_table(tab, th=19):
         if g["variants"] > 1:
             bits.append(f"{g['variants']} armies with the same main troops counted together" if tab.get("mode") == "principali"
                         else f"{g['variants']} slightly different armies counted together")
+        if g.get("late_in"):
+            bits.append(f"{g['late_in']} of them matched by cards only (bar seen late)")
         return " · ".join(bits)
 
     plans = [layout(g) for g in groups]
     heights = [lines * (chh + 6) + 22 + (20 if note(g) else 0) for g, (_, lines) in zip(groups, plans)]
-    H = 130 + sum(heights) + 62
+    H = 130 + sum(heights) + 80
     img = Image.new("RGB", (W, H), (24, 26, 33))
     d = ImageDraw.Draw(img)
     d.text((24, 18), f"TH{th} esports war armies", font=_font(34, True), fill=(255, 255, 255))
@@ -1591,6 +1644,10 @@ def render_table(tab, th=19):
                      "differences (a few troops, one spell) are counted together;",
                      "different heroes or different hero equipment make a different row. Equipment is known only when "
                      "the stream opens a hero's equipment."]
+    if tab.get("n_live"):
+        lines_txt.append(f"{tab['n_shown']} of the {tab['n_live']} live attacks of the last {int(tab['days'])} days are in these rows: "
+                         f"{tab['n_both']} with army and result read, {tab['n_att']} complete, the others in armies used "
+                         f"fewer than {tab.get('min_att', 3)} times.")
     left = []
     if tab.get("n_partial"):
         left.append(f"{tab['n_partial']} because some of their cards are not recognised yet")
@@ -1599,7 +1656,7 @@ def render_table(tab, th=19):
     if left:
         lines_txt.append("Attacks left out: " + "; ".join(left) + ".")
     for j, t in enumerate(lines_txt):
-        d.text((24, H - 62 + j * 18), t, font=_font(13), fill=(120, 126, 140))
+        d.text((24, H - 80 + j * 18), t, font=_font(13), fill=(120, 126, 140))
     return img
 
 
@@ -1685,6 +1742,24 @@ def write_debug(ai, acfg, scfg):
             src = ai.root / "armies" / f"{k}.jpg"
             if src.exists():
                 shutil.copy(src, bdir / f"{u:02d}buchi_{k}.jpg")
+        tot, per = funnel(ai, days)
+        tab3, why3 = build_table(ai, scfg)
+        lines = [f"Last {int(days)} days, {len(per)} videos"]
+        lines += [f"  {k}: {v}" for k, v in tot.items()]
+        if tab3:
+            lines += [f"  complete armies (all cards known, bar seen in time): {tab3['n_att'] - tab3['n_placed']}",
+                      f"  bar seen late, matched to a row by cards: {tab3['n_placed']}",
+                      f"  left out, cards not recognised: {tab3['n_partial']}",
+                      f"  left out, bar seen late and no matching row: {tab3['n_late']}",
+                      f"  in the table rows: {tab3['n_shown']}"]
+        elif why3:
+            lines.append("  " + why3)
+        lines += ["", "per video: live attacks / army read / result read / both"]
+        for vk, row in sorted(per.items(), key=lambda kv: -kv[1]["live attacks"]):
+            v = ai.meta["videos"].get(vk, {})
+            lines.append(f"  {row['live attacks']:3d} {row['army read']:3d} {row['result read']:3d} {row['army and result']:3d}  "
+                         f"{v.get('url', vk)}  {v.get('title', '')[:60]}")
+        (DEBUG_OUT / "riepilogo.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
         tab, _ = build_table(ai, dict(scfg, min_attacks=1, max_rows=60))
         if tab and tab["groups"]:
             render_table(tab, int(acfg.get("town_hall", 19))).save(DEBUG_OUT / "eserciti_letti.png")
