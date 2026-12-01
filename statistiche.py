@@ -39,7 +39,7 @@ import cerca_attacchi as ca
 import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
-STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
+STATS_VERSION = 6                # 6: finestra più lunga per l'esercito, motivo se non si legge
 COUNT_READER = 7               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
@@ -572,18 +572,19 @@ def classify_slot(bars, pos):
 
 def check_unknowns(bars, cards, scale):
     """Controlla i buchi tra le carte: aggiunge le carte grigie riconosciute e ritorna (carte, buchi veri)."""
-    # la stessa carta non può comparire due volte nella barra: si tiene la più somigliante
+    # la stessa carta può comparire al massimo due volte: la propria e quella del Castello del clan
+    # (truppe e incantesimi donati hanno una carta a parte, uguale). Una terza è sicuramente sbagliata.
     seen, cards2 = {}, []
     for d in sorted(cards, key=lambda d: -d["score"]):
-        if d["name"] not in seen:
-            seen[d["name"]] = 1
+        if seen.get(d["name"], 0) < MAX_SAME_CARD:
+            seen[d["name"]] = seen.get(d["name"], 0) + 1
             cards2.append(d)
     cards2 = order_cards(cards2, scale)
     holes, found = [], []
     for pos in unknown_positions(cards2, scale):
         r = classify_slot(bars, pos)
-        if r[0] == "card" and r[1] not in seen:
-            seen[r[1]] = 1
+        if r[0] == "card" and seen.get(r[1], 0) < MAX_SAME_CARD:
+            seen[r[1]] = seen.get(r[1], 0) + 1
             found.append({"name": r[1], "score": round(r[2], 3), "x": pos[0], "y": pos[1], "w": int(pos[2]),
                           "h": int(pos[3]), "counts": [], "grey": True})
         elif r[0] != "none":
@@ -719,6 +720,7 @@ MIN_TROOPS = 3          # truppe minime: una barra con soli incantesimi o eroi �
 LAYOUT_AGREE = 0.7      # fotogrammi dello stesso attacco: almeno il 70% delle carte comuni nello stesso posto
 MAX_ARMY_SPACE = 400    # una quantità che supera lo spazio dell'esercito è letta male (es. "x12" invece di "x1")
 MAX_SPELL_SPACE = 14
+MAX_SAME_CARD = 2       # la stessa carta due volte: propria + del Castello del clan
 LATE_MATCH = 0.75       # barra vista tardi: almeno il 75% delle truppe uguali a quelle di una riga
 ARMY_FRAMES = 3         # fotogrammi della barra confrontati per ogni attacco
 MIN_FINAL_PCT = 15      # sotto il 15% finale un attacco di guerra esports non finisce mai: lettura sbagliata
@@ -867,14 +869,24 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
     # esercito: i fotogrammi in diretta intorno all'inizio dell'attacco. Si riconoscono le carte nei
     # fotogrammi più colorati (prima che le truppe vengano usate) e per ogni posto si tiene la carta
     # riconosciuta meglio: così incantesimi già usati e animali morti (grigi) si prendono da un altro fotogramma.
-    cand = []
+    cand, n_live, sample = [], 0, None
     for t, im in _grab_all(src, headers, [t for t in (t0 + d for d in range(-45, 9, 3)) if lo < t < hi and t >= 0]):
+        if sample is None or t <= t0:
+            sample = im                                  # per il foglio di controllo se la barra non si trova
         if ca.live_label_box(im) is None:
             continue
+        n_live += 1
+        sample = im
         anchor = find_bar(im)
         if anchor is None:
             continue
         cand.append((_colorfulness(im, anchor), t, im, anchor))
+    if not cand:
+        info["army_why"] = "no live frame" if n_live == 0 else "bar not found"
+        if sample is not None:
+            (ai.root / "armies").mkdir(exist_ok=True)
+            small = cv2.resize(sample, (640, int(sample.shape[0] * 640 / sample.shape[1])), interpolation=cv2.INTER_AREA)
+            cv2.imwrite(str(ai.root / "armies" / f"{skey}_nobar.jpg"), small, [cv2.IMWRITE_JPEG_QUALITY, 80])
     if cand:
         # l'ancora giusta è quella trovata più volte (un riquadro aperto sopra il pulsante "Mappa di guerra"
         # può far trovare un'ancora sbagliata in qualche fotogramma); a parità, la più somigliante
@@ -900,8 +912,10 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
             scan_equipment(ai, skey, src, headers, max(lo + 1, t0 - 30, 0), min(hi, t0 + 40), anchor)
         except Exception as e:
             log(f"⚠️  equipaggiamenti di {skey}: {e}")
-        info = {k: sg.get(k) for k in ("army_t", "army_how", "bars", "cards", "unknown", "refs", "counts",
-                                       "eq_strips", "equip", "pct", "stars")}
+        if not sg.get("cards"):
+            sg["army_why"] = "too few cards"
+        info = {k: sg.get(k) for k in ("army_t", "army_how", "bars", "cards", "unknown", "refs", "counts", "unk_at",
+                                       "base_bar", "army_why", "eq_strips", "equip", "pct", "stars")}
         info["pct"] = info["stars"] = None
     # risultato: la percentuale più alta letta durante tutto l'attacco (non scende mai), fino a poco
     # prima dell'attacco successivo
@@ -1241,8 +1255,10 @@ def collect_attacks(ai, days):
             continue
         counts = {}
         for c, n in zip(sg["cards"], sg.get("counts") or [None] * len(sg["cards"])):
-            if c not in counts or counts[c] is None:
+            if c not in counts:
                 counts[c] = n
+            elif n is not None:                          # stessa carta del Castello del clan: si somma
+                counts[c] = (counts[c] or 0) + n
         cards = list(counts)                             # senza doppioni, nell'ordine della barra
         troops = [c for c in cards if card_kind(c) == "troop"]
         late = bool(troops) and sum(1 for c in troops if counts[c] is None) >= 0.5 * len(troops)
@@ -1754,6 +1770,24 @@ def write_debug(ai, acfg, scfg):
                       f"  in the table rows: {tab3['n_shown']}"]
         elif why3:
             lines.append("  " + why3)
+        why = {}
+        ndir = DEBUG_OUT / "senza_esercito"
+        ndir.mkdir(exist_ok=True)
+        shown = 0
+        for k, sg in sorted(ai.meta["segments"].items()):
+            v = ai.meta["videos"].get(sg.get("video"), {})
+            if v.get("status") != "done" or not video_recent(v, days) or (sg.get("cards") and len(sg["cards"]) >= MIN_CARDS):
+                continue
+            r = sg.get("army_why") or ("too few cards" if sg.get("bars") else "not analysed again yet")
+            why[r] = why.get(r, 0) + 1
+            for src_name in (f"{k}_nobar.jpg", f"{k}.jpg"):
+                src = ai.root / "armies" / src_name
+                if src.exists() and shown < 40:
+                    shutil.copy(src, ndir / f"{r.replace(' ', '_')}__{k}.jpg")
+                    shown += 1
+                    break
+        if why:
+            lines += ["", "army not read, why:"] + [f"  {r}: {n}" for r, n in sorted(why.items(), key=lambda kv: -kv[1])]
         lines += ["", "per video: live attacks / army read / result read / both"]
         for vk, row in sorted(per.items(), key=lambda kv: -kv[1]["live attacks"]):
             v = ai.meta["videos"].get(vk, {})
