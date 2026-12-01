@@ -61,7 +61,7 @@ max_rows    = 10                      # eserciti mostrati al massimo
 modo             = "principali"  # "principali": contano solo eroi e truppe principali (incantesimi, truppe
                                  # piccole, assedio e animali possono cambiare); "esercito": conta tutto
 quota_principale = 0.12   # truppa principale = occupa almeno il 12% dello spazio delle truppe
-principali       = 0.25   # 1 punto quando cambia il 25% dello spazio tra le truppe principali
+principali       = 0.35   # 1 punto quando cambia il 35% dello spazio tra le truppe principali
 eroi             = 0.8    # punti per ogni eroe diverso (due eroi scambiati = 1,6)
 equipaggiamento  = 1.0    # punti per ogni equipaggiamento diverso (1 = sempre eserciti diversi)
 # Solo con modo = "esercito":
