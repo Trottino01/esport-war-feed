@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 5                # 5: equipaggiamenti degli eroi
-COUNT_READER = 6               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
+COUNT_READER = 7               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -510,6 +510,8 @@ GREY_SAT = 45                  # sotto questa saturazione la carta è grigia (gi
 GREY_MIN, GREY_MARGIN = 0.75, 0.05
 HERO_MIN, HERO_MARGIN = 0.66, 0.08
 CARD_X_MIN = 0.62              # "x" trovata: è una carta (sullo sfondo e sui sottotitoli arriva al massimo a 0,55)
+SECOND_MIN, SECOND_MARGIN = 0.60, 0.08   # carta sicuramente presente (c'è la "x"): basta meno somiglianza,
+                                         # purché la prima carta stacchi bene la seconda
 _GRAY_CACHE = {}
 
 
@@ -525,7 +527,7 @@ def _gray_templates(scale):
 def classify_slot(bars, pos):
     """Buco in posizione pos ([x, y, w, h] rispetto all'ancora): ("card", nome, somiglianza) se è una carta
     grigia riconosciuta, ("unknown",) se è una carta sconosciuta, ("none",) se non è una carta."""
-    best, xs, sats = {}, 0.0, []
+    best, cbest, xs, sats = {}, {}, 0.0, []
     for crop, an in bars:
         bx, by, s = an[:3]
         d = {"x": pos[0], "y": pos[1], "w": int(pos[2]), "h": int(pos[3])}
@@ -544,8 +546,20 @@ def classify_slot(bars, pos):
             v = float(cv2.matchTemplate(G, t, cv2.TM_CCOEFF_NORMED).max())
             if v > best.get(name, -1):
                 best[name] = v
+        C = R.astype(np.float32)
+        for name, t, tw, th in _templates(s):
+            if t.shape[0] >= C.shape[0] or t.shape[1] >= C.shape[1]:
+                continue
+            v = float(cv2.matchTemplate(C, t, cv2.TM_CCOEFF_NORMED).max())
+            if v > cbest.get(name, -1):
+                cbest[name] = v
     ranked = sorted(best.items(), key=lambda kv: -kv[1])
     grey = bool(sats) and float(np.mean(sats)) < GREY_SAT
+    cr = sorted(cbest.items(), key=lambda kv: -kv[1])
+    if xs >= CARD_X_MIN and cr and not grey:             # c'è una carta: seconda possibilità a colori
+        (n1, v1), v2 = cr[0], (cr[1][1] if len(cr) > 1 else -1)
+        if v1 >= SECOND_MIN and v1 - v2 >= SECOND_MARGIN:
+            return ("card", n1, v1)
     if ranked and grey:
         (n1, v1), v2 = ranked[0], (ranked[1][1] if len(ranked) > 1 else -1)
         hp = card_kind(n1) in ("hero", "pet")
@@ -1247,7 +1261,7 @@ KIND_ORDER = {"troop": 0, "siege": 1, "hero": 2, "pet": 2, "spell": 3}
 #    punti fissi; • eroi: punti per ogni eroe diverso; • equipaggiamenti: punti per ognuno
 #    diverso (di base 1 = sempre eserciti diversi). Tutto si può cambiare in [statistiche.raggruppamento].
 GROUPING = {"truppe": 0.10, "incantesimi": 0.25, "assedio": 0.6, "animali": 0.3, "eroi": 0.8, "equipaggiamento": 1.0,
-            "quota_principale": 0.12, "principali": 0.25}
+            "quota_principale": 0.12, "principali": 0.35}
 GROUPING_MODE = "principali"   # "principali": truppe principali + eroi; "esercito": tutto l'esercito
 HOUSING = {                      # spazio nell'esercito (TH19, novembre 2026)
     "Barbarian": 1, "Archer": 1, "Giant": 5, "Goblin": 1, "Wall Breaker": 2, "Balloon": 5, "Wizard": 4,
@@ -1321,7 +1335,7 @@ def points_detail(a, b, g):
     kinds = lambda x, k: {c for c in x["counts"] if card_kind(c) == k}
     if g.get("modo", GROUPING_MODE) == "principali":
         # solo le truppe principali (di tutti e due) e gli eroi: incantesimi, truppe piccole, assedio e
-        # animali non separano. 1 punto quando cambia "principali" (25%) dello spazio
+        # animali non separano. 1 punto quando cambia "principali" (35%) dello spazio
         sa, sb = troop_shares(a, g), troop_shares(b, g)
         main = main_troops(a, g) | main_troops(b, g)
         diff = sum(abs(sa.get(c, 0.0) - sb.get(c, 0.0)) for c in main)
