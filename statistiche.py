@@ -39,7 +39,7 @@ import cerca_attacchi as ca
 import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
-STATS_VERSION = 6                # 6: finestra più lunga per l'esercito, motivo se non si legge
+STATS_VERSION = 7                # 7: fotogrammi senza sottotitoli sopra la barra, finestra più lunga, motivi
 COUNT_READER = 7               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
@@ -524,14 +524,14 @@ def _gray_templates(scale):
     return _GRAY_CACHE[key]
 
 
-def classify_slot(bars, pos):
+def classify_slot(bars, pos, raw=None):
     """Buco in posizione pos ([x, y, w, h] rispetto all'ancora): ("card", nome, somiglianza) se è una carta
     grigia riconosciuta, ("unknown",) se è una carta sconosciuta, ("none",) se non è una carta."""
     best, cbest, xs, sats = {}, {}, 0.0, []
-    for crop, an in bars:
+    for i, (crop, an) in enumerate(bars):
         bx, by, s = an[:3]
         d = {"x": pos[0], "y": pos[1], "w": int(pos[2]), "h": int(pos[3])}
-        xs = max(xs, x_score(crop, d, bx, by))
+        xs = max(xs, x_score(raw[i][0] if raw else crop, d, bx, by))   # la "x" sull'immagine originale
         x, y, w, h = int(round(pos[0] + bx)), int(round(pos[1] + by)), int(pos[2]), int(pos[3])
         art = crop[max(0, y + int(h * ART_Y0)):max(0, y + int(h * ART_Y1)), max(0, x + int(w * ART_X0)):max(0, x + int(w * ART_X1))]
         if art.size:
@@ -570,7 +570,7 @@ def classify_slot(bars, pos):
     return ("none",)                                     # sfondo, scritte della diretta, sottotitoli
 
 
-def check_unknowns(bars, cards, scale):
+def check_unknowns(bars, cards, scale, raw=None):
     """Controlla i buchi tra le carte: aggiunge le carte grigie riconosciute e ritorna (carte, buchi veri)."""
     # la stessa carta può comparire al massimo due volte: la propria e quella del Castello del clan
     # (truppe e incantesimi donati hanno una carta a parte, uguale). Una terza è sicuramente sbagliata.
@@ -582,7 +582,7 @@ def check_unknowns(bars, cards, scale):
     cards2 = order_cards(cards2, scale)
     holes, found = [], []
     for pos in unknown_positions(cards2, scale):
-        r = classify_slot(bars, pos)
+        r = classify_slot(bars, pos, raw)
         if r[0] == "card" and seen.get(r[1], 0) < MAX_SAME_CARD:
             seen[r[1]] = seen.get(r[1], 0) + 1
             found.append({"name": r[1], "score": round(r[2], 3), "x": pos[0], "y": pos[1], "w": int(pos[2]),
@@ -720,6 +720,9 @@ MIN_TROOPS = 3          # truppe minime: una barra con soli incantesimi o eroi �
 LAYOUT_AGREE = 0.7      # fotogrammi dello stesso attacco: almeno il 70% delle carte comuni nello stesso posto
 MAX_ARMY_SPACE = 400    # una quantità che supera lo spazio dell'esercito è letta male (es. "x12" invece di "x1")
 MAX_SPELL_SPACE = 14
+SUB_INPAINT = 0.01      # scritte su più dell'1% della barra: si tolgono prima di riconoscere le carte
+SUB_STEP = 0.004        # differenza di copertura delle scritte che conta (0,4% della barra)
+SUB_SPACING = 6         # secondi tra i fotogrammi scelti: le scritte della diretta cambiano
 MAX_SAME_CARD = 2       # la stessa carta due volte: propria + del Castello del clan
 LATE_MATCH = 0.75       # barra vista tardi: almeno il 75% delle truppe uguali a quelle di una riga
 ARMY_FRAMES = 3         # fotogrammi della barra confrontati per ogni attacco
@@ -772,17 +775,69 @@ def bar_crop(im, anchor):
     return im[y0:y1, x0:x1].copy(), (bx - x0, by - y0, s, anchor[-1])
 
 
+def subtitle_cover(im, anchor):
+    """Quanta parte della barra è coperta da scritte della diretta (sottotitoli bianchi bordati di rosa/rosso,
+    come nelle live di PLACEBO): pixel bianchi vicini a pixel rosa. Serve solo a confrontare i fotogrammi
+    dello stesso attacco (le carte sono le stesse, cambiano solo le scritte)."""
+    crop, _ = bar_crop(im, anchor)
+    if crop.size == 0:
+        return 0.0
+    hsv = cv2.cvtColor(crop, cv2.COLOR_BGR2HSV)
+    h, sat, v = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    pink = (((h >= 140) | (h <= 6)) & (sat > 80) & (v > 150)).astype(np.uint8)
+    white = (sat < 45) & (v > 225)
+    near_pink = cv2.dilate(pink, np.ones((5, 5), np.uint8)) > 0
+    return float((white & near_pink).mean())
+
+
+def remove_subtitles(crop):
+    """Toglie dalla barra le scritte della diretta (bianche bordate di rosa) ricostruendo lo sfondo intorno:
+    le carte sotto le scritte tornano riconoscibili. La "x" delle quantità (rosa senza bianco) resta."""
+    hsv = cv2.cvtColor(crop, cv2.COLOR_BGR2HSV)
+    h, sat, v = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    pink = (((h >= 140) | (h <= 6)) & (sat > 80) & (v > 120)).astype(np.uint8)
+    white = ((sat < 60) & (v > 200)).astype(np.uint8)
+    k5 = np.ones((5, 5), np.uint8)
+    m = ((white & cv2.dilate(pink, k5)) | (pink & cv2.dilate(white, k5))).astype(np.uint8)
+    m = cv2.dilate(m, np.ones((3, 3), np.uint8))
+    if m.mean() < SUB_INPAINT:
+        return crop
+    return cv2.inpaint(crop, m, 3, cv2.INPAINT_TELEA)
+
+
+def pick_army_frames(cand, n):
+    """I fotogrammi migliori per leggere l'esercito: prima quelli con meno scritte sopra la barra, poi i più
+    colorati (truppe non ancora usate), ad almeno SUB_SPACING secondi l'uno dall'altro (le scritte cambiano)."""
+    if not cand:
+        return []
+    low = min(c[4] for c in cand)
+    ranked = sorted(cand, key=lambda c: (round((c[4] - low) / SUB_STEP), -c[0], c[1]))
+    out = []
+    for c in ranked:
+        if all(abs(c[1] - o[1]) >= SUB_SPACING for o in out):
+            out.append(c)
+        if len(out) == n:
+            break
+    for c in ranked:                                     # pochi fotogrammi: si accettano anche quelli vicini
+        if len(out) == n:
+            break
+        if c not in out:
+            out.append(c)
+    return out
+
+
 def recognise(ai, skey, bars):
     """Carte dell'esercito dalle barre ritagliate [(ritaglio, ancora)]: salva nomi, buchi e il foglio di controllo."""
     sg = ai.meta["segments"][skey]
     if not bars:
         return
-    dets = [detect_cards(crop, an) for crop, an in bars]
+    clean = [(remove_subtitles(crop), an) for crop, an in bars]   # senza sottotitoli sopra le carte
+    dets = [detect_cards(crop, an) for crop, an in clean]
     # la barra può essere disposta diversamente nei vari fotogrammi (carte su una o due righe, spostate):
     # si parte dal fotogramma con più carte e si uniscono solo quelli con la stessa disposizione
     base = max(range(len(dets)), key=lambda i: (len(dets[i]), -i))
     keep = [base] + [i for i in range(len(dets)) if i != base and same_layout(dets[base], dets[i]) >= LAYOUT_AGREE]
-    bars, dets = [bars[i] for i in keep], [dets[i] for i in keep]
+    bars, clean, dets = [bars[i] for i in keep], [clean[i] for i in keep], [dets[i] for i in keep]
     sg["base_bar"] = base
     for (crop, an), ds in zip(bars, dets):               # quantità lette in ogni fotogramma
         for d in ds:
@@ -790,7 +845,7 @@ def recognise(ai, skey, bars):
     s = bars[0][1][2]
     cards = merge_detections(dets, s)
     sg["refs"] = refs_version()
-    cards, holes = check_unknowns(bars, cards, s) if len(cards) >= MIN_CARDS else (cards, [])
+    cards, holes = check_unknowns(clean, cards, s, raw=bars) if len(cards) >= MIN_CARDS else (cards, [])
     n_troops = sum(1 for d in cards if card_kind(d["name"]) == "troop")
     n_heroes = sum(1 for d in cards if card_kind(d["name"]) == "hero")
     if len(cards) < MIN_CARDS or n_troops < MIN_TROOPS or n_heroes < 1:
@@ -880,7 +935,7 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
         anchor = find_bar(im)
         if anchor is None:
             continue
-        cand.append((_colorfulness(im, anchor), t, im, anchor))
+        cand.append((_colorfulness(im, anchor), t, im, anchor, subtitle_cover(im, anchor)))
     if not cand:
         info["army_why"] = "no live frame" if n_live == 0 else "bar not found"
         if sample is not None:
@@ -893,9 +948,9 @@ def analyze_segment(ai, skey, src, headers=None, prev_t1=None, next_t0=None):
         same = lambda a, b: abs(a[2] - b[2]) <= 0.03 and abs(a[0] - b[0]) <= 6 * a[2] and abs(a[1] - b[1]) <= 6 * a[2]
         anchor = max((c[3] for c in cand), key=lambda a: (sum(1 for c in cand if same(a, c[3])), a[3]))
         cand = [c for c in cand if same(anchor, c[3])]
-        cand.sort(key=lambda c: (-c[0], c[1]))
+        cand = pick_army_frames(cand, ARMY_FRAMES)       # pochi sottotitoli, colori pieni, momenti diversi
         bars = []
-        for _, t, im, an in cand[:ARMY_FRAMES]:          # stessa inquadratura della barra
+        for _, t, im, an, _ in cand:                     # stessa inquadratura della barra
             bars.append(bar_crop(im, an))
         # le barre si tengono nell'archivio: con nuove carte di riferimento si riconoscono di nuovo
         # senza riscaricare il video
@@ -1788,6 +1843,28 @@ def write_debug(ai, acfg, scfg):
                     break
         if why:
             lines += ["", "army not read, why:"] + [f"  {r}: {n}" for r, n in sorted(why.items(), key=lambda kv: -kv[1])]
+        # equipaggiamenti: in quanti attacchi la live ha aperto il riquadro di un eroe, e quali riquadri
+        strips, n_eq, n_scan = [], 0, 0
+        for k, sg in sorted(ai.meta["segments"].items()):
+            v = ai.meta["videos"].get(sg.get("video"), {})
+            if v.get("status") != "done" or not video_recent(v, days) or "eq_strips" not in sg:
+                continue
+            n_scan += 1
+            if sg["eq_strips"]:
+                n_eq += 1
+            for i in range(len(sg["eq_strips"])):
+                im = cv2.imread(str(ai.root / "armies" / f"{k}_eq{i}.jpg"))
+                if im is not None and len(strips) < 80:
+                    strips.append(cv2.resize(im, (int(im.shape[1] * 64 / im.shape[0]), 64)))
+        lines += ["", f"hero equipment: popup seen in {n_eq} of {n_scan} attacks searched"]
+        if strips:
+            W = max(x.shape[1] for x in strips) + 6
+            ncol = 8
+            sheet = np.full((((len(strips) + ncol - 1) // ncol) * 70, ncol * W, 3), 30, np.uint8)
+            for i, x in enumerate(strips):
+                r, c = divmod(i, ncol)
+                sheet[r * 70 + 3:r * 70 + 67, c * W + 3:c * W + 3 + x.shape[1]] = x
+            cv2.imwrite(str(DEBUG_OUT / "equipaggiamenti_visti.jpg"), sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])
         lines += ["", "per video: live attacks / army read / result read / both"]
         for vk, row in sorted(per.items(), key=lambda kv: -kv[1]["live attacks"]):
             v = ai.meta["videos"].get(vk, {})
