@@ -175,7 +175,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/mWQXb4u1iJo) | GEET NEGI | escluso da 'legend league' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (320)
+## Nessuna parola esports nel titolo (321)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -338,6 +338,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [War Hits #clashofclans](https://youtu.be/uYvcsJJCFoY) | Dj Husla | nessuna parola esports nel titolo |
 | 02/12 | [War Clasik #150 - Clash of Clans](https://youtu.be/gCmuWvLDTdU) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [WHO WILL WIN🔥 Friendly Challenge 🔴Live #ClashofClans #livestream #TH19#TH19attackstrategy #liveCOC](https://youtu.be/b0RQFrB9PHs) | Princess of CoC | nessuna parola esports nel titolo |
+| 02/12 | [Una Clasher sedang live sekarang!](https://youtu.be/koNjeCulsfI) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 is Just Too Easy.](https://youtu.be/CNx7V6r8ZbQ) | Mxchaniclol | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 LAVALOON GUIDE is HERE⚡️](https://youtu.be/Za3CVFqXOd4) | Clash with kakashi | nessuna parola esports nel titolo |
 | 02/12 | [Town Hall 8 Hybrid Base Design 2026 - Anti 3 Star Meta Layout with Analysis - Clash of Clans #1391](https://youtu.be/dCEgoI4vdEo) | Una Clasher | nessuna parola esports nel titolo |
