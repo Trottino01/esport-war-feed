@@ -57,15 +57,29 @@ Da qui in poi parte da solo ogni 15 minuti.
 ## Facoltativo: ricerca su tutto YouTube
 
 Senza chiave il bot legge solo i canali elencati in `config.toml`. Con una chiave gratuita
-della YouTube Data API trova anche i video di canali che non conosci (ogni 3 ore, con 4 ricerche).
+della YouTube Data API trova anche i video di canali che non conosci: cerca "TH19" ma anche le partite
+di tornei che non lo scrivono nel titolo (es. "Angel vs TEAM FLEX 🏆 Zeus Cup"), in più lingue.
+Ogni canale che trasmette una war esports viene poi **seguito da solo** per un mese (feed RSS, gratis),
+così le sue dirette successive arrivano anche se la ricerca non le trova.
 
 1. Vai su [console.cloud.google.com](https://console.cloud.google.com) e crea un progetto.
 2. **API e servizi → Libreria** → cerca **YouTube Data API v3** → **Abilita**.
 3. **Credenziali → Crea credenziali → Chiave API**. Conviene limitarla alla sola *YouTube Data API v3*.
 4. Su GitHub aggiungi un secondo segreto: `YOUTUBE_API_KEY` = la chiave.
 
-Il limite gratuito è di 10.000 unità al giorno; la configurazione di partenza ne usa circa 3.200.
-Con la chiave il bot scarta anche i video sotto i 4 minuti (clip e Shorts), mentre le dirette restano.
+Il limite gratuito è di 10.000 unità al giorno: `daily_quota` (9.000) ferma il bot prima, e le ricerche
+rimandate recuperano da sole il giorno dopo. Con la chiave il bot scarta anche i video sotto i 4 minuti
+(clip e Shorts), mentre le dirette restano, e riguarda i video scartati da poco (le dirette cambiano titolo).
+
+**Controllare cosa scarta:** il file `scartati.md` nel repository elenca i video scartati negli ultimi
+7 giorni, con il motivo. Se ci vedi una war esports, aggiungi la parola che manca a `esports_keywords`.
+
+## Consigliato: avvio puntuale dal Cloudflare Worker
+
+GitHub avvia i workflow programmati con ritardi anche di molte ore (a volte 2–3 volte al giorno invece
+che ogni 15 minuti). Il Worker dei comandi Discord può avviarli lui, puntuale:
+Cloudflare → il tuo Worker → **Settings → Triggers → Cron Triggers → Add** → `*/15 * * * *`.
+Cosa parte e quando è scritto nella tabella `SCHEDULE` in cima a `cloudflare-worker.js`.
 
 ---
 
@@ -110,7 +124,7 @@ Funziona solo finché il PC è acceso e connesso a internet; per questo GitHub �
   tag e canale. I tornei ufficiali (Worlds, Monthly, LCQ, Town Hall Cup) si giocano tutti in modalità Esports,
   quindi sono coperti; per tornei della community con nomi particolari aggiungi il nome a `esports_keywords`.
 - I feed di YouTube mostrano gli ultimi 15 video per canale: con un controllo ogni 15 minuti non è un problema.
-- GitHub a volte avvia i controlli programmati con qualche minuto di ritardo.
+- GitHub a volte avvia i controlli programmati con ore di ritardo: usa il Cron Trigger del Worker (sopra).
 - Le VOD solo su Twitch non sono coperte.
 - Se un repository pubblico resta 60 giorni senza attività, GitHub sospende i controlli programmati.
   Il bot aggiorna `state.json` almeno una volta a settimana per evitarlo; se succede comunque,
