@@ -45,7 +45,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [CANDRATAMA + GALLANT (ZEUS) vs AQSOL + SALIM WIYONO (SPARTAN) B #116 HUNDRED PANGKORMAR CUP 2026](https://youtu.be/J_LqAgQM5eE) | SuperB13ud SuperBStories | non è TH19 / Clash of Clans |
 | 02/12 | [40 vs 40 war highlights / Malayalees vs Gansiya 3 #clashofclans #clashofclans](https://youtu.be/dTd0cFS0x-0) | Punnakkadan Gaming | war 40v40, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (122)
+## Esclusi da una parola di exclude_in_title (123)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -96,6 +96,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔥 SUPER BOWLERS ARE INSANE! 😱 TH19 Farming Attack Strategy / Clash of Clans LIVE / ROAD TO 1K Day 13](https://youtu.be/_1Hzsp_vWI4) | BRAVO Gaming | escluso da 'farming' |
 | 02/12 | [🔥 LIVE Clash of clans TH19 /TH18 Base Visit 🏆 / Clash Apprentice OP #COC #live #verticallive](https://youtu.be/XbzVUylM5F8) | Clash Apprentice OP | escluso da 'base visit' |
 | 02/12 | [🔥 LIVE BASE VISIT! 🏰 Send Your Base for Review / Clash of Clans / DreamlandCoC](https://youtu.be/YTUneH1iWtM) | Dreamland COC | escluso da 'base visit' |
+| 02/12 | [🔥 GUÍA SPAM de SÚPER YETIS: EL ATAQUE MÁS FÁCIL y EFECTIVO de CLASH OF CLANS](https://youtu.be/G0yRHBYG-4w) | Style_coc | escluso da 'guía' |
 | 02/12 | [👑CLASH OF CLANS TH1 TO TH19🔥/ ஆரம்பம் முதல் உச்சம் வரை!☠️/ MAKE A HISTORY #shorts #shortslive #coc](https://youtu.be/rseaf5M0frQ) | AlphaDevenLIVE | escluso da '#shorts' |
 | 02/12 | [👉MI PRIMERA BASE de Ranked en TH19](https://youtu.be/zpKqruCwnz8) | Sply 97 | escluso da 'ranked' |
 | 02/12 | [🌍 GLOBAL FRIENDLY CHALLENGE! ⚔️ / PREPARING FOR GOLD PASS TOURNAMENT 🎁🔥 / CoC Sinhala LIVE](https://youtu.be/cJOx_Rf1whE) | LankaClashZone | escluso da 'gold pass tournament' |
