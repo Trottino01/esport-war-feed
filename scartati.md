@@ -192,8 +192,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🚨¡Los MONTAS y MINEROS DESTROZAN TH19! EL MIXTO en 2026🔥/ CLASH OF CLANS](https://youtu.be/YYQgvqbQDQQ) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡Los COMBOS MÁS ROTOS con LALOON!🔥/ CLASH OF CLANS](https://youtu.be/wR8oDUpjI94) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡El TRUCO que CAMBIARÁ tus ATAQUES! / + POSIBLE ARMY TOP EXTRA / CLASH OF CLANS](https://youtu.be/iXdnd4MQRxA) | elcuevas02 | nessuna parola esports nel titolo |
-| 02/12 | [🚨¡El SPAM DEFINITIVO🔥El EJÉRCITO MÁS ROTO de TH19 / CLASH OF CLANS](https://youtu.be/gjWt6zAR7k0) | elcuevas02 | nessuna parola esports nel titolo |
-| 02/12 | [🚨¡El SPAM DEFINITIVO!🔥El EJÉRCITO MÁS ROTO de TH19 / CLASH OF CLANS](https://youtu.be/l-eXjFNkTno) | elcuevas02 | nessuna parola esports nel titolo |
+| 02/12 | [🚨¡El SPAM DEFINITIVO!🔥El EJÉRCITO MÁS ROTO de TH19 / CLASH OF CLANS](https://youtu.be/gjWt6zAR7k0) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡El MIXTO ARRASA TH19!🔥MONTAPUERCOS Y MINEROS / CLASH OF CLANS](https://youtu.be/nTfV8uH77QE) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡EL SQUAD MÁS ROTO DE TH19🔥/ SPAM SIN SENTIDO / CLASH OF CLANS](https://youtu.be/xSdgaSJRVQY) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡EL SPAM MÁS FÁCIL Y RÁPIDO de TH19!🔥/ CLASH OF CLANS](https://youtu.be/cb3_an4XMOQ) | elcuevas02 | nessuna parola esports nel titolo |
@@ -201,6 +200,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🚨¡DEFIENDE MÁS Y SUBE DE LIGA!🔥MEJORES DISEÑOS / CLASH OF CLANS](https://youtu.be/cURpycOBf0U) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠](https://youtu.be/3fZ9y69iwBs) | DEWNS - Clash of Clans | nessuna parola esports nel titolo |
 | 02/12 | [🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠](https://youtu.be/OQPzeIeTLHU) | DEWNS - Clash of Clans | nessuna parola esports nel titolo |
+| 02/12 | [🚨RANK 300 SOLO con MONTAPUERCOS / El EJÉRCITO MÁS DIVERTIDO en TH19 / CLASH OF CLANS](https://youtu.be/l-eXjFNkTno) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨PROBANDO FB DRAGLALO de STARS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/HkoDc1f4FzI) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/JphW7bTy-vs) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/R5sl10UtpJQ) | elcuevas02 | nessuna parola esports nel titolo |
@@ -236,6 +236,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/Vn_4LgWEI2k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/mGCKOl2ccwE) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴EL ASALTO SUPREMO TH19 / NUEVA DINÁMICA EN EL CANAL - PAISAJE EN JUEGO](https://youtu.be/QEykFVv7wvs) | Sply 97 | nessuna parola esports nel titolo |
+| 02/12 | [🔴CWL DAY 1 - DESEMBER 2026 -Clash of Clans](https://youtu.be/koNjeCulsfI) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [🔴 YENİ SEZON EFSO 1 SAVAŞLARI + SÜRPRİZ ÇEKİLİŞLER !! - Clash of Clans !insta !yeti !global](https://youtu.be/-HZg5PH7t0Y) | PAR0X COC | nessuna parola esports nel titolo |
 | 02/12 | [🔴 TH19 and Lower Accounts Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/DI1U-e9Hmkk) | Michael329 | nessuna parola esports nel titolo |
 | 02/12 | [🔴 TH19 and Lower Accounts Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/FW3R07FoLVI) | Michael329 | nessuna parola esports nel titolo |
@@ -338,10 +339,9 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [War Hits #clashofclans](https://youtu.be/uYvcsJJCFoY) | Dj Husla | nessuna parola esports nel titolo |
 | 02/12 | [War Clasik #150 - Clash of Clans](https://youtu.be/gCmuWvLDTdU) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [WHO WILL WIN🔥 Friendly Challenge 🔴Live #ClashofClans #livestream #TH19#TH19attackstrategy #liveCOC](https://youtu.be/b0RQFrB9PHs) | Princess of CoC | nessuna parola esports nel titolo |
-| 02/12 | [Una Clasher sedang live sekarang!](https://youtu.be/koNjeCulsfI) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 is Just Too Easy.](https://youtu.be/CNx7V6r8ZbQ) | Mxchaniclol | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 LAVALOON GUIDE is HERE⚡️](https://youtu.be/Za3CVFqXOd4) | Clash with kakashi | nessuna parola esports nel titolo |
-| 02/12 | [Town Hall 8 Hybrid Base Design 2026 - Anti 3 Star Meta Layout with Analysis - Clash of Clans #1391](https://youtu.be/dCEgoI4vdEo) | Una Clasher | nessuna parola esports nel titolo |
+| 02/12 | [Town Hall 9 Hybrid Base Design 2026 - Anti 3 Star Meta Layout with Analysis - Clash of Clans #1392](https://youtu.be/dCEgoI4vdEo) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [Town Hall 19 is Impossible / Clash of clans / Coc](https://youtu.be/F5BTo1qH5K4) | PAPA Mogambo. CK | nessuna parola esports nel titolo |
 | 02/12 | [Top 5 Desain Base CWL Terbaik dari Pro Player Clash of Clans](https://youtu.be/Wnn-vtPwax8) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [Tiểu Đội Khinh Khí Cầu Combo TH19 Phá Game Rank Huyền Thoại Clash of clans / Akari Gaming](https://youtu.be/JP0M6hMvh9Q) | Akari Gaming | nessuna parola esports nel titolo |
