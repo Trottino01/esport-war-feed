@@ -9,8 +9,11 @@ scrim, ecc.), così puoi analizzarle senza perderne nessuna.
 Fonti:
   1. Feed RSS dei canali e delle playlist elencati in config.toml
      (gratis, nessuna chiave necessaria).
-  2. Facoltativa: ricerca su tutto YouTube con la YouTube Data API v3,
-     attiva solo se imposti la variabile YOUTUBE_API_KEY.
+  2. Feed RSS dei canali scoperti da soli: chi ha già trasmesso una war esports
+     viene seguito per un mese (auto_follow), anche se la ricerca non lo trova più.
+  3. Ricerca su tutto YouTube con la YouTube Data API v3 (serve YOUTUBE_API_KEY):
+     ogni query ha il suo intervallo e la quota del giorno è tenuta sotto controllo.
+  I video scartati degli ultimi giorni sono elencati in scartati.md.
 
 Uso:
   python bot.py              un controllo e poi esce (GitHub Actions, cron)
@@ -30,10 +33,12 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -56,6 +61,12 @@ NS = {
 }
 SEEN_RETENTION_DAYS = 400   # dopo quanto dimenticare un video già visto
 HEARTBEAT_DAYS = 7          # aggiorna lo stato almeno ogni tanto (tiene vivo il cron di GitHub)
+REJECTS_DAYS = 7            # per quanti giorni scartati.md elenca i video scartati
+SEARCH_COST, VIDEOS_COST = 100, 1   # unità di quota YouTube: una pagina di ricerca / 50 video
+# Il gioco nominato da qualche parte (titolo, descrizione, tag o nome del canale)
+DEFAULT_GAME_WORDS = ["clash of clans", "clashofclans", "clash of clan", "coc", "#coc", "クラクラ",
+                      "クラッシュオブクラン", "部落冲突", "部落衝突", "클래시 오브 클랜", "클래시오브클랜", "클오클",
+                      "клеш оф кланс", "клэш оф кланс"]
 
 VERBOSE = False
 
@@ -71,11 +82,37 @@ def debug(msg: str) -> None:
 
 # ───────────────────────────── utilità ─────────────────────────────
 
-def parse_dt(s: str | None) -> datetime:
+def parse_dt(s) -> datetime:
     if not s:
         return datetime.now(timezone.utc)
-    dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    dt = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+
+def norm(s: str) -> str:
+    """Testo confrontabile: caratteri a larghezza piena come normali (ＴＨ１９ → TH19, ｸﾗｸﾗ → クラクラ)."""
+    return unicodedata.normalize("NFKC", s or "")
+
+
+class Quota:
+    """Unità della YouTube API spese oggi (il limite si azzera a mezzanotte, ora del Pacifico)."""
+
+    def __init__(self, state: dict, limit: int):
+        day = (datetime.now(timezone.utc) - timedelta(hours=8)).date().isoformat()
+        q = state.get("quota") or {}
+        if q.get("day") != day:
+            q = {"day": day, "used": 0}
+        state["quota"] = q
+        self.q, self.limit = q, limit
+
+    def can(self, units: int) -> bool:
+        return self.q["used"] + units <= self.limit
+
+    def spend(self, units: int) -> None:
+        self.q["used"] += units
+
+    def exhausted(self) -> None:          # la API dice che è finita: niente altre chiamate fino a domani
+        self.q["used"] = max(self.q["used"], self.limit)
 
 
 def iso(dt: datetime) -> str:
@@ -239,10 +276,44 @@ def resolve_handle(handle: str, state: dict, api_key: str) -> str | None:
     return cid
 
 
+def read_channel(cid: str, src: str, trusted: bool, fwd: bool, skip_shorts: bool,
+                 full: bool = True) -> tuple[dict[str, Video], set[str], str | None]:
+    """Video recenti di un canale dai feed RSS (gratis): feed principale, dirette (UULV), video lunghi (UULF)."""
+    got: dict[str, Video] = {}
+    shorts: set[str] = set()
+    err = None
+    if full:
+        try:
+            for v in parse_feed(http_get(f"{FEED}?channel_id={cid}", retries=2, timeout=15), src, trusted, fwd):
+                got[v.id] = v
+        except Exception as e:
+            err = str(e)
+    if cid.startswith("UC"):
+        # Video lunghi (UULF) e dirette (UULV): allargano la copertura oltre gli ultimi
+        # 15 caricamenti del canale, che spesso sono quasi tutti Shorts
+        for prefix in ("UULV", "UULF"):
+            try:
+                for v in parse_feed(http_get(f"{FEED}?playlist_id={prefix}{cid[2:]}", retries=1, timeout=15),
+                                    src, trusted, fwd):
+                    v = got.setdefault(v.id, v)
+                    if prefix == "UULV":
+                        v.was_live = True
+            except Exception:
+                pass
+        if skip_shorts and full:
+            try:
+                shorts |= {v.id for v in parse_feed(
+                    http_get(f"{FEED}?playlist_id=UUSH{cid[2:]}", retries=1, timeout=15), src)}
+            except Exception:
+                pass
+    return got, shorts, err
+
+
 def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool):
     videos: list[Video] = []
     shorts: set[str] = set()
     flags: dict[str, tuple[bool, bool]] = {}   # channel_id -> (clash_only, forward_all)
+    jobs = []                                   # (cid, nome, fonte, trusted, forward_all, feed completo)
 
     for ch in cfg.get("channels", []):
         name = ch.get("name") or ch.get("handle") or ch.get("id") or "?"
@@ -253,32 +324,31 @@ def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool):
         trusted = bool(ch.get("clash_only", True))
         fwd = bool(ch.get("forward_all", False))
         flags[cid] = (trusted, fwd)
-        src = f"canale {name}"
-        got: dict[str, Video] = {}
-        try:
-            for v in parse_feed(http_get(f"{FEED}?channel_id={cid}"), src, trusted, fwd):
-                got[v.id] = v
-        except Exception as e:
-            log(f"⚠️  Feed di '{name}' non raggiungibile ({e}); riprovo al prossimo giro")
-        if cid.startswith("UC"):
-            # Video lunghi (UULF) e dirette (UULV): allargano la copertura oltre gli ultimi
-            # 15 caricamenti del canale, che spesso sono quasi tutti Shorts
-            for prefix in ("UULV", "UULF"):
-                try:
-                    for v in parse_feed(http_get(f"{FEED}?playlist_id={prefix}{cid[2:]}", retries=1), src, trusted, fwd):
-                        v = got.setdefault(v.id, v)
-                        if prefix == "UULV":
-                            v.was_live = True
-                except Exception:
-                    pass
-            if skip_shorts:
-                try:
-                    shorts |= {v.id for v in parse_feed(
-                        http_get(f"{FEED}?playlist_id=UUSH{cid[2:]}", retries=1), src)}
-                except Exception:
-                    pass
-        videos.extend(got.values())
-        debug(f"📡 {name}: {len(got)} video nei feed")
+        jobs.append((cid, name, f"canale {name}", trusted, fwd, True))
+
+    # Canali scoperti da soli: hanno già trasmesso una war esports, quindi si guardano le loro
+    # dirette e i video lunghi a ogni giro (gratis), anche se la ricerca non li trova più.
+    # Il filtro vale come per la ricerca (non sono "canali solo CoC").
+    if cfg.get("behavior", {}).get("auto_follow", True):
+        for cid, info in sorted((state.get("auto_channels") or {}).items()):
+            if cid not in flags:
+                name = info.get("name") or cid
+                jobs.append((cid, name, f"canale scoperto {name}", False, False, False))
+
+    def run(job):
+        cid, name, src, trusted, fwd, full = job
+        return job, read_channel(cid, src, trusted, fwd, skip_shorts, full)
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for (cid, name, src, trusted, fwd, full), (got, sh, err) in ex.map(run, jobs):
+            if err and not got:
+                log(f"⚠️  Feed di '{name}' non raggiungibile ({err}); riprovo al prossimo giro")
+            videos.extend(got.values())
+            shorts |= sh
+            debug(f"📡 {name}: {len(got)} video nei feed")
+    n_auto = sum(1 for j in jobs if not j[5])
+    if n_auto:
+        log(f"📡 Feed letti: {len(jobs) - n_auto} canali in config.toml + {n_auto} scoperti da soli")
 
     for pl in cfg.get("playlists", []):
         pid = pl.get("id", "").strip()
@@ -295,45 +365,97 @@ def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool):
     return videos, shorts, flags
 
 
-def search_api(cfg: dict, state: dict, api_key: str, now: datetime, max_age: timedelta) -> list[Video]:
+def remember_channel(state: dict, v: Video, configured: set[str], today: str) -> bool:
+    """Un video accettato da un canale nuovo: da ora quel canale si segue anche dai feed RSS."""
+    if not v.channel_id.startswith("UC") or v.channel_id in configured:
+        return False
+    auto = state.setdefault("auto_channels", {})
+    info = auto.get(v.channel_id)
+    auto[v.channel_id] = {"name": v.channel or (info or {}).get("name", ""),
+                          "added": (info or {}).get("added", today), "last": today}
+    return info is None
+
+
+def prune_channels(state: dict, now: datetime, days: float, limit: int) -> None:
+    auto = state.get("auto_channels") or {}
+    cutoff = (now - timedelta(days=days)).date().isoformat()
+    for cid in [c for c, i in auto.items() if i.get("last", "") < cutoff]:
+        log(f"📡 Smetto di seguire '{auto[cid].get('name', cid)}': nessuna war da {days:g} giorni")
+        del auto[cid]
+    if len(auto) > limit:
+        for cid in sorted(auto, key=lambda c: auto[c].get("last", ""))[:len(auto) - limit]:
+            del auto[cid]
+
+
+def query_entries(s: dict) -> list[dict]:
+    """Le ricerche di config.toml, con i valori di base per ciò che non è scritto."""
+    out = []
+    every = float(s.get("every_hours", 3))
+    for entry in s.get("queries", []):
+        # Una query può essere una stringa oppure {q = "...", event = "completed"|"live", pages = 2,
+        # every_hours = 6, lookback_hours = 72}
+        e = entry if isinstance(entry, dict) else {"q": str(entry)}
+        q = str(e.get("q", "")).strip()
+        if not q:
+            continue
+        event = str(e.get("event", "") or "")
+        out.append({"q": q, "event": event, "pages": max(1, int(e.get("pages", 1))),
+                    "every": timedelta(hours=float(e.get("every_hours", every))),
+                    "lookback": timedelta(hours=float(e.get("lookback_hours", 6))),
+                    "key": f"{q}|{event}"})
+    return out
+
+
+def search_api(cfg: dict, state: dict, api_key: str, now: datetime, max_age: timedelta,
+               quota: Quota) -> list[Video]:
+    """Ricerca su tutto YouTube. Ogni query ha il suo intervallo e la sua finestra: riparte da dove
+    era arrivata l'ultima volta (meno lookback_hours, per le dirette che compaiono in ritardo)."""
     s = cfg.get("search", {})
     if not api_key or not s.get("enabled", True):
         return []
-    every = timedelta(hours=float(s.get("every_hours", 3)))
-    last = state.get("last_search")
-    if last and now - parse_dt(last) < every - timedelta(minutes=5):
-        return []
-    since = max(parse_dt(last) - timedelta(hours=6), now - max_age) if last else now - max_age
+    runs: dict = state.setdefault("query_runs", {})
+    legacy = state.pop("last_search", None)           # versione vecchia: un solo orario per tutte
     out: list[Video] = []
-    ok = True
     event_names = {"completed": "dirette concluse", "live": "dirette in corso", "upcoming": "dirette programmate"}
     items_all = []
-    for entry in s.get("queries", []):
-        # Una query può essere una stringa oppure {q = "...", event = "completed"|"live", pages = 2}
-        if isinstance(entry, dict):
-            q, event, pages = str(entry.get("q", "")), entry.get("event", ""), int(entry.get("pages", 1))
-        else:
-            q, event, pages = str(entry), "", 1
-        label = f"'{q}'" + (f" ({event_names.get(event, event)})" if event else "")
-        params = {"part": "snippet", "q": q, "type": "video", "order": "date",
+    done = skipped = 0
+    for e in query_entries(s):
+        last = runs.get(e["key"]) or legacy
+        if last and now - parse_dt(last) < e["every"] - timedelta(minutes=5):
+            continue
+        label = f"'{e['q']}'" + (f" ({event_names.get(e['event'], e['event'])})" if e["event"] else "")
+        if not quota.can(SEARCH_COST):
+            skipped += 1
+            continue
+        since = max(parse_dt(last) - e["lookback"], now - max_age) if last else now - max_age
+        params = {"part": "snippet", "q": e["q"], "type": "video", "order": "date",
                   "maxResults": 50, "publishedAfter": iso(since)}
-        if event:
-            params["eventType"] = event
+        if e["event"]:
+            params["eventType"] = e["event"]
         if s.get("relevance_language"):
             params["relevanceLanguage"] = s["relevance_language"]
-        n_before = len(items_all)
-        for _ in range(max(1, pages)):
-            try:
-                data = api_get("search", params, api_key)
-            except Exception as e:
-                log(f"⚠️  Ricerca {label} non riuscita: {e}")
+        n_before, ok = len(items_all), True
+        for _ in range(e["pages"]):
+            if not quota.can(SEARCH_COST):
                 ok = False
                 break
-            items_all += [(it, label, event) for it in data.get("items", [])]
+            quota.spend(SEARCH_COST)
+            try:
+                data = api_get("search", params, api_key)
+            except Exception as err:
+                log(f"⚠️  Ricerca {label} non riuscita: {err}")
+                if "quota" in str(err).lower():
+                    quota.exhausted()
+                ok = False
+                break
+            items_all += [(it, label, e["event"]) for it in data.get("items", [])]
             if not data.get("nextPageToken"):
                 break
             params["pageToken"] = data["nextPageToken"]
-        log(f"🔎 {label}: {len(items_all) - n_before} risultati")
+        if ok:
+            runs[e["key"]] = iso(now)   # se qualcosa va storto la finestra resta aperta e si recupera dopo
+        done += 1
+        log(f"🔎 {label}: {len(items_all) - n_before} risultati (dal {since.strftime('%d/%m %H:%M')} UTC)")
     for it, label, event in items_all:
         vid = (it.get("id") or {}).get("videoId")
         sn = it.get("snippet") or {}
@@ -351,34 +473,88 @@ def search_api(cfg: dict, state: dict, api_key: str, now: datetime, max_age: tim
             was_live=bool(event) or live in ("live", "upcoming"),
             live="" if live == "none" else live,
         ))
-    if ok:
-        state["last_search"] = iso(now)
-    log(f"🔎 Ricerca YouTube: {len(out)} risultati in totale (dal {since.strftime('%d/%m %H:%M')} UTC)")
+    if done or skipped:
+        log(f"🔎 Ricerca YouTube: {done} query, {len(out)} risultati"
+            + (f"; {skipped} rimandate (quota del giorno quasi finita: {quota.q['used']}/{quota.limit})"
+               if skipped else f" · quota usata oggi ≈ {quota.q['used']}/{quota.limit}"))
     return out
 
 
-def enrich_with_api(videos: list[Video], api_key: str) -> None:
-    """Descrizione completa, tag, durata e stato live (1 unità di quota ogni 50 video)."""
+def api_videos(ids: list[str], api_key: str, quota: Quota) -> dict[str, dict]:
+    """Dettagli dei video dalla API (1 unità di quota ogni 50 video)."""
     info = {}
-    ids = [v.id for v in videos]
     for i in range(0, len(ids), 50):
+        if not quota.can(VIDEOS_COST):
+            break
+        quota.spend(VIDEOS_COST)
         data = api_get("videos", {"part": "snippet,contentDetails,liveStreamingDetails",
                                   "id": ",".join(ids[i:i + 50]), "maxResults": 50}, api_key)
         for it in data.get("items", []):
             info[it["id"]] = it
+    return info
+
+
+def apply_api_info(v: Video, it: dict) -> None:
+    sn = it.get("snippet") or {}
+    v.title = sn.get("title", v.title)
+    v.description = sn.get("description", v.description)
+    v.channel = sn.get("channelTitle", v.channel) or v.channel
+    v.channel_id = sn.get("channelId", v.channel_id) or v.channel_id
+    v.tags = sn.get("tags", []) or []
+    live = sn.get("liveBroadcastContent", "none")
+    v.live = "" if live == "none" else live
+    v.duration = iso_duration_seconds((it.get("contentDetails") or {}).get("duration"))
+    lsd = it.get("liveStreamingDetails") or {}
+    if lsd:
+        v.was_live = True
+        # per le dirette conta quando sono andate in onda, non quando sono state programmate
+        start = lsd.get("actualStartTime") or lsd.get("scheduledStartTime")
+        if start:
+            v.published = max(v.published, parse_dt(start))
+
+
+def enrich_with_api(videos: list[Video], api_key: str, quota: Quota) -> None:
+    """Descrizione completa, tag, durata e stato live."""
+    info = api_videos([v.id for v in videos], api_key, quota)
     for v in videos:
-        it = info.get(v.id)
+        if v.id in info:
+            apply_api_info(v, info[v.id])
+
+
+def recheck_skipped(state: dict, seen: dict, api_key: str, now: datetime, quota: Quota,
+                    every_hours: float, days: float) -> list[Video]:
+    """I titoli cambiano (le dirette partono spesso con un titolo generico e lo cambiano dopo):
+    i video scartati negli ultimi giorni si riguardano un paio di volte. Costa pochissima quota."""
+    if not api_key or every_hours <= 0:
+        return []
+    last = state.get("last_recheck")
+    if last and now - parse_dt(last) < timedelta(hours=every_hours) - timedelta(minutes=5):
+        return []
+    cutoff = (now - timedelta(days=days)).date().isoformat()
+    ids = [k for k, val in seen.items() if isinstance(val, list) and val and val[0] == "skip"
+           and len(val) > 1 and val[1] >= cutoff and (len(val) < 3 or int(val[2]) < 2)]
+    state["last_recheck"] = iso(now)
+    if not ids:
+        return []
+    try:
+        info = api_videos(ids, api_key, quota)
+    except Exception as e:
+        log(f"⚠️  Ricontrollo degli scartati non riuscito: {e}")
+        return []
+    out = []
+    for k in ids:
+        val = seen[k]
+        seen[k] = [val[0], val[1], (int(val[2]) if len(val) > 2 else 0) + 1]
+        it = info.get(k)
         if not it:
             continue
         sn = it.get("snippet") or {}
-        v.title = sn.get("title", v.title)
-        v.description = sn.get("description", v.description)
-        v.tags = sn.get("tags", []) or []
-        live = sn.get("liveBroadcastContent", "none")
-        v.live = "" if live == "none" else live
-        v.duration = iso_duration_seconds((it.get("contentDetails") or {}).get("duration"))
-        if it.get("liveStreamingDetails"):
-            v.was_live = True
+        v = Video(id=k, title="", description="", channel="", channel_id="",
+                  published=parse_dt(sn.get("publishedAt")), source="ricontrollo di un video scartato")
+        apply_api_info(v, it)
+        out.append(v)
+    log(f"🔁 Ricontrollati {len(ids)} video scartati negli ultimi {days:g} giorni (titoli cambiati?)")
+    return out
 
 
 def merge(videos: list[Video]) -> list[Video]:
@@ -400,10 +576,11 @@ def merge(videos: list[Video]) -> list[Video]:
 # ───────────────────────────── filtro ─────────────────────────────
 
 def compile_keywords(words) -> list[tuple[str, re.Pattern]]:
-    out = []
+    out, done = [], set()
     for w in words or []:
-        w = str(w).strip().lower()
-        if w:
+        w = norm(str(w)).strip().lower()
+        if w and w not in done:
+            done.add(w)
             # Parola intera per gli alfabeti con spazi (latino, cirillico); nessun confine per
             # cinese/giapponese/coreano, dove le parole sono attaccate (es. "クラクラTH19").
             b = "0-9a-z\u00c0-\u024f\u0400-\u04ff"
@@ -418,18 +595,22 @@ class Matcher:
         self.esports = compile_keywords(fcfg.get("esports_keywords"))
         self.clash = compile_keywords(fcfg.get("clash_keywords"))
         self.exclude = compile_keywords(fcfg.get("exclude_in_title"))
+        self.game = compile_keywords(fcfg.get("game_keywords") or DEFAULT_GAME_WORDS)
+        since = fcfg.get("th19_since")
+        self.since = parse_dt(since) if since else None
         self.match_description = match_description
         self.esports_in_title_only = esports_in_title_only
 
     def check(self, v: Video) -> tuple[bool, list[str], str]:
-        parts = [v.title, " ".join(v.tags)]
+        title = norm(v.title)
+        parts = [title, norm(" ".join(v.tags))]
         if self.match_description:
-            parts.append(v.description)
+            parts.append(norm(v.description))
         text = "\n".join(parts)
         # Le parole esports nelle descrizioni e nei tag sono spesso hashtag messi a caso
         # (#esports #th19 #clashofclans...): in modalità severa contano solo nel titolo.
-        esports_text = v.title if self.esports_in_title_only else text
-        bad = [w for w, p in self.exclude if p.search(v.title)]
+        esports_text = title if self.esports_in_title_only else text
+        bad = [w for w, p in self.exclude if p.search(title)]
         if bad:
             return False, [], f"escluso da '{bad[0]}'"
         hits = [w for w, p in self.esports if p.search(esports_text)]
@@ -439,9 +620,15 @@ class Matcher:
         if not hits:
             where = "nel titolo" if self.esports_in_title_only else ""
             return False, [], f"nessuna parola esports {where}".strip()
-        if not v.trusted_clash and not any(p.search(text) for _, p in self.clash):
-            return False, hits, "non è TH19 / Clash of Clans"
-        return True, hits, ""
+        if v.trusted_clash or any(p.search(text) for _, p in self.clash):
+            return True, hits, ""
+        # Dal lancio del TH19 la modalità esports si gioca solo col TH19: molte partite di tornei
+        # ("Angel vs TEAM FLEX 🏆 Zeus Cup") non lo scrivono. Basta che sia Clash of Clans.
+        if self.since and v.published >= self.since:
+            if any(p.search(text + "\n" + norm(v.channel)) for _, p in self.game):
+                return True, hits, ""
+            return False, hits, "non è Clash of Clans"
+        return False, hits, "non è TH19 / Clash of Clans"
 
 
 # ───────────────────────────── Discord ─────────────────────────────
@@ -580,28 +767,67 @@ def save_state(path: Path, state: dict) -> None:
 
 # ───────────────────────────── ciclo principale ─────────────────────────────
 
+def write_rejects(path: Path, state: dict, now: datetime) -> None:
+    """scartati.md: i video scartati negli ultimi giorni, per controllare a occhio che non manchi niente."""
+    rej: dict = state.setdefault("rejected", {})
+    cutoff = (now - timedelta(days=REJECTS_DAYS)).date().isoformat()
+    for k in [k for k, r in rej.items() if not isinstance(r, list) or r[0] < cutoff]:
+        del rej[k]
+
+    def cell(s: str) -> str:
+        return re.sub(r"\s+", " ", str(s)).replace("|", "/").replace("[", "(").replace("]", ")").strip()
+
+    near = [(k, r) for k, r in rej.items() if not r[3].startswith(("nessuna", "escluso"))]
+    excl = [(k, r) for k, r in rej.items() if r[3].startswith("escluso")]
+    rest = [(k, r) for k, r in rej.items() if r[3].startswith("nessuna")]
+    lines = [f"# Video scartati dal feed (ultimi {REJECTS_DAYS} giorni)", "",
+             "Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a "
+             "`esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.", ""]
+    for title, group in (("Parole esports nel titolo, ma scartati per altro", near),
+                         ("Esclusi da una parola di exclude_in_title", excl),
+                         ("Nessuna parola esports nel titolo", rest)):
+        lines += [f"## {title} ({len(group)})", ""]
+        if not group:
+            lines += ["_nessuno_", ""]
+            continue
+        lines += ["| Giorno | Video | Canale | Motivo |", "|---|---|---|---|"]
+        for k, r in sorted(group, key=lambda kr: (kr[1][0], kr[1][1]), reverse=True):
+            day = f"{r[0][8:10]}/{r[0][5:7]}"
+            lines.append(f"| {day} | [{cell(r[1]) or k}](https://youtu.be/{k}) | {cell(r[2])} | {cell(r[3])} |")
+        lines.append("")
+    text = "\n".join(lines)
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.write_text(text, encoding="utf-8")
+
+
 def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
     state = load_state(state_path)
     seen: dict = state.setdefault("seen", {})
     pending: dict = state.setdefault("pending", {})
+    rejected: dict = state.setdefault("rejected", {})
     beh = cfg.get("behavior", {})
     dcfg = cfg.get("discord", {})
+    scfg = cfg.get("search", {})
     max_age = timedelta(days=float(beh.get("max_age_days", 14)))
     max_posts = int(beh.get("max_posts_per_run", 25))
     skip_shorts = bool(beh.get("skip_shorts", True))
     min_dur = int(float(beh.get("min_duration_minutes", 4)) * 60)
+    auto_follow = bool(beh.get("auto_follow", True))
     matcher = Matcher(cfg.get("filter", {}), bool(beh.get("match_description", True)),
                       bool(beh.get("esports_words_in_title_only", True)))
+    quota = Quota(state, int(scfg.get("daily_quota", 9000)))
 
     # Se filtro o ricerche sono cambiati, rivaluta i video scartati prima e rifà la ricerca da capo
-    fhash = hashlib.sha1(json.dumps([cfg.get("filter", {}), cfg.get("search", {}), beh], sort_keys=True).encode()).hexdigest()[:12]
+    fhash = hashlib.sha1(json.dumps([cfg.get("filter", {}), scfg, beh], sort_keys=True,
+                                    default=str).encode()).hexdigest()[:12]
     if state.get("filter_hash") != fhash:
         dropped = [k for k, val in seen.items() if isinstance(val, list) and val[0] in ("skip", "old")]
         for k in dropped:
             del seen[k]
-        had_search = state.pop("last_search", None)
+        had_search = bool(state.pop("last_search", None)) | bool(state.pop("query_runs", None))
+        rejected.clear()
         if pending:   # la coda va rifatta con il nuovo filtro
             log(f"♻️  Svuoto la coda ({len(pending)} video): verranno ricontrollati con il nuovo filtro")
             pending.clear()
@@ -618,7 +844,7 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     # 1) raccolta
     found, shorts, flags = collect_rss(cfg, state, api_key, skip_shorts)
     try:
-        found += search_api(cfg, state, api_key, now, max_age)
+        found += search_api(cfg, state, api_key, now, max_age, quota)
     except Exception as e:
         log(f"⚠️  Ricerca YouTube saltata: {e}")
     for v in found:
@@ -636,8 +862,8 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     for v in videos:
         if v.id in seen or v.id in pending:
             continue
-        if now - v.published > max_age:
-            mark(v, "old")
+        if now - v.published > max_age + timedelta(days=7):
+            mark(v, "old")            # di sicuro vecchio (le dirette programmate si guardano meglio dopo)
         elif skip_shorts and v.id in shorts:
             mark(v, "short")
         else:
@@ -645,27 +871,57 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
 
     if api_key and fresh:
         try:
-            enrich_with_api(fresh, api_key)
+            enrich_with_api(fresh, api_key, quota)
         except Exception as e:
             log(f"⚠️  Dettagli video dalla API non disponibili: {e}")
+    still = []
+    for v in fresh:
+        if now - v.published > max_age:
+            mark(v, "old")
+        else:
+            still.append(v)
+    fresh = still
+
+    # video scartati di recente che forse hanno cambiato titolo
+    rechecked = recheck_skipped(state, seen, api_key, now, quota,
+                                float(beh.get("recheck_hours", 6)), float(beh.get("recheck_days", 2)))
+    rechecked = [v for v in rechecked if v.id not in pending and now - v.published <= max_age]
+    for v in rechecked:
+        if v.channel_id in flags:
+            t, f = flags[v.channel_id]
+            v.trusted_clash |= t
+            v.forward_all |= f
 
     # 3) filtro esports
-    accepted = 0
-    for v in fresh:
+    accepted, new_channels = 0, []
+    again_ids = {v.id for v in rechecked}
+    for v in fresh + rechecked:
+        again = v.id in again_ids
         if (v.duration is not None and v.live not in ("live", "upcoming")
                 and v.duration < min_dur):
-            mark(v, "short")
-            log(f"   scartato (sotto {min_dur // 60} min): {v.title}  [{v.channel}]")
+            if not again:
+                mark(v, "short")
+                log(f"   scartato (sotto {min_dur // 60} min): {v.title}  [{v.channel}]")
             continue
         ok, hits, why = matcher.check(v)
         if ok:
             v.matched = hits
             pending[v.id] = v.to_pending()
+            seen.pop(v.id, None)
+            rejected.pop(v.id, None)
             accepted += 1
-            log(f"✅ {v.title}  [{v.channel}]  ← {', '.join(hits) or 'fonte sempre inoltrata'}")
-        else:
+            log(f"✅ {v.title}  [{v.channel}]  ← {', '.join(hits) or 'fonte sempre inoltrata'}"
+                + ("  (titolo cambiato dopo lo scarto)" if again else ""))
+            if auto_follow and remember_channel(state, v, set(flags), today):
+                new_channels.append(v.channel or v.channel_id)
+        elif not again:
             mark(v, "skip")
+            rejected[v.id] = [today, v.title, v.channel, why]
             log(f"   scartato ({why}): {v.title}  [{v.channel}]")
+        else:
+            rejected[v.id] = [rejected.get(v.id, [today])[0], v.title, v.channel, why]
+    if new_channels:
+        log(f"📡 Nuovi canali da seguire (hanno trasmesso una war esports): {', '.join(sorted(set(new_channels)))}")
 
     # 4) invio (dal più vecchio al più recente)
     queue = sorted(pending.values(), key=lambda d: d["published"])
@@ -707,16 +963,20 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     cutoff = (now - timedelta(days=SEEN_RETENTION_DAYS)).date().isoformat()
     for vid in [k for k, val in seen.items() if isinstance(val, list) and len(val) > 1 and val[1] < cutoff]:
         del seen[vid]
+    if auto_follow:
+        prune_channels(state, now, float(beh.get("auto_follow_days", 30)), int(beh.get("auto_follow_max", 80)))
     hb = state.get("heartbeat")
     if not hb or hb < (now - timedelta(days=HEARTBEAT_DAYS)).date().isoformat():
         state["heartbeat"] = today
     if not dry_run:
+        write_rejects(state_path.with_name("scartati.md"), state, now)
         save_state(state_path, state)
 
     left = max(0, len(queue) - posted)
     log(f"Fatto: {len(videos)} video controllati, {accepted} nuovi esports, "
         f"{posted} {'da pubblicare' if dry_run else 'pubblicati'}"
         + (f", {left} in coda per il prossimo giro" if left else "")
+        + (f" · {len(state.get('auto_channels') or {})} canali scoperti seguiti" if auto_follow else "")
         + ("" if api_key else " (ricerca globale spenta: nessuna YOUTUBE_API_KEY)"))
     return 1 if failed else 0
 
