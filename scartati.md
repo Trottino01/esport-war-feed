@@ -237,8 +237,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔴LIVE: Clash of clans Livestream Now!!!🔥 Clash of clans](https://youtu.be/jwNmGk424Zg) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: CWL Starting Soon.......!!!🔥 Clash of clans](https://youtu.be/JfUhrfJL6WU) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/Vn_4LgWEI2k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
-| 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/mGCKOl2ccwE) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/c5Xi_tjFM8w) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/mGCKOl2ccwE) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴EL ASALTO SUPREMO TH19 / NUEVA DINÁMICA EN EL CANAL - PAISAJE EN JUEGO](https://youtu.be/QEykFVv7wvs) | Sply 97 | nessuna parola esports nel titolo |
 | 02/12 | [🔴CWL DAY 1 - DESEMBER 2026 -Clash of Clans](https://youtu.be/koNjeCulsfI) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [🔴 YENİ SEZON EFSO 1 SAVAŞLARI + SÜRPRİZ ÇEKİLİŞLER !! - Clash of Clans !insta !yeti !global](https://youtu.be/-HZg5PH7t0Y) | PAR0X COC | nessuna parola esports nel titolo |
