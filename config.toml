@@ -88,6 +88,8 @@ exclude_in_title = [
   "trophy push", "farming", "base link", "base links",
   # tornei che non sono war esports
   "koth", "king of the hill", "mini tournament", "mini torneo", "viewer tournament", "viewers tournament",
+  "subscriber tournament", "subscribers tournament", "subs tournament", "join now",
+  "goldpass tournament", "gold pass tournament",
   "base visit", "base visits", "base visiting",
   # "vs" usato per confronti tra livelli, non tra squadre
   "vs th18", "vs th17", "vs th16", "vs th 18", "th18 vs", "th17 vs",
