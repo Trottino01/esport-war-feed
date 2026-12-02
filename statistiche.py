@@ -1324,6 +1324,61 @@ def collect_attacks(ai, days):
     return out
 
 
+# ── Lo stesso attacco in più dirette ──
+# Una partita di torneo la trasmettono spesso più canali (caster in lingue diverse). Due attacchi sono lo
+# stesso se hanno stesso risultato (stelle e %), stesse carte e la stessa base sotto attacco, in video a
+# pochi giorni di distanza: si contano una volta sola.
+DUP_DAYS = 3                 # video della stessa guerra: al massimo a tanti giorni di distanza
+DUP_BASE = 25                # somiglianza minima delle basi (cerca_base.score) per dire "stessa base"
+_dup_scores = {}             # punteggi già calcolati (la tabella si costruisce più volte nello stesso giro)
+
+
+def _seg_feats(ai, skey, cache):
+    if skey not in cache:
+        cache[skey] = None
+        p = ai.root / "feats" / f"{skey}.npz"
+        if p.exists():
+            try:
+                z = np.load(p)
+                cache[skey] = (z["p"], z["d"], z["s"].astype(np.float32))
+            except Exception:
+                pass
+    return cache[skey]
+
+
+def drop_duplicates(ai, atts):
+    """Toglie gli attacchi visti in più dirette. Restituisce (attacchi, quanti tolti)."""
+    vids = ai.meta["videos"]
+    groups = {}
+    for a in atts:
+        groups.setdefault((a["stars"], a["pct"], frozenset(a["cards"])), []).append(a)
+    cache, drop = {}, set()
+    for G in groups.values():
+        if len(G) < 2:
+            continue
+        # resta il più completo: barra vista in tempo, nessuna carta sconosciuta, più quantità lette
+        G.sort(key=lambda a: (a["late"], a["unknown"], -sum(1 for n in a["counts"].values() if n is not None)))
+        kept = []
+        for a in G:
+            da = video_date(vids.get(a["video"], {}))
+            for b in kept:
+                if abs(da - video_date(vids.get(b["video"], {}))) > DUP_DAYS * 86400:
+                    continue
+                pair = (a["key"], b["key"]) if a["key"] < b["key"] else (b["key"], a["key"])
+                if pair not in _dup_scores:
+                    fa, fb = _seg_feats(ai, a["key"], cache), _seg_feats(ai, b["key"], cache)
+                    try:
+                        _dup_scores[pair] = cb.score(fa, fb, fast=True)[0] if fa is not None and fb is not None else 0
+                    except Exception:
+                        _dup_scores[pair] = 0
+                if _dup_scores[pair] >= DUP_BASE:
+                    drop.add(a["key"])
+                    break
+            else:
+                kept.append(a)
+    return [a for a in atts if a["key"] not in drop], len(drop)
+
+
 def funnel(ai, days):
     """Quanti attacchi in diretta degli ultimi giorni arrivano a ogni passo, in tutto e per video."""
     tot, per = {}, {}
@@ -1516,7 +1571,7 @@ def build_table(ai, cfg):
     days = float(cfg.get("days", 30))
     min_att = int(cfg.get("min_attacks", 3))
     g = grouping_cfg(cfg)
-    atts = collect_attacks(ai, days)
+    atts, n_dup = drop_duplicates(ai, collect_attacks(ai, days))
     if not atts:
         return None, f"no attack with both army and result read in the last {int(days)} days yet"
     late = [a for a in atts if a["late"]]               # barra vista solo dopo aver schierato le truppe
@@ -1588,7 +1643,8 @@ def build_table(ai, cfg):
     return {"groups": groups, "n_att": len(full) + placed, "n_vid": len({a["video"] for a in full}), "days": days,
             "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late) - placed,
             "n_placed": placed, "n_shown": sum(r["n"] for r in groups), "n_live": tot.get("live attacks", 0),
-            "n_both": tot.get("army and result", 0), "min_att": min_att, "mode": g["modo"], "quota": g["quota_principale"]}, None
+            "n_both": tot.get("army and result", 0), "min_att": min_att, "mode": g["modo"], "quota": g["quota_principale"],
+            "n_dup": n_dup}, None
 
 
 def _font(size, bold=False):
@@ -1664,7 +1720,7 @@ def render_table(tab, th=19):
 
     plans = [layout(g) for g in groups]
     heights = [lines * (chh + 6) + 22 + (20 if note(g) else 0) for g, (_, lines) in zip(groups, plans)]
-    H = 130 + sum(heights) + 80
+    H = 130 + sum(heights) + 98                            # piè di pagina: fino a 5 righe
     img = Image.new("RGB", (W, H), (24, 26, 33))
     d = ImageDraw.Draw(img)
     d.text((24, 18), f"TH{th} esports war armies", font=_font(34, True), fill=(255, 255, 255))
@@ -1726,8 +1782,11 @@ def render_table(tab, th=19):
         left.append(f"{tab['n_late']} because the stream showed the troop bar only after the troops were deployed")
     if left:
         lines_txt.append("Attacks left out: " + "; ".join(left) + ".")
-    for j, t in enumerate(lines_txt):
-        d.text((24, H - 80 + j * 18), t, font=_font(13), fill=(120, 126, 140))
+    if tab.get("n_dup"):
+        lines_txt.append(f"{tab['n_dup']} attacks were shown by more than one stream of the same war "
+                         f"(same base, army and result): each is counted once.")
+    for j, t in enumerate(lines_txt[:5]):
+        d.text((24, H - 98 + j * 18), t, font=_font(13), fill=(120, 126, 140))
     return img
 
 
@@ -1822,6 +1881,7 @@ def write_debug(ai, acfg, scfg):
                       f"  bar seen late, matched to a row by cards: {tab3['n_placed']}",
                       f"  left out, cards not recognised: {tab3['n_partial']}",
                       f"  left out, bar seen late and no matching row: {tab3['n_late']}",
+                      f"  left out, same attack already counted from another stream: {tab3.get('n_dup', 0)}",
                       f"  in the table rows: {tab3['n_shown']}"]
         elif why3:
             lines.append("  " + why3)
