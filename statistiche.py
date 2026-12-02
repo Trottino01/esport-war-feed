@@ -759,7 +759,7 @@ def refs_version():
     """Cambia quando cambiano le carte di riferimento, le icone o le cifre (nuovi screenshot)
     o il modo di leggere le quantità: allora gli attacchi già letti vengono riletti dalle barre salvate."""
     import hashlib
-    h = hashlib.sha1(f"conteggi{COUNT_READER};".encode())
+    h = hashlib.sha1(f"conteggi{COUNT_READER};equip{EQUIP_READER};".encode())
     for d in (REF_DIR, DIGIT_DIR, EQUIP_DIR):
         for f in sorted(d.glob("*.png")):
             h.update(f"{d.name}/{f.name}:{f.stat().st_size};".encode())
@@ -1043,11 +1043,9 @@ def _equip_panel(ai, skey):
         if strip is None:
             continue
         S = strip.shape[0]
-        names = []
-        for j in range(strip.shape[1] // S):
-            h, e, v = match_equip(strip[:, j * S:(j + 1) * S])
-            names.append(f"{e} {v:.2f}" if e else f"? {v:.2f}")
-        hero = next((h for h, _, _ in (match_equip(strip[:, j * S:(j + 1) * S]) for j in range(strip.shape[1] // S)) if h), "?")
+        hero, found, vals = read_popup(strip)
+        hero = hero or "?"
+        names = [f"{e} {v:.2f}" for e, v in zip(found, vals)]
         lab = np.zeros((S, 230, 3), np.uint8)
         cv2.putText(lab, hero[:22], (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 255), 1, cv2.LINE_AA)
         for j, n in enumerate(names):
@@ -1096,7 +1094,13 @@ def write_army_debug(ai, vkey, title, keys):
 # Nella barra non si vedono. Si vedono solo quando chi guarda la guerra tocca la "i" di un eroe (di solito
 # durante i 30 secondi di ricognizione): sopra la carta si apre un riquadro bianco con le due icone degli
 # equipaggiamenti. Il bot guarda i fotogrammi prima dell'attacco 8 volte al secondo, cerca quel riquadro e
-# confronta le icone con quelle della cartella equipaggiamenti/ ("<Eroe>__<Equipaggiamento>.png").
+# confronta le icone con quelle della cartella equipaggiamenti/:
+#  • "<Eroe>__<Equipaggiamento>.png": il disegno del fan kit di Supercell, con lo sfondo trasparente.
+#    Nel gioco lo stesso disegno sta su un quadrato viola (epico) o azzurro (comune), più piccolo e spesso
+#    inclinato: il bot lo prova in 3 grandezze e 3 inclinazioni, sopra il colore di sfondo dell'icona vista.
+#  • "<Eroe>__<Equipaggiamento>__live.png" (facoltativo): un'icona ritagliata da una diretta, così com'è.
+#    Serve quando il disegno del fan kit è diverso da quello del gioco (es. Magic Mirror).
+# Le due icone di un riquadro sono dello stesso eroe: si sceglie l'eroe che spiega meglio tutte e due.
 # Gli attacchi in cui nessuno ha toccato la "i" restano con l'equipaggiamento sconosciuto.
 
 EQUIP_DIR = BASE_DIR / "equipaggiamenti"
@@ -1105,31 +1109,56 @@ EQ_SLOTS = ((21.5, 20.0), (103.5, 20.0))   # angolo in alto a sinistra delle due
 EQ_SIZE = 76                     # lato delle icone nel riquadro
 EQ_PAD = 4                       # margine intorno all'icona ritagliata (l'icona può essere spostata di poco)
 EQUIP_FPS = 8                    # fotogrammi al secondo guardati: il riquadro a volte resta aperto solo 1/4 di secondo
-MIN_EQUIP_SCORE = 0.60           # somiglianza minima per riconoscere un'icona
-EQUIP_MARGIN = 0.04              # distacco minimo dal secondo equipaggiamento più simile
+EQ_W = 56                        # lato a cui si riporta l'icona per il confronto (più piccolo = più veloce)
+EQ_BADGE = (0.04, 0.68, 0.33, 0.94)   # dove sta il numero del livello nell'icona (x0, y0, x1, y1 in frazioni)
+EQ_SCALES = (0.8, 0.9, 1.0)      # grandezze del disegno provate, rispetto al lato dell'icona
+EQ_ANGLES = (-30, 0, 30)         # inclinazioni del disegno provate (gradi)
+MIN_EQUIP_SCORE = 0.50           # somiglianza minima per riconoscere un'icona
+EQUIP_MARGIN = 0.05              # distacco minimo dal secondo equipaggiamento più simile (dello stesso eroe)
+EQUIP_READER = 2                 # cambia quando cambia il modo di riconoscere le icone: si rileggono le strisce salvate
+EQ_TILE = (70, 56, 52)           # sfondo (BGR) dei disegni nella tabella
 _EQUIPS = None
-_EQ_TPL = {}
+_EQ_TPL = None
 
 
 def load_equips():
-    """[(eroe, equipaggiamento, icona)] dalla cartella equipaggiamenti/."""
+    """[(eroe, equipaggiamento, immagine)] dalla cartella equipaggiamenti/: disegni con trasparenza (4 canali)
+    o icone prese dalle dirette (3 canali)."""
     global _EQUIPS
     if _EQUIPS is None:
         _EQUIPS = []
         if EQUIP_DIR.exists():
             for f in sorted(EQUIP_DIR.glob("*.png")):
                 parts = f.stem.split("__")
-                img = cv2.imread(str(f))
-                if len(parts) >= 2 and img is not None:
-                    _EQUIPS.append((parts[0], parts[1], img))
+                img = cv2.imread(str(f), cv2.IMREAD_UNCHANGED)
+                if len(parts) < 2 or img is None:
+                    continue
+                if img.ndim == 2:
+                    img = cv2.cvtColor(img, cv2.COLOR_GRAY2BGR)
+                if img.shape[2] == 4 and img[..., 3].min() == 255:
+                    img = img[..., :3]                       # "trasparenza" tutta piena: è un'icona normale
+                _EQUIPS.append((parts[0], parts[1], img))
     return _EQUIPS
 
 
 def equip_icon(hero, equip):
+    """Icona per la tabella: il disegno del fan kit su un quadrato scuro, o se manca l'icona presa da una diretta."""
+    live = None
     for h, e, img in load_equips():
-        if h == hero and e == equip:
-            return img
-    return None
+        if h != hero or e != equip:
+            continue
+        if img.shape[2] == 3:
+            live = img
+            continue
+        side = 101
+        tile = np.full((side, side, 3), EQ_TILE, np.float32)
+        f = 0.86 * side / max(img.shape[:2])
+        a = cv2.resize(img, None, fx=f, fy=f, interpolation=cv2.INTER_AREA).astype(np.float32)
+        y, x = (side - a.shape[0]) // 2, (side - a.shape[1]) // 2
+        al = a[..., 3:] / 255.0
+        tile[y:y + a.shape[0], x:x + a.shape[1]] = a[..., :3] * al + tile[y:y + a.shape[0], x:x + a.shape[1]] * (1 - al)
+        return tile.astype(np.uint8)
+    return live
 
 
 def find_popups(im, anchor):
@@ -1170,41 +1199,118 @@ def equip_crops(im, pop):
     return out
 
 
-def _equip_templates(size):
-    """Icone di riferimento alla misura del riquadro, senza la parte bassa (livello e fascia scura)."""
-    if size not in _EQ_TPL:
+def _rotate(img, ang):
+    """Disegno (con trasparenza) inclinato di `ang` gradi, ritagliato attorno al disegno."""
+    if ang:
+        h, w = img.shape[:2]
+        M = cv2.getRotationMatrix2D((w / 2, h / 2), ang, 1.0)
+        cos, sin = abs(M[0, 0]), abs(M[0, 1])
+        nw, nh = int(h * sin + w * cos), int(h * cos + w * sin)
+        M[0, 2] += nw / 2 - w / 2
+        M[1, 2] += nh / 2 - h / 2
+        img = cv2.warpAffine(img, M, (nw, nh), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0))
+    ys, xs = np.nonzero(img[..., 3] > 30)
+    if not len(ys):
+        return img
+    return img[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+
+
+def _eq_prep(crop, pad):
+    """Icona riportata a EQ_W px di lato (più il margine), colore di sfondo stimato dagli angoli,
+    numero del livello coperto con lo sfondo (non deve contare nel confronto)."""
+    S = crop.shape[0] - 2 * pad
+    k = EQ_W / S
+    c = cv2.resize(crop, None, fx=k, fy=k, interpolation=cv2.INTER_AREA).astype(np.float32)
+    p = (c.shape[0] - EQ_W) / 2
+
+    def box(x0, y0, x1, y1):
+        return int(p + y0 * EQ_W), int(p + y1 * EQ_W), int(p + x0 * EQ_W), int(p + x1 * EQ_W)
+
+    pts = []
+    for r in ((0.08, 0.08, 0.2, 0.2), (0.8, 0.08, 0.92, 0.2), (0.8, 0.8, 0.92, 0.92), (0.4, 0.84, 0.6, 0.92)):
+        y0, y1, x0, x1 = box(*r)
+        pts.append(np.median(c[y0:y1, x0:x1].reshape(-1, 3), axis=0))
+    bg = np.median(np.array(pts), axis=0).astype(np.float32)   # il disegno può coprire un angolo, non tre
+    y0, y1, x0, x1 = box(*EQ_BADGE)
+    c[y0:y1, x0:x1] = bg
+    return c, bg
+
+
+def _equip_templates():
+    """[(eroe, equipaggiamento, colori, trasparenza o None)] pronti per il confronto."""
+    global _EQ_TPL
+    if _EQ_TPL is None:
         out = []
         for hero, eq, img in load_equips():
-            side = min(img.shape[:2])
-            y0, x0 = (img.shape[0] - side) // 2, (img.shape[1] - side) // 2
-            t = cv2.resize(img[y0:y0 + side, x0:x0 + side], (size, size), interpolation=cv2.INTER_AREA)
-            out.append((hero, eq, t[:int(size * 0.68)].astype(np.float32)))
-        _EQ_TPL.clear()
-        _EQ_TPL[size] = out
-    return _EQ_TPL[size]
+            if img.shape[2] == 4:                            # disegno: varie grandezze e inclinazioni
+                for ang in EQ_ANGLES:
+                    r = _rotate(img, ang)
+                    for sc in EQ_SCALES:
+                        f = sc * EQ_W / max(r.shape[:2])
+                        t = cv2.resize(r, None, fx=f, fy=f, interpolation=cv2.INTER_AREA).astype(np.float32)
+                        out.append((hero, eq, t[..., :3], t[..., 3:] / 255.0))
+            else:                                            # icona da una diretta: senza il bordo, può scorrere un po'
+                c, _ = _eq_prep(img, 0)
+                m = max(1, int(round(EQ_W * 0.05)))
+                out.append((hero, eq, np.ascontiguousarray(c[m:-m, m:-m]), None))
+        _EQ_TPL = out
+    return _EQ_TPL
+
+
+def equip_scores(crop):
+    """Somiglianza dell'icona ritagliata (con EQ_PAD di margine) con ogni equipaggiamento: {(eroe, equip): valore}."""
+    if crop.shape[0] - 2 * EQ_PAD < 12 or not load_equips():
+        return {}
+    c, bg = _eq_prep(crop, EQ_PAD)
+    best = {}
+    for hero, eq, rgb, a in _equip_templates():
+        t = rgb if a is None else rgb * a + bg * (1 - a)       # il disegno sopra lo sfondo dell'icona vista
+        if t.shape[0] > c.shape[0] or t.shape[1] > c.shape[1]:
+            continue
+        r = cv2.matchTemplate(c, t.astype(np.float32), cv2.TM_CCOEFF_NORMED)
+        v = float(np.nan_to_num(r, nan=-1.0, posinf=-1.0, neginf=-1.0).max())
+        if v > best.get((hero, eq), -2.0):
+            best[(hero, eq)] = v
+    return best
+
+
+def read_popup(strip):
+    """Le icone di un riquadro, tutte dello stesso eroe: (eroe o None, [equipaggiamento o "?"], [somiglianza])."""
+    S = strip.shape[0]
+    n = strip.shape[1] // S if S else 0
+    scores = [equip_scores(strip[:, j * S:(j + 1) * S]) for j in range(n)]
+    names, vals = ["?"] * n, [0.0] * n
+
+    def best_of(sc, hero):
+        return max((v for (h, _), v in sc.items() if h == hero), default=0.0)
+
+    heroes = sorted({h for sc in scores for h, _ in sc}, key=lambda h: -sum(best_of(sc, h) for sc in scores))
+    if not heroes:
+        return None, names, vals
+    hero = heroes[0]
+    lead = sum(best_of(sc, hero) for sc in scores) - (sum(best_of(sc, heroes[1]) for sc in scores) if len(heroes) > 1 else 0)
+    if max(best_of(sc, hero) for sc in scores) < MIN_EQUIP_SCORE or lead < EQUIP_MARGIN:
+        return None, names, [max(sc.values(), default=0.0) for sc in scores]
+    used = set()
+    for j in sorted(range(n), key=lambda j: -best_of(scores[j], hero)):   # prima l'icona più sicura
+        cand = sorted(((v, e) for (h, e), v in scores[j].items() if h == hero and e not in used), reverse=True)
+        if not cand:
+            continue
+        v1, e1 = cand[0]
+        v2 = cand[1][0] if len(cand) > 1 else -1.0
+        vals[j] = v1
+        if v1 >= MIN_EQUIP_SCORE and v1 - v2 >= EQUIP_MARGIN:
+            names[j] = e1
+            used.add(e1)                                     # due icone dello stesso eroe non sono mai uguali
+    return hero, names, vals
 
 
 def match_equip(crop):
-    """(eroe, equipaggiamento, somiglianza) per un'icona ritagliata, o (None, None, somiglianza) se incerta."""
-    size = crop.shape[0] - 2 * EQ_PAD
-    if size < 12 or not load_equips():
-        return None, None, 0.0
-    c = crop.astype(np.float32)
-    best = {}
-    for hero, eq, t in _equip_templates(size):
-        if t.shape[0] > c.shape[0] or t.shape[1] > c.shape[1]:
-            continue
-        v = float(cv2.matchTemplate(c[:t.shape[0] + 2 * EQ_PAD], t, cv2.TM_CCOEFF_NORMED).max())
-        if v > best.get((hero, eq), -2):
-            best[(hero, eq)] = v
-    if not best:
-        return None, None, 0.0
-    ranked = sorted(best.items(), key=lambda kv: -kv[1])
-    (hero, eq), v1 = ranked[0]
-    v2 = ranked[1][1] if len(ranked) > 1 else -1
-    if v1 < MIN_EQUIP_SCORE or v1 - v2 < EQUIP_MARGIN:
-        return None, None, v1
-    return hero, eq, v1
+    """(eroe, equipaggiamento, somiglianza) per un'icona da sola, o (None, None, somiglianza) se incerta."""
+    hero, names, vals = read_popup(crop)
+    if hero and names and names[0] != "?":
+        return hero, names[0], vals[0]
+    return None, None, (vals[0] if vals else 0.0)
 
 
 def _grab_span(src, headers, ta, tb, fps):
@@ -1267,13 +1373,9 @@ def recognise_equip(ai, skey):
         strip = cv2.imread(str(ai.root / "armies" / f"{skey}_eq{i}.jpg"))
         if strip is None:
             continue
-        S = strip.shape[0]
-        found = [match_equip(strip[:, j * S:(j + 1) * S]) for j in range(strip.shape[1] // S)]
-        heroes = [h for h, _, _ in found if h]
-        if not heroes:
-            continue
-        hero = max(set(heroes), key=heroes.count)
-        equip[hero] = sorted(e if h == hero else "?" for h, e, _ in found)   # "?" = icona non riconosciuta
+        hero, names, _ = read_popup(strip)
+        if hero:
+            equip[hero] = sorted(names)                      # "?" = icona non riconosciuta
     sg["equip"] = equip
     ai.changed = True
 
@@ -1326,10 +1428,16 @@ def collect_attacks(ai, days):
 
 # ── Lo stesso attacco in più dirette ──
 # Una partita di torneo la trasmettono spesso più canali (caster in lingue diverse). Due attacchi sono lo
-# stesso se hanno stesso risultato (stelle e %), stesse carte e la stessa base sotto attacco, in video a
-# pochi giorni di distanza: si contano una volta sola.
+# stesso se hanno lo stesso risultato (stelle e %), quasi le stesse carte e la stessa base sotto attacco, e:
+#  • se di tutte e due le dirette si sa quando sono iniziate: sono avvenuti alla stessa ora (al massimo
+#    DUP_WINDOW di differenza, per i ritardi delle dirette). Qui le carte possono differire di DUP_CARDS
+#    (una carta letta male in una delle due dirette);
+#  • se no: video a non più di DUP_DAYS giorni di distanza e carte identiche.
+# Resta l'attacco letto meglio, gli altri si tolgono.
 DUP_DAYS = 3                 # video della stessa guerra: al massimo a tanti giorni di distanza
 DUP_BASE = 25                # somiglianza minima delle basi (cerca_base.score) per dire "stessa base"
+DUP_WINDOW = 20 * 60         # secondi: lo stesso attacco visto in due dirette, a quest'ora di distanza al massimo
+DUP_CARDS = 2                # carte diverse ammesse tra le due letture dello stesso attacco (con l'ora nota)
 _dup_scores = {}             # punteggi già calcolati (la tabella si costruisce più volte nello stesso giro)
 
 
@@ -1346,12 +1454,19 @@ def _seg_feats(ai, skey, cache):
     return cache[skey]
 
 
+def _attack_clock(ai, a):
+    """Ora vera dell'attacco (inizio della diretta + minuto del video), o None se non si sa."""
+    start = ai.meta["videos"].get(a["video"], {}).get("start")
+    t0 = ai.meta["segments"].get(a["key"], {}).get("t0")
+    return start + t0 if start and t0 is not None else None
+
+
 def drop_duplicates(ai, atts):
     """Toglie gli attacchi visti in più dirette. Restituisce (attacchi, quanti tolti)."""
     vids = ai.meta["videos"]
     groups = {}
     for a in atts:
-        groups.setdefault((a["stars"], a["pct"], frozenset(a["cards"])), []).append(a)
+        groups.setdefault((a["stars"], a["pct"]), []).append(a)
     cache, drop = {}, set()
     for G in groups.values():
         if len(G) < 2:
@@ -1360,9 +1475,16 @@ def drop_duplicates(ai, atts):
         G.sort(key=lambda a: (a["late"], a["unknown"], -sum(1 for n in a["counts"].values() if n is not None)))
         kept = []
         for a in G:
-            da = video_date(vids.get(a["video"], {}))
+            ca, da = _attack_clock(ai, a), video_date(vids.get(a["video"], {}))
             for b in kept:
-                if abs(da - video_date(vids.get(b["video"], {}))) > DUP_DAYS * 86400:
+                if a["video"] == b["video"]:
+                    continue                             # nella stessa diretta lo stesso attacco non torna
+                cb_ = _attack_clock(ai, b)
+                diff = len(set(a["cards"]) ^ set(b["cards"]))
+                if ca is not None and cb_ is not None:
+                    if abs(ca - cb_) > DUP_WINDOW or diff > DUP_CARDS:
+                        continue
+                elif diff or abs(da - video_date(vids.get(b["video"], {}))) > DUP_DAYS * 86400:
                     continue
                 pair = (a["key"], b["key"]) if a["key"] < b["key"] else (b["key"], a["key"])
                 if pair not in _dup_scores:
