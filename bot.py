@@ -686,9 +686,14 @@ class Matcher:
         if v.trusted_clash or th_written:
             return True, hits, ""
         # "vs" da solo non basta senza TH19 scritto: "40 vs 40 clan war", "Super Bowler vs Super Yeti".
-        # Vale invece per i canali che hanno già trasmesso war esports ("Team Diablo 🆚 July Gaming").
-        if all(h in self.weak for h in hits) and not v.esports_channel:
-            return False, hits, "solo 'vs' nel titolo e nessun TH19 scritto"
+        # Vale invece per i canali che hanno già trasmesso war esports ("Team Diablo 🆚 July Gaming"), ma solo
+        # se Clash of Clans è scritto nel video stesso o nel nome del canale: molti canali trasmettono anche
+        # altro (es. incontri di kickboxing "A vs B").
+        if all(h in self.weak for h in hits):
+            if not v.esports_channel:
+                return False, hits, "solo 'vs' nel titolo e nessun TH19 scritto"
+            if not any(p.search(text + "\n" + norm(v.channel)) for _, p in self.game):
+                return False, hits, "solo 'vs' nel titolo e il video non parla di Clash of Clans"
         # Dal lancio del TH19 la modalità esports si gioca solo col TH19: molte partite di tornei
         # ("Angel vs TEAM FLEX 🏆 Zeus Cup") non lo scrivono. Basta che sia Clash of Clans
         # (scritto nel video o nel nome del canale, o canale che parla di Clash of Clans).
