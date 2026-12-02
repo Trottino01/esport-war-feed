@@ -173,7 +173,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (306)
+## Nessuna parola esports nel titolo (307)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -444,6 +444,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Delta Force ගහමු](https://youtu.be/OrXXlKdQYSY) | MS Gaming 360 | nessuna parola esports nel titolo |
 | 02/12 | [Day 2 Soon Max Th19 Walls As Indias First F2p Player..#coc #clashofclans](https://youtu.be/_k6wP3oKofs) | Mr Singh Coc | nessuna parola esports nel titolo |
 | 02/12 | [Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!](https://youtu.be/diRJmAht4bI) | Praby | nessuna parola esports nel titolo |
+| 02/12 | [Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!](https://youtu.be/Yz-GcFPjp6s) | Praby | nessuna parola esports nel titolo |
 | 02/12 | [DJ Set 70](https://youtu.be/sjkmsFohUsk) | Dj Husla | nessuna parola esports nel titolo |
 | 02/12 | [Cómo superar el Desafío de la FORJA FEROZ / Clash Of Clans](https://youtu.be/ZZl4eDr7-5I) | Lord Joshe COC | nessuna parola esports nel titolo |
 | 02/12 | [Comeback kyo nhi ho rha hai. Clash of clans / Coc](https://youtu.be/snZbmwcCh6M) | PAPA Mogambo. CK | nessuna parola esports nel titolo |
