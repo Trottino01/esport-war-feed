@@ -50,7 +50,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Ang TINDI ng LABAN na to!! Grabe yung ASARAN!! SOBRANG SOLID!! Tribe Gaming vs Vatic](https://youtu.be/Hf3Upnnsvlg) | Kenn G | non è TH19 / Clash of Clans |
 | 02/12 | [40 vs 40 war highlights / Malayalees vs Gansiya 3 #clashofclans #clashofclans](https://youtu.be/dTd0cFS0x-0) | Punnakkadan Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (122)
+## Esclusi da una parola di exclude_in_title (123)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -163,6 +163,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Clash of Clans - Episode 137 🔥/ Base VIsiting 💪 // Exclusive Skins And Decorations Giveaway Soon? 🎁💎](https://youtu.be/ikEruLq4fWg) | Gaming With AR | escluso da 'base visiting' |
 | 02/12 | [COC LIVE - NEW UPDATE DISCUSSION AND BASE VISIT & ATTACK'S](https://youtu.be/lP5fXdkP9vc) | NUZZLE GAMER | escluso da 'base visit' |
 | 02/12 | [Base Visiting Live In Hindi 🏰⚔️ // Clash Of Clans #137 #clashofclanslive #basevisiting](https://youtu.be/1BUDO8149rQ) | Gaming With AR | escluso da 'base visiting' |
+| 02/12 | [Base Visit & Giveaway Is Live... #coc #clashofclans #live #coclivestream](https://youtu.be/I2vYpSmhME0) | Mr Singh Coc | escluso da 'base visit' |
 | 02/12 | [BASE VISITING LIVE & REVIEWING YOUR BASE 🤤 Day 1 of Winter Season 😋](https://youtu.be/eFD46R67AiQ) | Noob Clasher | escluso da 'base visiting' |
 | 02/12 | [BASE VISITING & LEGEND ATTACK #clashofclans #clashstore #clashsquad #th19 #coc #HayDay #HayDayStore](https://youtu.be/u4xeXCj-Cus) | Warlock Clashing | escluso da 'base visiting' |
 | 02/12 | [BASE VISIT / WALLS UPGRADING / CLASH OF CLANS LIVE](https://youtu.be/YXnXa04uV1A) | Clasher Gaming | escluso da 'base visit' |
