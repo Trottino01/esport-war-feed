@@ -50,7 +50,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Ang TINDI ng LABAN na to!! Grabe yung ASARAN!! SOBRANG SOLID!! Tribe Gaming vs Vatic](https://youtu.be/Hf3Upnnsvlg) | Kenn G | non è TH19 / Clash of Clans |
 | 02/12 | [40 vs 40 war highlights / Malayalees vs Gansiya 3 #clashofclans #clashofclans](https://youtu.be/dTd0cFS0x-0) | Punnakkadan Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (120)
+## Esclusi da una parola di exclude_in_title (122)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -157,6 +157,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Farming yokk - Clash of Clans](https://youtu.be/OTKchf84sbs) | Una Clasher | escluso da 'farming' |
 | 02/12 | [Farming in Clash of Clans at TH19](https://youtu.be/LvAoWWIlHzM) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 02/12 | [FRAMING / BASE VISIT / WAR ATTACKS / CLASH OF CLANS LIVE](https://youtu.be/DsZ0Yepk-c0) | Clasher Gaming | escluso da 'base visit' |
+| 02/12 | [Coc Th19 Farming + Base Review 🔴/Road to 10K/](https://youtu.be/sPaSTCu_K1Q) | KiRans' Clashing | escluso da 'farming' |
 | 02/12 | [Clash of Clans🔥 With princess 🔴Live //Base visit #ClashofClansLive #livestreamHindi #TH19attacks](https://youtu.be/A2UhmUID58o) | Princess of CoC | escluso da 'base visit' |
 | 02/12 | [Clash of Clans grind and clan management (Mabey Ranked)](https://youtu.be/_mHtWf7iDfE) | lucabern399 | escluso da 'ranked' |
 | 02/12 | [Clash of Clans - Episode 137 🔥/ Base VIsiting 💪 // Exclusive Skins And Decorations Giveaway Soon? 🎁💎](https://youtu.be/ikEruLq4fWg) | Gaming With AR | escluso da 'base visiting' |
@@ -173,9 +174,10 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/Z2ZO0v6nhdo) | GEET NEGI | escluso da 'legend league' |
 | 02/12 | [ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/j7eHVvodbN4) | GEET NEGI | escluso da 'legend league' |
 | 02/12 | [ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/mWQXb4u1iJo) | GEET NEGI | escluso da 'legend league' |
+| 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (322)
+## Nessuna parola esports nel titolo (323)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -236,6 +238,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔴LIVE: CWL Starting Soon.......!!!🔥 Clash of clans](https://youtu.be/JfUhrfJL6WU) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/Vn_4LgWEI2k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/mGCKOl2ccwE) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/c5Xi_tjFM8w) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴EL ASALTO SUPREMO TH19 / NUEVA DINÁMICA EN EL CANAL - PAISAJE EN JUEGO](https://youtu.be/QEykFVv7wvs) | Sply 97 | nessuna parola esports nel titolo |
 | 02/12 | [🔴CWL DAY 1 - DESEMBER 2026 -Clash of Clans](https://youtu.be/koNjeCulsfI) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [🔴 YENİ SEZON EFSO 1 SAVAŞLARI + SÜRPRİZ ÇEKİLİŞLER !! - Clash of Clans !insta !yeti !global](https://youtu.be/-HZg5PH7t0Y) | PAR0X COC | nessuna parola esports nel titolo |
