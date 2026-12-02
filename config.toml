@@ -7,8 +7,9 @@
 [discord]
 # L'URL del webhook NON va scritto qui: mettilo nel segreto GitHub
 # DISCORD_WEBHOOK_URL, oppure nel file .env se lo usi sul tuo PC.
-username   = "Esports War Feed"   # nome con cui compaiono i messaggi
-avatar_url = ""                   # link a un'immagine (facoltativo)
+username   = "eSport War Tracker" # nome con cui compaiono i messaggi
+avatar_url = "https://raw.githubusercontent.com/Trottino01/esport-war-feed/main/logo.png"
+                                 # il logo: logo.png nella cartella principale del repo
 mention    = ""                   # es. "<@&123456789012345678>" per avvisare un ruolo
 forum_mode = false                # true se il canale è un canale Forum: ogni guerra diventa un post da commentare
 
