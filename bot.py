@@ -63,6 +63,14 @@ SEEN_RETENTION_DAYS = 400   # dopo quanto dimenticare un video già visto
 HEARTBEAT_DAYS = 7          # aggiorna lo stato almeno ogni tanto (tiene vivo il cron di GitHub)
 REJECTS_DAYS = 7            # per quanti giorni scartati.md elenca i video scartati
 SEARCH_COST, VIDEOS_COST = 100, 1   # unità di quota YouTube: una pagina di ricerca / 50 video
+CHANNEL_INFO_DAYS = 30      # ogni quanto si riguarda la descrizione di un canale (è di Clash of Clans?)
+# Livello del municipio scritto nel titolo ("TH14", "Town Hall 17", "HDV 19", "19本"...)
+TH_LEVEL_RE = re.compile(
+    r"(?<![A-Za-zÀ-ÿА-Яа-я])(?:th|town\s*hall|hdv|h[oô]tel\s*de\s*ville|ayuntamiento|rathaus|cv|centro\s*de\s*vila"
+    r"|belediye\s*binas[ıi]|тх|ратуша|タウンホール|大本[营營])\s*[-:]?\s*(1\d|20)(?!\d)"
+    r"|(?<!\d)(1\d|20)\s*(?:本|홀|레벨)", re.I)
+# Da sole non bastano ("40 vs 40 clan war", "Super Bowler vs Super Yeti"): serve anche il TH19 scritto
+DEFAULT_WEAK_WORDS = ["vs", "versus", "🆚"]
 # Il gioco nominato da qualche parte (titolo, descrizione, tag o nome del canale)
 DEFAULT_GAME_WORDS = ["clash of clans", "clashofclans", "clash of clan", "coc", "#coc", "クラクラ",
                       "クラッシュオブクラン", "部落冲突", "部落衝突", "클래시 오브 클랜", "클래시오브클랜", "클오클",
@@ -204,6 +212,8 @@ class Video:
     tags: list[str] = field(default_factory=list)
     matched: list[str] = field(default_factory=list)
     was_live: bool = False          # è (o è stata) una diretta
+    coc_channel: bool = False       # il canale parla di Clash of Clans (descrizione del canale)
+    esports_channel: bool = False   # canale scoperto: ha già trasmesso war esports di CoC
 
     @property
     def url(self) -> str:
@@ -372,8 +382,23 @@ def remember_channel(state: dict, v: Video, configured: set[str], today: str) ->
     auto = state.setdefault("auto_channels", {})
     info = auto.get(v.channel_id)
     auto[v.channel_id] = {"name": v.channel or (info or {}).get("name", ""),
-                          "added": (info or {}).get("added", today), "last": today}
+                          "added": (info or {}).get("added", today), "last": today,
+                          "title": v.title, "published": iso(v.published)}   # la war che l'ha fatto seguire
     return info is None
+
+
+def revalidate_channels(state: dict, matcher: "Matcher") -> None:
+    """Filtro cambiato: si tengono solo i canali scoperti con una war che passa anche il filtro nuovo."""
+    auto = state.get("auto_channels") or {}
+    for cid, info in list(auto.items()):
+        ok = False
+        if info.get("title"):
+            # la war che lo ha fatto seguire, giudicata col filtro nuovo (solo il titolo è salvato)
+            v = Video(id="", title=info["title"], description="", channel=info.get("name", ""), channel_id=cid,
+                      published=parse_dt(info.get("published") or info.get("last")), source="", coc_channel=True)
+            ok = matcher.check(v)[0]
+        if not ok:
+            del auto[cid]
 
 
 def prune_channels(state: dict, now: datetime, days: float, limit: int) -> None:
@@ -557,6 +582,37 @@ def recheck_skipped(state: dict, seen: dict, api_key: str, now: datetime, quota:
     return out
 
 
+def coc_channels(state: dict, cids: set[str], api_key: str, quota: Quota, matcher: "Matcher",
+                 now: datetime) -> set[str]:
+    """Quali di questi canali parlano di Clash of Clans nella loro descrizione o nelle parole chiave
+    (es. Kenn G: titoli come "TRIPLE ZEUS CUP MATCHES" senza nominare il gioco). 1 unità ogni 50 canali,
+    risposta tenuta in state.json per un mese."""
+    cache: dict = state.setdefault("channel_game", {})
+    cutoff = (now - timedelta(days=CHANNEL_INFO_DAYS)).date().isoformat()
+    todo = [c for c in cids if c.startswith("UC") and (c not in cache or cache[c][1] < cutoff)]
+    for i in range(0, len(todo), 50):
+        if not api_key or not quota.can(VIDEOS_COST):
+            break
+        quota.spend(VIDEOS_COST)
+        try:
+            data = api_get("channels", {"part": "snippet,brandingSettings", "id": ",".join(todo[i:i + 50]),
+                                        "maxResults": 50}, api_key)
+        except Exception as e:
+            log(f"⚠️  Descrizioni dei canali non disponibili: {e}")
+            break
+        found = {}
+        for it in data.get("items", []):
+            sn, br = it.get("snippet") or {}, (it.get("brandingSettings") or {}).get("channel") or {}
+            text = norm("\n".join([sn.get("title", ""), sn.get("description", ""), br.get("keywords", ""),
+                                    br.get("description", "")]))
+            found[it["id"]] = any(p.search(text) for _, p in matcher.game)
+        for c in todo[i:i + 50]:
+            cache[c] = [bool(found.get(c)), now.date().isoformat()]
+    for c in [c for c, v in cache.items() if v[1] < cutoff]:
+        del cache[c]
+    return {c for c in cids if cache.get(c, [False])[0]}
+
+
 def merge(videos: list[Video]) -> list[Video]:
     by_id: dict[str, Video] = {}
     for v in videos:
@@ -596,6 +652,8 @@ class Matcher:
         self.clash = compile_keywords(fcfg.get("clash_keywords"))
         self.exclude = compile_keywords(fcfg.get("exclude_in_title"))
         self.game = compile_keywords(fcfg.get("game_keywords") or DEFAULT_GAME_WORDS)
+        self.weak = {w for w, _ in compile_keywords(fcfg.get("weak_keywords", DEFAULT_WEAK_WORDS))}
+        self.town_hall = int(fcfg.get("town_hall", 19))
         since = fcfg.get("th19_since")
         self.since = parse_dt(since) if since else None
         self.match_description = match_description
@@ -620,12 +678,22 @@ class Matcher:
         if not hits:
             where = "nel titolo" if self.esports_in_title_only else ""
             return False, [], f"nessuna parola esports {where}".strip()
-        if v.trusted_clash or any(p.search(text) for _, p in self.clash):
+        # Municipio nel titolo: deve essere solo il TH19 ("TH14 vs TH14 tournament", "Town Hall 17 vs 19" no)
+        levels = sorted({int(a or b) for a, b in TH_LEVEL_RE.findall(title)})
+        if levels and levels != [self.town_hall]:
+            return False, hits, "nel titolo c'è " + " e ".join(f"TH{x}" for x in levels)
+        th_written = any(p.search(text) for _, p in self.clash)
+        if v.trusted_clash or th_written:
             return True, hits, ""
+        # "vs" da solo non basta senza TH19 scritto: "40 vs 40 clan war", "Super Bowler vs Super Yeti".
+        # Vale invece per i canali che hanno già trasmesso war esports ("Team Diablo 🆚 July Gaming").
+        if all(h in self.weak for h in hits) and not v.esports_channel:
+            return False, hits, "solo 'vs' nel titolo e nessun TH19 scritto"
         # Dal lancio del TH19 la modalità esports si gioca solo col TH19: molte partite di tornei
-        # ("Angel vs TEAM FLEX 🏆 Zeus Cup") non lo scrivono. Basta che sia Clash of Clans.
+        # ("Angel vs TEAM FLEX 🏆 Zeus Cup") non lo scrivono. Basta che sia Clash of Clans
+        # (scritto nel video o nel nome del canale, o canale che parla di Clash of Clans).
         if self.since and v.published >= self.since:
-            if any(p.search(text + "\n" + norm(v.channel)) for _, p in self.game):
+            if v.coc_channel or v.esports_channel or any(p.search(text + "\n" + norm(v.channel)) for _, p in self.game):
                 return True, hits, ""
             return False, hits, "non è Clash of Clans"
         return False, hits, "non è TH19 / Clash of Clans"
@@ -828,6 +896,11 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
             del seen[k]
         had_search = bool(state.pop("last_search", None)) | bool(state.pop("query_runs", None))
         rejected.clear()
+        n_auto = len(state.get("auto_channels") or {})
+        revalidate_channels(state, matcher)
+        if n_auto != len(state.get("auto_channels") or {}):
+            log(f"📡 Canali scoperti: ne restano {len(state.get('auto_channels') or {})} di {n_auto} "
+                f"(gli altri si riprendono se la ricerca ritrova una loro war)")
         if pending:   # la coda va rifatta con il nuovo filtro
             log(f"♻️  Svuoto la coda ({len(pending)} video): verranno ricontrollati con il nuovo filtro")
             pending.clear()
@@ -895,15 +968,27 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     # 3) filtro esports
     accepted, new_channels = 0, []
     again_ids = {v.id for v in rechecked}
+    known = set(state.get("auto_channels") or {})            # hanno già trasmesso war esports di CoC
+    todo = []
     for v in fresh + rechecked:
-        again = v.id in again_ids
         if (v.duration is not None and v.live not in ("live", "upcoming")
                 and v.duration < min_dur):
-            if not again:
+            if v.id not in again_ids:
                 mark(v, "short")
                 log(f"   scartato (sotto {min_dur // 60} min): {v.title}  [{v.channel}]")
             continue
-        ok, hits, why = matcher.check(v)
+        v.esports_channel |= v.channel_id in known
+        todo.append((v, *matcher.check(v)))
+    # chi è scartato solo perché il gioco non è nominato: si guarda la descrizione del canale
+    ask = {v.channel_id for v, ok, _, why in todo if not ok and why == "non è Clash of Clans"}
+    if ask:
+        coc = coc_channels(state, ask, api_key, quota, matcher, now)
+        for i, (v, ok, hits, why) in enumerate(todo):
+            if not ok and why == "non è Clash of Clans" and v.channel_id in coc:
+                v.coc_channel = True
+                todo[i] = (v, *matcher.check(v))
+    for v, ok, hits, why in todo:
+        again = v.id in again_ids
         if ok:
             v.matched = hits
             pending[v.id] = v.to_pending()
