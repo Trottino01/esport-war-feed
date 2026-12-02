@@ -177,7 +177,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (323)
+## Nessuna parola esports nel titolo (324)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -236,6 +236,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔴LIVE: Clash of clans Livestream Now!!!🔥 Clash of clans](https://youtu.be/JWRLehjxM4I) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: Clash of clans Livestream Now!!!🔥 Clash of clans](https://youtu.be/jwNmGk424Zg) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: CWL Starting Soon.......!!!🔥 Clash of clans](https://youtu.be/JfUhrfJL6WU) | Salz Gaming | nessuna parola esports nel titolo |
+| 02/12 | [🔴LIVE: CWL Starting Soon.......!!!🔥 Clash of clans](https://youtu.be/A_xZz2TQGho) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/Vn_4LgWEI2k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/c5Xi_tjFM8w) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 02/12 | [🔴LIVE: ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans](https://youtu.be/mGCKOl2ccwE) | Quang Hiển IDOL | nessuna parola esports nel titolo |
