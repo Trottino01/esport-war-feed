@@ -1086,6 +1086,68 @@ def send_test(cfg: dict) -> int:
     return 0
 
 
+def repost(cfg: dict, state_path: Path, days: float, dry_run: bool = False) -> int:
+    """Rimanda nel canale di adesso le war già pubblicate negli ultimi `days` giorni (dopo un cambio di
+    canale o di server). Lo stato non cambia: il feed poi continua come prima."""
+    webhook = env_value("DISCORD_WEBHOOK_URL")
+    api_key = env_value("YOUTUBE_API_KEY")
+    if not webhook and not dry_run:
+        log("❌ Manca DISCORD_WEBHOOK_URL")
+        return 2
+    if not api_key:
+        log("❌ Serve YOUTUBE_API_KEY per rileggere titolo e canale dei video")
+        return 2
+    state = load_state(state_path)
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+    ids = [k for k, val in (state.get("seen") or {}).items()
+           if isinstance(val, list) and len(val) > 1 and val[0] == "posted" and val[1] >= since]
+    # i video segnati come "non war" per le statistiche (pubblicati per sbaglio) non si rimandano
+    skip = set()
+    try:
+        with open(BASE_DIR / "cerca_attacchi.toml", "rb") as f:
+            for x in (tomllib.load(f).get("attacchi") or {}).get("exclude_videos", []):
+                m = re.search(r"(?:v=|youtu\.be/|^)([\w-]{11})(?![\w-])", str(x).strip())
+                if m:
+                    skip.add(m.group(1))
+    except (OSError, tomllib.TOMLDecodeError):
+        pass
+    ids = [k for k in ids if k not in skip]
+    if not ids:
+        log(f"Nessuna war pubblicata dal {since}: niente da rimandare.")
+        return 0
+    beh = cfg.get("behavior", {})
+    matcher = Matcher(cfg.get("filter", {}), bool(beh.get("match_description", True)),
+                      bool(beh.get("esports_words_in_title_only", True)))
+    info = api_videos(ids, api_key, Quota(state, int(cfg.get("search", {}).get("daily_quota", 9000))))
+    items = []
+    for k in ids:
+        it = info.get(k)
+        if not it:
+            log(f"   salto https://youtu.be/{k}: il video non è più disponibile")
+            continue
+        v = Video(id=k, title="", description="", channel="", channel_id="",
+                  published=parse_dt((it.get("snippet") or {}).get("publishedAt") or datetime.now(timezone.utc).isoformat()),
+                  source="repost")
+        apply_api_info(v, it)
+        v.matched = matcher.check(v)[1]
+        items.append(v.to_pending())
+    items.sort(key=lambda d: d["published"])
+    dcfg = cfg.get("discord", {})
+    log(f"🔁 Rimando {len(items)} war pubblicate dal {since}")
+    for i, item in enumerate(items):
+        if dry_run:
+            log(f"[prova] rimanderei: {item['title']} — https://youtu.be/{item['id']}")
+            continue
+        try:
+            discord_send(webhook, build_payload(item, dcfg))
+        except Exception as e:
+            log(f"❌ Invio a Discord non riuscito: {e} (mandate {i} di {len(items)})")
+            return 1
+        log(f"   ✅ {item['title']}  [{item['channel']}]")
+        time.sleep(2.1)                 # massimo 30 messaggi al minuto per webhook
+    return 0
+
+
 def load_config(path: Path) -> dict:
     try:
         with open(path, "rb") as f:
@@ -1105,12 +1167,16 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="mostra cosa farebbe, senza inviare né salvare")
     ap.add_argument("--test", action="store_true", help="invia un messaggio di prova al canale")
     ap.add_argument("-v", "--verbose", action="store_true", help="spiega anche perché un video è stato scartato")
+    ap.add_argument("--repost", type=float, metavar="GIORNI",
+                    help="rimanda nel canale le war già pubblicate negli ultimi N giorni (es. dopo un cambio di server)")
     args = ap.parse_args()
     VERBOSE = args.verbose
 
     cfg_path, state_path = Path(args.config), Path(args.state)
     if args.test:
         return send_test(load_config(cfg_path))
+    if args.repost:
+        return repost(load_config(cfg_path), state_path, args.repost, args.dry_run)
     if not args.loop:
         return run_once(load_config(cfg_path), state_path, args.dry_run)
 
