@@ -169,7 +169,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/mWQXb4u1iJo) | GEET NEGI | escluso da 'legend league' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (306)
+## Nessuna parola esports nel titolo (308)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -328,6 +328,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [WHO WILL WIN🔥 Friendly Challenge 🔴Live #ClashofClans #livestream #TH19#TH19attackstrategy #liveCOC](https://youtu.be/b0RQFrB9PHs) | Princess of CoC | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 is Just Too Easy.](https://youtu.be/CNx7V6r8ZbQ) | Mxchaniclol | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 LAVALOON GUIDE is HERE⚡️](https://youtu.be/Za3CVFqXOd4) | Clash with kakashi | nessuna parola esports nel titolo |
+| 02/12 | [Town Hall 8 Hybrid Base Design 2026 - Anti 3 Star Meta Layout with Analysis - Clash of Clans #1391](https://youtu.be/dCEgoI4vdEo) | Una Clasher | nessuna parola esports nel titolo |
 | 02/12 | [Town Hall 19 is Impossible / Clash of clans / Coc](https://youtu.be/F5BTo1qH5K4) | PAPA Mogambo. CK | nessuna parola esports nel titolo |
 | 02/12 | [Top 5 Desain Base CWL Terbaik dari Pro Player Clash of Clans](https://youtu.be/Wnn-vtPwax8) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [Tiểu Đội Khinh Khí Cầu Combo TH19 Phá Game Rank Huyền Thoại Clash of clans / Akari Gaming](https://youtu.be/JP0M6hMvh9Q) | Akari Gaming | nessuna parola esports nel titolo |
@@ -414,6 +415,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Iniciando as ligas de clã TH19](https://youtu.be/oTMGGPkwSPI) | Kakashi Coc | nessuna parola esports nel titolo |
 | 02/12 | [India"s Fastest Th19 150 Walls Completed In Just 4 Day..#coc #clashofclans](https://youtu.be/AePKeQI5hpE) | Mr Singh Coc | nessuna parola esports nel titolo |
 | 02/12 | [ISA SA SOLID STRAT NGAYON!! Eto na nga ba ang BEST COMBO sa TH19 ngayon?](https://youtu.be/pD8vhyLKAQs) | Kenn G | nessuna parola esports nel titolo |
+| 02/12 | [INSANE 3-STAR! 🔥 TH19 Max Base Clan War Attack in Tamil / Dragon, Duke, Thrower & Ruin Witch](https://youtu.be/AfPpCg7v7zQ) | S3V Creations | nessuna parola esports nel titolo |
 | 02/12 | [I Tried Sumit007's Army… THIS IS INSANE! 😱](https://youtu.be/j_07LELuClU) | Mr Singh Coc | nessuna parola esports nel titolo |
 | 02/12 | [I Got Shocked! 😱 Supercell Just Dropped This ***** Event! 🔥 Nobody Expected This!](https://youtu.be/eq2A-SY5CAE) | Mr Singh Coc | nessuna parola esports nel titolo |
 | 02/12 | [I Created Easy And Strong Super Bowler Meta For TH 19 (No Squad Army). Revenge Deck+Heroic 🔦 Combo.👇](https://youtu.be/_wDO9nz-tqM) | Pro Clashers | nessuna parola esports nel titolo |
