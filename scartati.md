@@ -443,8 +443,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Dito Hindi Palaging Panalo, Hindi Palaging 3 Star, Ito Ang Mas Challenging Na Laban⚔️🔥](https://youtu.be/1Qx3kVdosLY) | Jun Gaming | nessuna parola esports nel titolo |
 | 02/12 | [Delta Force ගහමු](https://youtu.be/OrXXlKdQYSY) | MS Gaming 360 | nessuna parola esports nel titolo |
 | 02/12 | [Day 2 Soon Max Th19 Walls As Indias First F2p Player..#coc #clashofclans](https://youtu.be/_k6wP3oKofs) | Mr Singh Coc | nessuna parola esports nel titolo |
-| 02/12 | [Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!](https://youtu.be/diRJmAht4bI) | Praby | nessuna parola esports nel titolo |
 | 02/12 | [Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!](https://youtu.be/Yz-GcFPjp6s) | Praby | nessuna parola esports nel titolo |
+| 02/12 | [Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!](https://youtu.be/diRJmAht4bI) | Praby | nessuna parola esports nel titolo |
 | 02/12 | [DJ Set 70](https://youtu.be/sjkmsFohUsk) | Dj Husla | nessuna parola esports nel titolo |
 | 02/12 | [Cómo superar el Desafío de la FORJA FEROZ / Clash Of Clans](https://youtu.be/ZZl4eDr7-5I) | Lord Joshe COC | nessuna parola esports nel titolo |
 | 02/12 | [Comeback kyo nhi ho rha hai. Clash of clans / Coc](https://youtu.be/snZbmwcCh6M) | PAPA Mogambo. CK | nessuna parola esports nel titolo |
