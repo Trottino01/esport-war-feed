@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-02T19:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-02T19:45:34Z",
-  "th19 scrim|": "2026-12-02T19:45:34Z",
-  "th19 war|completed": "2026-12-02T19:45:34Z",
-  "th19|completed": "2026-12-02T19:45:34Z",
-  "th19|live": "2026-12-02T19:45:34Z"
+  "th19 esports|": "2026-12-02T22:45:25Z",
+  "th19 scrim|": "2026-12-02T22:45:25Z",
+  "th19 war|completed": "2026-12-02T22:45:25Z",
+  "th19|completed": "2026-12-02T22:45:25Z",
+  "th19|live": "2026-12-02T22:45:25Z"
  },
  "quota": {
   "day": "2026-12-02",
-  "used": 6073
+  "used": 6574
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1563,6 +1563,12 @@
    "BASE VISITING & LEGEND ATTACK #clashofclans #clashstore #clashsquad #th19 #coc #HayDay #HayDayStore",
    "Warlock Clashing",
    "escluso da 'base visiting'"
+  ],
+  "udf3P8IyhgA": [
+   "2026-12-02",
+   "🔴 DAY 76 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 | TH19 Preparation | Clash of Clans",
+   "Modest Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "ugS_BXO8YvM": [
    "2026-12-02",
@@ -3998,6 +4004,10 @@
    "short",
    "2026-11-24"
   ],
+  "udf3P8IyhgA": [
+   "skip",
+   "2026-12-02"
+  ],
   "ugOYY0weXEs": [
    "short",
    "2026-12-02"
@@ -4224,6 +4234,10 @@
   ],
   "z5SPhFIeF5g": [
    "posted",
+   "2026-12-02"
+  ],
+  "z7sCRqmLbT4": [
+   "short",
    "2026-12-02"
   ],
   "z8QwJoid44A": [

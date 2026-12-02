@@ -112,7 +112,7 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (176)
+## Nessuna parola esports nel titolo (177)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -164,6 +164,7 @@ _nessuno_
 | 02/12 | [🔴 LIVE TH 19 ANGAT KERAS! TOWN HALL BARU, SAATNYA UNJUK KEKUATAN](https://youtu.be/YZSKc8wsaUo) | Richo Stefano | nessuna parola esports nel titolo |
 | 02/12 | [🔴 LIVE TH 19 ANGAT KERAS! TOWN HALL BARU, SAATNYA UNJUK KEKUATAN](https://youtu.be/luc1RGS92-I) | Richo Stefano | nessuna parola esports nel titolo |
 | 02/12 | [🔴 LIVE TH 19 ANGAT KERAS! TOWN HALL BARU, SAATNYA UNJUK KEKUATAN](https://youtu.be/q1tkIaUWoFs) | Richo Stefano | nessuna parola esports nel titolo |
+| 02/12 | [🔴 DAY 76 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 / TH19 Preparation / Clash of Clans](https://youtu.be/udf3P8IyhgA) | Modest Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🔴 Clash of Clans LIVE! TH19 Legend III to Legend II Push 🏆 Dragon + Dragon Rider Attacks!](https://youtu.be/kagljFtNkkk) | Part Time Clasher | nessuna parola esports nel titolo |
 | 02/12 | [🔨 BUILDERS ARE BUSY! 💰 FARM LOOT & UPGRADE EVERYTHING! 🏰 / TH19 LIVE](https://youtu.be/9Vls3aXkmzA) | Enos Explores | nessuna parola esports nel titolo |
 | 02/12 | [🔥LEGEND 2 HITS TH19 LIVE! 😱 / THE RACE TO MAX BEGINS!](https://youtu.be/ZOU3lJYed0w) | Ranaji Gaming | nessuna parola esports nel titolo |
