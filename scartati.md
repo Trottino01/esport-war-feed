@@ -169,7 +169,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/mWQXb4u1iJo) | GEET NEGI | escluso da 'legend league' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (305)
+## Nessuna parola esports nel titolo (306)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -328,6 +328,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [WHO WILL WIN🔥 Friendly Challenge 🔴Live #ClashofClans #livestream #TH19#TH19attackstrategy #liveCOC](https://youtu.be/b0RQFrB9PHs) | Princess of CoC | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 is Just Too Easy.](https://youtu.be/CNx7V6r8ZbQ) | Mxchaniclol | nessuna parola esports nel titolo |
 | 02/12 | [Townhall 19 LAVALOON GUIDE is HERE⚡️](https://youtu.be/Za3CVFqXOd4) | Clash with kakashi | nessuna parola esports nel titolo |
+| 02/12 | [Town Hall 19 is Impossible / Clash of clans / Coc](https://youtu.be/F5BTo1qH5K4) | PAPA Mogambo. CK | nessuna parola esports nel titolo |
 | 02/12 | [Top 5 Desain Base CWL Terbaik dari Pro Player Clash of Clans](https://youtu.be/Wnn-vtPwax8) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [Tiểu Đội Khinh Khí Cầu Combo TH19 Phá Game Rank Huyền Thoại Clash of clans / Akari Gaming](https://youtu.be/JP0M6hMvh9Q) | Akari Gaming | nessuna parola esports nel titolo |
 | 02/12 | [The ULTIMATE Balloon Army Guide for TH15, TH16, TH17, TH18 & TH19 / Clash of Clans!](https://youtu.be/r8fDDLnIMs8) | Sumit 007 | nessuna parola esports nel titolo |
