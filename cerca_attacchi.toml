@@ -23,6 +23,11 @@ town_hall = 19
 # Se erano già nell'archivio, i loro attacchi vengono tolti.
 exclude_videos = [
   # "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+  # pubblicati per sbaglio dal feed il 02/12 (prima della correzione del filtro): non sono war esports
+  "https://www.youtube.com/watch?v=Ab4GbjU8WaA",   # $50 Mini Torneo Th19 (shioN WU CoC)
+  "https://www.youtube.com/watch?v=CGpGsTgSKps",   # Free GoldPass Tournament JOIN NOW (GameLok)
+  "https://www.youtube.com/watch?v=jr_pm-WwYrY",   # JAI NEPAL VS ?? clan war (TEAM JN)
+  "https://www.youtube.com/watch?v=hPWMWok0Bo8",   # 1VS1 subscriber tournament (elcuevas02)
 ]
 
 # Parole che nel TITOLO indicano che non è una guerra (allenamenti, leghe...).
