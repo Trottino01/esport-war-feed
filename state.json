@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-02",
-  "used": 6072
+  "used": 6073
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1968,6 +1968,10 @@
   ],
   "5hkxPZxznuw": [
    "skip",
+   "2026-12-02"
+  ],
+  "5wCglAPnRXU": [
+   "old",
    "2026-12-02"
   ],
   "5wyKC5V898M": [
