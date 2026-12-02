@@ -226,32 +226,6 @@
  "heartbeat": "2026-12-02",
  "last_recheck": "2026-12-02T07:00:27Z",
  "pending": {
-  "2cOx8k43bNU": {
-   "channel": "DEWNS - Clash of Clans",
-   "id": "2cOx8k43bNU",
-   "live": "",
-   "matched": [
-    "cup",
-    "vs"
-   ],
-   "published": "2026-12-01T20:16:02Z",
-   "source": "ricerca 'zeus cup'",
-   "title": "Angel vs TEAM FLEX🏆Zeus Cup⚔️8AM CST",
-   "was_live": true
-  },
-  "7Tqf1JvsPCA": {
-   "channel": "Dj Husla",
-   "id": "7Tqf1JvsPCA",
-   "live": "",
-   "matched": [
-    "vs",
-    "championship"
-   ],
-   "published": "2026-11-30T20:25:03Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "⚔️ Beast Slayer vs 1STVIETNAM 🏆 Spacecity Championship 🕑 10.30 AM EST#clashofclans",
-   "was_live": true
-  },
   "7fq3QJe_K9E": {
    "channel": "LEX - COC",
    "id": "7fq3QJe_K9E",
@@ -263,109 +237,6 @@
    "published": "2026-12-02T06:27:06Z",
    "source": "ricerca 'zeus cup'",
    "title": "🔴 LIVE - Gorkha Rocks 🆚 2wins_vibe | 128ème ZEUS CUP | 600$ | Cast 🇫🇷 | CODE LEX10 !clashchamps",
-   "was_live": true
-  },
-  "8Dw_szyBW6Q": {
-   "channel": "RAHUL PLAYZ",
-   "id": "8Dw_szyBW6Q",
-   "live": "",
-   "matched": [
-    "tournament"
-   ],
-   "published": "2026-12-01T19:22:10Z",
-   "source": "ricerca 'clash of clans tournament' (dirette concluse)",
-   "title": "Grand Challenge League | Clash of Clans Tournament Season  Discussion #clashofclash #tournament",
-   "was_live": true
-  },
-  "9JVdD4Zc_1U": {
-   "channel": "Kenn G",
-   "id": "9JVdD4Zc_1U",
-   "live": "",
-   "matched": [
-    "cup",
-    "championship"
-   ],
-   "published": "2026-12-01T17:15:11Z",
-   "source": "ricerca 'zeus cup'",
-   "title": "Zeus Cup, BWxDSG and Spacecity Championship Cup matches!",
-   "was_live": true
-  },
-  "9o6qTMFwiJU": {
-   "channel": "Mateus Benício",
-   "id": "9o6qTMFwiJU",
-   "live": "",
-   "matched": [
-    "championship"
-   ],
-   "published": "2026-11-30T16:23:54Z",
-   "source": "canale scoperto Mateus Benício",
-   "title": "SPACECITY CHAMPIONSHIP - Week 1: Amigos Pro × Unknow's Sport",
-   "was_live": true
-  },
-  "BuPRiDKd2X4": {
-   "channel": "Geka 25",
-   "id": "BuPRiDKd2X4",
-   "live": "",
-   "matched": [
-    "pro match",
-    "tournament"
-   ],
-   "published": "2026-11-30T05:48:56Z",
-   "source": "ricerca 'th19' (dirette concluse)",
-   "title": "🔴LIVE - TOURNAMENT COC GLOBAL - TH19 PRO MATCH - CLASH OF CLANS",
-   "was_live": true
-  },
-  "DPs21Kg7xMY": {
-   "channel": "DEWNS - Clash of Clans",
-   "id": "DPs21Kg7xMY",
-   "live": "",
-   "matched": [
-    "esports",
-    "cup",
-    "vs"
-   ],
-   "published": "2026-11-29T22:18:23Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "Bяo Esports vs Cristiano eSports🏆TDL Legacy Cup 2.0⚔️9AM CST",
-   "was_live": true
-  },
-  "DdcJBa8GO9k": {
-   "channel": "TrAcky StreAming",
-   "id": "DdcJBa8GO9k",
-   "live": "",
-   "matched": [
-    "esport",
-    "vs",
-    "championship"
-   ],
-   "published": "2026-12-01T03:20:04Z",
-   "source": "ricerca 'clash of clans vs' (dirette concluse)",
-   "title": "CLC Championship 8th Battle Team Stars VS ALK Esport [Group - B] | Clash Of Clans | TrAcky StreAming",
-   "was_live": true
-  },
-  "HE9o9ZOySRQ": {
-   "channel": "Geka 25",
-   "id": "HE9o9ZOySRQ",
-   "live": "",
-   "matched": [
-    "pro match"
-   ],
-   "published": "2026-12-01T18:25:36Z",
-   "source": "ricerca 'th19' (dirette concluse)",
-   "title": "🔴LIVE - JSWFY, TEAM ELEKTROS, SHADOW OF NGAWI, REVENGERS, ETC - TH19 PRO MATCH - CLASH OF CLANS",
-   "was_live": true
-  },
-  "IbEGjbY8RZ8": {
-   "channel": "marinaul war",
-   "id": "IbEGjbY8RZ8",
-   "live": "",
-   "matched": [
-    "vs",
-    "championship"
-   ],
-   "published": "2026-12-01T19:52:58Z",
-   "source": "ricerca 'clash of clans vs' (dirette concluse)",
-   "title": "JSWFY VS TEAM ELEKTROS PELO BW X DSG CHAMPIONSHIP #clashofclans",
    "was_live": true
   },
   "JvfBd7Xnw9g": {
@@ -380,42 +251,6 @@
    "published": "2026-12-02T16:45:00Z",
    "source": "canale scoperto marinaul war",
    "title": "KREWE ESPORTS VS THE SUPREME PELO SPACECITY CHAMPIONSHIP #clashofclans",
-   "was_live": true
-  },
-  "MeC2lgx_JFA": {
-   "channel": "Ace Esports",
-   "id": "MeC2lgx_JFA",
-   "live": "",
-   "matched": [
-    "esports"
-   ],
-   "published": "2026-11-30T12:00:27Z",
-   "source": "ricerca 'coc esports'",
-   "title": "The CRAZIEST Esports Attacks I Have Ever Seen...",
-   "was_live": false
-  },
-  "P1ossf6VduM": {
-   "channel": "Mateus Benício",
-   "id": "P1ossf6VduM",
-   "live": "upcoming",
-   "matched": [
-    "cup"
-   ],
-   "published": "2026-12-02T00:05:41Z",
-   "source": "ricerca 'zeus cup'",
-   "title": "Zeus Cup - Round 128: Balad Sunda  × DRA ATTAC",
-   "was_live": true
-  },
-  "P_Tou5zmfdw": {
-   "channel": "Lord Joshe COC",
-   "id": "P_Tou5zmfdw",
-   "live": "",
-   "matched": [
-    "🆚"
-   ],
-   "published": "2026-11-30T14:43:14Z",
-   "source": "canale scoperto Lord Joshe COC",
-   "title": "COLOMBIA 🆚 COLOMBIA | Vortex Lunatic League",
    "was_live": true
   },
   "Tvx9U3OMT38": {
@@ -469,33 +304,6 @@
    "title": "TH 19 Meta Tournament Begins ....",
    "was_live": true
   },
-  "ba_3VbF_5Ts": {
-   "channel": "clash with DULA",
-   "id": "ba_3VbF_5Ts",
-   "live": "",
-   "matched": [
-    "esports mode",
-    "tournament"
-   ],
-   "published": "2026-11-30T05:39:51Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "Pampori Janaka Grand Tournament - DAY 1 LIVE 🔴 | Esports Mode | 7x Gold Pass  | Clash with DULA",
-   "was_live": true
-  },
-  "bx-P2aJHPA4": {
-   "channel": "Dj Husla",
-   "id": "bx-P2aJHPA4",
-   "live": "",
-   "matched": [
-    "esports",
-    "cup",
-    "vs"
-   ],
-   "published": "2026-11-30T04:06:56Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "⚔️ Q.X.W.L vs RTA ESPORTS 🏆 GeoJump Cup 🕑 10 AM EST#clashofclans",
-   "was_live": true
-  },
   "cHNYcqXpjoE": {
    "channel": "MS Gaming 360",
    "id": "cHNYcqXpjoE",
@@ -507,93 +315,6 @@
    "source": "ricerca 'clash of clans tournament' (dirette concluse)",
    "title": "CLC Championship 5th Battle 𝗦𝗧𝗔𝗥𝗦  v  𝗛𝗨𝗡𝗧𝗘𝗥𝗦 (Group B)",
    "was_live": true
-  },
-  "crUHNlJZZDA": {
-   "channel": "LEX - COC",
-   "id": "crUHNlJZZDA",
-   "live": "",
-   "matched": [
-    "🆚"
-   ],
-   "published": "2026-11-30T18:50:07Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "🔴 LIVE - Team Diablo🆚July Gaming | Week 1 SPACECITY | 250$ | Cast 🇫🇷 | CODE LEX10 !clashchamps",
-   "was_live": true
-  },
-  "d4o-dRwS8Fs": {
-   "channel": "TrAcky StreAming",
-   "id": "d4o-dRwS8Fs",
-   "live": "",
-   "matched": [
-    "vs",
-    "championship"
-   ],
-   "published": "2026-11-30T05:23:05Z",
-   "source": "ricerca 'clash of clans vs' (dirette concluse)",
-   "title": "CLC Championship 7th Battle Cyclones Vs Falcon [Group - C] | Clash Of Clans | TrAcky StreAming.",
-   "was_live": true
-  },
-  "f0rkPlK4IQI": {
-   "channel": "Geka 25",
-   "id": "f0rkPlK4IQI",
-   "live": "",
-   "matched": [
-    "pro match",
-    "tournament"
-   ],
-   "published": "2026-12-01T04:34:16Z",
-   "source": "ricerca 'th19' (dirette concluse)",
-   "title": "🔴LIVE - TOURNAMENT COC GLOBAL - TH19 PRO MATCH - CLASH OF CLANS",
-   "was_live": true
-  },
-  "l9QyUFeXeU0": {
-   "channel": "Ansh_007",
-   "id": "l9QyUFeXeU0",
-   "live": "",
-   "matched": [
-    "cup"
-   ],
-   "published": "2026-12-01T05:59:16Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "GBB Mix Cup Clash of Clans #clashofclans #clashofclanslive #coclivestream #coclive #coc",
-   "was_live": true
-  },
-  "mS2nnChqW30": {
-   "channel": "PAPA Mogambo. CK",
-   "id": "mS2nnChqW30",
-   "live": "",
-   "matched": [
-    "esports mode"
-   ],
-   "published": "2026-11-30T10:00:14Z",
-   "source": "ricerca 'coc esports'",
-   "title": "Secret Army For Esports Mode on Town hall 19 | Clash of clans | Coc",
-   "was_live": false
-  },
-  "n9c3w9b_AW4": {
-   "channel": "clash with DULA",
-   "id": "n9c3w9b_AW4",
-   "live": "",
-   "matched": [
-    "esports mode",
-    "tournament"
-   ],
-   "published": "2026-12-01T05:42:55Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "Pampori Janaka Grand Tournament - DAY 2 LIVE 🔴 | Esports Mode | 7x Gold Pass  | Clash with DULA",
-   "was_live": true
-  },
-  "qFtxH3RvfPE": {
-   "channel": "PsyDuke",
-   "id": "qFtxH3RvfPE",
-   "live": "",
-   "matched": [
-    "esport"
-   ],
-   "published": "2026-12-01T17:01:30Z",
-   "source": "ricerca 'coc esports'",
-   "title": "​TI SVELO I SEGRETI DEL LALO ANALIZZANDO 3 ATTACCHI ESPORT! 🎈🔥 (Clash of Clans)",
-   "was_live": false
   },
   "qNNzKvDv-eY": {
    "channel": "Lord Joshe COC",
@@ -645,46 +366,6 @@
    "published": "2026-12-02T15:45:00Z",
    "source": "ricerca 'zeus cup'",
    "title": "BOOM ACADEMY VS KREWE ESPORTS PELO ZEUS CUP #clashofclans",
-   "was_live": true
-  },
-  "yZtP2GiodXU": {
-   "channel": "elcuevas02",
-   "id": "yZtP2GiodXU",
-   "live": "",
-   "matched": [
-    "esports",
-    "vs"
-   ],
-   "published": "2026-11-29T20:55:02Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "🚨ATAQUES L1🚨+🚨QUANTUM STRIKE VS KRYON✠ESPORTS🚨 | CLASH OF CLANS",
-   "was_live": true
-  },
-  "z5SPhFIeF5g": {
-   "channel": "Dj Husla",
-   "id": "z5SPhFIeF5g",
-   "live": "",
-   "matched": [
-    "esports",
-    "cup",
-    "vs"
-   ],
-   "published": "2026-11-29T15:39:52Z",
-   "source": "ricerca 'clash of clans esports' (dirette concluse)",
-   "title": "⚔️ Q.X.W.L vs RTA ESPORTS 🏆 GeoJump Cup 🕑 10 AM EST#clashofclans",
-   "was_live": true
-  },
-  "zm-C0nuE9ew": {
-   "channel": "Kenn G",
-   "id": "zm-C0nuE9ew",
-   "live": "",
-   "matched": [
-    "cup",
-    "round of 32"
-   ],
-   "published": "2026-11-29T17:03:05Z",
-   "source": "canale scoperto Kenn G",
-   "title": "GeoJump Cup round of 32 matches",
    "was_live": true
   }
  },
@@ -3847,6 +3528,10 @@
    "old",
    "2026-12-02"
   ],
+  "2cOx8k43bNU": [
+   "posted",
+   "2026-12-02"
+  ],
   "2fMZeRkUC_E": [
    "skip",
    "2026-12-02"
@@ -4223,6 +3908,10 @@
    "posted",
    "2026-12-02"
   ],
+  "7Tqf1JvsPCA": [
+   "posted",
+   "2026-12-02"
+  ],
   "7U1ylPzZ0UA": [
    "skip",
    "2026-12-02"
@@ -4265,6 +3954,10 @@
   ],
   "8BqSJMSqqmU": [
    "skip",
+   "2026-12-02"
+  ],
+  "8Dw_szyBW6Q": [
+   "posted",
    "2026-12-02"
   ],
   "8Ioa5rWzRSk": [
@@ -4331,6 +4024,10 @@
    "short",
    "2026-11-24"
   ],
+  "9JVdD4Zc_1U": [
+   "posted",
+   "2026-12-02"
+  ],
   "9MNpCUvwG3s": [
    "skip",
    "2026-12-02"
@@ -4353,6 +4050,10 @@
   ],
   "9mXHqlLCBrs": [
    "skip",
+   "2026-12-02"
+  ],
+  "9o6qTMFwiJU": [
+   "posted",
    "2026-12-02"
   ],
   "9tI1rnXy56k": [
@@ -4523,6 +4224,10 @@
    "old",
    "2026-12-02"
   ],
+  "BuPRiDKd2X4": [
+   "posted",
+   "2026-12-02"
+  ],
   "BzmMHA5oVSg": [
    "skip",
    "2026-12-02"
@@ -4623,6 +4328,10 @@
    "skip",
    "2026-12-02"
   ],
+  "DPs21Kg7xMY": [
+   "posted",
+   "2026-12-02"
+  ],
   "DRxEqab-NSw": [
    "posted",
    "2026-11-29"
@@ -4633,6 +4342,10 @@
   ],
   "DaVHcuds_kk": [
    "skip",
+   "2026-12-02"
+  ],
+  "DdcJBa8GO9k": [
+   "posted",
    "2026-12-02"
   ],
   "DhJcs4gQBJA": [
@@ -4871,6 +4584,10 @@
    "skip",
    "2026-12-02"
   ],
+  "HE9o9ZOySRQ": [
+   "posted",
+   "2026-12-02"
+  ],
   "HFHx8MUW86w": [
    "skip",
    "2026-12-02"
@@ -4953,6 +4670,10 @@
   ],
   "IZ71ckim2oA": [
    "old",
+   "2026-12-02"
+  ],
+  "IbEGjbY8RZ8": [
+   "posted",
    "2026-12-02"
   ],
   "IbLSoO0ASTY": [
@@ -5235,6 +4956,10 @@
    "old",
    "2026-12-02"
   ],
+  "MeC2lgx_JFA": [
+   "posted",
+   "2026-12-02"
+  ],
   "Mh8omPv73YM": [
    "short",
    "2026-12-02"
@@ -5427,6 +5152,10 @@
    "skip",
    "2026-12-02"
   ],
+  "P1ossf6VduM": [
+   "posted",
+   "2026-12-02"
+  ],
   "P4RnzGrIEoE": [
    "short",
    "2026-12-02"
@@ -5461,6 +5190,10 @@
   ],
   "PZ6NuyIcRbE": [
    "old",
+   "2026-12-02"
+  ],
+  "P_Tou5zmfdw": [
+   "posted",
    "2026-12-02"
   ],
   "Pg99lfT2Doc": [
@@ -6407,6 +6140,10 @@
    "old",
    "2026-12-02"
   ],
+  "ba_3VbF_5Ts": [
+   "posted",
+   "2026-12-02"
+  ],
   "bdehplJLRjg": [
    "old",
    "2026-12-02"
@@ -6422,6 +6159,10 @@
   "bw6xLhNPS2c": [
    "short",
    "2026-11-24"
+  ],
+  "bx-P2aJHPA4": [
+   "posted",
+   "2026-12-02"
   ],
   "by-W-bRsHYE": [
    "skip",
@@ -6487,6 +6228,10 @@
    "skip",
    "2026-12-02"
   ],
+  "crUHNlJZZDA": [
+   "posted",
+   "2026-12-02"
+  ],
   "cwGMqd_sBx8": [
    "old",
    "2026-12-02"
@@ -6501,6 +6246,10 @@
   ],
   "d4HKS0Pxt8E": [
    "short",
+   "2026-12-02"
+  ],
+  "d4o-dRwS8Fs": [
+   "posted",
    "2026-12-02"
   ],
   "d6OQPHeb1mA": [
@@ -6673,6 +6422,10 @@
   ],
   "f0J6tJhNqfM": [
    "skip",
+   "2026-12-02"
+  ],
+  "f0rkPlK4IQI": [
+   "posted",
    "2026-12-02"
   ],
   "f3bJrY4IPUM": [
@@ -7059,6 +6812,10 @@
    "skip",
    "2026-12-02"
   ],
+  "l9QyUFeXeU0": [
+   "posted",
+   "2026-12-02"
+  ],
   "lGCzc5H7YpI": [
    "posted",
    "2026-11-24"
@@ -7179,6 +6936,10 @@
    "skip",
    "2026-12-02"
   ],
+  "mS2nnChqW30": [
+   "posted",
+   "2026-12-02"
+  ],
   "mWQXb4u1iJo": [
    "skip",
    "2026-12-02"
@@ -7241,6 +7002,10 @@
   ],
   "n4YSuFhC2zA": [
    "skip",
+   "2026-12-02"
+  ],
+  "n9c3w9b_AW4": [
+   "posted",
    "2026-12-02"
   ],
   "n9e3Ahf-GQE": [
@@ -7421,6 +7186,10 @@
   ],
   "qAngNzkqTA8": [
    "old",
+   "2026-12-02"
+  ],
+  "qFtxH3RvfPE": [
+   "posted",
    "2026-12-02"
   ],
   "qGsROxJNWc0": [
@@ -8075,6 +7844,10 @@
    "old",
    "2026-12-02"
   ],
+  "yZtP2GiodXU": [
+   "posted",
+   "2026-12-02"
+  ],
   "ye34Gt68sLI": [
    "skip",
    "2026-12-02"
@@ -8113,6 +7886,10 @@
   ],
   "z209RqtJyNI": [
    "skip",
+   "2026-12-02"
+  ],
+  "z5SPhFIeF5g": [
+   "posted",
    "2026-12-02"
   ],
   "z5bc-6ZZgBM": [
@@ -8177,6 +7954,10 @@
   ],
   "zkSnSuTqaG4": [
    "skip",
+   "2026-12-02"
+  ],
+  "zm-C0nuE9ew": [
+   "posted",
    "2026-12-02"
   ],
   "zpKqruCwnz8": [

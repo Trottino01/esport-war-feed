@@ -137,12 +137,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [TH19 CUSTOM UNBURNT BASE ! TOP 10 TOWNHALL 19 BASE ! TH19 RANKED + WAR BASE - Clash of Clans](https://youtu.be/PIH8xn1ve48) | Gaming Dynasty | escluso da 'ranked' |
 | 02/12 | [TH17 Ranked + L2 TH19 in Clash of Clans](https://youtu.be/5yE-arKYRhw) | TheyComing | escluso da 'ranked' |
 | 02/12 | [Smashing Legend League II with Super Yetis! ⚡❄️ / Clash With Dula](https://youtu.be/912I3bjcB-Q) | clash with DULA | escluso da 'legend league' |
-| 02/12 | [Shorts🔴live 🏰 SUBSCRIBER BASE VISIT / Clash of Clans](https://youtu.be/n4YSuFhC2zA) | PB 84 GAMER | escluso da 'base visit' |
 | 02/12 | [Shorts🔴live 🏰 SUBSCRIBER BASE VISIT / Clash of Clans](https://youtu.be/5Ofagp8CqZc) | PB 84 GAMER | escluso da 'base visit' |
+| 02/12 | [Shorts🔴live 🏰 SUBSCRIBER BASE VISIT / Clash of Clans](https://youtu.be/n4YSuFhC2zA) | PB 84 GAMER | escluso da 'base visit' |
 | 02/12 | [Shorts🔴live 50 VS 50 War & Push: "Non-Stop Clan War & Legend League Push 🔥 PB 84 GAMER / CoC Live](https://youtu.be/8BqSJMSqqmU) | PB 84 GAMER | escluso da 'legend league' |
 | 02/12 | [Shorts🔴live 50 VS 50 War & Push: "Non-Stop Clan War & Legend League Push 🔥 PB 84 GAMER / CoC Live](https://youtu.be/VGbHS27EEGo) | PB 84 GAMER | escluso da 'legend league' |
-| 02/12 | [Shorts🔴live 50 VS 50 War & Push: "Non-Stop Clan War & Legend League Push 🔥 PB 84 GAMER / CoC Live](https://youtu.be/prNIw5GvnyQ) | PB 84 GAMER | escluso da 'legend league' |
 | 02/12 | [Shorts🔴live 50 VS 50 War & Push: "Non-Stop Clan War & Legend League Push 🔥 PB 84 GAMER / CoC Live](https://youtu.be/ifVeNy3EMm8) | PB 84 GAMER | escluso da 'legend league' |
+| 02/12 | [Shorts🔴live 50 VS 50 War & Push: "Non-Stop Clan War & Legend League Push 🔥 PB 84 GAMER / CoC Live](https://youtu.be/prNIw5GvnyQ) | PB 84 GAMER | escluso da 'legend league' |
 | 02/12 | [SCENERY GIVEAWAY 🎁 + TH19 FARMING & BASE VISITS / Clash of Clans LIVE](https://youtu.be/1OxpSTgm7js) | ClashWithZack | escluso da 'farming' |
 | 02/12 | [Road to Legend League Begins..#coc #clashofclans](https://youtu.be/MFmRSajhwAw) | Mr Singh Coc | escluso da 'legend league' |
 | 02/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#20)](https://youtu.be/hsuUrem8oXQ) | Franche | escluso da 'ranked' |
@@ -204,13 +204,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🚨¡EL SPAM MÁS FÁCIL Y RÁPIDO de TH19!🔥/ CLASH OF CLANS](https://youtu.be/cb3_an4XMOQ) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡EL EJÉRCITO MÁS ROTO DE TH19!😱/ CLASH OF CLANS](https://youtu.be/rXEtu3utvtI) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨¡DEFIENDE MÁS Y SUBE DE LIGA!🔥MEJORES DISEÑOS / CLASH OF CLANS](https://youtu.be/cURpycOBf0U) | elcuevas02 | nessuna parola esports nel titolo |
-| 02/12 | [🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠](https://youtu.be/OQPzeIeTLHU) | DEWNS - Clash of Clans | nessuna parola esports nel titolo |
 | 02/12 | [🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠](https://youtu.be/3fZ9y69iwBs) | DEWNS - Clash of Clans | nessuna parola esports nel titolo |
+| 02/12 | [🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠](https://youtu.be/OQPzeIeTLHU) | DEWNS - Clash of Clans | nessuna parola esports nel titolo |
 | 02/12 | [🚨PROBANDO FB DRAGLALO de STARS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/HkoDc1f4FzI) | elcuevas02 | nessuna parola esports nel titolo |
-| 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/SGxg1rKVT5k) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/JphW7bTy-vs) | elcuevas02 | nessuna parola esports nel titolo |
-| 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/Wi7SHfSkoRA) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/R5sl10UtpJQ) | elcuevas02 | nessuna parola esports nel titolo |
+| 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/SGxg1rKVT5k) | elcuevas02 | nessuna parola esports nel titolo |
+| 02/12 | [🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 / CLASH OF CLANS #update](https://youtu.be/Wi7SHfSkoRA) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨ATAQUES LEYENDA 1 ¿SPAM VIABLE?🚨 / CLASH OF CLANS](https://youtu.be/1--j8rmYs4o) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨ATAQUES LEYENDA 1 + DESAFÍOS CON EL CHAT🚨 / CLASH OF CLANS](https://youtu.be/guea_pYzFHY) | elcuevas02 | nessuna parola esports nel titolo |
 | 02/12 | [🚨 LIMITED GIVEAWAY + TH19 UPGRADE LIVE! Join Before It Ends! / CoC](https://youtu.be/f8jqmYT-S-s) | Hey Supriyo | nessuna parola esports nel titolo |
@@ -221,8 +221,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔴(LIVE) War Klasik / Clash of Clans](https://youtu.be/8NConZc9AxE) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [🔴(LIVE) War Klasik / Clash of Clans](https://youtu.be/Luh_qXMI4fk) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [🔴(LIVE) War Klasik / Clash of Clans](https://youtu.be/gME0kGNu7bg) | Aan Kancil | nessuna parola esports nel titolo |
-| 02/12 | [🔴(LIVE) War Klasik TH19 / Clash of Clans](https://youtu.be/jWCP8Ahsej4) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [🔴(LIVE) War Klasik TH19 / Clash of Clans](https://youtu.be/NYuD1V5P1aU) | Aan Kancil | nessuna parola esports nel titolo |
+| 02/12 | [🔴(LIVE) War Klasik TH19 / Clash of Clans](https://youtu.be/jWCP8Ahsej4) | Aan Kancil | nessuna parola esports nel titolo |
 | 02/12 | [🔴VISITANDO ALDEAS EN DIRECTO / GRUPO: COMUNIDAD SPLY97](https://youtu.be/uS_XzqAVcn0) | Sply 97 | nessuna parola esports nel titolo |
 | 02/12 | [🔴VISITANDO ALDEAS EN DIRECTO / GRUPO: COMUNIDAD SPLY97](https://youtu.be/y9JobrEmNyg) | Sply 97 | nessuna parola esports nel titolo |
 | 02/12 | [🔴VISITANDO ALDEAS EN DIRECTO Y ABRIENDO INSCRIPCIONES CLASSIC LEAGUE](https://youtu.be/EwoCGceOWhY) | Sply 97 | nessuna parola esports nel titolo |
@@ -480,9 +480,9 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Chillerka z TH19 - budujemy wioche na legendę xD](https://youtu.be/VpIA0CKZDGw) | Klektro | nessuna parola esports nel titolo |
 | 02/12 | [Chill Clash of Clans stream #clashofclans #gaming](https://youtu.be/66LS7Lv_vrg) | JS IS LIVE ... | nessuna parola esports nel titolo |
 | 02/12 | [CRICKET 07 LIVE 🇦🇺 / AUSTRALIA LEGENDS / NZ & ZIMBABWE TOUR](https://youtu.be/NZj8CEfMujo) | RAHUL PLAYZ | nessuna parola esports nel titolo |
-| 02/12 | [CLASH OF CLANS LIVE GIVEAWAY! 🎁 UNLOCK AT 1K SUBS 🔥 / #ClashOfClans #livestream #giveaway](https://youtu.be/Bp4DUGVrD4I) | RAHUL PLAYZ | nessuna parola esports nel titolo |
-| 02/12 | [CLASH OF CLANS LIVE GIVEAWAY! 🎁 UNLOCK AT 1K SUBS 🔥 / #ClashOfClans #livestream #giveaway](https://youtu.be/8a5j1pTZv3E) | RAHUL PLAYZ | nessuna parola esports nel titolo |
 | 02/12 | [CLASH OF CLANS LIVE GIVEAWAY! 🎁 UNLOCK AT 1K SUBS 🔥 / #ClashOfClans #livestream #giveaway](https://youtu.be/1ZBQmmOnb78) | RAHUL PLAYZ | nessuna parola esports nel titolo |
+| 02/12 | [CLASH OF CLANS LIVE GIVEAWAY! 🎁 UNLOCK AT 1K SUBS 🔥 / #ClashOfClans #livestream #giveaway](https://youtu.be/8a5j1pTZv3E) | RAHUL PLAYZ | nessuna parola esports nel titolo |
+| 02/12 | [CLASH OF CLANS LIVE GIVEAWAY! 🎁 UNLOCK AT 1K SUBS 🔥 / #ClashOfClans #livestream #giveaway](https://youtu.be/Bp4DUGVrD4I) | RAHUL PLAYZ | nessuna parola esports nel titolo |
 | 02/12 | [CLASH OF CLANS LIVE GIVEAWAY! 🎁 UNLOCK AT 1K SUBS 🔥 / #ClashOfClans #livestream #Giveaway](https://youtu.be/1N1yjcuYkN8) | RAHUL PLAYZ | nessuna parola esports nel titolo |
 | 02/12 | [CLASH OF CLANS 🏆 CWL Recruitment 2026 / Join Our Team & Win a Special Gift! 🔥 @clashofclans #coc](https://youtu.be/zbvkSRgD6GY) | RAHUL PLAYZ | nessuna parola esports nel titolo |
 | 02/12 | [CLASH OF CLAN LIVE WITH MARIYA MALU /GIVEAWAY/ROCKET SPEAR/#mjgaming #supercellpartner #clashofclans](https://youtu.be/Ge_L-yIF-pY) | MJ GAMING | nessuna parola esports nel titolo |
