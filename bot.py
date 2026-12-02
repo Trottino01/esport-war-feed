@@ -69,6 +69,10 @@ TH_LEVEL_RE = re.compile(
     r"(?<![A-Za-zÀ-ÿА-Яа-я])(?:th|town\s*hall|hdv|h[oô]tel\s*de\s*ville|ayuntamiento|rathaus|cv|centro\s*de\s*vila"
     r"|belediye\s*binas[ıi]|тх|ратуша|タウンホール|大本[营營])\s*[-:]?\s*(1\d|20)(?!\d)"
     r"|(?<!\d)(1\d|20)\s*(?:本|홀|레벨)", re.I)
+# Quanti giocatori per squadra, scritto nel titolo: "15v15", "10 vs 10", "30x30", "1VS1" (stesso numero
+# dai due lati; "3 vs 2" può essere un punteggio e non conta). Le war esports sono 5 contro 5.
+TEAM_SIZE_RE = re.compile(
+    r"(?<![\d.:/])(\d{1,2})\s*(?:vs\.?|v|x|×|🆚|on|contro|contra|contre|gegen|lawan|対|대|对)\s*(\d{1,2})(?![\d.:/%])", re.I)
 # Da sole non bastano ("40 vs 40 clan war", "Super Bowler vs Super Yeti"): serve anche il TH19 scritto
 DEFAULT_WEAK_WORDS = ["vs", "versus", "🆚"]
 # Il gioco nominato da qualche parte (titolo, descrizione, tag o nome del canale)
@@ -654,6 +658,7 @@ class Matcher:
         self.game = compile_keywords(fcfg.get("game_keywords") or DEFAULT_GAME_WORDS)
         self.weak = {w for w, _ in compile_keywords(fcfg.get("weak_keywords", DEFAULT_WEAK_WORDS))}
         self.town_hall = int(fcfg.get("town_hall", 19))
+        self.team_size = int(fcfg.get("team_size", 5))
         since = fcfg.get("th19_since")
         self.since = parse_dt(since) if since else None
         self.match_description = match_description
@@ -671,6 +676,9 @@ class Matcher:
         bad = [w for w, p in self.exclude if p.search(title)]
         if bad:
             return False, [], f"escluso da '{bad[0]}'"
+        sizes = sorted({int(a) for a, b in TEAM_SIZE_RE.findall(title) if a == b and int(a) != self.team_size})
+        if sizes:
+            return False, [], f"war {sizes[0]}v{sizes[0]}, non {self.team_size}v{self.team_size}"
         hits = [w for w, p in self.esports if p.search(esports_text)]
         hits = [h for h in hits if not any(h != o and h in o for o in hits)]  # niente doppioni
         if v.forward_all:
@@ -1092,8 +1100,9 @@ def send_test(cfg: dict) -> int:
 
 
 def repost(cfg: dict, state_path: Path, days: float, dry_run: bool = False) -> int:
-    """Rimanda nel canale di adesso le war già pubblicate negli ultimi `days` giorni (dopo un cambio di
-    canale o di server). Lo stato non cambia: il feed poi continua come prima."""
+    """Rimanda nel canale di adesso le war già pubblicate uscite negli ultimi `days` giorni (dopo un cambio
+    di canale o di server). Ogni video ripassa il filtro di adesso: quelli che oggi verrebbero scartati non si
+    rimandano. Lo stato non cambia: il feed poi continua come prima. Con dry_run fa solo l'elenco."""
     webhook = env_value("DISCORD_WEBHOOK_URL")
     api_key = env_value("YOUTUBE_API_KEY")
     if not webhook and not dry_run:
@@ -1103,7 +1112,11 @@ def repost(cfg: dict, state_path: Path, days: float, dry_run: bool = False) -> i
         log("❌ Serve YOUTUBE_API_KEY per rileggere titolo e canale dei video")
         return 2
     state = load_state(state_path)
-    since = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(days=days)
+    # pubblicati dal bot in questo periodo o dopo (un video uscito in questi giorni non può essere stato
+    # pubblicato prima); poi conta la data del video
+    since = cutoff.date().isoformat()
     ids = [k for k, val in (state.get("seen") or {}).items()
            if isinstance(val, list) and len(val) > 1 and val[0] == "posted" and val[1] >= since]
     # i video segnati come "non war" per le statistiche (pubblicati per sbaglio) non si rimandano
@@ -1118,11 +1131,18 @@ def repost(cfg: dict, state_path: Path, days: float, dry_run: bool = False) -> i
         pass
     ids = [k for k in ids if k not in skip]
     if not ids:
-        log(f"Nessuna war pubblicata dal {since}: niente da rimandare.")
+        log(f"Nessuna war da rimandare uscita dopo il {since}.")
         return 0
     beh = cfg.get("behavior", {})
     matcher = Matcher(cfg.get("filter", {}), bool(beh.get("match_description", True)),
                       bool(beh.get("esports_words_in_title_only", True)))
+    flags = {}
+    for ch in cfg.get("channels", []):
+        cid = ch.get("id") or (resolve_handle(ch["handle"], state, api_key) if ch.get("handle") else None)
+        if cid:
+            flags[cid] = (bool(ch.get("clash_only", True)), bool(ch.get("forward_all", False)))
+    known = set(state.get("auto_channels") or {})
+    game = state.get("channel_game") or {}
     info = api_videos(ids, api_key, Quota(state, int(cfg.get("search", {}).get("daily_quota", 9000))))
     items = []
     for k in ids:
@@ -1131,25 +1151,38 @@ def repost(cfg: dict, state_path: Path, days: float, dry_run: bool = False) -> i
             log(f"   salto https://youtu.be/{k}: il video non è più disponibile")
             continue
         v = Video(id=k, title="", description="", channel="", channel_id="",
-                  published=parse_dt((it.get("snippet") or {}).get("publishedAt") or datetime.now(timezone.utc).isoformat()),
+                  published=parse_dt((it.get("snippet") or {}).get("publishedAt") or now.isoformat()),
                   source="repost")
         apply_api_info(v, it)
-        v.matched = matcher.check(v)[1]
+        if v.published < cutoff:
+            continue                                  # uscito prima del periodo scelto
+        v.trusted_clash, v.forward_all = flags.get(v.channel_id, (False, False))
+        v.esports_channel = v.channel_id in known
+        v.coc_channel = bool((game.get(v.channel_id) or [False])[0])
+        ok, hits, why = matcher.check(v)
+        if not ok:
+            log(f"   salto ({why}): {v.title}  [{v.channel}]")
+            continue
+        v.matched = hits
         items.append(v.to_pending())
     items.sort(key=lambda d: d["published"])
     dcfg = cfg.get("discord", {})
-    log(f"🔁 Rimando {len(items)} war pubblicate dal {since}")
+    log(f"🔁 {'Rimanderei' if dry_run else 'Rimando'} {len(items)} war uscite dopo il "
+        f"{cutoff.astimezone().strftime('%d/%m %H:%M')}")
     for i, item in enumerate(items):
+        when = parse_dt(item["published"]).astimezone().strftime("%d/%m %H:%M")
         if dry_run:
-            log(f"[prova] rimanderei: {item['title']} — https://youtu.be/{item['id']}")
+            log(f"   • {when}  {item['title']}  [{item['channel']}]  https://youtu.be/{item['id']}")
             continue
         try:
             discord_send(webhook, build_payload(item, dcfg))
         except Exception as e:
             log(f"❌ Invio a Discord non riuscito: {e} (mandate {i} di {len(items)})")
             return 1
-        log(f"   ✅ {item['title']}  [{item['channel']}]")
+        log(f"   ✅ {when}  {item['title']}  [{item['channel']}]")
         time.sleep(2.1)                 # massimo 30 messaggi al minuto per webhook
+    if dry_run and items:
+        log("ℹ️  Solo elenco: non ho mandato niente. Per mandarle rilancia togliendo la spunta \"solo elenco\".")
     return 0
 
 
