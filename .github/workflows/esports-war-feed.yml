@@ -13,6 +13,10 @@ on:
         description: "Invia solo un messaggio di prova nel canale"
         type: boolean
         default: false
+      repost_days:
+        description: "Rimanda nel canale le war già pubblicate negli ultimi N giorni (es. 7). Vuoto = giro normale"
+        type: string
+        default: ""
 
 permissions:
   contents: write         # serve per salvare state.json (i video già inoltrati)
@@ -40,7 +44,13 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: python bot.py ${{ inputs.test && '--test' || '' }}
+          REPOST_DAYS: ${{ inputs.repost_days }}
+        run: |
+          if [ -n "$REPOST_DAYS" ]; then
+            python bot.py --repost "$REPOST_DAYS"
+          else
+            python bot.py ${{ inputs.test && '--test' || '' }}
+          fi
 
       - name: Salva lo stato
         if: always()
