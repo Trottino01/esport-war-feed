@@ -170,7 +170,7 @@ def stream_info(url, cookies=None):
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                     "-of", "default=nw=1:nk=1", url], capture_output=True, text=True).stdout or 0)
         return {"src": url, "headers": {}, "duration": dur, "title": Path(url).stem, "channel": "",
-                "live": False, "date": ""}
+                "live": False, "date": "", "start": None}
     import yt_dlp                                         # solo nella raccolta (nel workflow è installato)
     opts = {"quiet": True, "no_warnings": True, "skip_download": True, "noplaylist": True,
             "format": "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]/bv*/b"}
@@ -185,12 +185,15 @@ def stream_info(url, cookies=None):
             raise Blocked(msg) from None
         raise
     live = info.get("is_live") or info.get("live_status") in ("is_live", "is_upcoming", "post_live")
+    # diretta finita: quando è iniziata (serve a riconoscere lo stesso attacco trasmesso da più canali)
+    start = info.get("release_timestamp") if info.get("live_status") == "was_live" or info.get("was_live") else None
     src = info.get("url")
     if not src and info.get("requested_formats"):
         src = info["requested_formats"][0].get("url")
     return {"src": src, "headers": info.get("http_headers") or {}, "duration": float(info.get("duration") or 0),
             "title": info.get("title") or "", "channel": info.get("channel") or info.get("uploader") or "",
-            "live": bool(live), "date": info.get("upload_date") or "", "description": info.get("description") or ""}
+            "live": bool(live), "date": info.get("upload_date") or "", "description": info.get("description") or "",
+            "start": int(start) if start else None}
 
 
 YTDL_FORMAT = "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]/bv*/b"
@@ -941,6 +944,28 @@ def war_feed_videos(state_path: Path):
     return [v for v, _ in sorted(out, key=lambda x: x[1], reverse=True)]
 
 
+def backfill_starts(ai: AttackIndex, cookies, days, deadline, limit=30):
+    """Ora d'inizio delle dirette già analizzate prima che il bot la salvasse (solo le informazioni del video,
+    niente download): serve a riconoscere lo stesso attacco trasmesso da più canali."""
+    import statistiche as st
+    vids = ai.meta["videos"]
+    todo = [k for k, v in vids.items() if v.get("status") == "done" and "start" not in v and st.video_recent(v, days)]
+    n = 0
+    for k in todo[:limit]:
+        if time.time() > deadline:
+            break
+        try:
+            vids[k]["start"] = stream_info(vids[k]["url"], cookies).get("start")
+        except Blocked:
+            break
+        except Exception:
+            vids[k]["start"] = None
+        ai.changed = True
+        n += 1
+    if n:
+        log(f"🕒 Ora d'inizio letta per {n} dirette già in archivio ({max(0, len(todo) - n)} restano)")
+
+
 def collect(ai: AttackIndex, acfg, state_path: Path):
     """Aggiunge alla coda i video nuovi."""
     vids = ai.meta["videos"]
@@ -1026,6 +1051,8 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
         if todo_stats:
             log(f"📊 Eserciti da leggere nei video già analizzati: {len(todo_stats)}")
         order += todo_stats
+    if st:
+        backfill_starts(ai, cookies, stats_days, time.time() + 3 * 60)
     done = started = 0
     for k in order:
         if time.time() > t_end - 6 * 60:                  # meno di 6 minuti: non vale la pena scaricare
@@ -1046,7 +1073,7 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             log(f"⚠️  {v['url']}: non leggibile ({str(e)[:120]})")
             continue
         v.update(title=info["title"] or v.get("title", ""), channel=info["channel"], duration=info["duration"],
-                 date=info["date"], desc_th=th_levels(info.get("description", "")))
+                 date=info["date"], desc_th=th_levels(info.get("description", "")), start=info.get("start"))
         why = not_wanted(v, th, not_war)
         if why:                                           # TH sbagliato o non è una guerra: niente download
             clear_segments(ai, k)
