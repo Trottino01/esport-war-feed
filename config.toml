@@ -94,6 +94,11 @@ exclude_in_title = [
   "base visit", "base visits", "base visiting",
   # "vs" usato per confronti tra livelli, non tra squadre
   "vs th18", "vs th17", "vs th16", "vs th 18", "th18 vs", "th17 vs",
+  # video che parlano di esports ma non sono una partita (analisi, discussioni, guide)
+  "analisi", "analizzando", "analizzo", "analysis", "analyzing", "analysing", "analizando", "análisis",
+  "análise", "analise", "breakdown", "discussion", "discussione", "discusión", "discussão",
+  "segreti", "secretos", "segredos", "tutorial", "guida", "guide", "guía", "how to",
+  "reaction", "reacting", "podcast", "tier list", "prediction", "predictions", "pronostici", "explained",
 ]
 
 [search]
