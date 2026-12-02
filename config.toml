@@ -19,6 +19,11 @@ skip_shorts          = true   # scarta gli YouTube Shorts
 min_duration_minutes = 4      # solo con chiave API: scarta i video più corti (le dirette non vengono toccate)
 match_description    = true   # cerca il TH19 anche in descrizione e tag
 esports_words_in_title_only = true   # le parole esports contano SOLO nel titolo (descrizioni piene di hashtag #esports)
+auto_follow          = true   # un canale che trasmette una war esports viene seguito da solo (feed RSS, gratis)
+auto_follow_days     = 30     # ...e smette di esserlo dopo tanti giorni senza war esports
+auto_follow_max      = 80     # massimo di canali scoperti seguiti insieme
+recheck_hours        = 6      # i video scartati da poco si riguardano ogni tot ore (le dirette cambiano titolo)
+recheck_days         = 2      # ...per quanti giorni dopo lo scarto (0 ore = spento)
 
 [filter]
 # Un video viene inoltrato se:
@@ -48,8 +53,12 @@ esports_keywords = [
   "quarterfinal", "quarterfinals", "quarter final", "semifinal", "semifinals", "semi final",
   "grand final", "grand finals", "playoff", "playoffs", "group stage", "bracket",
   "🆚", "vs", "versus",          # chi contro chi (es. "VEXX vs TEAM WINTER")
-  # Togli il # qui sotto se vuoi anche questi (più rumore):
-  # "tournament", "torneo", "torneio", "tournoi", "turnier", "турнир", "大会", "比赛", "대회",
+  "championship", "qualifier", "qualifiers",
+  # partite di squadre pro trasmesse dai caster (es. "TH19 PRO MATCH", Zeus Cup "MATCH STREAM")
+  "pro match", "pro matches", "match stream", "esports match",
+  # tornei in più lingue (i KOTH e i mini tornei tra amici sono esclusi più sotto)
+  "tournament", "tournaments", "torneo", "tornei", "torneio", "tournoi", "turnier", "turnamen",
+  "giải đấu", "турнир", "大会", "比赛", "대회",
 ]
 
 # TH19 scritto nei modi più comuni, anche in altre lingue
@@ -59,29 +68,54 @@ clash_keywords = [
   "ратуша 19", "тх19", "тх 19", "19本", "大本营19", "19홀", "19레벨",
 ]
 
+# Dal lancio del TH19 in modalità esports si gioca solo col TH19, ma molte partite di tornei non lo
+# scrivono ("Angel vs TEAM FLEX 🏆 Zeus Cup"). Per i video pubblicati da questo giorno in poi basta
+# che si parli di Clash of Clans (titolo, descrizione, tag o nome del canale): vedi game_keywords.
+th19_since = "2026-11-24"
+game_keywords = [
+  "clash of clans", "clashofclans", "clash of clan", "coc", "#coc", "クラクラ", "クラッシュオブクラン",
+  "部落冲突", "部落衝突", "클래시 오브 클랜", "클래시오브클랜", "클오클", "клеш оф кланс", "клэш оф кланс",
+]
+
 # Cercate SOLO nel titolo (nelle descrizioni compaiono spesso per sponsor e link)
 exclude_in_title = [
   "clash royale", "brawl stars", "squad busters", "boom beach", "hay day",
   "#shorts", "builder base", "legend league", "legends league", "ranked",
   "trophy push", "farming", "base link", "base links",
+  # tornei che non sono war esports
+  "koth", "king of the hill", "mini tournament", "base visit", "base visits", "base visiting",
   # "vs" usato per confronti tra livelli, non tra squadre
   "vs th18", "vs th17", "vs th16", "vs th 18", "th18 vs", "th17 vs",
 ]
 
 [search]
-# Ricerca su TUTTO YouTube, concentrata sulle LIVE (dirette concluse e in corso),
-# in tutte le lingue: si cerca "th19", che quasi tutti scrivono così.
-# OBBLIGATORIO: senza il segreto YOUTUBE_API_KEY il bot non trova nulla.
-# Ogni pagina di risultati costa 100 unità; il limite gratuito è 10.000 al giorno.
-# Qui: 10 pagine ogni 3 ore = 8.000 unità al giorno.
+# Ricerca su TUTTO YouTube (serve il segreto YOUTUBE_API_KEY), in tutte le lingue.
+# Ogni query ha il suo intervallo (every_hours) e riparte da dove era arrivata l'ultima volta,
+# meno lookback_hours (le dirette programmate a volte compaiono in ritardo).
+# Ogni pagina di risultati costa 100 unità; il limite gratuito è 10.000 al giorno: daily_quota
+# ferma il bot prima (le query rimandate recuperano da sole il giorno dopo).
+# I canali che trasmettono una war esports vengono poi seguiti da soli (auto_follow, gratis):
+# la ricerca serve soprattutto a scoprirli.
 enabled     = true
-every_hours = 3
+every_hours = 3            # intervallo delle query che non ne hanno uno proprio
+daily_quota = 9000
 queries = [
-  { q = "th19", event = "completed", pages = 4 },      # VOD delle live concluse (fino a 200)
-  { q = "th19 war", event = "completed", pages = 2 },  # VOD delle live di guerra
-  { q = "th19", event = "live", pages = 2 },           # live in corso (il link diventa il VOD)
-  "th19 esports",                                      # video normali con "esports" (es. scrim caricate)
-  "th19 scrim",
+  # Chi scrive "TH19" nel titolo (la maggior parte)
+  { q = "th19", event = "completed", pages = 3 },                       # VOD delle dirette concluse
+  { q = "th19", event = "live", pages = 1, every_hours = 2 },           # dirette in corso
+  { q = "th19 esports", every_hours = 6 },                              # video normali (es. scrim caricate)
+  { q = "th19 scrim", every_hours = 12 },
+  # Partite di tornei SENZA "TH19" nel titolo (es. "Angel vs TEAM FLEX 🏆 Zeus Cup")
+  { q = "clash of clans esports", event = "completed", pages = 2, every_hours = 4, lookback_hours = 24 },
+  { q = "clash of clans vs", event = "completed", pages = 2, every_hours = 4, lookback_hours = 24 },
+  { q = "coc esports", every_hours = 8, lookback_hours = 24 },
+  { q = "zeus cup", pages = 2, every_hours = 6, lookback_hours = 72 },  # torneo in corso: cambia nome quando finisce
+  { q = "clash of clans tournament", event = "completed", every_hours = 8, lookback_hours = 24 },
+  { q = "torneo clash of clans", event = "completed", every_hours = 12, lookback_hours = 24 },
+  { q = "torneio clash of clans", event = "completed", every_hours = 12, lookback_hours = 24 },
+  { q = "tournoi clash of clans", event = "completed", every_hours = 12, lookback_hours = 24 },
+  { q = "turnamen coc", event = "completed", every_hours = 12, lookback_hours = 24 },
+  { q = "クラクラ 大会", every_hours = 12, lookback_hours = 24 },
 ]
 # relevance_language = "en"
 
