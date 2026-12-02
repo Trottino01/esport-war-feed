@@ -45,7 +45,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [CANDRATAMA + GALLANT (ZEUS) vs AQSOL + SALIM WIYONO (SPARTAN) B #116 HUNDRED PANGKORMAR CUP 2026](https://youtu.be/J_LqAgQM5eE) | SuperB13ud SuperBStories | non è TH19 / Clash of Clans |
 | 02/12 | [40 vs 40 war highlights / Malayalees vs Gansiya 3 #clashofclans #clashofclans](https://youtu.be/dTd0cFS0x-0) | Punnakkadan Gaming | war 40v40, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (121)
+## Esclusi da una parola di exclude_in_title (122)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -78,6 +78,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔴 Clash of Clans Live / Day 90: Base Visit & TH17 vs TH18, TH19 Attack! 🔥🏰](https://youtu.be/z0PjwkR7UBw) | CoC Gaming Anil | escluso da 'base visit' |
 | 02/12 | [🔴 Clash of Clans Live Ranked Gameplay & Base Visit - தமிழ்🔥#clashofclanslive #decemberupdate #live](https://youtu.be/vYlQZGlQ9Go) | SN ClashFire | escluso da 'ranked' |
 | 02/12 | [🔴 Clash of Clans LIVE ⚔️ / War Attacks / Trophy Push / Hindi / BotHunterLive](https://youtu.be/j_VBOIHGUqE) | BotHunterLive | escluso da 'trophy push' |
+| 02/12 | [🔴 COC LIVE Day 246 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/IcerffYM2Ks) | Choton Mukherje | escluso da 'ranked' |
 | 02/12 | [🔴 COC LIVE Day 245 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Farming](https://youtu.be/HFHx8MUW86w) | Choton Mukherje | escluso da 'ranked' |
 | 02/12 | [🔴 COC LIVE Day 244 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Shadow Scenery Giveaway](https://youtu.be/Xhpoqt1KuD4) | Choton Mukherje | escluso da 'ranked' |
 | 02/12 | [🔴 COC LIVE Day 243 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Shadow Scenery Giveaway](https://youtu.be/VYjnq26kcuc) | Choton Mukherje | escluso da 'ranked' |
@@ -171,7 +172,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (302)
+## Nessuna parola esports nel titolo (306)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -277,6 +278,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [🔥 COC LIVE 🔴 / Clash of Clans Live Gameplay / TH19 Attack & Base Building / Road to Legends](https://youtu.be/XR3HajzSFTc) | SPACE GAMING | nessuna parola esports nel titolo |
 | 02/12 | [🔥 CLASH OF CLANS TH19 × BGMI LIVE 🔥 / இரண்டுமே இன்று! 😈 / ALPHA DEVEN LIVE #landscape](https://youtu.be/DtxIxSGZ954) | AlphaDevenLIVE | nessuna parola esports nel titolo |
 | 02/12 | [🔥 CLASH OF CLANS TH19 × BGMI LIVE 🔥 / இரண்டுமே இன்று! 😈 / ALPHA DEVEN LIVE #landscape](https://youtu.be/wpTd68OzQR0) | AlphaDevenLIVE | nessuna parola esports nel titolo |
+| 02/12 | [🔥 1st CWL of TH19 IS HERE! 😱🔥 COC HARDCORE / ROAD TO 1K Subscribers ❤️ / Day16 LIVE](https://youtu.be/ej7MiMdC3vw) | BRAVO Gaming | nessuna parola esports nel titolo |
 | 02/12 | [💔¡HASTA SIEMPRE! - EL TH19 ACABÓ con los LANCEROS: EL FIN de una ERA](https://youtu.be/cMVcHMZkgrE) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [👑CLASH OF CLANS TH1 TO TH19🔥/ஆரம்பம் முதல் உச்சம் வரை!☠️/ ALPHA DEVEN LIVE/ MAKE A HISTORY#landscape](https://youtu.be/fd_p-WXAK4g) | AlphaDevenLIVE | nessuna parola esports nel titolo |
 | 02/12 | [👑 CWL PREP LIVE! 🔥 DONBLACK's War Preparation & Strategy / Clash of Clans](https://youtu.be/V1R3F4G9wAI) | DONBLACK | nessuna parola esports nel titolo |
@@ -351,6 +353,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [TH19 LEGEND Hits...🔥/ Official Stream / #HayDay #HayDayStore](https://youtu.be/UQo_v07_SeI) | INDIAN CLASHER | nessuna parola esports nel titolo |
 | 02/12 | [TH19 LEGEND Hits...🔥/ Official Stream / #HayDay #HayDayStore](https://youtu.be/epC39aPQ7G8) | INDIAN CLASHER | nessuna parola esports nel titolo |
 | 02/12 | [TH19 Hard Attack Strategy l Thrower Attack 3 Star l Clash of clans](https://youtu.be/rBxPqUk7gd0) | Salz Gaming | nessuna parola esports nel titolo |
+| 02/12 | [TH19 EFSANE 1E CIKIYORUZ CAPCANLI ATICI SALDIRILARI !! - Clash of CLANS](https://youtu.be/9fbodl0FyzA) | CRUZE COC | nessuna parola esports nel titolo |
 | 02/12 | [TH19 DRAGON HYDRA ARMY IS INSANE! 😱 EASY 3 STAR WITHOUT MODIFIERS / Best Army for War & CWL](https://youtu.be/kpx8L37CljY) | Mr Singh Coc | nessuna parola esports nel titolo |
 | 02/12 | [TH19 BEST SQUADS LOON LALO ARMY! 😱 INSANE WAR & CWL ATTACK STRATEGY / Clash of Clans](https://youtu.be/GqM-O64aee8) | Mr Singh Coc | nessuna parola esports nel titolo |
 | 02/12 | [TH19 BASE UPGRADE / COC LIVE / CAPTAIN CLASH OF CLANS](https://youtu.be/30ppnOhCjfY) | CAPTAIN Clash of Clans | nessuna parola esports nel titolo |
@@ -377,6 +380,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [PUBG PC Chicken Dinner & Clash of Clans Grind 🔥 / Malayalam Live / MR RABBIT GAMING](https://youtu.be/mRRqqib4Jcg) | MR RABBIT GAMING | nessuna parola esports nel titolo |
 | 02/12 | [Only Squad Armies Are Allowed in This War!](https://youtu.be/g8RuVQ73LhU) | CarbonFin Gaming | nessuna parola esports nel titolo |
 | 02/12 | [Only 1 Bat Spell Destroyed NEW Spiky Tower!! Creative War](https://youtu.be/3oUfJNfMUVc) | CarbonFin Gaming | nessuna parola esports nel titolo |
+| 02/12 | [Nuevo Meta TH19](https://youtu.be/gW1ZaSW0hZo) | Lipe Clash Of Clans | nessuna parola esports nel titolo |
 | 02/12 | [New TH19 Base Thủ 172 Cúp Rank Huyền Thoại 1 Clash of clans / Akari Gaming](https://youtu.be/aQAe_D4ONIU) | Akari Gaming | nessuna parola esports nel titolo |
 | 02/12 | [New Dragon Duke skin + Upgrade to Th19](https://youtu.be/ylfzzew3qoU) | L Official | nessuna parola esports nel titolo |
 | 02/12 | [New Base TH19 Thủ 1 Sao Rank Huyền Thoại 1 Clash of clans Akari Gaming](https://youtu.be/DO3ghbCf1NM) | Akari Gaming | nessuna parola esports nel titolo |
@@ -438,6 +442,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [Dito Hindi Palaging Panalo, Hindi Palaging 3 Star, Ito Ang Mas Challenging Na Laban⚔️🔥](https://youtu.be/1Qx3kVdosLY) | Jun Gaming | nessuna parola esports nel titolo |
 | 02/12 | [Delta Force ගහමු](https://youtu.be/OrXXlKdQYSY) | MS Gaming 360 | nessuna parola esports nel titolo |
 | 02/12 | [Day 2 Soon Max Th19 Walls As Indias First F2p Player..#coc #clashofclans](https://youtu.be/_k6wP3oKofs) | Mr Singh Coc | nessuna parola esports nel titolo |
+| 02/12 | [Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!](https://youtu.be/diRJmAht4bI) | Praby | nessuna parola esports nel titolo |
 | 02/12 | [DJ Set 70](https://youtu.be/sjkmsFohUsk) | Dj Husla | nessuna parola esports nel titolo |
 | 02/12 | [Cómo superar el Desafío de la FORJA FEROZ / Clash Of Clans](https://youtu.be/ZZl4eDr7-5I) | Lord Joshe COC | nessuna parola esports nel titolo |
 | 02/12 | [Comeback kyo nhi ho rha hai. Clash of clans / Coc](https://youtu.be/snZbmwcCh6M) | PAPA Mogambo. CK | nessuna parola esports nel titolo |
