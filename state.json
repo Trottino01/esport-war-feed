@@ -1,12 +1,5 @@
 {
  "auto_channels": {
-  "UC152FMNubKTDP2fFp4qCV3A": {
-   "added": "2026-12-02",
-   "last": "2026-12-02",
-   "name": "Una Clasher",
-   "published": "2026-12-02T03:20:28Z",
-   "title": "🔴Friendly Match Venom Villains VS Una Clasher - Clash of Clans"
-  },
   "UC458GfYXfjyci6y8McQE7Bw": {
    "added": "2026-12-02",
    "last": "2026-12-02",
@@ -34,13 +27,6 @@
    "name": "Ace Esports",
    "published": "2026-12-02T12:00:13Z",
    "title": "Fireball MASS BARCH Squad Actually Works In Esports!"
-  },
-  "UCBqL5lXI4quI_DlIil9ALPA": {
-   "added": "2026-12-02",
-   "last": "2026-12-02",
-   "name": "PsyDuke",
-   "published": "2026-12-01T17:01:30Z",
-   "title": "​TI SVELO I SEGRETI DEL LALO ANALIZZANDO 3 ATTACCHI ESPORT! 🎈🔥 (Clash of Clans)"
   },
   "UCE55t9nt8f52c3Za99n1ILw": {
    "added": "2026-12-02",
@@ -105,6 +91,13 @@
    "published": "2026-12-02T09:00:08Z",
    "title": "Kahit mga PRO PLAYERS HIRAP NA HIRAP sa TOWN HALL19 ngayon! JSWFY vs Team Elektros in BWxDSG Cup!"
   },
+  "UCcOsD3jivt066WJVgC2SRUA": {
+   "added": "2026-12-02",
+   "last": "2026-12-02",
+   "name": "Akari Gaming",
+   "published": "2026-12-02T15:01:05Z",
+   "title": "🔴[LIVE STREAM]🔴Sword Assassin vs Batte Time | Town Hall 19 | ZC | Clash of Clans | Akari Gaming"
+  },
   "UChxJWk_NQgAA16i32_6A_xQ": {
    "added": "2026-12-02",
    "last": "2026-12-02",
@@ -118,13 +111,6 @@
    "name": "Jun Gaming",
    "published": "2026-11-28T10:00:35Z",
    "title": "Mukhang mapapalaban ako dito! Esports clan ang nag challenge sakin"
-  },
-  "UClRi47uOb6PgAOEVtdMpeOA": {
-   "added": "2026-12-02",
-   "last": "2026-12-02",
-   "name": "DEWNS - Clash of Clans",
-   "published": "2026-12-02T13:05:29Z",
-   "title": "Puerto Rico vs Ecuador🏆Vortex Lunatic League⚔️7PM CST"
   },
   "UClv_eExTDWjlGvIRoNqO4lQ": {
    "added": "2026-12-02",
@@ -151,8 +137,8 @@
    "added": "2026-12-02",
    "last": "2026-12-02",
    "name": "Sply 97",
-   "published": "2026-11-28T11:26:45Z",
-   "title": "🔴GUERRAS + ANUNCIO TORNEO | FINDTHISBASE 🆚 2LATE4SHINE - ZEUS CUP"
+   "published": "2026-12-02T18:00:00Z",
+   "title": "🔴DOBLE GUERRA | CUBA ESPORTS 🆚 SWA PROJECT & KRYON ESPORTS 🆚 DSGC"
   },
   "UCzgJXde9D1kiOE07G4OfaXQ": {
    "added": "2026-12-02",
@@ -201,41 +187,35 @@
   ]
  },
  "channel_ids": {},
- "filter_hash": "a93677303d88",
+ "filter_hash": "7850c23a5b62",
  "heartbeat": "2026-12-02",
  "last_recheck": "2026-12-02T13:00:29Z",
  "pending": {},
  "query_runs": {
-  "clash of clans esports|completed": "2026-12-02T12:00:29Z",
-  "clash of clans tournament|completed": "2026-12-02T08:00:26Z",
-  "clash of clans vs|completed": "2026-12-02T12:00:29Z",
-  "coc esports|": "2026-12-02T08:00:26Z",
-  "th19 esports|": "2026-12-02T14:00:26Z",
-  "th19 scrim|": "2026-12-02T08:00:26Z",
-  "th19|completed": "2026-12-02T14:00:26Z",
-  "th19|live": "2026-12-02T14:00:26Z",
-  "torneio clash of clans|completed": "2026-12-02T08:00:26Z",
-  "torneo clash of clans|completed": "2026-12-02T08:00:26Z",
-  "tournoi clash of clans|completed": "2026-12-02T08:00:26Z",
-  "turnamen coc|completed": "2026-12-02T08:00:26Z",
-  "zeus cup|": "2026-12-02T14:00:26Z",
-  "クラクラ 大会|": "2026-12-02T08:00:26Z"
+  "clash of clans esports|completed": "2026-12-02T15:15:32Z",
+  "clash of clans tournament|completed": "2026-12-02T15:15:32Z",
+  "clash of clans vs|completed": "2026-12-02T15:15:32Z",
+  "coc esports|": "2026-12-02T15:15:32Z",
+  "th19 esports|": "2026-12-02T15:15:32Z",
+  "th19 scrim|": "2026-12-02T15:15:32Z",
+  "th19|completed": "2026-12-02T15:15:32Z",
+  "th19|live": "2026-12-02T15:15:32Z",
+  "torneio clash of clans|completed": "2026-12-02T15:15:32Z",
+  "torneo clash of clans|completed": "2026-12-02T15:15:32Z",
+  "tournoi clash of clans|completed": "2026-12-02T15:15:32Z",
+  "turnamen coc|completed": "2026-12-02T15:15:32Z",
+  "zeus cup|": "2026-12-02T15:15:32Z",
+  "クラクラ 大会|": "2026-12-02T15:15:32Z"
  },
  "quota": {
   "day": "2026-12-02",
-  "used": 2737
+  "used": 4548
  },
  "rejected": {
   "-4P0IG4WpMU": [
    "2026-12-02",
    "🔥Clash of Clans with Princess 🔴Live || Base Review ||#ClashofClans #livestream #TH19attacks #liveCOC",
    "Princess of CoC",
-   "nessuna parola esports nel titolo"
-  ],
-  "-Abie6X8WBA": [
-   "2026-12-02",
-   "Giveaway is live join fast | Road To 6k...#coc #live #livestream",
-   "Mr Singh Coc",
    "nessuna parola esports nel titolo"
   ],
   "-CjKHk_m89Y": [
@@ -250,17 +230,23 @@
    "PAR0X COC",
    "nessuna parola esports nel titolo"
   ],
-  "-PFk5Ag4s8E": [
+  "-NZks4TgdpQ": [
    "2026-12-02",
-   "🔴Live Farming - Clash of Clans",
-   "Una Clasher",
-   "escluso da 'farming'"
+   "🔥 WAR ATTACK + CAPITAL RAID LIVE | Clash of Clans | Clash of Jantex",
+   "Clash of Jantex ",
+   "nessuna parola esports nel titolo"
   ],
   "-rfrewQ6kE8": [
    "2026-12-02",
    "Rank Attack TH19",
    "Aco Vio",
    "nessuna parola esports nel titolo"
+  ],
+  "-vtRPTKMcy8": [
+   "2026-12-02",
+   "TH19 CUSTOM UNBURNT BASE ! TOP 10 TOWNHALL 19 BASE ! TH19 RANKED + WAR BASE - Clash of Clans",
+   "Gaming Dynasty",
+   "escluso da 'ranked'"
   ],
   "041hRAEKR6Y": [
    "2026-12-02",
@@ -274,23 +260,11 @@
    "Clash with kakashi",
    "nessuna parola esports nel titolo"
   ],
-  "0SLmpPBk1yY": [
-   "2026-12-02",
-   "FACCIAMO $$$ PRIMA DI VICE CITY | WALKTHROUGH ITA EP. #3 🐊🔥",
-   "PsyDuke",
-   "nessuna parola esports nel titolo"
-  ],
   "0eLxOap9stk": [
    "2026-12-02",
    "🔴 LIVE  TH 19 ANGAT KERAS! TOWN HALL BARU, SAATNYA UNJUK KEKUATAN",
    "Richo Stefano",
    "nessuna parola esports nel titolo"
-  ],
-  "0eq7-KJJua0": [
-   "2026-12-02",
-   "🔴 LIVE 🔥 ALL TOWN HALL RANKED ATTACKS in Clash of Clans",
-   "RT Clasher",
-   "escluso da 'ranked'"
   ],
   "0jfF0TWldr4": [
    "2026-12-02",
@@ -308,7 +282,7 @@
    "2026-12-02",
    "🧠 APRENDE a USAR el EJÉRCITO DE MODA: GUÍA de LALO en LIGA LEYENDA",
    "Style_coc",
-   "nessuna parola esports nel titolo"
+   "escluso da 'guía'"
   ],
   "1--j8rmYs4o": [
    "2026-12-02",
@@ -320,6 +294,12 @@
    "2026-12-02",
    "Base Visiting Live In Hindi 🏰⚔️ || Clash Of Clans #137 #clashofclanslive #basevisiting",
    "Gaming With AR",
+   "escluso da 'base visiting'"
+  ],
+  "1BVgTKF97XI": [
+   "2026-12-02",
+   "CWL LIVE | TH19 LIVE ATTACKS + BASE VISITING | CLASH OF CLANS",
+   "Gorkha Rocks COC",
    "escluso da 'base visiting'"
   ],
   "1OxpSTgm7js": [
@@ -364,6 +344,12 @@
    "PB 84 GAMER ",
    "nessuna parola esports nel titolo"
   ],
+  "2TedEVneVSo": [
+   "2026-12-02",
+   "The BEST TH19 Army for EASY 3 Stars Every Time! in Legend League Best Th19 attack strategy in coc",
+   "Clash With HABIBI",
+   "escluso da 'legend league'"
+  ],
   "2fMZeRkUC_E": [
    "2026-12-02",
    "Torneo de Cecy",
@@ -400,29 +386,11 @@
    "CAPTAIN Clash of Clans",
    "nessuna parola esports nel titolo"
   ],
-  "3IgGORuKbiI": [
-   "2026-12-02",
-   "Lava Loon Is Back!!! TH19 Lava Loon and Hydra Attack Strategy l TH19 Attack Strategy lClash of clans",
-   "Salz Gaming",
-   "nessuna parola esports nel titolo"
-  ],
-  "3UGRADXEN7I": [
-   "2026-12-02",
-   "​🔥 PRIMI ATTACCHI A TH19 | Leggenda 2 con Warden Charge & LaLo! 🔥🎈 (Clash of Clans)",
-   "PsyDuke",
-   "nessuna parola esports nel titolo"
-  ],
   "3eV2cAbKpIw": [
    "2026-12-02",
    "1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc",
    "Warlock Clashing",
    "escluso da 'koth'"
-  ],
-  "3fZ9y69iwBs": [
-   "2026-12-02",
-   "🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠",
-   "DEWNS - Clash of Clans",
-   "nessuna parola esports nel titolo"
   ],
   "3jSjcq0Epvs": [
    "2026-12-02",
@@ -458,7 +426,7 @@
    "2026-12-02",
    "The EASIEST TH19 Army For 3 Stars Every Time! (Full Guide)",
    "Ace",
-   "nessuna parola esports nel titolo"
+   "escluso da 'guide'"
   ],
   "4MqfAsviDiw": [
    "2026-12-02",
@@ -484,28 +452,10 @@
    "Ace Esports",
    "non è TH19 / Clash of Clans"
   ],
-  "52b9WLTpChU": [
-   "2026-12-02",
-   "Live Base visiting | Clash Of Clans Live | Clash Of Clans Live Stream | TH19 Attacks #coc",
-   "Rajesh Dai",
-   "escluso da 'base visiting'"
-  ],
-  "59XidBMUGPk": [
-   "2026-12-02",
-   "TH19 Day One! Upgrading, Attacking & Testing Everything | Clash of Clans LIVE",
-   "Play with JNiX",
-   "nessuna parola esports nel titolo"
-  ],
   "5GAQI5JYtds": [
    "2026-12-02",
    "🔴 LIVE  TH 19 ANGAT KERAS! TOWN HALL BARU, SAATNYA UNJUK KEKUATAN",
    "Richo Stefano",
-   "nessuna parola esports nel titolo"
-  ],
-  "5JuGguLWH2Y": [
-   "2026-12-02",
-   "My 22 Builders Trying To Max My Town Hall 19 Base. | Clash of clans | Coc",
-   "PAPA Mogambo. CK",
    "nessuna parola esports nel titolo"
   ],
   "5LLn-DpsOtY": [
@@ -525,12 +475,6 @@
    "🔴|LIVE| TH19 ATTACK CHALLENGE LIVE 🔥 | Friendly Challenges & Crazy 3 Stars! | Gaurav Gamer",
    "GAURAV GAMER",
    "nessuna parola esports nel titolo"
-  ],
-  "5ehPqFJzZPo": [
-   "2026-12-02",
-   "🔴 CLASH OF CLANS LIVE | BASE VISIT & PROFILE REVIEW 😍 | SEND YOUR PLAYER TAG! ⚔️",
-   "Tronish Plays",
-   "escluso da 'base visit'"
   ],
   "5hkxPZxznuw": [
    "2026-12-02",
@@ -580,23 +524,11 @@
    "GameLok",
    "nel titolo c'è TH14"
   ],
-  "6z9HfJ2tHFg": [
-   "2026-12-02",
-   "🚨¡NO ABUSÉIS DEL BUG O PASARÁ ESTO!😱¡ARMY TOP PARA TH19! | CLASH OF CLANS",
-   "elcuevas02",
-   "nessuna parola esports nel titolo"
-  ],
   "78OHlQRG_q8": [
    "2026-12-02",
    "🔴ANTI DUELO DE FARMING | PASE DE ORO EN JUEGO",
    "Sply 97",
    "escluso da 'farming'"
-  ],
-  "7BCae9BslrI": [
-   "2026-12-02",
-   "Most INSANE Grand Finals in HISTORY! Tribe Gaming vs Zoos Esports",
-   "CarbonFin Gaming",
-   "non è TH19 / Clash of Clans"
   ],
   "7Ouo8o0Lkf4": [
    "2026-12-02",
@@ -663,6 +595,18 @@
    "🔥LIVE Clash of clans TH19 /TH18 Base Visit With December Update🏆 | Clash Apprentice OP #COC #live",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "8bBQutJbGIo": [
+   "2026-12-02",
+   "clash of clans dan mobile legends",
+   "Lin mursalin",
+   "nessuna parola esports nel titolo"
+  ],
+  "8oKimA_No1s": [
+   "2026-12-02",
+   "Rank mode Clash of Clans Cris Gaming is live!",
+   "Cris Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "8ptYTZqFs9M": [
    "2026-12-02",
@@ -736,12 +680,6 @@
    "TechnoTitan Gaming",
    "escluso da 'koth'"
   ],
-  "A1OmjuldYvM": [
-   "2026-12-02",
-   "Live : GOLD Pass Giveaway (KOTH EVENT) Join And Show Your Skills ⚔️🔥",
-   "SHEN Clash Of Clans",
-   "escluso da 'koth'"
-  ],
   "A2UhmUID58o": [
    "2026-12-02",
    "Clash of Clans🔥 With princess 🔴Live ||Base visit #ClashofClansLive #livestreamHindi #TH19attacks",
@@ -760,15 +698,9 @@
    "KINGDOM OF COC",
    "nessuna parola esports nel titolo"
   ],
-  "APqVVaTS8X4": [
-   "2026-12-02",
-   "🔴 CLASH OF CLANS LIVE 🔥 GRINDING 150 STARS! UNLOCK ALL SHARED SPOILS REWARDS 🎁 | HARSHIT GAMER",
-   "Harshit Gamer",
-   "nessuna parola esports nel titolo"
-  ],
   "A_xZz2TQGho": [
    "2026-12-02",
-   "🔴LIVE: CWL Starting Soon.......!!!🔥 Clash of clans",
+   "🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans",
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
@@ -783,12 +715,6 @@
    "INSANE 3-STAR! 🔥 TH19 Max Base Clan War Attack in Tamil | Dragon, Duke, Thrower & Ruin Witch",
    "S3V Creations",
    "nessuna parola esports nel titolo"
-  ],
-  "AlT83vu3fbw": [
-   "2026-12-02",
-   "🔥 LIVE BASE VISIT! 🏰 Send Your Base for Review | Clash of Clans | DreamlandCoC",
-   "Dreamland COC",
-   "escluso da 'base visit'"
   ],
   "AtQNtUmOEUA": [
    "2026-12-02",
@@ -807,12 +733,6 @@
    "Zero winstreak yung kalaban pero dumudurog pala",
    "Jun Gaming",
    "nessuna parola esports nel titolo"
-  ],
-  "B2CYUwpk8Ig": [
-   "2026-12-02",
-   "🔴 Clash of Clans Live | Day 90: ALL BASE VISIT & TH17 vs TH19 Attack! 🔥 Night Live Stream",
-   "CoC Gaming Anil",
-   "escluso da 'base visit'"
   ],
   "B3NM0mbyXyc": [
    "2026-12-02",
@@ -844,22 +764,10 @@
    "only gaming ",
    "nessuna parola esports nel titolo"
   ],
-  "BPO8BXb7cac": [
-   "2026-12-02",
-   "👀 LIVE | Visiting Your COC Bases 🔥 😎 | Clash of Clans",
-   "Sincho Plays ",
-   "nessuna parola esports nel titolo"
-  ],
   "BaUKCRfHod8": [
    "2026-12-02",
    "🚨¿TH19 ES DIFÍCIL? ¡USA ESTE SPAM!🔥| LALOON en TH19 | CLASH OF CLANS",
    "elcuevas02",
-   "nessuna parola esports nel titolo"
-  ],
-  "BdVSKFnTkqI": [
-   "2026-12-02",
-   "LE PRIME RAPINE! WALKTHROUGH ITA EP. #5 🐊🔥",
-   "PsyDuke",
    "nessuna parola esports nel titolo"
   ],
   "Biijn_IR8Ao": [
@@ -880,12 +788,6 @@
    "Mainwal Gaming",
    "escluso da '#shorts'"
   ],
-  "Bqbgo2NBY5s": [
-   "2026-12-02",
-   "🔴Farming - Clash of Clans",
-   "Una Clasher",
-   "escluso da 'farming'"
-  ],
   "BzmMHA5oVSg": [
    "2026-12-02",
    "🔥Clash of Clans Rank Pushing attacks 🔴Live With P #ClashOfClans #livestream #YouTubeLive #COClive",
@@ -897,12 +799,6 @@
    "Noche de farming | Clash Of Clans",
    "Lord Joshe COC",
    "escluso da 'farming'"
-  ],
-  "C07iosIjOGU": [
-   "2026-12-02",
-   "🏰 FARM LOOT & MAX WALLS! 🔨 UPGRADING NEW TH19 BUILDINGS! 💰 | COC LIVE , part 2",
-   "Enos Explores",
-   "nessuna parola esports nel titolo"
   ],
   "CAJy-uqFX4M": [
    "2026-12-02",
@@ -964,6 +860,12 @@
    "AngelFallz Live",
    "escluso da 'legend league'"
   ],
+  "DaVHcuds_kk": [
+   "2026-12-02",
+   "Clash of clans live base visit",
+   "clasher yt",
+   "escluso da 'base visit'"
+  ],
   "DhJcs4gQBJA": [
    "2026-12-02",
    "|| RANKS ATTACKS 🎀 ||  LIVE BASE VISIT 🏰 ||CLASH OF CLANS 🎀 #livestream #clashofclans",
@@ -975,12 +877,6 @@
    "🔴 TH19 Grind / War Hits  #clashofclans #ccpartner @ClashChamps",
    "Michael329",
    "nessuna parola esports nel titolo"
-  ],
-  "DsZ0Yepk-c0": [
-   "2026-12-02",
-   "FRAMING | BASE VISIT | WAR ATTACKS | CLASH OF CLANS LIVE",
-   "Clasher Gaming",
-   "escluso da 'base visit'"
   ],
   "DtxIxSGZ954": [
    "2026-12-02",
@@ -1000,11 +896,11 @@
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
-  "EqlZNRXCmHY": [
+  "Ef9BW24h7uk": [
    "2026-12-02",
-   "🔴Live [VV] TOURNAMENT SEASON 3 Babak 3 Hari ke 1 - Clash of Clans",
-   "Una Clasher",
-   "non è TH19 / Clash of Clans"
+   "Most Overpowered Th 19 Army in Legend league",
+   "Gaming Core",
+   "escluso da 'legend league'"
   ],
   "EwoCGceOWhY": [
    "2026-12-02",
@@ -1018,10 +914,10 @@
    "PAPA Mogambo. CK",
    "nessuna parola esports nel titolo"
   ],
-  "FDqvTN0Jogo": [
+  "FHG-e11PyFw": [
    "2026-12-02",
-   "🏆 SHOW YOUR BASE! LIVE CLASH OF CLANS BASE REVIEW",
-   "RT Clasher",
+   "Road To 150 Clan War Win Streak",
+   "Lautner",
    "nessuna parola esports nel titolo"
   ],
   "FJi4dRKGHF4": [
@@ -1084,12 +980,6 @@
    " MJ GAMING",
    "nessuna parola esports nel titolo"
   ],
-  "GifPGiFgqOw": [
-   "2026-12-02",
-   "🔴TH19 bases visit & WAR | Catch Pokémon! win Gold  Pass | PMGC watchparty tmrw🤑🎉| Clash of Clans",
-   "ChessMan Gaming",
-   "nessuna parola esports nel titolo"
-  ],
   "GqM-O64aee8": [
    "2026-12-02",
    "TH19 BEST SQUADS LOON LALO ARMY! 😱 INSANE WAR & CWL ATTACK STRATEGY | Clash of Clans",
@@ -1114,12 +1004,6 @@
    "Choton Mukherje",
    "escluso da 'ranked'"
   ],
-  "Hf3Upnnsvlg": [
-   "2026-12-02",
-   "Ang TINDI ng LABAN na to!! Grabe yung ASARAN!! SOBRANG SOLID!! Tribe Gaming vs Vatic",
-   "Kenn G",
-   "non è TH19 / Clash of Clans"
-  ],
   "HkoDc1f4FzI": [
    "2026-12-02",
    "🚨PROBANDO FB DRAGLALO de STARS Y MAXEANDO TH19🚨 | CLASH OF CLANS #update",
@@ -1138,11 +1022,17 @@
    "Mr Singh Coc",
    "escluso da 'base visit'"
   ],
+  "I8qbTwN_oyU": [
+   "2026-12-02",
+   "This TH19 Base Makes Promoting Easier Than EVER",
+   "TK-Gamez",
+   "nessuna parola esports nel titolo"
+  ],
   "IGKXi5YwRZQ": [
    "2026-12-02",
    "🔴 TH19 UPDATE TODAY?! 😱 LIVE Reaction | Clash of Clans LIVE 🔥 | Desi Gamer Girl #TH19 #TH19Update",
    "Desi Gamer Girl ",
-   "nessuna parola esports nel titolo"
+   "escluso da 'reaction'"
   ],
   "IK8yGi8Qg94": [
    "2026-12-02",
@@ -1155,6 +1045,12 @@
    "🔥 FREE GOLD PASS! TH14 vs TH14 LIVE TOURNAMENT | GameLok",
    "GameLok",
    "nel titolo c'è TH14"
+  ],
+  "IhpjKx6rmNk": [
+   "2026-12-02",
+   "Clash of Clans Live Nepal | Base & Clan Visit",
+   "Roshan Gamer",
+   "nessuna parola esports nel titolo"
   ],
   "Io5W_GJJAZA": [
    "2026-12-02",
@@ -1172,12 +1068,6 @@
    "2026-12-02",
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
-   "nessuna parola esports nel titolo"
-  ],
-  "JP0M6hMvh9Q": [
-   "2026-12-02",
-   "Tiểu Đội Khinh Khí Cầu Combo TH19 Phá Game Rank Huyền Thoại Clash of clans | Akari Gaming",
-   "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
   "JWRLehjxM4I": [
@@ -1250,13 +1140,13 @@
    "2026-12-02",
    "Clash of Clans Nepali LIVE 🔴 | 40 vs 40 Clan War (Nepali 101)",
    "Alyy On",
-   "solo 'vs' nel titolo e nessun TH19 scritto"
+   "war 40v40, non 5v5"
   ],
-  "L9oLUDH-7Y4": [
+  "L34SnNS0BQM": [
    "2026-12-02",
-   "🏆RANK PUSH MODE: ON🔥How High Can We Climb? #cocstrategy #clashofclans #coclive #rankpush #CatzIsLive",
-   "CatzIsLive",
-   "nessuna parola esports nel titolo"
+   "STOP Using Hard Armies! This EASY TH19 Thrower Attack Crushes Legend League!",
+   "Sir Moose Gaming",
+   "escluso da 'legend league'"
   ],
   "LAgqmA59gq8": [
    "2026-12-02",
@@ -1300,12 +1190,6 @@
    "TEAM JN",
    "nessuna parola esports nel titolo"
   ],
-  "LhP-gRTjcFg": [
-   "2026-12-02",
-   "⚔️ CLAN WAR IS ON FIRE 🔥 | RajGaming Live vs ECLISSI MORTALE | LIVE NOW | Clash of Clans",
-   "Clash with James",
-   "solo 'vs' nel titolo e nessun TH19 scritto"
-  ],
   "LqtACLYGPIM": [
    "2026-12-02",
    "🤯 EL NUEVO EJÉRCITO SECRETO de TH19 que NADIE CONOCE TODAVÍA",
@@ -1336,11 +1220,11 @@
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
-  "N7i3VuNSOyU": [
+  "MkaL0HzrSbc": [
    "2026-12-02",
-   "🔴 Clash of Clans Live | Day 91: Base Visit & TH17 vs TH18, TH19 Attack! 🔥",
-   "CoC Gaming Anil",
-   "escluso da 'base visit'"
+   "🌺Hiee Clashers !!!❤️  // #XenialPlayS //#clashofclans",
+   "XenialPlayS",
+   "nessuna parola esports nel titolo"
   ],
   "NAd7fNOrpf8": [
    "2026-12-02",
@@ -1390,24 +1274,6 @@
    "LEX - COC",
    "nessuna parola esports nel titolo"
   ],
-  "OQPzeIeTLHU": [
-   "2026-12-02",
-   "🚨TH19 DEGEN GRIND📈 Playing until i cant anymore😅 🫠",
-   "DEWNS - Clash of Clans",
-   "nessuna parola esports nel titolo"
-  ],
-  "OTKchf84sbs": [
-   "2026-12-02",
-   "Farming yokk - Clash of Clans",
-   "Una Clasher",
-   "escluso da 'farming'"
-  ],
-  "O_CuK5jtkY4": [
-   "2026-12-02",
-   "FINALE SHOCK CAPITOLO 1! WALKTHROUGH ITA EP. #4 😱🔥",
-   "PsyDuke",
-   "nessuna parola esports nel titolo"
-  ],
   "OrXXlKdQYSY": [
    "2026-12-02",
    "Delta Force ගහමු",
@@ -1419,12 +1285,6 @@
    "Clash Of Clans Free Skins Or Unlimited Reedem Codes | OG Sunday Giveaway 💐",
    "Free Time Gaming",
    "nessuna parola esports nel titolo"
-  ],
-  "P1joGED-1qs": [
-   "2026-12-02",
-   "🔴BLACK FRIDAY in Clash of Clans 😱 FREE ITEMS & AMAZING REWARDS! 🔥#short  #shorts #shortvideo #coc",
-   "Mainwal Gaming",
-   "escluso da '#shorts'"
   ],
   "PIH8xn1ve48": [
    "2026-12-02",
@@ -1462,16 +1322,16 @@
    "Clash with kakashi",
    "nessuna parola esports nel titolo"
   ],
+  "QO2m-ri52pI": [
+   "2026-12-02",
+   "CLASH OF CLANS TOWNHALL 19 LIVE! ⚔️ Clan Wars, Attacks & Base Upgrades | Road to LEGEND 2! 🏆",
+   "Play with JNiX",
+   "nessuna parola esports nel titolo"
+  ],
   "QQMdZGcmZ34": [
    "2026-12-02",
    "MAXING OUT TH19⚡️// Clashwithkakashi // #clashofclans",
    "Clash with kakashi",
-   "nessuna parola esports nel titolo"
-  ],
-  "QUCj4ADvlLQ": [
-   "2026-12-02",
-   "Clash of Clans - Upgrading to Town Hall 19",
-   "Lucky Gaming",
    "nessuna parola esports nel titolo"
   ],
   "QUN5LyBjdV0": [
@@ -1552,17 +1412,23 @@
    "Dj Husla",
    "nessuna parola esports nel titolo"
   ],
-  "SqZbRXV6pOI": [
+  "SvdnVk7CBjI": [
    "2026-12-02",
-   "🔥 48 WIN STREAK vs 23! 😱 LIVE WAR ATTACK | THE INDIAN ⚔️ 100 WIN STREAK GOAL!",
-   "sj gamer",
-   "solo 'vs' nel titolo e nessun TH19 scritto"
+   "|| WALL UPGRADE 🎀||  LIVE BASE VISIT 🏰 ||CLASH OF CLANS 🎀 #livestream #clashofclans",
+   "Kitkattt",
+   "escluso da 'base visit'"
   ],
   "TBKM_uekE_c": [
    "2026-12-02",
    "Rank TH19",
    "Kakashi Coc",
    "nessuna parola esports nel titolo"
+  ],
+  "TbNOih0LugQ": [
+   "2026-12-02",
+   "BASE REVIEW | FARMING | COMPLETE RAID WEEKEND ATTACKS | CLASH OF CLANS LIVE",
+   "Clasher Gaming",
+   "escluso da 'farming'"
   ],
   "TdiAemCkAy0": [
    "2026-12-02",
@@ -1581,6 +1447,12 @@
    "🔴LIVE EPIC TH19 Clan War & Base Visits | #coclive #clashofclansbasevisiting #shortslive",
    "TechnoTitan Gaming",
    "escluso da 'base visits'"
+  ],
+  "UDkVbQODNp8": [
+   "2026-12-02",
+   "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
+   "Rj Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "UJH3m6fQHYI": [
    "2026-12-02",
@@ -1630,6 +1502,12 @@
    "PAR0X COC",
    "nessuna parola esports nel titolo"
   ],
+  "VR_EgU6Ct6k": [
+   "2026-12-02",
+   "clash of clans live stream leauge attacks |coc live stream",
+   "R.K Gaming5642",
+   "nessuna parola esports nel titolo"
+  ],
   "VS0mPF8JeRk": [
    "2026-12-02",
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
@@ -1666,12 +1544,6 @@
    "Klektro",
    "nessuna parola esports nel titolo"
   ],
-  "Vs3bFydHcAE": [
-   "2026-12-02",
-   "​THAKKUDULOKAM 5V5 BATTLE (L1) WINNING TEAM GETS A GOLD PASS!😌🙌🏼 | #godsownplayersb#thakkudulokam",
-   "SKY DARKZ",
-   "nessuna parola esports nel titolo"
-  ],
   "W1sdygK_Hmw": [
    "2026-12-02",
    "Ragnarok Origin Classic Try Cup ZEUS VS EGG4K High Wizard PVP #rooc #rooclassic ",
@@ -1682,12 +1554,6 @@
    "2026-12-02",
    "🚨PROBANDO EJÉRCITOS Y MAXEANDO TH19🚨 | CLASH OF CLANS #update",
    "elcuevas02",
-   "nessuna parola esports nel titolo"
-  ],
-  "Wn20uANaGqw": [
-   "2026-12-02",
-   "Clash Of Clans - 04",
-   "GORA unfiltered",
    "nessuna parola esports nel titolo"
   ],
   "Wnn-vtPwax8": [
@@ -1750,12 +1616,6 @@
    "Roshan Gamer",
    "nessuna parola esports nel titolo"
   ],
-  "XFkycg22eMg": [
-   "2026-12-02",
-   "SBLOCCHIAMO LUCIA! WALKTHROUGH ITA EP. #2 🌴🔥",
-   "PsyDuke",
-   "nessuna parola esports nel titolo"
-  ],
   "XG9haTod-rM": [
    "2026-12-02",
    "Giveaway Is live Join Fast | Road To 6k...#coc #live #livestream",
@@ -1774,12 +1634,6 @@
    "SPACE GAMING",
    "nessuna parola esports nel titolo"
   ],
-  "XWgJzt4GgH4": [
-   "2026-12-02",
-   "Town Hall 17 vs 19 in Legend 2 is INSANE!",
-   "iTzu [ENG] - Clash of Clans",
-   "nel titolo c'è TH17"
-  ],
   "XbzVUylM5F8": [
    "2026-12-02",
    "🔥 LIVE Clash of clans TH19 /TH18 Base Visit 🏆 | Clash Apprentice OP #COC #live #verticallive",
@@ -1797,12 +1651,6 @@
    "🔴 COC LIVE Day 244 TH19 Upgrade Full Review Wall Max | Base Visit + Ranked + Shadow Scenery Giveaway",
    "Choton Mukherje",
    "escluso da 'ranked'"
-  ],
-  "XhusRBj6DSw": [
-   "2026-12-02",
-   "bulan terakhir 2026",
-   "Cempluk Warrior",
-   "nessuna parola esports nel titolo"
   ],
   "XpR3oAglujg": [
    "2026-12-02",
@@ -1898,7 +1746,7 @@
    "2026-12-02",
    "Townhall 19 LAVALOON GUIDE is HERE⚡️",
    "Clash with kakashi",
-   "nessuna parola esports nel titolo"
+   "escluso da 'guide'"
   ],
   "Zt5wUnly-yE": [
    "2026-12-02",
@@ -1924,12 +1772,6 @@
    "Mr Singh Coc",
    "nessuna parola esports nel titolo"
   ],
-  "_ANbE-lMNNc": [
-   "2026-12-02",
-   "🔴 LIVE | COC Town Hall 14 MAX Gameplay 🔥 | Full Base Upgrade & Attack | Clash of Clans Live",
-   "Jejurikar Vlogs",
-   "nessuna parola esports nel titolo"
-  ],
   "_AiffaO-rhc": [
    "2026-12-02",
    "LIGA LENDÁRIA NO CV19! PRIMEIRA SEMANA DE TH19! #ClashOfClans",
@@ -1942,16 +1784,16 @@
    "Opi",
    "nessuna parola esports nel titolo"
   ],
+  "_PFdJZOj8jQ": [
+   "2026-12-02",
+   "👀 LIVE | Visiting Your COC Bases 🔥 😎 | Clash of Clans",
+   "Sincho Plays ",
+   "nessuna parola esports nel titolo"
+  ],
   "_SS4_rLHqz8": [
    "2026-12-02",
    "Combo Huyền Thoại Lalo Như Được Hồi Sinh Trở Lại TH19 Clash of clans | Akari Gaming",
    "Akari Gaming",
-   "nessuna parola esports nel titolo"
-  ],
-  "_ixd6Qthflc": [
-   "2026-12-02",
-   "THE $1,000,000 REMATCH! - Tribe Gaming Face Repotted Gaming",
-   "Ace Esports",
    "nessuna parola esports nel titolo"
   ],
   "_k6wP3oKofs": [
@@ -2000,24 +1842,6 @@
    "2026-12-02",
    "New TH19 Base Thủ 172 Cúp Rank Huyền Thoại 1 Clash of clans | Akari Gaming",
    "Akari Gaming",
-   "nessuna parola esports nel titolo"
-  ],
-  "aUu7CEpMCDY": [
-   "2026-12-02",
-   "👀 LIVE | Sabse OP Bases Visit! 🔥 | Clash of Clans",
-   "SNIPER LEGEND LIVE",
-   "nessuna parola esports nel titolo"
-  ],
-  "aYz_0TGUYwY": [
-   "2026-12-02",
-   "clash of clans dan mobile legends",
-   "Lin mursalin",
-   "nessuna parola esports nel titolo"
-  ],
-  "a_dKqte8r7k": [
-   "2026-12-02",
-   "RIPULIAMO TUTTA GELLHORN - SECONDARIE, RAPINE E ATTIVITÀ CRIMINALI! WALKTHROUGH ITA EP. #6 🌴🔥",
-   "PsyDuke",
    "nessuna parola esports nel titolo"
   ],
   "abrGT27dWHU": [
@@ -2116,12 +1940,6 @@
    "elcuevas02",
    "nessuna parola esports nel titolo"
   ],
-  "d0kehw0Q-68": [
-   "2026-12-02",
-   "G3 Esports vs Ares🏆TDL Legacy Cup⚔️9AM CST",
-   "DEWNS - Clash of Clans",
-   "non è TH19 / Clash of Clans"
-  ],
   "dA1XdZwZ5ck": [
    "2026-12-02",
    "🔥 FREE GOLD PASS! TH14 vs TH14 LIVE TOURNAMENT | GameLok",
@@ -2134,23 +1952,11 @@
    "ShuraisLive",
    "nessuna parola esports nel titolo"
   ],
-  "dCEgoI4vdEo": [
-   "2026-12-02",
-   "Town Hall 9 Hybrid Base Design 2026 - Anti 3 Star Meta Layout with Analysis - Clash of Clans #1392",
-   "Una Clasher",
-   "nessuna parola esports nel titolo"
-  ],
-  "dGiRa-SI-Lw": [
-   "2026-12-02",
-   "HO PROVATO SPAM LALO IN RANKED: È META! ECCO COME USARLA 🎈🔥 (Clash of Clans)",
-   "PsyDuke",
-   "escluso da 'ranked'"
-  ],
   "dTd0cFS0x-0": [
    "2026-12-02",
    "40 vs 40 war highlights | Malayalees vs Gansiya  3 #clashofclans #clashofclans",
    "Punnakkadan Gaming",
-   "solo 'vs' nel titolo e nessun TH19 scritto"
+   "war 40v40, non 5v5"
   ],
   "dUKxSBkKJG4": [
    "2026-12-02",
@@ -2162,12 +1968,6 @@
    "2026-12-02",
    "එන්න COC ගහන්න / TH 13 Road to 3 Stars",
    "MS Gaming 360",
-   "nessuna parola esports nel titolo"
-  ],
-  "dg9vzfZ354o": [
-   "2026-12-02",
-   "🤯 EL EJÉRCITO MÁS ROTO de TH19 con 3 ESCUADRONES DISTINTOS",
-   "Style_coc",
    "nessuna parola esports nel titolo"
   ],
   "dhrNyl9F13M": [
@@ -2182,23 +1982,11 @@
    "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
-  "e2d-xWKJ1dE": [
-   "2026-12-02",
-   "|| WAR ATTACKS🎀||  LIVE BASE VISIT 🏰 ||CLASH OF CLANS 🎀 #livestream #clashofclans",
-   "Kitkattt",
-   "escluso da 'base visit'"
-  ],
   "eDTCuEH1RBs": [
    "2026-12-02",
    "Clash Of Clans Live 🔴 Rank Push🔥#ClashofClans #livestream #CoC #TH19#TH19Rankpush #liveCOC",
    "Princess of CoC",
    "nessuna parola esports nel titolo"
-  ],
-  "eFD46R67AiQ": [
-   "2026-12-02",
-   "BASE VISITING LIVE & REVIEWING YOUR BASE 🤤 Day 1 of Winter Season 😋",
-   "Noob Clasher ",
-   "escluso da 'base visiting'"
   ],
   "eHyPDyoJewI": [
    "2026-12-02",
@@ -2210,12 +1998,6 @@
    "2026-12-02",
    "FORMULA 1 Quarter Finals matches",
    "Kenn G",
-   "nessuna parola esports nel titolo"
-  ],
-  "emWyL5ZC270": [
-   "2026-12-02",
-   "🔴Live War Clasik #151 - Clash of Clans",
-   "Una Clasher",
    "nessuna parola esports nel titolo"
   ],
   "epC39aPQ7G8": [
@@ -2230,12 +2012,6 @@
    "Mr Singh Coc",
    "nessuna parola esports nel titolo"
   ],
-  "ervM0btvmq8": [
-   "2026-12-02",
-   "Legend 2 Attacks LIVE & Toy Scenery Giveaway's SOON🔥| #clashofclanslive #cocl",
-   "CrusherGamingYT",
-   "nessuna parola esports nel titolo"
-  ],
   "f0J6tJhNqfM": [
    "2026-12-02",
    "Viewer tournament 💪🏻",
@@ -2247,18 +2023,6 @@
    "Clash of Clans | Th19 Upgrade | Chit Chat",
    "Deepak Parashar Gaming ",
    "nessuna parola esports nel titolo"
-  ],
-  "f8jqmYT-S-s": [
-   "2026-12-02",
-   "🚨 LIMITED GIVEAWAY + TH19 UPGRADE LIVE! Join Before It Ends! | CoC",
-   "Hey Supriyo",
-   "nessuna parola esports nel titolo"
-  ],
-  "fDb9owRtcS0": [
-   "2026-12-02",
-   "RANKED ATTACK & CHILL CHAT |CLASH OF CLANS LIVE",
-   " SHRI GAMING ",
-   "escluso da 'ranked'"
   ],
   "fL355mvLERU": [
    "2026-12-02",
@@ -2290,16 +2054,16 @@
    "TEAM JN",
    "nessuna parola esports nel titolo"
   ],
+  "fd_p-WXAK4g": [
+   "2026-12-02",
+   "👑CLASH OF CLANS TH1 TO TH19🔥|ஆரம்பம் முதல் உச்சம் வரை!☠️| ALPHA DEVEN LIVE| MAKE A HISTORY#landscape",
+   "AlphaDevenLIVE",
+   "nessuna parola esports nel titolo"
+  ],
   "fexs5ww2YQ4": [
    "2026-12-02",
    "🤯 CREÉ un NUEVO EJÉRCITO IMPARABLE que NADIE ESPERABA VER en TH19",
    "Style_coc",
-   "nessuna parola esports nel titolo"
-  ],
-  "fkgXUCGy86Q": [
-   "2026-12-02",
-   "​🌴 GTA VI | WALKTHROUGH ITA EP. #1 | INIZIA LA STORIA DI JASON & LUCIA 🐊🔥",
-   "PsyDuke",
    "nessuna parola esports nel titolo"
   ],
   "fzjzVGRRhRM": [
@@ -2325,12 +2089,6 @@
    "🔴KOTH WINNER WILL GET SCENERY  AND  LEGEND HITS  #clashofclans #clash #coc",
    "OMKAR COC",
    "escluso da 'koth'"
-  ],
-  "gCmuWvLDTdU": [
-   "2026-12-02",
-   "War Clasik #150 - Clash of Clans",
-   "Una Clasher",
-   "nessuna parola esports nel titolo"
   ],
   "gKOT4kJUPhM": [
    "2026-12-02",
@@ -2360,12 +2118,6 @@
    "2026-12-02",
    "🚨ATAQUES LEYENDA 1 + DESAFÍOS CON EL CHAT🚨 | CLASH OF CLANS",
    "elcuevas02",
-   "nessuna parola esports nel titolo"
-  ],
-  "h4LLLA15zVE": [
-   "2026-12-02",
-   "Gumamit ako ng Napakadaming Magic Items para Mapa-Max agad ang aking Newly Townhall 19 Account",
-   "Jun Gaming",
    "nessuna parola esports nel titolo"
   ],
   "h7V04EodxHk": [
@@ -2446,12 +2198,6 @@
    "Kitkattt",
    "escluso da 'base visit'"
   ],
-  "j7eHVvodbN4": [
-   "2026-12-02",
-   "ATTACK IN LEGEND LEAGUE TH19 IN LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19",
-   "GEET NEGI",
-   "escluso da 'legend league'"
-  ],
   "jEm3iGOhNrs": [
    "2026-12-02",
    "🔴 SÜPER ATICIALRLA EFSO 1 SAVAŞLARI + SÜRPRİZ ÇEKİLİŞLER !! - Clash of Clans !insta !yeti !global",
@@ -2523,12 +2269,6 @@
    "NEW Witch Super Wizard Army GOES INSANE In WORLD CHAMPIONSHIP!",
    "Ace Esports",
    "non è TH19 / Clash of Clans"
-  ],
-  "koNjeCulsfI": [
-   "2026-12-02",
-   "🔴CWL DAY 1 - DESEMBER 2026 -Clash of Clans",
-   "Una Clasher",
-   "nessuna parola esports nel titolo"
   ],
   "kpx8L37CljY": [
    "2026-12-02",
@@ -2608,12 +2348,6 @@
    "Kenn G",
    "nessuna parola esports nel titolo"
   ],
-  "mNJxZZUnX-0": [
-   "2026-12-02",
-   "MAXING OUT TH19⚡️// #clashwithkakashi // #clashofclans",
-   "Clash with kakashi",
-   "nessuna parola esports nel titolo"
-  ],
   "mRRqqib4Jcg": [
    "2026-12-02",
    "PUBG PC Chicken Dinner & Clash of Clans Grind 🔥 | Malayalam Live | MR RABBIT GAMING",
@@ -2644,6 +2378,12 @@
    "GameLok",
    "nel titolo c'è TH14"
   ],
+  "n02KcxzG9ec": [
+   "2026-12-02",
+   "🔴 LIVE | TH19 FARMING / BASE VIST",
+   "Romeo Coc",
+   "escluso da 'farming'"
+  ],
   "nDNX4u47o2o": [
    "2026-12-02",
    "Wolfs vs Cyclones / CLC Tournament Warm up 2nd Game",
@@ -2656,6 +2396,12 @@
    "elcuevas02",
    "nessuna parola esports nel titolo"
   ],
+  "nioIQXa0DCQ": [
+   "2026-12-02",
+   "SANDROCK 🆚 HALLO ⚔️ حرب مجنونة على عرش مجلس الشيوخ! | Clash of Clans",
+   "الاصلع كلاش",
+   "solo 'vs' nel titolo e nessun TH19 scritto"
+  ],
   "nnn5rEpIDso": [
    "2026-12-02",
    "Rank Attack TH19",
@@ -2666,6 +2412,12 @@
    "2026-12-02",
    "🤯 NADIE ESPERABA que ESTE ESCUADRÓN FUERA TAN ÚTIL en TH19",
    "Style_coc",
+   "nessuna parola esports nel titolo"
+  ],
+  "nsEj1sYaXgM": [
+   "2026-12-02",
+   "🔴 SÜPER ATICILARLA EFSO 2 SAVAŞLARI + SÜRPRİZ ÇEKİLİŞLER !! - Clash of Clans !insta !yeti !global",
+   "PAR0X COC",
    "nessuna parola esports nel titolo"
   ],
   "oCi9SookrFk": [
@@ -2782,22 +2534,22 @@
    "TheBella",
    "escluso da 'koth'"
   ],
+  "r3ryArt_EQc": [
+   "2026-12-02",
+   "2nd Half League Attacks COC  | Base Visit  | TH18 & TH19 | CoC Tamil Live #english",
+   "𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠",
+   "escluso da 'base visit'"
+  ],
   "r8fDDLnIMs8": [
    "2026-12-02",
    "The ULTIMATE Balloon Army Guide for TH15, TH16, TH17, TH18 & TH19 | Clash of Clans!",
    "Sumit 007",
-   "nessuna parola esports nel titolo"
+   "escluso da 'guide'"
   ],
   "rBxPqUk7gd0": [
    "2026-12-02",
    "TH19 Hard Attack Strategy l Thrower Attack 3 Star l Clash of clans ",
    "Salz Gaming",
-   "nessuna parola esports nel titolo"
-  ],
-  "rCcHK8at3qo": [
-   "2026-12-02",
-   "بطولة تاون 19 وهجمات الاسطورة 🔥| كلاش اوف كلانس #clashofclans",
-   "Kank عبود المجد ",
    "nessuna parola esports nel titolo"
   ],
   "rKrl408HsFU": [
@@ -2812,17 +2564,17 @@
    "AMBIYIN ATTAKASAM - அம்பியின் அட்டகாசம்",
    "escluso da 'base visit'"
   ],
-  "rPEi4gQ0sxo": [
-   "2026-12-02",
-   "🔴 Clash of Clans LIVE ⚔️ | War Attacks | Trophy Push | Hindi | BotHunterLive",
-   "BotHunterLive ",
-   "escluso da 'trophy push'"
-  ],
   "rXEtu3utvtI": [
    "2026-12-02",
    "🚨¡EL EJÉRCITO MÁS ROTO DE TH19!😱| CLASH OF CLANS",
    "elcuevas02",
    "nessuna parola esports nel titolo"
+  ],
+  "rseaf5M0frQ": [
+   "2026-12-02",
+   "👑CLASH OF CLANS TH1 TO TH19🔥| ஆரம்பம் முதல் உச்சம் வரை!☠️| MAKE A HISTORY #shorts #shortslive #coc",
+   "AlphaDevenLIVE",
+   "escluso da '#shorts'"
   ],
   "sBkgefw9hx0": [
    "2026-12-02",
@@ -2859,6 +2611,12 @@
    "#TH19 IS HERE! 💀 NEW UPGRADES, NEW STRATEGIES & INSANE ATTACKS! | #CoC LIVE",
    "Paradox Breach ",
    "nessuna parola esports nel titolo"
+  ],
+  "sbqMx0QeZsE": [
+   "2026-12-02",
+   "Viking Kingz vs Bangladesh King",
+   "Clash With Viking Kingz",
+   "solo 'vs' nel titolo e nessun TH19 scritto"
   ],
   "sjkmsFohUsk": [
    "2026-12-02",
@@ -2926,18 +2684,6 @@
    "Dj Husla",
    "nessuna parola esports nel titolo"
   ],
-  "ua61SAnKOkU": [
-   "2026-12-02",
-   "🔴| LIVE | MeDROID | CLAN GAMES , BASE VISIT 🤑 CLASH OF CLANS LIVE ❗",
-   "MeDROID",
-   "escluso da 'base visit'"
-  ],
-  "uaOrgq3_J9Y": [
-   "2026-12-02",
-   "LİG ATLATAN ORDU (EFSANE 2) ! CLASH OF CLANS",
-   "Burak Güvenç",
-   "nessuna parola esports nel titolo"
-  ],
   "ugS_BXO8YvM": [
    "2026-12-02",
    "🔥 TH19 GRIND IS ON! | CLASH OF CLANS LIVE 👑",
@@ -2967,12 +2713,6 @@
    "🔴 Ranked / War Hits / TH19 Grind #clashofclans #ccpartner @ClashChamps",
    "Michael329",
    "escluso da 'ranked'"
-  ],
-  "usegd5eaXzU": [
-   "2026-12-02",
-   "🏰 FARM LOOT & MAX WALLS! 🔨 UPGRADING NEW TH19 BUILDINGS! 💰 | COC LIVE",
-   "Enos Explores",
-   "nessuna parola esports nel titolo"
   ],
   "vGWYJC5jStQ": [
    "2026-12-02",
@@ -3112,6 +2852,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "z0PjwkR7UBw": [
+   "2026-12-02",
+   "🔴 Clash of Clans Live | Day 90: Base Visit & TH17 vs TH18, TH19 Attack! 🔥🏰",
+   "CoC Gaming Anil",
+   "escluso da 'base visit'"
+  ],
   "z0tfysTk0ME": [
    "2026-12-02",
    "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
@@ -3160,6 +2906,12 @@
    "Sply 97",
    "escluso da 'ranked'"
   ],
+  "zsXOYwvx7EU": [
+   "2026-12-02",
+   "Let's Rank mode Clash of Clans Cris Gaming is live!",
+   "Cris Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "ztDKY7qft88": [
    "2026-12-02",
    "🔴 LIVE | New Legend League Season Day 1! TH19 Super Yeti Push",
@@ -3174,36 +2926,27 @@
   ],
   "-4P0IG4WpMU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "-4nCZJc7TGY": [
    "posted",
    "2026-12-02"
   ],
-  "-Abie6X8WBA": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "-CjKHk_m89Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "-HZg5PH7t0Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "-NZks4TgdpQ": [
+   "skip",
+   "2026-12-02"
   ],
   "-O0fTqUacEc": [
    "old",
    "2026-12-02"
-  ],
-  "-PFk5Ag4s8E": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "-QSApa7yFpE": [
    "old",
@@ -3215,11 +2958,14 @@
   ],
   "-rfrewQ6kE8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "-tIPD5B21LU": [
    "old",
+   "2026-12-02"
+  ],
+  "-vtRPTKMcy8": [
+   "skip",
    "2026-12-02"
   ],
   "-zmC2Zygv5Q": [
@@ -3228,13 +2974,11 @@
   ],
   "041hRAEKR6Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "08ZzktjA9W4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "09Ah-hcegY0": [
    "posted",
@@ -3243,11 +2987,6 @@
   "0OCz-9nsBD4": [
    "posted",
    "2026-11-25"
-  ],
-  "0SLmpPBk1yY": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "0ceyKIdnpmU": [
    "old",
@@ -3259,33 +2998,23 @@
   ],
   "0eLxOap9stk": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "0eq7-KJJua0": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "0jfF0TWldr4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "0ufZtnEQsRo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "0zwNNtpqWVI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1--j8rmYs4o": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "16978aCKJYw": [
    "old",
@@ -3297,8 +3026,11 @@
   ],
   "1BUDO8149rQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "1BVgTKF97XI": [
+   "skip",
+   "2026-12-02"
   ],
   "1CibpQhuOJk": [
    "short",
@@ -3310,13 +3042,11 @@
   ],
   "1OxpSTgm7js": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1Qx3kVdosLY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1ST6bc-sx2g": [
    "old",
@@ -3324,8 +3054,7 @@
   ],
   "1Uc7JIA5XQk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1ZCqwvH5tBM": [
    "old",
@@ -3333,13 +3062,11 @@
   ],
   "1ab2oKBwwi4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1d0dN4rmEX0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1d8l9LSNoHw": [
    "old",
@@ -3347,8 +3074,7 @@
   ],
   "1pfvrhExDh4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "1s8uhNvqajY": [
    "posted",
@@ -3356,8 +3082,7 @@
   ],
   "1wfGNmM0A54": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "2-4RDLwmnEI": [
    "posted",
@@ -3371,15 +3096,15 @@
    "short",
    "2026-12-02"
   ],
+  "2TedEVneVSo": [
+   "skip",
+   "2026-12-02"
+  ],
   "2Vyjmr2apPM": [
    "old",
    "2026-12-02"
   ],
   "2Wb3YQWRJEs": [
-   "old",
-   "2026-12-02"
-  ],
-  "2Xt0Hsn4PYg": [
    "old",
    "2026-12-02"
   ],
@@ -3389,8 +3114,7 @@
   ],
   "2fMZeRkUC_E": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "2lrVCHyWWkY": [
    "old",
@@ -3398,8 +3122,7 @@
   ],
   "2ltJ9B3kL80": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "2nD1NX3JOJ8": [
    "old",
@@ -3411,30 +3134,18 @@
   ],
   "2oaZ4-FUf30": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "2rOtZucxKRk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "2tEoIrKcPjA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "30ppnOhCjfY": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "32I_miNaJRM": [
-   "old",
-   "2026-12-02"
-  ],
-  "37Hydy9qCBg": [
-   "old",
    "2026-12-02"
   ],
   "3CHSg6T7c98": [
@@ -3442,18 +3153,12 @@
    "2026-12-02"
   ],
   "3IgGORuKbiI": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "3U-AtPHxkLw": [
    "short",
    "2026-12-02"
-  ],
-  "3UGRADXEN7I": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "3YYZVXKhWh4": [
    "old",
@@ -3463,15 +3168,9 @@
    "skip",
    "2026-12-02"
   ],
-  "3fZ9y69iwBs": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "3jSjcq0Epvs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "3ke6MDm0c7A": [
    "old",
@@ -3479,13 +3178,11 @@
   ],
   "3oUfJNfMUVc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "3udK1MGqVMk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "3yHD3M5TJg8": [
    "old",
@@ -3493,8 +3190,7 @@
   ],
   "4-_HD4AJwZA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "4166-kL_5fs": [
    "short",
@@ -3502,8 +3198,7 @@
   ],
   "41P7jPou4dA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "42mvfUVDc4c": [
    "old",
@@ -3511,8 +3206,7 @@
   ],
   "435bG0bzIp0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "4ACGlmgQ2U0": [
    "posted",
@@ -3524,13 +3218,11 @@
   ],
   "4MqfAsviDiw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "4SNPtMEzuU8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "4TzlOmEZMDo": [
    "posted",
@@ -3554,27 +3246,15 @@
   ],
   "4lBKznnmBvI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "4t5PddkXo8U": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "52b9WLTpChU": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "57pAIcaHlnU": [
    "old",
    "2026-12-02"
-  ],
-  "59XidBMUGPk": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "5A6L3a3QbfE": [
    "posted",
@@ -3594,27 +3274,23 @@
   ],
   "5GAQI5JYtds": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "5HP1wj797rw": [
    "old",
    "2026-12-02"
   ],
   "5JuGguLWH2Y": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "5LLn-DpsOtY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "5S2AfR-ucS0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "5XFyuXZusDk": [
    "old",
@@ -3622,17 +3298,11 @@
   ],
   "5_imyQWkiM0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "5_uPGAUxXEQ": [
    "old",
    "2026-12-02"
-  ],
-  "5ehPqFJzZPo": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "5fzaPKjkTxY": [
    "old",
@@ -3640,8 +3310,7 @@
   ],
   "5hkxPZxznuw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "5wCglAPnRXU": [
    "old",
@@ -3657,8 +3326,7 @@
   ],
   "5yE-arKYRhw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "5yl-j2UFJpc": [
    "old",
@@ -3666,13 +3334,11 @@
   ],
   "61QH5aGdqLw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "66LS7Lv_vrg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "69KGSHLSmt4": [
    "old",
@@ -3692,11 +3358,6 @@
   ],
   "6JsFfnep1us": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "6MLqjh0tgVw": [
-   "old",
    "2026-12-02"
   ],
   "6SJl5Rrt5tQ": [
@@ -3705,8 +3366,7 @@
   ],
   "6TM6KwX-5wU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "6UePNU67ZaU": [
    "old",
@@ -3718,8 +3378,7 @@
   ],
   "6Z5TA0mysOA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "6ZaNyskqDng": [
    "old",
@@ -3735,13 +3394,11 @@
   ],
   "6wzjX8p50zQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "6z9HfJ2tHFg": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "6zRYpEz2KTs": [
    "old",
@@ -3751,27 +3408,17 @@
    "short",
    "2026-12-02"
   ],
-  "71MiWODaHps": [
-   "old",
-   "2026-12-02"
-  ],
   "721R95RvHuQ": [
-   "old",
-   "2026-12-02"
-  ],
-  "75LWuDSJGsM": [
    "old",
    "2026-12-02"
   ],
   "78OHlQRG_q8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "7BCae9BslrI": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "7ERjB-uifg0": [
    "old",
@@ -3787,8 +3434,7 @@
   ],
   "7Ouo8o0Lkf4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "7RNkmgnBIPE": [
    "old",
@@ -3804,11 +3450,6 @@
   ],
   "7U1ylPzZ0UA": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "7VWV79W93VM": [
-   "old",
    "2026-12-02"
   ],
   "7WZ6jQuKKgg": [
@@ -3817,8 +3458,7 @@
   ],
   "7dpO4qKJD5o": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "7fq3QJe_K9E": [
    "posted",
@@ -3826,8 +3466,7 @@
   ],
   "84drorkfsHo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "85h1cfGu39E": [
    "old",
@@ -3835,18 +3474,15 @@
   ],
   "86AQwj60TyI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8AQfJdPFgYk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8AsTV-yQpLI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8Dw_szyBW6Q": [
    "posted",
@@ -3858,32 +3494,35 @@
   ],
   "8LXunSa2yn0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8NConZc9AxE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8NSLUjYfog8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8WTv7TdCDAo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8YG8tWau8eU": [
    "short",
    "2026-12-02"
   ],
+  "8bBQutJbGIo": [
+   "skip",
+   "2026-12-02"
+  ],
+  "8oKimA_No1s": [
+   "skip",
+   "2026-12-02"
+  ],
   "8ptYTZqFs9M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "8t_y6ZQnJXo": [
    "posted",
@@ -3895,8 +3534,7 @@
   ],
   "8wQAIwbu65s": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9-KJtXcQzrY": [
    "posted",
@@ -3904,13 +3542,11 @@
   ],
   "912I3bjcB-Q": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "985HMQG0MA8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "98nP__SYcTk": [
    "short",
@@ -3918,8 +3554,7 @@
   ],
   "9HMu_TFf41Q": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9Ie2jVcIhTw": [
    "short",
@@ -3931,33 +3566,27 @@
   ],
   "9MNpCUvwG3s": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9T9q1VfeKlo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9UW4aRVkY_Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9Vls3aXkmzA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9kT74cH1x3k": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9mXHqlLCBrs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "9o6qTMFwiJU": [
    "posted",
@@ -3969,18 +3598,11 @@
   ],
   "A-8pBxWqIS0": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "A1OmjuldYvM": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "A2UhmUID58o": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "AC9K-pPz_m4": [
    "old",
@@ -3992,18 +3614,11 @@
   ],
   "AOrqMghZwBg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "AP-4I9jjcFY": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "APqVVaTS8X4": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "AX2cPJsrEPw": [
    "posted",
@@ -4013,28 +3628,17 @@
    "skip",
    "2026-12-02"
   ],
-  "Aa7DlZF11_k": [
-   "old",
-   "2026-12-02"
-  ],
   "Ab4GbjU8WaA": [
    "posted",
    "2026-12-02"
   ],
   "AePKeQI5hpE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "AfPpCg7v7zQ": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "AlT83vu3fbw": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Ankf_8BzWPo": [
    "old",
@@ -4054,8 +3658,7 @@
   ],
   "AtQNtUmOEUA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "AuTya9-Xgc4": [
    "posted",
@@ -4063,8 +3666,7 @@
   ],
   "AyEDUORDSKw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "B-hY3J0QDlc": [
    "old",
@@ -4072,47 +3674,31 @@
   ],
   "B1s76XfZ0V8": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "B2CYUwpk8Ig": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "B3NM0mbyXyc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "B6tq7OuxT6o": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "B7Mhto7Vjos": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "BCUx6oeBtcU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "BE3iyyerk8s": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "BIl4DrKgqsE": [
    "posted",
    "2026-12-02"
-  ],
-  "BPO8BXb7cac": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "BRjmgG3UXas": [
    "posted",
@@ -4132,33 +3718,19 @@
   ],
   "BaUKCRfHod8": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "BdVSKFnTkqI": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Biijn_IR8Ao": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Bo4gKHzxc50": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "BoaheH61dDU": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "Bqbgo2NBY5s": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "BrgWKov7U0w": [
    "old",
@@ -4170,18 +3742,11 @@
   ],
   "BzmMHA5oVSg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "BzqwBWOVBM0": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "C07iosIjOGU": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "C0tFj_JpdVo": [
    "old",
@@ -4201,13 +3766,11 @@
   ],
   "CAJy-uqFX4M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "CAUZ3c6iJyg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "CC82hBfpTzc": [
    "old",
@@ -4223,8 +3786,7 @@
   ],
   "CNx7V6r8ZbQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "CPinEscRnko": [
    "short",
@@ -4232,18 +3794,15 @@
   ],
   "Cb7rbhdoN98": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "CcTEujJAVtg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Ct-iMIqjRjU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "CtGAIz-koio": [
    "old",
@@ -4251,8 +3810,7 @@
   ],
   "CvW1tGAl-Ko": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "DD41Ur6Obnc": [
    "posted",
@@ -4264,8 +3822,7 @@
   ],
   "DI1U-e9Hmkk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "DIm-56qxGLc": [
    "short",
@@ -4273,8 +3830,7 @@
   ],
   "DP0--skhcSg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "DPs21Kg7xMY": [
    "posted",
@@ -4286,8 +3842,11 @@
   ],
   "DWJWcswbpyg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "DaVHcuds_kk": [
+   "skip",
+   "2026-12-02"
   ],
   "DdcJBa8GO9k": [
    "posted",
@@ -4295,8 +3854,7 @@
   ],
   "DhJcs4gQBJA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "DjbRAjuKEw4": [
    "old",
@@ -4304,22 +3862,11 @@
   ],
   "DkC5o5YLOU8": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "DktzFlvky34": [
-   "old",
    "2026-12-02"
-  ],
-  "DsZ0Yepk-c0": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "DtxIxSGZ954": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Dw4xxpg2bx4": [
    "old",
@@ -4327,13 +3874,11 @@
   ],
   "EFB3L2pkWyo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "EFHi9TRB13M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ENjWHGCFPaw": [
    "old",
@@ -4343,23 +3888,17 @@
    "old",
    "2026-12-02"
   ],
-  "ET_GS9ZHyUg": [
-   "old",
+  "Ef9BW24h7uk": [
+   "skip",
    "2026-12-02"
   ],
   "EnsAF4obhP8": [
    "old",
    "2026-12-02"
   ],
-  "EqlZNRXCmHY": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "EwoCGceOWhY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "F2pDsoK0-f8": [
    "short",
@@ -4367,17 +3906,15 @@
   ],
   "F5BTo1qH5K4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "FCDkWUJfDAg": [
    "short",
    "2026-12-02"
   ],
-  "FDqvTN0Jogo": [
+  "FHG-e11PyFw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "FIUyUFNe0pQ": [
    "short",
@@ -4385,8 +3922,7 @@
   ],
   "FJi4dRKGHF4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "FK7SP-JdKKs": [
    "short",
@@ -4398,8 +3934,7 @@
   ],
   "FMriEYcIBYo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "FNPCHqCOEcw": [
    "short",
@@ -4415,8 +3950,7 @@
   ],
   "FW3R07FoLVI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "FePa6EcX5Ik": [
    "short",
@@ -4432,8 +3966,7 @@
   ],
   "FvK05ntsCtM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Fz__UPNAK-I": [
    "old",
@@ -4449,8 +3982,7 @@
   ],
   "G7bzcXDjpHY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "G9-5kEsZKGI": [
    "old",
@@ -4464,14 +3996,9 @@
    "old",
    "2026-12-02"
   ],
-  "GGgVlMSrWO0": [
-   "old",
-   "2026-12-02"
-  ],
   "GJySu4lZawk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "GOWyzKgtO8g": [
    "old",
@@ -4479,13 +4006,11 @@
   ],
   "GOlK7g_zVoE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "GPtorGIO-a8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "GPzemN9R7Zk": [
    "short",
@@ -4493,8 +4018,7 @@
   ],
   "GQCZ-zEKIRA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "GV7B2AqLz5A": [
    "short",
@@ -4510,17 +4034,11 @@
   ],
   "Ge_L-yIF-pY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Gf-jv3wgdxg": [
    "old",
    "2026-12-02"
-  ],
-  "GifPGiFgqOw": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "GkVY_aVhoxo": [
    "old",
@@ -4528,8 +4046,7 @@
   ],
   "GqM-O64aee8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "GwCAQpHU-Cg": [
    "short",
@@ -4541,8 +4058,7 @@
   ],
   "H2qt7vYJ21U": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "H6k1SrWPjQU": [
    "short",
@@ -4550,8 +4066,7 @@
   ],
   "H7i9i8qbBic": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "HE9o9ZOySRQ": [
    "posted",
@@ -4559,8 +4074,7 @@
   ],
   "HFHx8MUW86w": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "HFlCuIKcK2Y": [
    "old",
@@ -4579,9 +4093,8 @@
    "2026-12-02"
   ],
   "Hf3Upnnsvlg": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "Hh_QysjfF2A": [
    "old",
@@ -4589,8 +4102,7 @@
   ],
   "HkoDc1f4FzI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Hl49QX-rMAw": [
    "short",
@@ -4602,8 +4114,11 @@
   ],
   "HnMvH_JlOmo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "Hue-Bh3bwO8": [
+   "short",
+   "2026-12-02"
   ],
   "HwBLcEKDR6w": [
    "old",
@@ -4625,8 +4140,8 @@
    "skip",
    "2026-12-02"
   ],
-  "I6TAJIU835I": [
-   "old",
+  "I8qbTwN_oyU": [
+   "skip",
    "2026-12-02"
   ],
   "IDGDbGokjpk": [
@@ -4635,13 +4150,15 @@
   ],
   "IGKXi5YwRZQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "IK8yGi8Qg94": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "IPjW5LZaFCI": [
+   "posted",
+   "2026-12-02"
   ],
   "IYR5Py2ZX_M": [
    "short",
@@ -4659,27 +4176,21 @@
    "posted",
    "2026-12-02"
   ],
-  "IcpJ4ENonYo": [
-   "old",
-   "2026-12-02"
-  ],
   "IdvBPx0gw78": [
    "old",
    "2026-12-02"
   ],
   "IhUbk-PGPAY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
-  "Ij0rulFKxqc": [
-   "old",
+  "IhpjKx6rmNk": [
+   "skip",
    "2026-12-02"
   ],
   "Io5W_GJJAZA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "IsAE_V79OyE": [
    "posted",
@@ -4695,8 +4206,7 @@
   ],
   "J33j-AfDZJU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "J6USptX0F0U": [
    "short",
@@ -4712,13 +4222,7 @@
   ],
   "JD0DPlxMbDU": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "JP0M6hMvh9Q": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "JSl2HXpdpoQ": [
    "old",
@@ -4726,13 +4230,11 @@
   ],
   "JWRLehjxM4I": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "J_LqAgQM5eE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "JciH1K5YVJQ": [
    "short",
@@ -4740,8 +4242,7 @@
   ],
   "JfUhrfJL6WU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "JiEHyWOZP8s": [
    "old",
@@ -4753,18 +4254,15 @@
   ],
   "JphW7bTy-vs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "JtukfiSS0gU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Jv4XUefLd0s": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "JvfBd7Xnw9g": [
    "posted",
@@ -4776,13 +4274,11 @@
   ],
   "K050oiUjx0c": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "K3BdlXftJm8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "K42725CwUjI": [
    "old",
@@ -4806,8 +4302,7 @@
   ],
   "K_l0Vtb5lPU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "KoFct3K8oyA": [
    "old",
@@ -4815,13 +4310,11 @@
   ],
   "KpqkL_VHzD8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Kwhez4y53-I": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Kx2B1iFE6MY": [
    "old",
@@ -4829,22 +4322,19 @@
   ],
   "KzBM9E0MfJw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "L-U5uZQ5THw": [
    "old",
    "2026-12-02"
   ],
-  "L9oLUDH-7Y4": [
+  "L34SnNS0BQM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LAgqmA59gq8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LCJo2equpps": [
    "short",
@@ -4852,13 +4342,11 @@
   ],
   "LCmlliGde9U": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LJJDJSE2FCE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LNP9SfmEUKs": [
    "old",
@@ -4870,8 +4358,7 @@
   ],
   "LVUfY9HRr68": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LZurkJmDmRI": [
    "old",
@@ -4883,23 +4370,15 @@
   ],
   "LclefUDHUXM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LhC74hvHoK0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LhLeN9LiaIA": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "LhP-gRTjcFg": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Ll5fWMx08Ic": [
    "old",
@@ -4911,18 +4390,15 @@
   ],
   "LqtACLYGPIM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Luh_qXMI4fk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "LvAoWWIlHzM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "M3J_jIpFGSU": [
    "old",
@@ -4932,14 +4408,9 @@
    "old",
    "2026-12-02"
   ],
-  "MBwJawqnqHY": [
-   "old",
-   "2026-12-02"
-  ],
   "MFmRSajhwAw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "MLLqAxQzboI": [
    "posted",
@@ -4959,8 +4430,7 @@
   ],
   "MVxGTa2-19g": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "MWvMzLb8Uqg": [
    "old",
@@ -4972,6 +4442,10 @@
   ],
   "Mh8omPv73YM": [
    "short",
+   "2026-12-02"
+  ],
+  "MkaL0HzrSbc": [
+   "skip",
    "2026-12-02"
   ],
   "Mmgr8_ffM7U": [
@@ -4990,11 +4464,6 @@
    "posted",
    "2026-11-24"
   ],
-  "N7i3VuNSOyU": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "N9-eriDhUUI": [
    "old",
    "2026-12-02"
@@ -5005,13 +4474,11 @@
   ],
   "NAd7fNOrpf8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "NKducNUqr7M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "NLCz7aU-8B0": [
    "old",
@@ -5019,13 +4486,11 @@
   ],
   "NPxUuZR78AQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "NS0usmzse4A": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "NVBbW_IldoA": [
    "short",
@@ -5033,8 +4498,7 @@
   ],
   "NXftGmZeZgY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "NYKLt0WJt28": [
    "posted",
@@ -5042,8 +4506,7 @@
   ],
   "NYuD1V5P1aU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "NcRG3IuTmxw": [
    "short",
@@ -5065,14 +4528,9 @@
    "posted",
    "2026-12-02"
   ],
-  "Nt2OrScoDDY": [
-   "old",
-   "2026-12-02"
-  ],
   "O7osmSvlc58": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "O8Mz9CmJUo4": [
    "old",
@@ -5096,13 +4554,7 @@
   ],
   "OI7mIb9XLRs": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "OQPzeIeTLHU": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "OQTnaGWRmqY": [
    "old",
@@ -5112,19 +4564,9 @@
    "posted",
    "2026-12-02"
   ],
-  "OTKchf84sbs": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "OTR0bT7i7Pc": [
    "short",
    "2026-12-02"
-  ],
-  "O_CuK5jtkY4": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "OaLo7iKJLXU": [
    "old",
@@ -5148,18 +4590,11 @@
   ],
   "OrXXlKdQYSY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Oz6-Ml5t3vM": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "P1joGED-1qs": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "P1ossf6VduM": [
    "posted",
@@ -5183,8 +4618,7 @@
   ],
   "PIH8xn1ve48": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "PIdLiVAe4DY": [
    "short",
@@ -5196,8 +4630,7 @@
   ],
   "PPiPOmi8oXc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "P_Tou5zmfdw": [
    "posted",
@@ -5209,8 +4642,7 @@
   ],
   "PlgcZoefQfk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "PrSyeXMRxaQ": [
    "old",
@@ -5242,18 +4674,15 @@
   ],
   "QDoBTkTpreg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QEykFVv7wvs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QHCiJcRD4tM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QJbhRiTNVyk": [
    "old",
@@ -5263,20 +4692,17 @@
    "short",
    "2026-12-02"
   ],
+  "QO2m-ri52pI": [
+   "skip",
+   "2026-12-02"
+  ],
   "QQMdZGcmZ34": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "QUCj4ADvlLQ": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QUN5LyBjdV0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QXRR6kQzCSg": [
    "posted",
@@ -5284,13 +4710,11 @@
   ],
   "QZ1NZh0ZIyo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QbeugchE0w8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "QkLbBCFBb5c": [
    "short",
@@ -5298,13 +4722,11 @@
   ],
   "Qxrdbm1PY2k": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "R5sl10UtpJQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "R6N2cZt7cUY": [
    "old",
@@ -5348,8 +4770,7 @@
   ],
   "RtGY149F184": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "RtO2ASOukhE": [
    "old",
@@ -5357,33 +4778,27 @@
   ],
   "S86_QTNqJpM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "SGPT626VmwI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "SGxg1rKVT5k": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "SHxDvxhqVS0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "SQfGUT7PWv8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "SbXriWWmp1M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Sfve1p1OPO8": [
    "posted",
@@ -5403,13 +4818,7 @@
   ],
   "SoD-jO305Jg": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "SqZbRXV6pOI": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Ss17KKnqz8I": [
    "old",
@@ -5419,17 +4828,16 @@
    "posted",
    "2026-11-25"
   ],
+  "SvdnVk7CBjI": [
+   "skip",
+   "2026-12-02"
+  ],
   "TApc4GlDxZk": [
    "old",
    "2026-12-02"
   ],
   "TBKM_uekE_c": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "TBUBoQPe1Do": [
-   "old",
    "2026-12-02"
   ],
   "TRAc00075_c": [
@@ -5444,24 +4852,25 @@
    "short",
    "2026-12-02"
   ],
+  "TbNOih0LugQ": [
+   "skip",
+   "2026-12-02"
+  ],
   "Td8sH7ntBxk": [
    "short",
    "2026-12-02"
   ],
   "TdiAemCkAy0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "TeQF4c9WdBQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Tf7VsaMTUQA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "TkyQXSHg6ko": [
    "posted",
@@ -5472,14 +4881,6 @@
    "2026-11-24"
   ],
   "Tn8zDTYkoIc": [
-   "old",
-   "2026-12-02"
-  ],
-  "TrtODonVgLs": [
-   "old",
-   "2026-12-02"
-  ],
-  "TvkV3ZIXMGM": [
    "old",
    "2026-12-02"
   ],
@@ -5495,6 +4896,10 @@
    "short",
    "2026-12-02"
   ],
+  "UDkVbQODNp8": [
+   "skip",
+   "2026-12-02"
+  ],
   "UEkUeQk6HLI": [
    "short",
    "2026-11-30"
@@ -5505,8 +4910,7 @@
   ],
   "UJH3m6fQHYI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "UL-UI5lhvKA": [
    "posted",
@@ -5514,18 +4918,15 @@
   ],
   "UQo_v07_SeI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "UUnaO86j5Kg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "UW1fOaxt-6Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "UZE3Kmifgzs": [
    "old",
@@ -5533,8 +4934,7 @@
   ],
   "UawQe6VPqcs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "UceSkmoyrcI": [
    "old",
@@ -5562,8 +4962,7 @@
   ],
   "UwCbW3C6toE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "V-PKxPK_3sE": [
    "old",
@@ -5575,13 +4974,11 @@
   ],
   "V1R3F4G9wAI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "VB52SAORRbo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "VHulAwFhPag": [
    "old",
@@ -5591,15 +4988,17 @@
    "old",
    "2026-12-02"
   ],
+  "VR_EgU6Ct6k": [
+   "skip",
+   "2026-12-02"
+  ],
   "VS0mPF8JeRk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "VYjnq26kcuc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "VZ5_jJ57bLI": [
    "old",
@@ -5611,8 +5010,7 @@
   ],
   "Vf3X5514W9s": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Vfb5myyIX7k": [
    "short",
@@ -5620,8 +5018,7 @@
   ],
   "Vg3QUhdFYhk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Vh6jVjNHND8": [
    "old",
@@ -5633,27 +5030,19 @@
   ],
   "Vn_4LgWEI2k": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "VpIA0CKZDGw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "VqgoySMVyqM": [
    "old",
    "2026-12-02"
   ],
-  "Vs3bFydHcAE": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "W1sdygK_Hmw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "W59_axBwjrY": [
    "posted",
@@ -5701,27 +5090,19 @@
   ],
   "Wi7SHfSkoRA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "WkVLFnON5lc": [
    "old",
    "2026-12-02"
   ],
-  "Wn20uANaGqw": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "Wnn-vtPwax8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "WozhKUZ1Zns": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Wq61JKmk_28": [
    "old",
@@ -5729,13 +5110,11 @@
   ],
   "WwFZ2g5b-9Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Ww_u-Ang-5E": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "WwpCx3QGgLA": [
    "posted",
@@ -5743,8 +5122,7 @@
   ],
   "WwudpR6aDKw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "X1PolLbD-ys": [
    "short",
@@ -5752,8 +5130,7 @@
   ],
   "X7p0wijXF_4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "X97-pvXw0Jg": [
    "old",
@@ -5761,33 +5138,23 @@
   ],
   "XDS7hdANHTM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XEbp-UNxW-Q": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XEnWuZc8Rsc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XFOrO7542IA": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "XFkycg22eMg": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XG9haTod-rM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XGSH4hJsRd4": [
    "old",
@@ -5795,18 +5162,11 @@
   ],
   "XM3wY7L6ioY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XR3HajzSFTc": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "XWgJzt4GgH4": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XYm7eelnMo0": [
    "short",
@@ -5818,13 +5178,11 @@
   ],
   "XbzVUylM5F8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Xf0cKePjEWI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XgNETun54T0": [
    "posted",
@@ -5832,26 +5190,15 @@
   ],
   "Xhpoqt1KuD4": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "XhusRBj6DSw": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "XpR3oAglujg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Xqd4a1XnvYY": [
    "short",
    "2026-11-25"
-  ],
-  "Y0-5MFjI7QI": [
-   "old",
-   "2026-12-02"
   ],
   "Y50QgSiUMfY": [
    "posted",
@@ -5861,34 +5208,25 @@
    "short",
    "2026-11-24"
   ],
-  "YKjTDfEzkXo": [
-   "old",
-   "2026-12-02"
-  ],
   "YTUneH1iWtM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YXnXa04uV1A": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YYQgvqbQDQQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YZSKc8wsaUo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YbPVpb9dzmw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YcXWYS08bUc": [
    "old",
@@ -5896,18 +5234,15 @@
   ],
   "YcqfnMOTgg4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YhoKLMAUE5g": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YjHWoVBt4rA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "YjI_j2yj82c": [
    "old",
@@ -5923,8 +5258,7 @@
   ],
   "Z2ZO0v6nhdo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ZEsP36y37IE": [
    "posted",
@@ -5940,13 +5274,11 @@
   ],
   "ZOU3lJYed0w": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ZOom-l3zCNk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ZPMqBdgSZjs": [
    "posted",
@@ -5954,13 +5286,11 @@
   ],
   "ZSrPmrkMywQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ZU2wIR4_5u8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ZUa3lQMQzWs": [
    "posted",
@@ -5968,13 +5298,11 @@
   ],
   "ZZl4eDr7-5I": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Za3CVFqXOd4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "Zcl2r3nCnhE": [
    "old",
@@ -5988,24 +5316,17 @@
    "old",
    "2026-12-02"
   ],
-  "ZrcU0dvxHOU": [
-   "old",
-   "2026-12-02"
-  ],
   "Zt5wUnly-yE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ZwcXt_f7fXI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_1Hzsp_vWI4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_2jDou3gIrY": [
    "old",
@@ -6013,8 +5334,7 @@
   ],
   "_5c_qUc153A": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_7L43KQo03g": [
    "short",
@@ -6024,15 +5344,9 @@
    "old",
    "2026-12-02"
   ],
-  "_ANbE-lMNNc": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "_AiffaO-rhc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_FTsUWjyOOY": [
    "old",
@@ -6052,17 +5366,19 @@
   ],
   "_KO14VLKEGU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_OISIZjpoog": [
    "old",
    "2026-12-02"
   ],
+  "_PFdJZOj8jQ": [
+   "skip",
+   "2026-12-02"
+  ],
   "_SS4_rLHqz8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_SUy54j3q2w": [
    "old",
@@ -6073,9 +5389,8 @@
    "2026-12-02"
   ],
   "_ixd6Qthflc": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "_jwm02ZLPMc": [
    "posted",
@@ -6083,23 +5398,19 @@
   ],
   "_k6wP3oKofs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_kCZSmBRxHY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_mHtWf7iDfE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_wDO9nz-tqM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "_xc0DrGmBc8": [
    "old",
@@ -6107,13 +5418,11 @@
   ],
   "a3BqYOfkbjU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "a58ybQGH-Ho": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "aB6UgXUXunM": [
    "posted",
@@ -6129,8 +5438,7 @@
   ],
   "aD40_eK-aPQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "aFONOGn6pUk": [
    "short",
@@ -6140,10 +5448,13 @@
    "posted",
    "2026-11-25"
   ],
+  "aJgEgvpki8o": [
+   "posted",
+   "2026-12-02"
+  ],
   "aQAe_D4ONIU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "aRL5Dpv9E9U": [
    "short",
@@ -6153,63 +5464,35 @@
    "short",
    "2026-12-02"
   ],
-  "aUu7CEpMCDY": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "aXTvlm32wLI": [
    "old",
    "2026-12-02"
-  ],
-  "aYz_0TGUYwY": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "a_Rc8UsKUGw": [
    "posted",
    "2026-12-02"
   ],
-  "a_dKqte8r7k": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "abrGT27dWHU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "agOMbVdzAkw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "akLqrLa4ak4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "aq78azqXXI8": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "azCk9uSZ7s8": [
-   "old",
    "2026-12-02"
   ],
   "b0RQFrB9PHs": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "b1Xb9LrSpMc": [
-   "old",
    "2026-12-02"
   ],
-  "b98Z_4mwhRA": [
+  "b1Xb9LrSpMc": [
    "old",
    "2026-12-02"
   ],
@@ -6223,8 +5506,7 @@
   ],
   "bEMfnmzmQ7Q": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "bEn8bfI7d8c": [
    "short",
@@ -6236,8 +5518,7 @@
   ],
   "bJDdcqnirv8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "bLQUXQUSFew": [
    "short",
@@ -6269,8 +5550,7 @@
   ],
   "bje4Qm_k78A": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "bvXMlm0kR6Y": [
    "old",
@@ -6286,8 +5566,7 @@
   ],
   "by-W-bRsHYE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "c1HNi3KVgW0": [
    "posted",
@@ -6307,8 +5586,7 @@
   ],
   "cFgiO0eH_CA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "cHNYcqXpjoE": [
    "posted",
@@ -6316,13 +5594,11 @@
   ],
   "cJOx_Rf1whE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "cMVcHMZkgrE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "cObGsIpPfrs": [
    "old",
@@ -6334,13 +5610,11 @@
   ],
   "cUP7pp1zWbs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "cURpycOBf0U": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "cWnx7USrmJU": [
    "old",
@@ -6360,8 +5634,7 @@
   ],
   "cb3_an4XMOQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "crUHNlJZZDA": [
    "posted",
@@ -6370,15 +5643,6 @@
   "cwGMqd_sBx8": [
    "old",
    "2026-12-02"
-  ],
-  "cxBELpYtgnE": [
-   "old",
-   "2026-12-02"
-  ],
-  "d0kehw0Q-68": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "d4HKS0Pxt8E": [
    "short",
@@ -6392,24 +5656,13 @@
    "posted",
    "2026-11-28"
   ],
-  "d9w01ghu0q8": [
-   "old",
-   "2026-12-02"
-  ],
   "dA1XdZwZ5ck": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "dC2OeO_mgxE": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "dCEgoI4vdEo": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "dEQ8e2xm-RA": [
    "posted",
@@ -6419,20 +5672,13 @@
    "posted",
    "2026-12-02"
   ],
-  "dGiRa-SI-Lw": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "dTd0cFS0x-0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "dUKxSBkKJG4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "dVNjQkG39ww": [
    "posted",
@@ -6444,18 +5690,15 @@
   ],
   "detG5tqfzMg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "dg9vzfZ354o": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "dhrNyl9F13M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "dlw2lEerZ5I": [
    "posted",
@@ -6475,8 +5718,7 @@
   ],
   "dz5r_bjC1LY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "e-Oag7In0kY": [
    "old",
@@ -6494,20 +5736,11 @@
    "short",
    "2026-12-02"
   ],
-  "e2d-xWKJ1dE": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "e59WaIxwwqI": [
    "old",
    "2026-12-02"
   ],
   "e6hk-eWlaHE": [
-   "old",
-   "2026-12-02"
-  ],
-  "eA0HFur1ejs": [
    "old",
    "2026-12-02"
   ],
@@ -6521,13 +5754,7 @@
   ],
   "eDTCuEH1RBs": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "eFD46R67AiQ": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "eHnGylk53BI": [
    "old",
@@ -6535,8 +5762,7 @@
   ],
   "eHyPDyoJewI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "eRMsAORalWI": [
    "posted",
@@ -6544,21 +5770,19 @@
   ],
   "eVoqwM0cH50": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "eWHqvouJOgI": [
    "old",
    "2026-12-02"
   ],
+  "eZpgUcTn7tc": [
+   "short",
+   "2026-12-02"
+  ],
   "elc-CbDj5qQ": [
    "old",
    "2026-12-02"
-  ],
-  "emWyL5ZC270": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "eoaKgNk5CiA": [
    "old",
@@ -6566,8 +5790,7 @@
   ],
   "epC39aPQ7G8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "eplzsGNcFPk": [
    "short",
@@ -6575,18 +5798,11 @@
   ],
   "eq2A-SY5CAE": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "ervM0btvmq8": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "f0J6tJhNqfM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "f0rkPlK4IQI": [
    "posted",
@@ -6598,18 +5814,7 @@
   ],
   "f8eTohKE3xc": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "f8jqmYT-S-s": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
-  "fDb9owRtcS0": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "fEXSOCQYRfA": [
    "old",
@@ -6621,13 +5826,11 @@
   ],
   "fL355mvLERU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "fMhd24u5a8U": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "fQuOoQaVysw": [
    "short",
@@ -6635,8 +5838,7 @@
   ],
   "fRaPfV5_xpE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "fTMa7CPU1PM": [
    "old",
@@ -6644,18 +5846,19 @@
   ],
   "fWCY-mn1lXw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "fal1Ftehkls": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "fd_p-WXAK4g": [
+   "skip",
+   "2026-12-02"
   ],
   "fexs5ww2YQ4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "fhf2BD2Nb8w": [
    "short",
@@ -6669,59 +5872,41 @@
    "posted",
    "2026-11-26"
   ],
-  "fkgXUCGy86Q": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "fvhnKuRHxQU": [
    "old",
    "2026-12-02"
   ],
   "fzjzVGRRhRM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "g01qxa6Zw4w": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "g8RuVQ73LhU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "g9_yzXvbXgU": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "gCmuWvLDTdU": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "gKOT4kJUPhM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "gME0kGNu7bg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ggCtHv4ESME": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "gjWt6zAR7k0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "gmqCzBVEjhM": [
    "short",
@@ -6737,22 +5922,19 @@
   ],
   "guea_pYzFHY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "gykfkjX1jms": [
    "old",
    "2026-12-02"
   ],
   "h4LLLA15zVE": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "h7V04EodxHk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "hKrESDWfQio": [
    "old",
@@ -6766,24 +5948,17 @@
    "posted",
    "2026-12-02"
   ],
-  "hRP82iPjkjs": [
-   "old",
-   "2026-12-02"
-  ],
   "hYlKAbmSLAY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "hZ85hHm_SWE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "hmEm238VBW4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "hrs4sGHZFI0": [
    "old",
@@ -6791,8 +5966,7 @@
   ],
   "hsuUrem8oXQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "hxZZoeYPhKE": [
    "old",
@@ -6800,8 +5974,7 @@
   ],
   "hzeakcVlOes": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "i1wNAULuLAc": [
    "short",
@@ -6841,8 +6014,7 @@
   ],
   "iXdnd4MQRxA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ie3Tmal-luw": [
    "skip",
@@ -6850,14 +6022,9 @@
   ],
   "ikEruLq4fWg": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "ilhx3De96Gs": [
-   "old",
    "2026-12-02"
   ],
-  "ipxvdMIR0ks": [
+  "ilhx3De96Gs": [
    "old",
    "2026-12-02"
   ],
@@ -6867,13 +6034,11 @@
   ],
   "ixzAnMU657s": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "j0cdoRA-a0Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "j125LcQRgC4": [
    "old",
@@ -6881,18 +6046,11 @@
   ],
   "j4qvu5HwgCo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "j7YTAIi6mYQ": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "j7eHVvodbN4": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "jAkMGa2ERtM": [
    "posted",
@@ -6900,8 +6058,7 @@
   ],
   "jEm3iGOhNrs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "jKQsSFaPiME": [
    "posted",
@@ -6909,23 +6066,19 @@
   ],
   "jWCP8Ahsej4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "j_07LELuClU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "j_VBOIHGUqE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "jd5FWzuBlbA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "jer1b6CBuyw": [
    "posted",
@@ -6945,13 +6098,11 @@
   ],
   "jwNmGk424Zg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "jwbr5L6WK_w": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "k-3MIlzd4p4": [
    "old",
@@ -6963,8 +6114,7 @@
   ],
   "k3xLSxb9MQQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "kH3yTNdlpe0": [
    "old",
@@ -6972,8 +6122,7 @@
   ],
   "kLSUixsj4yM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "kND9vyXxAow": [
    "old",
@@ -6985,13 +6134,11 @@
   ],
   "kXT1aKUke5M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "kagljFtNkkk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "kcsF7-W35Ek": [
    "old",
@@ -7003,22 +6150,15 @@
   ],
   "kl41d4kbqmI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "kmtQlMctErs": [
    "short",
    "2026-12-02"
   ],
-  "koNjeCulsfI": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
   "kpx8L37CljY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "kqnusbv6KA0": [
    "old",
@@ -7030,13 +6170,11 @@
   ],
   "l-eXjFNkTno": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "l6Y8mU_My7M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "l9QyUFeXeU0": [
    "posted",
@@ -7050,18 +6188,13 @@
    "old",
    "2026-12-02"
   ],
-  "lLi5WNSr5Gw": [
-   "old",
-   "2026-12-02"
-  ],
   "lNAipjuWbow": [
    "old",
    "2026-12-02"
   ],
   "lP5fXdkP9vc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "lPFo9y7JoAo": [
    "posted",
@@ -7085,8 +6218,7 @@
   ],
   "lX_VJG3xpVo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "lajAwKcMeVk": [
    "short",
@@ -7094,28 +6226,23 @@
   ],
   "ljWs_ro8ObY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ll1MhwxSvzU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "llOiAaisTro": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "lpvwtnn4uaU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "luc1RGS92-I": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "lxKQP3CK6Gc": [
    "old",
@@ -7127,35 +6254,27 @@
   ],
   "m7zRSgthqhQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "mGCKOl2ccwE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "mHQVvaJxcWg": [
    "old",
    "2026-12-02"
   ],
-  "mIr0VPF2k1w": [
-   "old",
-   "2026-12-02"
-  ],
   "mMcsw3XJM4Y": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "mNFB279tgpk": [
    "old",
    "2026-12-02"
   ],
   "mNJxZZUnX-0": [
-   "skip",
-   "2026-12-02",
-   1
+   "old",
+   "2026-12-02"
   ],
   "mOkvfpCWpr0": [
    "short",
@@ -7171,8 +6290,7 @@
   ],
   "mRRqqib4Jcg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "mS2nnChqW30": [
    "posted",
@@ -7180,8 +6298,7 @@
   ],
   "mWQXb4u1iJo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "mcOeIjfhYHg": [
    "posted",
@@ -7197,8 +6314,7 @@
   ],
   "mhyGuROJoDY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "moBAEpdrh1I": [
    "old",
@@ -7206,10 +6322,6 @@
   ],
   "moCS0fo4vGg": [
    "posted",
-   "2026-12-02"
-  ],
-  "mrF7E2erq_c": [
-   "old",
    "2026-12-02"
   ],
   "mrqTMT9rv0c": [
@@ -7222,8 +6334,7 @@
   ],
   "mtlBlDroUtE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "mxs6p-YhmqM": [
    "old",
@@ -7231,25 +6342,19 @@
   ],
   "mytrYWxugGo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
-  "n3-AWex7ogc": [
-   "old",
+  "n02KcxzG9ec": [
+   "skip",
    "2026-12-02"
   ],
   "n9c3w9b_AW4": [
    "posted",
    "2026-12-02"
   ],
-  "n9e3Ahf-GQE": [
-   "old",
-   "2026-12-02"
-  ],
   "nDNX4u47o2o": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "nDREBIL_5us": [
    "posted",
@@ -7261,12 +6366,15 @@
   ],
   "nTfV8uH77QE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "nWS6NR7wKNs": [
    "posted",
    "2026-11-24"
+  ],
+  "nioIQXa0DCQ": [
+   "skip",
+   "2026-12-02"
   ],
   "nkjKOtQUpz8": [
    "old",
@@ -7274,21 +6382,18 @@
   ],
   "nnn5rEpIDso": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "noeWpDdq9fU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "nsEj1sYaXgM": [
+   "skip",
+   "2026-12-02"
   ],
   "oCi9SookrFk": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "oEYf5hJA7Ts": [
-   "old",
    "2026-12-02"
   ],
   "oQgugtSOVZA": [
@@ -7297,13 +6402,11 @@
   ],
   "oSPSyaIqJiw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "oTMGGPkwSPI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ocUp_maM5Sg": [
    "old",
@@ -7311,13 +6414,11 @@
   ],
   "odE47JKT70w": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ohZMWtZUde4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ol0hapQrLgc": [
    "old",
@@ -7329,22 +6430,15 @@
   ],
   "p8HC4osxyUQ": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "pCoGnRwxxzM": [
-   "old",
    "2026-12-02"
   ],
   "pD8vhyLKAQs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "pEiDnfQFyrY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "pIwala2bPHA": [
    "short",
@@ -7370,14 +6464,9 @@
    "old",
    "2026-12-02"
   ],
-  "paicBCNcd5s": [
-   "old",
-   "2026-12-02"
-  ],
   "paruFLp4QTo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "pi3yBDWKix0": [
    "old",
@@ -7397,13 +6486,11 @@
   ],
   "prQVKZ8JuW0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "q1tkIaUWoFs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "q6CnBiOU6_g": [
    "posted",
@@ -7415,6 +6502,10 @@
   ],
   "qAngNzkqTA8": [
    "old",
+   "2026-12-02"
+  ],
+  "qFBSu4sUl8Y": [
+   "short",
    "2026-12-02"
   ],
   "qFtxH3RvfPE": [
@@ -7447,8 +6538,7 @@
   ],
   "qLw87Uetqhk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qNNzKvDv-eY": [
    "posted",
@@ -7456,8 +6546,7 @@
   ],
   "qQ_IIa6yPCU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qRT3nXOuk5A": [
    "posted",
@@ -7469,18 +6558,15 @@
   ],
   "qUB1N3eFpjk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qZcZHV5UCfY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qbxKr7H6Qkc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qgqHCrENeVs": [
    "old",
@@ -7488,45 +6574,31 @@
   ],
   "qkGn5rAi1qM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qpo5R8nlokY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "qtvDIPKTZ9U": [
    "old",
    "2026-12-02"
   ],
-  "qylIlqwo9ds": [
-   "old",
-   "2026-12-02"
-  ],
   "r3M8c32eHRQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
-  "r6uAkX-cvxM": [
-   "old",
+  "r3ryArt_EQc": [
+   "skip",
    "2026-12-02"
   ],
   "r8fDDLnIMs8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "rBxPqUk7gd0": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "rCcHK8at3qo": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "rE6Tpkws1tw": [
    "old",
@@ -7538,18 +6610,11 @@
   ],
   "rKrl408HsFU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "rKxqbjNa32I": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "rPEi4gQ0sxo": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "rPGIYiiPMMI": [
    "posted",
@@ -7565,8 +6630,7 @@
   ],
   "rXEtu3utvtI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "rbGSOxy8rtI": [
    "old",
@@ -7608,6 +6672,10 @@
    "old",
    "2026-12-02"
   ],
+  "rseaf5M0frQ": [
+   "skip",
+   "2026-12-02"
+  ],
   "ryvPAw7glbM": [
    "old",
    "2026-12-02"
@@ -7622,23 +6690,19 @@
   ],
   "sBkgefw9hx0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "sEKbfi2fjeg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "sILim2YIhR8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "sKllFZCk6AU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "sPaSTCu_K1Q": [
    "skip",
@@ -7646,8 +6710,11 @@
   ],
   "sRi4ef8HiAU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "sbqMx0QeZsE": [
+   "skip",
+   "2026-12-02"
   ],
   "sii3GG-47ko": [
    "old",
@@ -7659,13 +6726,11 @@
   ],
   "sjkmsFohUsk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "snZbmwcCh6M": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ssMWHfzvKko": [
    "old",
@@ -7673,8 +6738,7 @@
   ],
   "swHxVdWtZgA": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "sxJeskQl9Po": [
    "posted",
@@ -7682,16 +6746,11 @@
   ],
   "sz2SIg52T-k": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "t0-ZveAZmak": [
    "short",
    "2026-11-25"
-  ],
-  "t2BfXfovs8o": [
-   "old",
-   "2026-12-02"
   ],
   "t4nRm2pvyb8": [
    "old",
@@ -7707,8 +6766,7 @@
   ],
   "tKssAKHBWRw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "ttJ3EWbIYMk": [
    "old",
@@ -7736,8 +6794,7 @@
   ],
   "u4xeXCj-Cus": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "u7OT7d9VcWM": [
    "posted",
@@ -7745,8 +6802,7 @@
   ],
   "u7ii8eg9Blc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uDuNwYMHUSM": [
    "posted",
@@ -7766,13 +6822,11 @@
   ],
   "uS_XzqAVcn0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uTKuTSZkjNg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uUYMNM_oS8s": [
    "old",
@@ -7792,23 +6846,11 @@
   ],
   "uYo5dTFc-98": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uYvcsJJCFoY": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "ua61SAnKOkU": [
-   "skip",
-   "2026-12-02",
-   1
-  ],
-  "uaOrgq3_J9Y": [
-   "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uaZsuBXhERM": [
    "old",
@@ -7820,8 +6862,7 @@
   ],
   "ugS_BXO8YvM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uki-l_VkHnw": [
    "short",
@@ -7829,32 +6870,23 @@
   ],
   "ulogOuX2gx8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "unnBvSsqFhg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uouftNryVDU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "upxBB07xwSE": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "uqrD81Fzv4U": [
    "old",
    "2026-12-02"
-  ],
-  "usegd5eaXzU": [
-   "skip",
-   "2026-12-02",
-   1
   ],
   "utHp0cQmGk0": [
    "short",
@@ -7878,13 +6910,11 @@
   ],
   "vGWYJC5jStQ": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "vGq2CCz1Slg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "vHdb2iKr634": [
    "old",
@@ -7892,8 +6922,7 @@
   ],
   "vK2Ya8sRMws": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "vRNUFMpZVPM": [
    "old",
@@ -7901,13 +6930,11 @@
   ],
   "vXW9erIumJk": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "vYlQZGlQ9Go": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "va2bHX5dADY": [
    "short",
@@ -7919,13 +6946,11 @@
   ],
   "vebG8tTvVtI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "vjUS8W1cC8o": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "vodrVyBZ-OY": [
    "old",
@@ -7945,8 +6970,7 @@
   ],
   "vz77Qa4_iQs": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "w-_x9I7896Q": [
    "short",
@@ -7966,8 +6990,7 @@
   ],
   "wLg4OJdMm00": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "wQOHB4AIBZs": [
    "short",
@@ -7975,8 +6998,7 @@
   ],
   "wR8oDUpjI94": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "wRYyG3P1Jlo": [
    "posted",
@@ -8000,8 +7022,7 @@
   ],
   "wo1JE6tIDes": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "wp7nqoM3Xo8": [
    "old",
@@ -8009,8 +7030,7 @@
   ],
   "wpTd68OzQR0": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "wtK5yrPw1mg": [
    "short",
@@ -8026,13 +7046,11 @@
   ],
   "x-j64Y3PkdM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "x2qMx50yRck": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "x2vRaAIEKEM": [
    "short",
@@ -8052,13 +7070,11 @@
   ],
   "xNkfS7JScyc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "xReZpFMKpJU": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "xRpALU64caw": [
    "old",
@@ -8066,8 +7082,7 @@
   ],
   "xSdgaSJRVQY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "xVdCl0xGepk": [
    "old",
@@ -8095,13 +7110,11 @@
   ],
   "xtuAAYsIGSc": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "xwMx9XA_INw": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "y0wmZ0cTnAA": [
    "old",
@@ -8109,8 +7122,7 @@
   ],
   "y9JobrEmNyg": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "yBe1bBBpSzY": [
    "old",
@@ -8146,8 +7158,7 @@
   ],
   "ye34Gt68sLI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "yi54xKXVqvQ": [
    "old",
@@ -8159,22 +7170,19 @@
   ],
   "ylfzzew3qoU": [
    "skip",
-   "2026-12-02",
-   1
-  ],
-  "yrCExGCdebU": [
-   "old",
    "2026-12-02"
   ],
   "yyOKJ8AMnsI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "z0PjwkR7UBw": [
+   "skip",
+   "2026-12-02"
   ],
   "z0tfysTk0ME": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "z1xfb5tTLE0": [
    "old",
@@ -8182,8 +7190,7 @@
   ],
   "z209RqtJyNI": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "z5SPhFIeF5g": [
    "posted",
@@ -8191,8 +7198,7 @@
   ],
   "z5bc-6ZZgBM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "z9b4xdE6-DU": [
    "posted",
@@ -8204,8 +7210,7 @@
   ],
   "zCK-zAY7WjM": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "zP-W4KCAzyk": [
    "old",
@@ -8233,8 +7238,7 @@
   ],
   "zbvkSRgD6GY": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "zdN26wrL_f0": [
    "old",
@@ -8246,13 +7250,11 @@
   ],
   "ziKBp_kSRuo": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "zkSnSuTqaG4": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "zm-C0nuE9ew": [
    "posted",
@@ -8260,13 +7262,15 @@
   ],
   "zpKqruCwnz8": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
+  ],
+  "zsXOYwvx7EU": [
+   "skip",
+   "2026-12-02"
   ],
   "ztDKY7qft88": [
    "skip",
-   "2026-12-02",
-   1
+   "2026-12-02"
   ],
   "zvL8e2Rr-eQ": [
    "short",
