@@ -115,11 +115,12 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (183)
+## Nessuna parola esports nel titolo (184)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 03/12 | [🔴LIVE - QUEEN LIMIT BERAKSI - TH19 - CLASH OF CLANS INDONESIA](https://youtu.be/HGfA622OKNg) | Geka 25 | nessuna parola esports nel titolo |
+| 03/12 | [🔴 CWL Day 1 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/9dZnI0lanfE) | Michael329 | nessuna parola esports nel titolo |
 | 03/12 | [💰 FARM LOOT & MAX WALLS! 🧱 BUILDING THE ULTIMATE TH19 BASE!](https://youtu.be/P8ob0U06V_U) | Enos Explores | nessuna parola esports nel titolo |
 | 03/12 | [(DAY1) TH19 CWL TITAN III ATTACK I Thrower Attack Strategy l Clash of clans](https://youtu.be/xLbXVW1jKkQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 03/12 | [Th19 update coc gameplay live](https://youtu.be/4uTexrs7b8g) | engineering boy | nessuna parola esports nel titolo |

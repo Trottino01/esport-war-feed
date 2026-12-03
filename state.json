@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-03T11:00:28Z",
   "th19 scrim|": "2026-12-03T11:15:24Z",
-  "th19 war|completed": "2026-12-03T10:45:24Z",
-  "th19|completed": "2026-12-03T10:45:24Z",
+  "th19 war|completed": "2026-12-03T13:45:24Z",
+  "th19|completed": "2026-12-03T13:45:24Z",
   "th19|live": "2026-12-03T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-03",
-  "used": 806
+  "used": 1007
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -380,6 +380,12 @@
    "2026-12-02",
    "🔨 BUILDERS ARE BUSY! 💰 FARM LOOT & UPGRADE EVERYTHING! 🏰 | TH19 LIVE",
    "Enos Explores",
+   "nessuna parola esports nel titolo"
+  ],
+  "9dZnI0lanfE": [
+   "2026-12-03",
+   "🔴 CWL Day 1 / TH19 Grind  #clashofclans #ccpartner @ClashChamps",
+   "Michael329",
    "nessuna parola esports nel titolo"
   ],
   "9fbodl0FyzA": [
@@ -2241,6 +2247,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "9dZnI0lanfE": [
+   "skip",
+   "2026-12-03"
   ],
   "9fbodl0FyzA": [
    "skip",
