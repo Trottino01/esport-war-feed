@@ -6,10 +6,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 _nessuno_
 
-## Esclusi da una parola di exclude_in_title (104)
+## Esclusi da una parola di exclude_in_title (106)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 03/12 | [🔴LIVE Base Visiting & Th19 Friendly Wars / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/4ftft0da6mA) | TechnoTitan Gaming | escluso da 'base visiting' |
+| 03/12 | [🔥Th19 Legend 3 Hits🔥/ Base Visit / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/fRYhm-Z-dEg) | CLASHER PB | escluso da 'base visit' |
 | 03/12 | [TH19 Legend Hits & Base Visits...🔥/ Official Stream](https://youtu.be/6yiDzgO7mxw) | INDIAN CLASHER | escluso da 'base visits' |
 | 03/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/i1JcFf3DxOg) | QUEENSKILL | escluso da 'base visits' |
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
