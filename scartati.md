@@ -6,14 +6,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 _nessuno_
 
-## Esclusi da una parola di exclude_in_title (108)
+## Esclusi da una parola di exclude_in_title (107)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 03/12 | [🔴LIVE Base Visiting & Th19 Friendly Wars / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/4ftft0da6mA) | TechnoTitan Gaming | escluso da 'base visiting' |
 | 03/12 | [🔴 COC LIVE Day 247 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/dZKqhLYIhYE) | Choton Mukherje | escluso da 'ranked' |
 | 03/12 | [🔥Th19 Legend 3 Hits🔥/ Base Visit / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/fRYhm-Z-dEg) | CLASHER PB | escluso da 'base visit' |
-| 03/12 | [TH19 Legend Hits & Base Visits...🔥/ Official Stream](https://youtu.be/6yiDzgO7mxw) | INDIAN CLASHER | escluso da 'base visits' |
 | 03/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/i1JcFf3DxOg) | QUEENSKILL | escluso da 'base visits' |
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
 | 03/12 | [CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy / Can We 3 Star? / Clash of Clans Tamil Live](https://youtu.be/bi_yNWNyMxs) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | escluso da 'th17 vs' |
@@ -119,7 +118,7 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (186)
+## Nessuna parola esports nel titolo (187)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -132,6 +131,7 @@ _nessuno_
 | 03/12 | [TH18 to TH19 UPGRADE LIVE 🔥 Defense Upgrades / Clash of Clans](https://youtu.be/JWGxHgBMWtw) | RKx. Akash YT | nessuna parola esports nel titolo |
 | 03/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/UDkVbQODNp8) | Rj Gaming | nessuna parola esports nel titolo |
 | 03/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/dsKm9WGERz8) | Rj Gaming | nessuna parola esports nel titolo |
+| 03/12 | [Bee in Harmony Deco Giveaway...🔥/ HayDay / #HayDay #CreativityContest](https://youtu.be/6yiDzgO7mxw) | INDIAN CLASHER | nessuna parola esports nel titolo |
 | 02/12 | [🤯 ¡DECIDIDO! ESTE ES mi NUEVO EJÉRCITO en el TOP MUNDIAL de LIGA LEYENDA](https://youtu.be/K050oiUjx0c) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [🤯 NADIE ESPERABA que ESTE ESCUADRÓN FUERA TAN ÚTIL en TH19](https://youtu.be/noeWpDdq9fU) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [🤯 EL NUEVO EJÉRCITO SECRETO de TH19 que NADIE CONOCE TODAVÍA](https://youtu.be/LqtACLYGPIM) | Style_coc | nessuna parola esports nel titolo |
