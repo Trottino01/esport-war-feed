@@ -117,7 +117,7 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (185)
+## Nessuna parola esports nel titolo (186)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -129,6 +129,7 @@ _nessuno_
 | 03/12 | [Th19 update coc gameplay live](https://youtu.be/4uTexrs7b8g) | engineering boy | nessuna parola esports nel titolo |
 | 03/12 | [TH18 to TH19 UPGRADE LIVE 🔥 Defense Upgrades / Clash of Clans](https://youtu.be/JWGxHgBMWtw) | RKx. Akash YT | nessuna parola esports nel titolo |
 | 03/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/UDkVbQODNp8) | Rj Gaming | nessuna parola esports nel titolo |
+| 03/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/dsKm9WGERz8) | Rj Gaming | nessuna parola esports nel titolo |
 | 02/12 | [🤯 ¡DECIDIDO! ESTE ES mi NUEVO EJÉRCITO en el TOP MUNDIAL de LIGA LEYENDA](https://youtu.be/K050oiUjx0c) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [🤯 NADIE ESPERABA que ESTE ESCUADRÓN FUERA TAN ÚTIL en TH19](https://youtu.be/noeWpDdq9fU) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [🤯 EL NUEVO EJÉRCITO SECRETO de TH19 que NADIE CONOCE TODAVÍA](https://youtu.be/LqtACLYGPIM) | Style_coc | nessuna parola esports nel titolo |

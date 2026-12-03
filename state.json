@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-03T14:00:30Z",
   "th19 scrim|": "2026-12-03T14:15:26Z",
-  "th19 war|completed": "2026-12-03T13:45:24Z",
-  "th19|completed": "2026-12-03T13:45:24Z",
+  "th19 war|completed": "2026-12-03T16:45:26Z",
+  "th19|completed": "2026-12-03T16:45:26Z",
   "th19|live": "2026-12-03T14:00:30Z"
  },
  "quota": {
   "day": "2026-12-03",
-  "used": 1309
+  "used": 1510
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1256,6 +1256,12 @@
    "2026-12-02",
    "Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!",
    "Praby ",
+   "nessuna parola esports nel titolo"
+  ],
+  "dsKm9WGERz8": [
+   "2026-12-03",
+   "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
+   "Rj Gaming",
    "nessuna parola esports nel titolo"
   ],
   "e-OrqeI0J-s": [
@@ -3728,6 +3734,10 @@
   "dob0ZsEMocE": [
    "short",
    "2026-12-02"
+  ],
+  "dsKm9WGERz8": [
+   "skip",
+   "2026-12-03"
   ],
   "dyoN2YXk6kE": [
    "old",
