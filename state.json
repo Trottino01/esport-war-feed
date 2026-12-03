@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-03T04:45:29Z",
   "th19 scrim|": "2026-12-03T05:15:25Z",
-  "th19 war|completed": "2026-12-03T04:45:29Z",
-  "th19|completed": "2026-12-03T04:45:29Z",
+  "th19 war|completed": "2026-12-03T07:45:25Z",
+  "th19|completed": "2026-12-03T07:45:25Z",
   "th19|live": "2026-12-03T05:00:28Z"
  },
  "quota": {
   "day": "2026-12-02",
-  "used": 7887
+  "used": 8188
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -586,6 +586,12 @@
    "Choton Mukherje",
    "escluso da 'ranked'"
   ],
+  "HGfA622OKNg": [
+   "2026-12-03",
+   "🔴LIVE - QUEEN LIMIT BERAKSI - TH19 - CLASH OF CLANS INDONESIA",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
   "HnMvH_JlOmo": [
    "2026-12-02",
    "🔥CLASH OF CLANS TH19 × BGMI LIVE | SHORTS & LANDSCAPE LIVE | ALPHA DEVEN #shorts #shortslive #tamil",
@@ -638,6 +644,12 @@
    "2026-12-02",
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "JWGxHgBMWtw": [
+   "2026-12-03",
+   "TH18 to TH19 UPGRADE LIVE 🔥 Defense Upgrades | Clash of Clans",
+   "RKx. Akash YT",
    "nessuna parola esports nel titolo"
   ],
   "JWRLehjxM4I": [
@@ -885,6 +897,12 @@
    "LIVE BEST TH18/TH19 BASE VISITS! | FULLY FORGED CHALLENGE IS HERE!🔥 | Clash of clans #Clashofclans",
    "Clash Apprentice OP",
    "escluso da 'base visits'"
+  ],
+  "UDkVbQODNp8": [
+   "2026-12-03",
+   "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
+   "Rj Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "UJH3m6fQHYI": [
    "2026-12-02",
@@ -2520,6 +2538,10 @@
    "2026-12-02",
    2
   ],
+  "HGfA622OKNg": [
+   "skip",
+   "2026-12-03"
+  ],
   "HOCUJ5yeogc": [
    "posted",
    "2026-11-27"
@@ -2616,6 +2638,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "JWGxHgBMWtw": [
+   "skip",
+   "2026-12-03"
   ],
   "JWRLehjxM4I": [
    "skip",
@@ -3069,6 +3095,10 @@
   "U69nHTxV8LY": [
    "short",
    "2026-12-02"
+  ],
+  "UDkVbQODNp8": [
+   "skip",
+   "2026-12-03"
   ],
   "UEkUeQk6HLI": [
    "short",
