@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-03T13:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-03T14:00:30Z",
+  "th19 esports|": "2026-12-03T17:00:28Z",
   "th19 scrim|": "2026-12-03T14:15:26Z",
   "th19 war|completed": "2026-12-03T16:45:26Z",
   "th19|completed": "2026-12-03T16:45:26Z",
-  "th19|live": "2026-12-03T14:00:30Z"
+  "th19|live": "2026-12-03T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-03",
-  "used": 1510
+  "used": 1711
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1210,6 +1210,12 @@
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
+  "bi_yNWNyMxs": [
+   "2026-12-03",
+   "CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy | Can We 3 Star? | Clash of Clans Tamil Live",
+   "𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠",
+   "escluso da 'th17 vs'"
+  ],
   "c5Xi_tjFM8w": [
    "2026-12-02",
    "🔴LIVE:  ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans",
@@ -1239,6 +1245,12 @@
    "🔴 LIVE! MAXING TH19 BASE 🏰 | Clash of Clans Grind Begins!",
    "ShuraisLive",
    "nessuna parola esports nel titolo"
+  ],
+  "dZKqhLYIhYE": [
+   "2026-12-03",
+   "🔴 COC LIVE Day 247 TH19 Upgrade Full Review Wall Max | Base Visit + Ranked + Crazy December 2026",
+   "Choton Mukherje",
+   "escluso da 'ranked'"
   ],
   "deXgNP17TgI": [
    "2026-12-02",
@@ -3619,6 +3631,10 @@
    "old",
    "2026-12-02"
   ],
+  "bi_yNWNyMxs": [
+   "skip",
+   "2026-12-03"
+  ],
   "bw6xLhNPS2c": [
    "short",
    "2026-11-24"
@@ -3703,6 +3719,10 @@
   "dVNjQkG39ww": [
    "posted",
    "2026-12-02"
+  ],
+  "dZKqhLYIhYE": [
+   "skip",
+   "2026-12-03"
   ],
   "deXgNP17TgI": [
    "skip",

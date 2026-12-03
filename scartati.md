@@ -6,15 +6,17 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 _nessuno_
 
-## Esclusi da una parola di exclude_in_title (106)
+## Esclusi da una parola di exclude_in_title (108)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 03/12 | [🔴LIVE Base Visiting & Th19 Friendly Wars / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/4ftft0da6mA) | TechnoTitan Gaming | escluso da 'base visiting' |
+| 03/12 | [🔴 COC LIVE Day 247 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/dZKqhLYIhYE) | Choton Mukherje | escluso da 'ranked' |
 | 03/12 | [🔥Th19 Legend 3 Hits🔥/ Base Visit / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/fRYhm-Z-dEg) | CLASHER PB | escluso da 'base visit' |
 | 03/12 | [TH19 Legend Hits & Base Visits...🔥/ Official Stream](https://youtu.be/6yiDzgO7mxw) | INDIAN CLASHER | escluso da 'base visits' |
 | 03/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/i1JcFf3DxOg) | QUEENSKILL | escluso da 'base visits' |
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
+| 03/12 | [CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy / Can We 3 Star? / Clash of Clans Tamil Live](https://youtu.be/bi_yNWNyMxs) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | escluso da 'th17 vs' |
 | 02/12 | [🧠 APRENDE a USAR el EJÉRCITO DE MODA: GUÍA de LALO en LIGA LEYENDA](https://youtu.be/0zwNNtpqWVI) | Style_coc | escluso da 'guía' |
 | 02/12 | [🚨 OFICIAL: NUEVA TEMPORADA + FECHA HABILIDAD LEGENDARIA + BASES de REGALO CWL y RANKED](https://youtu.be/qZcZHV5UCfY) | Style_coc | escluso da 'ranked' |
 | 02/12 | [🔴Th19 KOTH / Winner gets Book of Everything / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/QbeugchE0w8) | TechnoTitan Gaming | escluso da 'koth' |
