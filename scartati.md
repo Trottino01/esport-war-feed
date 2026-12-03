@@ -112,10 +112,11 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (177)
+## Nessuna parola esports nel titolo (178)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 03/12 | [💰 FARM LOOT & MAX WALLS! 🧱 BUILDING THE ULTIMATE TH19 BASE!](https://youtu.be/P8ob0U06V_U) | Enos Explores | nessuna parola esports nel titolo |
 | 02/12 | [🤯 ¡DECIDIDO! ESTE ES mi NUEVO EJÉRCITO en el TOP MUNDIAL de LIGA LEYENDA](https://youtu.be/K050oiUjx0c) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [🤯 NADIE ESPERABA que ESTE ESCUADRÓN FUERA TAN ÚTIL en TH19](https://youtu.be/noeWpDdq9fU) | Style_coc | nessuna parola esports nel titolo |
 | 02/12 | [🤯 EL NUEVO EJÉRCITO SECRETO de TH19 que NADIE CONOCE TODAVÍA](https://youtu.be/LqtACLYGPIM) | Style_coc | nessuna parola esports nel titolo |
