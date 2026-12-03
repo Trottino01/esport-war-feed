@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-03T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-03T04:45:29Z",
+  "th19 esports|": "2026-12-03T08:00:27Z",
   "th19 scrim|": "2026-12-03T05:15:25Z",
   "th19 war|completed": "2026-12-03T07:45:25Z",
   "th19|completed": "2026-12-03T07:45:25Z",
-  "th19|live": "2026-12-03T05:00:28Z"
+  "th19|live": "2026-12-03T08:00:27Z"
  },
  "quota": {
-  "day": "2026-12-02",
-  "used": 8188
+  "day": "2026-12-03",
+  "used": 201
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -280,6 +280,12 @@
    "COC Devil ",
    "nessuna parola esports nel titolo"
   ],
+  "6yiDzgO7mxw": [
+   "2026-12-03",
+   "TH19 Legend Hits & Base Visits...🔥| Official Stream",
+   "INDIAN CLASHER",
+   "escluso da 'base visits'"
+  ],
   "7U1ylPzZ0UA": [
    "2026-12-02",
    "TH19 LEGEND LEAGUE PUSH 🔥 SUPER YETI ARMY OP! +1100TROPHIES 🏆 | Clash of Clans Live",
@@ -327,6 +333,12 @@
    "🔥LIVE Clash of clans TH19 /TH18 Base Visit With December Update🏆 | Clash Apprentice OP #COC #live",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "8dxpeu7D5ac": [
+   "2026-12-03",
+   "CWL LIVE | TH19 LIVE ATTACKS + BASE VISITING | CLASH OF CLANS",
+   "Gorkha Rocks COC",
+   "escluso da 'base visiting'"
   ],
   "985HMQG0MA8": [
    "2026-12-02",
@@ -1306,6 +1318,12 @@
    "Choton Mukherje",
    "escluso da 'base visit'"
   ],
+  "i1JcFf3DxOg": [
+   "2026-12-03",
+   "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
+   "QUEENSKILL",
+   "escluso da 'base visits'"
+  ],
   "i5cv1ZPTqlk": [
    "2026-12-02",
    "TH19 Normal Clan War LIVE 🔥 | Clash of Clans War Gameplay",
@@ -2075,6 +2093,10 @@
    "2026-12-02",
    2
   ],
+  "6yiDzgO7mxw": [
+   "skip",
+   "2026-12-03"
+  ],
   "6zQtpKHO5GU": [
    "posted",
    "2026-12-02"
@@ -2142,6 +2164,10 @@
   "8YG8tWau8eU": [
    "short",
    "2026-12-02"
+  ],
+  "8dxpeu7D5ac": [
+   "skip",
+   "2026-12-03"
   ],
   "8t_y6ZQnJXo": [
    "posted",
@@ -3778,6 +3804,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "i1JcFf3DxOg": [
+   "skip",
+   "2026-12-03"
   ],
   "i1wNAULuLAc": [
    "short",
