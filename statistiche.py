@@ -1432,9 +1432,11 @@ def collect_attacks(ai, days):
 #  • se di tutte e due le dirette si sa quando sono iniziate: sono avvenuti alla stessa ora (al massimo
 #    DUP_WINDOW di differenza, per i ritardi delle dirette). Qui le carte possono differire di DUP_CARDS
 #    (una carta letta male in una delle due dirette);
-#  • se no: video a non più di DUP_DAYS giorni di distanza e carte identiche.
+#  • se no: video a non più di DUP_DAYS giorni di distanza e carte identiche. Se uno dei due è un video
+#    montato e caricato dopo (non una diretta, es. Lexnos o Ace), la distanza può arrivare a DUP_DAYS_UPLOAD.
 # Resta l'attacco letto meglio, gli altri si tolgono.
 DUP_DAYS = 3                 # video della stessa guerra: al massimo a tanti giorni di distanza
+DUP_DAYS_UPLOAD = 21         # ...se uno dei due è un video montato e caricato dopo la partita
 DUP_BASE = 25                # somiglianza minima delle basi (cerca_base.score) per dire "stessa base"
 DUP_WINDOW = 20 * 60         # secondi: lo stesso attacco visto in due dirette, a quest'ora di distanza al massimo
 DUP_CARDS = 2                # carte diverse ammesse tra le due letture dello stesso attacco (con l'ora nota)
@@ -1484,8 +1486,11 @@ def drop_duplicates(ai, atts):
                 if ca is not None and cb_ is not None:
                     if abs(ca - cb_) > DUP_WINDOW or diff > DUP_CARDS:
                         continue
-                elif diff or abs(da - video_date(vids.get(b["video"], {}))) > DUP_DAYS * 86400:
-                    continue
+                else:
+                    vb = vids.get(b["video"], {})
+                    upload = vids.get(a["video"], {}).get("start", "?") is None or vb.get("start", "?") is None
+                    if diff or abs(da - video_date(vb)) > (DUP_DAYS_UPLOAD if upload else DUP_DAYS) * 86400:
+                        continue
                 pair = (a["key"], b["key"]) if a["key"] < b["key"] else (b["key"], a["key"])
                 if pair not in _dup_scores:
                     fa, fb = _seg_feats(ai, a["key"], cache), _seg_feats(ai, b["key"], cache)
@@ -1686,6 +1691,11 @@ def _row(A, equip, label=None, g=None):
             "videos": len({a["video"] for a in A})}
 
 
+def _equip_seen(a):
+    """L'attacco ha almeno un equipaggiamento riconosciuto (la diretta ha aperto il riquadro di un eroe)."""
+    return any(e != "?" for es in (a.get("equip") or {}).values() for e in es)
+
+
 def build_table(ai, cfg):
     """Un esercito per riga. Eserciti quasi uguali (un arciere in più, un incantesimo diverso...) stanno
     nella stessa riga; equipaggiamenti diversi fanno righe diverse. Gli attacchi con carte non riconosciute
@@ -1696,6 +1706,17 @@ def build_table(ai, cfg):
     atts, n_dup = drop_duplicates(ai, collect_attacks(ai, days))
     if not atts:
         return None, f"no attack with both army and result read in the last {int(days)} days yet"
+    # solo gli attacchi in cui la diretta ha mostrato gli equipaggiamenti (solo_con_equipaggiamento = false
+    # in [statistiche] per contare anche gli altri)
+    only_eq = bool(cfg.get("solo_con_equipaggiamento", True))
+    n_noeq = 0
+    if only_eq:
+        seen = [a for a in atts if _equip_seen(a)]
+        n_noeq = len(atts) - len(seen)
+        atts = seen
+        if not atts:
+            return None, (f"no attack with hero equipment seen in the last {int(days)} days yet "
+                          f"({n_noeq} attacks with army and result read, but no equipment shown)")
     late = [a for a in atts if a["late"]]               # barra vista solo dopo aver schierato le truppe
     full = [a for a in atts if a["unknown"] == 0 and not a["late"]]
     groups = []
@@ -1766,7 +1787,7 @@ def build_table(ai, cfg):
             "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late) - placed,
             "n_placed": placed, "n_shown": sum(r["n"] for r in groups), "n_live": tot.get("live attacks", 0),
             "n_both": tot.get("army and result", 0), "min_att": min_att, "mode": g["modo"], "quota": g["quota_principale"],
-            "n_dup": n_dup}, None
+            "n_dup": n_dup, "n_noeq": n_noeq, "only_eq": only_eq}, None
 
 
 def _font(size, bold=False):
@@ -1893,11 +1914,18 @@ def render_table(tab, th=19):
                      "differences (a few troops, one spell) are counted together;",
                      "different heroes or different hero equipment make a different row. Equipment is known only when "
                      "the stream opens a hero's equipment."]
+    if tab.get("only_eq"):                               # si contano solo gli attacchi con l'equipaggiamento visto
+        lines_txt[-1] = lines_txt[-1].replace("Equipment is known only when the stream opens it.",
+                                              "Only attacks where the stream opened the hero equipment are counted.")
+        lines_txt[-1] = lines_txt[-1].replace("Equipment is known only when the stream opens a hero's equipment.",
+                                              "Only attacks where the stream opened the hero equipment are counted.")
     if tab.get("n_live"):
         lines_txt.append(f"{tab['n_shown']} of the {tab['n_live']} live attacks of the last {int(tab['days'])} days are in these rows: "
                          f"{tab['n_both']} with army and result read, {tab['n_att']} complete, the others in armies used "
                          f"fewer than {tab.get('min_att', 3)} times.")
     left = []
+    if tab.get("n_noeq"):
+        left.append(f"{tab['n_noeq']} because the stream never opened their hero equipment")
     if tab.get("n_partial"):
         left.append(f"{tab['n_partial']} because some of their cards are not recognised yet")
     if tab.get("n_late"):
@@ -2004,6 +2032,7 @@ def write_debug(ai, acfg, scfg):
                       f"  left out, cards not recognised: {tab3['n_partial']}",
                       f"  left out, bar seen late and no matching row: {tab3['n_late']}",
                       f"  left out, same attack already counted from another stream: {tab3.get('n_dup', 0)}",
+                      f"  left out, hero equipment never shown: {tab3.get('n_noeq', 0)}",
                       f"  in the table rows: {tab3['n_shown']}"]
         elif why3:
             lines.append("  " + why3)
