@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-04T13:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-04T11:00:24Z",
+  "th19 esports|": "2026-12-04T14:00:28Z",
   "th19 scrim|": "2026-12-04T11:15:24Z",
   "th19 war|completed": "2026-12-04T13:45:24Z",
   "th19|completed": "2026-12-04T13:45:24Z",
-  "th19|live": "2026-12-04T11:00:24Z"
+  "th19|live": "2026-12-04T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-04",
-  "used": 1007
+  "used": 1208
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -891,6 +891,12 @@
    "TH19 CUSTOM UNBURNT BASE ! TOP 10 TOWNHALL 19 BASE ! TH19 RANKED + WAR BASE - Clash of Clans",
    "Gaming Dynasty",
    "escluso da 'ranked'"
+  ],
+  "PNBi23rmdGw": [
+   "2026-12-04",
+   "TH19 Pro Match | Clash of Clans",
+   "Suzie Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "PPiPOmi8oXc": [
    "2026-12-02",
@@ -1864,6 +1870,12 @@
    "Yt Piyush",
    "escluso da 'join now'"
   ],
+  "y5ZzGx_X8ww": [
+   "2026-12-04",
+   "🔴LIVE - JSWFY, ALL RIGHT, ZEITH ID, EXG, HORETS SUPREME, ETC - TH19 - CLASH OF CLANS INDONESIA",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
   "ylfzzew3qoU": [
    "2026-12-02",
    "New Dragon Duke skin + Upgrade to Th19",
@@ -2276,6 +2288,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "7WYKzsQSOjQ": [
+   "short",
+   "2026-12-04"
   ],
   "7dpO4qKJD5o": [
    "skip",
@@ -3140,6 +3156,10 @@
    "short",
    "2026-11-24"
   ],
+  "PNBi23rmdGw": [
+   "skip",
+   "2026-12-04"
+  ],
   "PPiPOmi8oXc": [
    "skip",
    "2026-12-02",
@@ -3178,6 +3198,10 @@
   "QLE3c9gV2Ck": [
    "short",
    "2026-12-02"
+  ],
+  "QN_LNkS4V0M": [
+   "posted",
+   "2026-12-04"
   ],
   "QQMdZGcmZ34": [
    "skip",
@@ -4177,6 +4201,10 @@
    "posted",
    "2026-12-02"
   ],
+  "lSXn2x5-IwQ": [
+   "short",
+   "2026-12-04"
+  ],
   "lVhjoDIah74": [
    "short",
    "2026-11-24"
@@ -4800,6 +4828,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "y5ZzGx_X8ww": [
+   "skip",
+   "2026-12-04"
   ],
   "yNVjHpt3wfU": [
    "posted",
