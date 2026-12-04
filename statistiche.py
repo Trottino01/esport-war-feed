@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 7                # 7: fotogrammi senza sottotitoli sopra la barra, finestra più lunga, motivi
-COUNT_READER = 7               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
+COUNT_READER = 8               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -826,6 +826,43 @@ def pick_army_frames(cand, n):
     return out
 
 
+GREY_GAP = 15                  # una carta grigia non è la carta colorata più simile (es. letta come Heal Spell)
+_REF_SAT = {}
+
+
+def _art_sat(img, d, bx, by):
+    """Saturazione media del disegno della carta d (posizione relativa all'ancora bx, by)."""
+    x, y, w, h = int(round(d["x"] + bx)), int(round(d["y"] + by)), d["w"], d["h"]
+    art = img[max(0, y + int(h * ART_Y0)):max(0, y + int(h * ART_Y1)), max(0, x + int(w * ART_X0)):max(0, x + int(w * ART_X1))]
+    return float(cv2.cvtColor(art, cv2.COLOR_BGR2HSV)[..., 1].mean()) if art.size else 0.0
+
+
+def _ref_sat(name):
+    """Saturazione del disegno della carta di riferimento meno colorata con quel nome."""
+    if name not in _REF_SAT:
+        vals = []
+        for img in load_refs().get(name, []):
+            h, w = img.shape[:2]
+            vals.append(_art_sat(img, {"x": 0, "y": 0, "w": w, "h": h}, 0, 0))
+        _REF_SAT[name] = min(vals) if vals else 0.0
+    return _REF_SAT[name]
+
+
+def drop_unavailable(raw, clean, cards):
+    """Toglie le carte grigie senza la "x" della quantità (truppe o incantesimi che in quell'attacco non si
+    possono usare, es. la carta grigia in fondo agli incantesimi negli eserciti di Super Bowler): il disegno
+    colorato più simile non è quello giusto, e quella carta non fa parte dell'esercito."""
+    out = []
+    for d in cards:
+        if card_kind(d["name"]) not in ("hero", "pet"):
+            sat = max((_art_sat(c, d, an[0], an[1]) for c, an in clean), default=255.0)
+            xs = max((x_score(c, d, an[0], an[1]) for c, an in raw), default=1.0)
+            if sat < GREY_SAT and _ref_sat(d["name"]) - sat > GREY_GAP and xs < CARD_X_MIN:
+                continue
+        out.append(d)
+    return out
+
+
 def recognise(ai, skey, bars):
     """Carte dell'esercito dalle barre ritagliate [(ritaglio, ancora)]: salva nomi, buchi e il foglio di controllo."""
     sg = ai.meta["segments"][skey]
@@ -843,7 +880,7 @@ def recognise(ai, skey, bars):
         for d in ds:
             d["counts"] = [read_count(crop, d, an[0], an[1])] if card_kind(d["name"]) not in ("hero", "pet") else []
     s = bars[0][1][2]
-    cards = merge_detections(dets, s)
+    cards = drop_unavailable(bars, clean, merge_detections(dets, s))
     sg["refs"] = refs_version()
     cards, holes = check_unknowns(clean, cards, s, raw=bars) if len(cards) >= MIN_CARDS else (cards, [])
     n_troops = sum(1 for d in cards if card_kind(d["name"]) == "troop")
@@ -1718,8 +1755,24 @@ def _merge_clusters(clusters, g):
         del clusters[j]
 
 
+def _equip_consensus(A, heroes):
+    """Per ogni eroe, i due equipaggiamenti più usati negli attacchi A in cui la diretta li ha mostrati."""
+    out = {}
+    for h in heroes:
+        cnt = {}
+        for a in A:
+            for e in (a.get("equip") or {}).get(h, []):
+                if e != "?":
+                    cnt[e] = cnt.get(e, 0) + 1
+        top = sorted(cnt, key=lambda e: (-cnt[e], e))[:2]
+        out[h] = top + ["?"] * (2 - len(top))
+    return out
+
+
 def _row(A, equip, label=None, g=None):
     """Una riga della tabella dagli attacchi A: l'esercito "medio" (_consensus), quantità più frequenti, risultati."""
+    if equip:
+        equip = _equip_consensus(A, set(equip) | {h for a in A for h in (a.get("equip") or {})})
     keys = {}
     for a in A:
         keys.setdefault(_army_key(a), []).append(a)
