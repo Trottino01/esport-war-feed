@@ -1961,6 +1961,67 @@ def _equip_img(hero, eq, side):
     return Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
 
 
+def _footer_lines(tab):
+    """Righe del piè di pagina: [(testo, colore)]. Prima l'avviso se le barre salvate non sono ancora state rilette."""
+    warn = []
+    if tab.get("pending"):
+        warn.append((f"Note: {tab['pending']} attacks of these days are not re-read yet with the new card pictures, so some "
+                     "cards can still be wrong: run War Video Archive until it has re-read them all, then Army Stats again.",
+                     (255, 170, 80)))
+    if tab.get("mode") == "principali":
+        lines_txt = [f"Attacks are grouped by heroes and main troops (gold line: attacking troops filling at least "
+                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space, healers and other support troops not counted); "
+                     "the cards shown are those used in most attacks of the group.",
+                     "Spells, small troops, siege and pets can differ inside a row; different hero equipment makes a "
+                     "different row. Equipment is known only when the stream opens it."]
+    else:
+        lines_txt = ["Each row is one army read from the troop bar at the start of each live war attack. Attacks with small "
+                     "differences (a few troops, one spell) are counted together;",
+                     "different heroes or different hero equipment make a different row. Equipment is known only when "
+                     "the stream opens a hero's equipment."]
+    if tab.get("only_eq"):                               # si contano solo gli attacchi con l'equipaggiamento visto
+        lines_txt[-1] = lines_txt[-1].replace("Equipment is known only when the stream opens it.",
+                                              "Only attacks where the stream opened the hero equipment are counted.")
+        lines_txt[-1] = lines_txt[-1].replace("Equipment is known only when the stream opens a hero's equipment.",
+                                              "Only attacks where the stream opened the hero equipment are counted.")
+    if tab.get("n_live"):
+        lines_txt.append(f"{tab['n_shown']} of the {tab['n_live']} live attacks of the last {int(tab['days'])} days are in these rows: "
+                         f"{tab['n_both']} with army and result read, {tab['n_att']} complete, the others in armies used "
+                         f"fewer than {tab.get('min_att', 3)} times.")
+    left = []
+    if tab.get("n_noeq"):
+        left.append(f"{tab['n_noeq']} because the stream never opened their hero equipment")
+    if tab.get("n_unclear"):
+        left.append(f"{tab['n_unclear']} in groups of different armies with no main troop in common")
+    if tab.get("n_partial"):
+        left.append(f"{tab['n_partial']} because some of their cards are not recognised yet")
+    if tab.get("n_late"):
+        left.append(f"{tab['n_late']} because the stream showed the troop bar only after the troops were deployed")
+    if left:
+        lines_txt.append("Attacks left out: " + "; ".join(left) + ".")
+    if tab.get("n_dup"):
+        lines_txt.append(f"{tab['n_dup']} attacks were shown by more than one stream of the same war "
+                         f"(same base, army and result): each is counted once.")
+    return warn + [(t, (120, 126, 140)) for t in lines_txt]
+
+
+def _wrap_footer(items, width):
+    """Va a capo tra le parole quando il testo è più largo di `width` pixel."""
+    from PIL import Image, ImageDraw
+    d, f = ImageDraw.Draw(Image.new("RGB", (8, 8))), _font(13)
+    out = []
+    for t, col in items:
+        cur = ""
+        for w in t.split(" "):
+            if cur and d.textlength(cur + " " + w, font=f) > width:
+                out.append((cur, col))
+                cur = w
+            else:
+                cur = (cur + " " + w) if cur else w
+        if cur:
+            out.append((cur, col))
+    return out
+
 def render_table(tab, th=19):
     """Immagine PNG della tabella: un esercito per riga, con le carte, i numeri e gli equipaggiamenti visti."""
     from PIL import Image, ImageDraw
@@ -2000,7 +2061,9 @@ def render_table(tab, th=19):
 
     plans = [layout(g) for g in groups]
     heights = [lines * (chh + 6) + 22 + (20 if note(g) else 0) for g, (_, lines) in zip(groups, plans)]
-    H = 130 + sum(heights) + 98                            # piè di pagina: fino a 5 righe
+    foot = _wrap_footer(_footer_lines(tab), W - 48)       # piè di pagina, a capo quando la riga è più larga dell'immagine
+    foot_h = 16 + 18 * len(foot)
+    H = 130 + sum(heights) + foot_h
     img = Image.new("RGB", (W, H), (24, 26, 33))
     d = ImageDraw.Draw(img)
     d.text((24, 18), f"TH{th} esports war armies", font=_font(34, True), fill=(255, 255, 255))
@@ -2041,42 +2104,8 @@ def render_table(tab, th=19):
             d.text((cx + w - 10 - d.textlength(val, font=f), y + 12), val, font=f, fill=col)
             cx += w
         y += hh
-    if tab.get("mode") == "principali":
-        lines_txt = [f"Attacks are grouped by heroes and main troops (gold line: attacking troops filling at least "
-                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space, healers and other support troops not counted); "
-                     "the cards shown are those used in most attacks of the group.",
-                     "Spells, small troops, siege and pets can differ inside a row; different hero equipment makes a "
-                     "different row. Equipment is known only when the stream opens it."]
-    else:
-        lines_txt = ["Each row is one army read from the troop bar at the start of each live war attack. Attacks with small "
-                     "differences (a few troops, one spell) are counted together;",
-                     "different heroes or different hero equipment make a different row. Equipment is known only when "
-                     "the stream opens a hero's equipment."]
-    if tab.get("only_eq"):                               # si contano solo gli attacchi con l'equipaggiamento visto
-        lines_txt[-1] = lines_txt[-1].replace("Equipment is known only when the stream opens it.",
-                                              "Only attacks where the stream opened the hero equipment are counted.")
-        lines_txt[-1] = lines_txt[-1].replace("Equipment is known only when the stream opens a hero's equipment.",
-                                              "Only attacks where the stream opened the hero equipment are counted.")
-    if tab.get("n_live"):
-        lines_txt.append(f"{tab['n_shown']} of the {tab['n_live']} live attacks of the last {int(tab['days'])} days are in these rows: "
-                         f"{tab['n_both']} with army and result read, {tab['n_att']} complete, the others in armies used "
-                         f"fewer than {tab.get('min_att', 3)} times.")
-    left = []
-    if tab.get("n_noeq"):
-        left.append(f"{tab['n_noeq']} because the stream never opened their hero equipment")
-    if tab.get("n_unclear"):
-        left.append(f"{tab['n_unclear']} in groups of different armies with no main troop in common")
-    if tab.get("n_partial"):
-        left.append(f"{tab['n_partial']} because some of their cards are not recognised yet")
-    if tab.get("n_late"):
-        left.append(f"{tab['n_late']} because the stream showed the troop bar only after the troops were deployed")
-    if left:
-        lines_txt.append("Attacks left out: " + "; ".join(left) + ".")
-    if tab.get("n_dup"):
-        lines_txt.append(f"{tab['n_dup']} attacks were shown by more than one stream of the same war "
-                         f"(same base, army and result): each is counted once.")
-    for j, t in enumerate(lines_txt[:5]):
-        d.text((24, H - 98 + j * 18), t, font=_font(13), fill=(120, 126, 140))
+    for j, (t, col) in enumerate(foot):
+        d.text((24, H - foot_h + 8 + j * 18), t, font=_font(13), fill=col)
     return img
 
 
@@ -2166,6 +2195,9 @@ def write_debug(ai, acfg, scfg):
         tab3, why3 = build_table(ai, scfg)
         lines = [f"Last {int(days)} days, {len(per)} videos"]
         lines += [f"  {k}: {v}" for k, v in tot.items()]
+        pend = refresh_pending(ai, days)
+        if pend:
+            lines.append(f"  NOT RE-READ YET with the new card pictures (War Video Archive does it): {pend}")
         if tab3:
             lines += [f"  complete armies (all cards known, bar seen in time): {tab3['n_att'] - tab3['n_placed']}",
                       f"  bar seen late, matched to a row by cards: {tab3['n_placed']}",
@@ -2276,6 +2308,8 @@ def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
         log(f"🔄 {pending} attacchi non ancora riletti con le carte nuove (lo fa War Video Archive)")
     write_debug(ai, acfg, scfg)
     tab, why = build_table(ai, scfg)
+    if tab:
+        tab["pending"] = pending
     if pending and why:
         why += f"; {pending} attacks still waiting to be re-read with the new cards"
     th = int(acfg.get("town_hall", 19))
@@ -2310,6 +2344,8 @@ def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
         return 2
     content = (f"📊 **TH{th} esports war armies** · last {int(tab['days'])} days · "
                f"{tab['n_att']} live war attacks from {tab['n_vid']} video{'s' if tab['n_vid'] != 1 else ''}")
+    if pending:
+        content += f" · ⚠️ {pending} attacks not re-read yet with the new card pictures"
     try:
         post_table(token, channel, Path(out).read_bytes(), content)
     except cb.DiscordError as e:
