@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-04T01:00:40Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-04T02:00:24Z",
+  "th19 esports|": "2026-12-04T05:00:24Z",
   "th19 scrim|": "2026-12-04T02:15:24Z",
   "th19 war|completed": "2026-12-04T04:45:24Z",
   "th19|completed": "2026-12-04T04:45:24Z",
-  "th19|live": "2026-12-04T02:00:24Z"
+  "th19|live": "2026-12-04T05:00:24Z"
  },
  "quota": {
   "day": "2026-12-03",
-  "used": 3515
+  "used": 3716
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1256,6 +1256,12 @@
    "2026-12-02",
    "🔴 LIVE! MAXING TH19 BASE 🏰 | Clash of Clans Grind Begins!",
    "ShuraisLive",
+   "nessuna parola esports nel titolo"
+  ],
+  "dGnk_v2imW4": [
+   "2026-12-04",
+   "TH19 Might Just Be Too Easy With Fireball :)",
+   "Mxchaniclol",
    "nessuna parola esports nel titolo"
   ],
   "dZKqhLYIhYE": [
@@ -3745,6 +3751,10 @@
   "dEUqb-9mkfA": [
    "posted",
    "2026-12-02"
+  ],
+  "dGnk_v2imW4": [
+   "skip",
+   "2026-12-04"
   ],
   "dVNjQkG39ww": [
    "posted",

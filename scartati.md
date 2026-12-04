@@ -119,11 +119,12 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (189)
+## Nessuna parola esports nel titolo (190)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 04/12 | [🔴 DAY 77 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 / TH19 Preparation / Clash of Clans](https://youtu.be/B9hzZBzc54k) | Modest Gaming | nessuna parola esports nel titolo |
+| 04/12 | [TH19 Might Just Be Too Easy With Fireball :)](https://youtu.be/dGnk_v2imW4) | Mxchaniclol | nessuna parola esports nel titolo |
 | 03/12 | [🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans](https://youtu.be/0QPy04M6K1k) | Salz Gaming | nessuna parola esports nel titolo |
 | 03/12 | [🔴LIVE - QUEEN LIMIT BERAKSI - TH19 - CLASH OF CLANS INDONESIA](https://youtu.be/HGfA622OKNg) | Geka 25 | nessuna parola esports nel titolo |
 | 03/12 | [🔴 CWL Day 1 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/9dZnI0lanfE) | Michael329 | nessuna parola esports nel titolo |
