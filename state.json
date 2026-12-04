@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-04T13:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-04T14:00:28Z",
+  "th19 esports|": "2026-12-04T17:00:29Z",
   "th19 scrim|": "2026-12-04T14:15:23Z",
   "th19 war|completed": "2026-12-04T16:45:24Z",
   "th19|completed": "2026-12-04T16:45:24Z",
-  "th19|live": "2026-12-04T14:00:28Z"
+  "th19|live": "2026-12-04T17:00:29Z"
  },
  "quota": {
   "day": "2026-12-04",
-  "used": 1510
+  "used": 1711
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -261,6 +261,12 @@
    "🔴LIVE: Game CLASH OF CLANS Có Gì Vui? TH19 WAR Có Khác TH18 WAR 🥰 Clash of Clans",
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
+  ],
+  "5SpOF45zZbY": [
+   "2026-12-04",
+   "🔴 COC LIVE Day 248 TH19 Upgrade Full Review Wall Max | Base Visit + Ranked + Crazy December 2026",
+   "Choton Mukherje",
+   "escluso da 'ranked'"
   ],
   "5VyYiDzujnQ": [
    "2026-12-02",
@@ -970,6 +976,12 @@
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
+  "SyQ-C6zUTJs": [
+   "2026-12-04",
+   "CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy | Can We 3 Star? | Clash of Clans Tamil Live | DAY 8",
+   "𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠",
+   "escluso da 'th17 vs'"
+  ],
   "TBKM_uekE_c": [
    "2026-12-02",
    "Rank TH19",
@@ -1011,6 +1023,12 @@
    "TH19 LEGEND Hits...🔥| Official Stream | #HayDay #HayDayStore",
    "INDIAN CLASHER",
    "nessuna parola esports nel titolo"
+  ],
+  "UUEy578_6sY": [
+   "2026-12-04",
+   "TH19 RANK HITS & Base Visit...🔥| Official Stream",
+   "INDIAN CLASHER",
+   "escluso da 'base visit'"
   ],
   "UUnaO86j5Kg": [
    "2026-12-02",
@@ -2225,6 +2243,10 @@
    "2026-12-02",
    2
   ],
+  "5SpOF45zZbY": [
+   "skip",
+   "2026-12-04"
+  ],
   "5VyYiDzujnQ": [
    "skip",
    "2026-12-02",
@@ -3321,6 +3343,10 @@
    "posted",
    "2026-11-25"
   ],
+  "SyQ-C6zUTJs": [
+   "skip",
+   "2026-12-04"
+  ],
   "TBKM_uekE_c": [
    "skip",
    "2026-12-02",
@@ -3395,6 +3421,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "UUEy578_6sY": [
+   "skip",
+   "2026-12-04"
   ],
   "UUnaO86j5Kg": [
    "skip",
