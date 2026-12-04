@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-04T11:00:24Z",
   "th19 scrim|": "2026-12-04T11:15:24Z",
-  "th19 war|completed": "2026-12-04T10:45:24Z",
-  "th19|completed": "2026-12-04T10:45:24Z",
+  "th19 war|completed": "2026-12-04T13:45:24Z",
+  "th19|completed": "2026-12-04T13:45:24Z",
   "th19|live": "2026-12-04T11:00:24Z"
  },
  "quota": {
   "day": "2026-12-04",
-  "used": 806
+  "used": 1007
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -512,6 +512,12 @@
    "2026-12-02",
    "Th19 Live Legend Hits 💀🔥 || Clash of Clans || COC DEVIL",
    "COC Devil ",
+   "nessuna parola esports nel titolo"
+  ],
+  "CE6yEJMEi6g": [
+   "2026-12-04",
+   "🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans",
+   "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
   "CQH_DXPOcOU": [
@@ -1582,6 +1588,12 @@
    "BRAVO Gaming ",
    "nessuna parola esports nel titolo"
   ],
+  "ome-TzTHNa8": [
+   "2026-12-04",
+   "🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans",
+   "Salz Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "osaQwuF0_tk": [
    "2026-12-02",
    "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
@@ -2525,6 +2537,10 @@
   "CC82hBfpTzc": [
    "old",
    "2026-12-02"
+  ],
+  "CE6yEJMEi6g": [
+   "skip",
+   "2026-12-04"
   ],
   "CGpGsTgSKps": [
    "posted",
@@ -4299,6 +4315,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "ome-TzTHNa8": [
+   "skip",
+   "2026-12-04"
   ],
   "osaQwuF0_tk": [
    "skip",
