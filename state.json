@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-04T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-04T05:00:24Z",
+  "th19 esports|": "2026-12-04T08:00:26Z",
   "th19 scrim|": "2026-12-04T05:15:25Z",
   "th19 war|completed": "2026-12-04T07:45:24Z",
   "th19|completed": "2026-12-04T07:45:24Z",
-  "th19|live": "2026-12-04T05:00:24Z"
+  "th19|live": "2026-12-04T08:00:26Z"
  },
  "quota": {
-  "day": "2026-12-03",
-  "used": 4017
+  "day": "2026-12-04",
+  "used": 201
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -165,6 +165,12 @@
    "Legend League | Nov Day 21 | Lalo | Th19",
    "Ryuta Clash of Clans",
    "escluso da 'legend league'"
+  ],
+  "21rsRt4JoWs": [
+   "2026-12-04",
+   "Winning a TH19 King of the Hill",
+   "Amoo",
+   "escluso da 'king of the hill'"
   ],
   "2TedEVneVSo": [
    "2026-12-02",
@@ -1983,6 +1989,10 @@
   "2-4RDLwmnEI": [
    "posted",
    "2026-12-02"
+  ],
+  "21rsRt4JoWs": [
+   "skip",
+   "2026-12-04"
   ],
   "2K0z4lOT70k": [
    "short",

@@ -6,11 +6,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 _nessuno_
 
-## Esclusi da una parola di exclude_in_title (108)
+## Esclusi da una parola di exclude_in_title (109)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 04/12 | [🔥LIVE Clash of clans TH19 /TH18 Base Visit With December CWL 🏆 / Clash Apprentice OP #COC #live](https://youtu.be/MWWqpAeIe2k) | Clash Apprentice OP | escluso da 'base visit' |
+| 04/12 | [Winning a TH19 King of the Hill](https://youtu.be/21rsRt4JoWs) | Amoo | escluso da 'king of the hill' |
 | 03/12 | [🔴LIVE Base Visiting & Th19 Friendly Wars / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/4ftft0da6mA) | TechnoTitan Gaming | escluso da 'base visiting' |
 | 03/12 | [🔴 COC LIVE Day 247 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/dZKqhLYIhYE) | Choton Mukherje | escluso da 'ranked' |
 | 03/12 | [🔥Th19 Legend 3 Hits🔥/ Base Visit / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/fRYhm-Z-dEg) | CLASHER PB | escluso da 'base visit' |
