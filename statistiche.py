@@ -40,7 +40,7 @@ import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
 STATS_VERSION = 7                # 7: fotogrammi senza sottotitoli sopra la barra, finestra più lunga, motivi
-COUNT_READER = 8               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
+COUNT_READER = 9               # cambia quando cambia il modo di leggere le barre salvate (si rileggono)
 CARD_W, CARD_H = 33, 42          # carta a scala 1 (pulsante "Mappa di guerra" largo 90 px su 1280)
 NCOL = 24                        # carte per riga guardate al massimo
 log = cb.log
@@ -325,7 +325,7 @@ def detect_cards(im, anchor):
 # rimpicciolite alla misura della carta nel video.
 DIGIT_DIR = BASE_DIR / "cifre"
 BASE_DX = 20                   # dove inizia la cifra nell'intestazione di base ("x1" nitido, largo 70 px)
-MAX_COUNT = 60
+MAX_COUNT = 99                 # due cifre (es. "x69" Barbari nei Barch); le quantità impossibili le toglie checked_count
 TWO_DIGIT_MARGIN = 0.06        # seconda cifra solo se somiglia quasi quanto la prima
 MIN_COUNT_SCORE = 0.45
 DIGIT_INK_TOL = 60             # differenza di colore massima tra le due cifre di "x12"
@@ -1572,6 +1572,10 @@ KIND_ORDER = {"troop": 0, "siege": 1, "hero": 2, "pet": 2, "spell": 3}
 GROUPING = {"truppe": 0.10, "incantesimi": 0.25, "assedio": 0.6, "animali": 0.3, "eroi": 0.8, "equipaggiamento": 1.0,
             "quota_principale": 0.12, "principali": 0.35}
 GROUPING_MODE = "principali"   # "principali": truppe principali + eroi; "esercito": tutto l'esercito
+# Truppe di supporto: accompagnano l'esercito (curano, aprono, proteggono) ma non dicono che esercito è.
+# Non contano per le truppe principali (peso 0), salvo un peso diverso in [statistiche.raggruppamento.peso].
+SUPPORT_TROOPS = {"Healer": 0.0, "Healer Squad": 0.0, "Apprentice Warden": 0.0, "Headhunter": 0.0, "Ice Golem": 0.0}
+MAIN_AGREE = 0.6               # una riga vale se almeno una truppa principale c'è nel 60% dei suoi attacchi
 HOUSING = {                      # spazio nell'esercito (TH19, novembre 2026)
     "Barbarian": 1, "Archer": 1, "Giant": 5, "Goblin": 1, "Wall Breaker": 2, "Balloon": 5, "Wizard": 4,
     "Healer": 14, "Dragon": 20, "P.E.K.K.A": 25, "Baby Dragon": 10, "Miner": 6, "Electro Dragon": 30, "Yeti": 18,
@@ -1598,7 +1602,7 @@ def grouping_cfg(cfg):
     for k in GROUPING:
         if k in r:
             g[k] = float(r[k])
-    g["peso"] = {str(k): float(v) for k, v in (r.get("peso", {}) or {}).items()}
+    g["peso"] = dict(SUPPORT_TROOPS, **{str(k): float(v) for k, v in (r.get("peso", {}) or {}).items()})
     g["spazio"] = {str(k): float(v) for k, v in (r.get("spazio", {}) or {}).items()}
     g["modo"] = str(r.get("modo", GROUPING_MODE)).strip().lower()
     return g
@@ -1736,23 +1740,42 @@ def _consensus(A):
     return out
 
 
-def _merge_clusters(clusters, g):
-    """Unisce i gruppi i cui eserciti "medi" distano meno di 1 punto (il primo raggruppamento parte da un
-    esercito a caso del gruppo e può dividere eserciti quasi uguali)."""
-    clusters = [dict(cl) for cl in clusters]
+def _cluster_avg(items, g):
+    """Raggruppa gli eserciti: due gruppi si uniscono se, in media, i loro attacchi distano meno di 1 punto
+    (legame medio). Così un gruppo non si allarga a catena con eserciti diversi tra loro (es. Super Bowler,
+    Valchirie e Barch nella stessa riga perché ognuno somiglia un po' al vicino)."""
+    by_key = {}
+    for it in items:
+        by_key.setdefault(_army_key(it), []).append(it)
+    groups = sorted(by_key.values(), key=len, reverse=True)
+    m = len(groups)
+    if m == 0:
+        return []
+    w = np.array([len(gr) for gr in groups], dtype=np.float64)
+    D = np.zeros((m, m))
+    for i in range(m):
+        for j in range(i + 1, m):
+            D[i, j] = D[j, i] = army_points(groups[i][0], groups[j][0], g)
+    S = D * np.outer(w, w)                              # somma delle distanze tra tutte le coppie di attacchi
+    alive = np.ones(m, bool)
+    members = [[i] for i in range(m)]
     while True:
-        reps = [{"counts": _consensus(cl["items"])} for cl in clusters]
-        best = None
-        for i in range(len(clusters)):
-            for j in range(i + 1, len(clusters)):
-                d = army_points(reps[i], reps[j], g)
-                if d < 1 and (best is None or d < best[0]):
-                    best = (d, i, j)
-        if best is None:
-            return clusters
-        _, i, j = best
-        clusters[i]["items"] = clusters[i]["items"] + clusters[j]["items"]
-        del clusters[j]
+        A = np.where(np.outer(alive, alive), S / np.outer(w, w), np.inf)
+        np.fill_diagonal(A, np.inf)
+        i, j = np.unravel_index(np.argmin(A), A.shape)
+        if not np.isfinite(A[i, j]) or A[i, j] >= 1.0:
+            break
+        S[i, :] += S[j, :]
+        S[:, i] = S[i, :]
+        S[i, i] = 0.0
+        w[i] += w[j]
+        members[i] += members[j]
+        alive[j] = False
+    out = []
+    for i in np.where(alive)[0]:
+        its = [it for k in members[i] for it in groups[k]]
+        out.append({"rep": groups[members[i][0]][0], "items": its})
+    return out
 
 
 def _equip_consensus(A, heroes):
@@ -1819,7 +1842,7 @@ def build_table(ai, cfg):
     late = [a for a in atts if a["late"]]               # barra vista solo dopo aver schierato le truppe
     full = [a for a in atts if a["unknown"] == 0 and not a["late"]]
     groups = []
-    for cl in _merge_clusters(_cluster(full, lambda x, y: army_points(x, y, g), _army_key), g):
+    for cl in _cluster_avg(full, g):
         A = cl["items"]
         known = [a for a in A if a["equip"]]
         # equipaggiamenti visti: varianti con gli stessi equipaggiamenti (gli eroi non visti non contano)
@@ -1874,6 +1897,19 @@ def build_table(ai, cfg):
                      videos=len({a["video"] for a in A}))
     n_rows = len(groups)
     groups = [r for r in groups if r["n"] >= min_att]
+    # una riga deve avere una truppa principale comune (es. Super Bowler): senza, gli attacchi sono eserciti
+    # diversi messi insieme per errore (barra tagliata, quantità lette male) e la riga non direbbe niente
+    n_unclear = 0
+    if g.get("modo", GROUPING_MODE) == "principali":
+        keep = []
+        for r in groups:
+            mains = [main_troops(a, g) for a in r["atts"]]
+            best = max((sum(1 for m in mains if c in m) for c in set().union(*mains)), default=0)
+            if best >= MAIN_AGREE * len(r["atts"]):
+                keep.append(r)
+            else:
+                n_unclear += r["n"]
+        groups = keep
     if not groups:
         return None, (f"{len(atts)} attacks with army and result in the last {int(days)} days, "
                       f"{sum(1 for a in atts if a['unknown'] and not a['late'])} of them with cards not recognised yet, "
@@ -1888,7 +1924,7 @@ def build_table(ai, cfg):
             "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late) - placed,
             "n_placed": placed, "n_shown": sum(r["n"] for r in groups), "n_live": tot.get("live attacks", 0),
             "n_both": tot.get("army and result", 0), "min_att": min_att, "mode": g["modo"], "quota": g["quota_principale"],
-            "n_dup": n_dup, "n_noeq": n_noeq, "only_eq": only_eq}, None
+            "n_dup": n_dup, "n_noeq": n_noeq, "only_eq": only_eq, "n_unclear": n_unclear}, None
 
 
 def _font(size, bold=False):
@@ -2006,8 +2042,9 @@ def render_table(tab, th=19):
             cx += w
         y += hh
     if tab.get("mode") == "principali":
-        lines_txt = [f"Attacks are grouped by heroes and main troops (gold line: troops filling at least "
-                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space); the cards shown are those used in most attacks of the group.",
+        lines_txt = [f"Attacks are grouped by heroes and main troops (gold line: attacking troops filling at least "
+                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space, healers and other support troops not counted); "
+                     "the cards shown are those used in most attacks of the group.",
                      "Spells, small troops, siege and pets can differ inside a row; different hero equipment makes a "
                      "different row. Equipment is known only when the stream opens it."]
     else:
@@ -2027,6 +2064,8 @@ def render_table(tab, th=19):
     left = []
     if tab.get("n_noeq"):
         left.append(f"{tab['n_noeq']} because the stream never opened their hero equipment")
+    if tab.get("n_unclear"):
+        left.append(f"{tab['n_unclear']} in groups of different armies with no main troop in common")
     if tab.get("n_partial"):
         left.append(f"{tab['n_partial']} because some of their cards are not recognised yet")
     if tab.get("n_late"):
@@ -2134,6 +2173,7 @@ def write_debug(ai, acfg, scfg):
                       f"  left out, bar seen late and no matching row: {tab3['n_late']}",
                       f"  left out, same attack already counted from another stream: {tab3.get('n_dup', 0)}",
                       f"  left out, hero equipment never shown: {tab3.get('n_noeq', 0)}",
+                      f"  left out, group with no main troop in common: {tab3.get('n_unclear', 0)}",
                       f"  in the table rows: {tab3['n_shown']}"]
         elif why3:
             lines.append("  " + why3)
