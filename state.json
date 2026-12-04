@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-04T14:00:28Z",
   "th19 scrim|": "2026-12-04T14:15:23Z",
-  "th19 war|completed": "2026-12-04T13:45:24Z",
-  "th19|completed": "2026-12-04T13:45:24Z",
+  "th19 war|completed": "2026-12-04T16:45:24Z",
+  "th19|completed": "2026-12-04T16:45:24Z",
   "th19|live": "2026-12-04T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-04",
-  "used": 1309
+  "used": 1510
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -207,6 +207,12 @@
    "🔴Th19 FC Wars & Base Visits | #coclive #clashofclansbasevisiting #shortslive",
    "TechnoTitan Gaming",
    "escluso da 'base visits'"
+  ],
+  "4-S1ZmNPQbo": [
+   "2026-12-04",
+   "🔥LIVE || Face Cam🔥 || CWL 1 - 7 🏆 || Clash of Clans தமிழ் #clashofclans #coctamillive #hayday",
+   "TAMIZHAN YT - COC",
+   "nessuna parola esports nel titolo"
   ],
   "41P7jPou4dA": [
    "2026-12-02",
@@ -1216,6 +1222,12 @@
    "Pro Clashers",
    "nessuna parola esports nel titolo"
   ],
+  "a1VMgczty5w": [
+   "2026-12-04",
+   "🔥 TH19 CLAN WAR LEAGUE LIVE ⚔️ | Powerful War Attacks & 3-Star Hunt | Tamil Live",
+   "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
+  ],
   "a3BqYOfkbjU": [
    "2026-12-02",
    "🔥 DAY 74 LIVE! ❄️ December Season Is HERE! | TH19 Preparation | Clash of Clans",
@@ -2120,6 +2132,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "4-S1ZmNPQbo": [
+   "skip",
+   "2026-12-04"
   ],
   "4166-kL_5fs": [
    "short",
@@ -3682,6 +3698,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "a1VMgczty5w": [
+   "skip",
+   "2026-12-04"
   ],
   "a3BqYOfkbjU": [
    "skip",

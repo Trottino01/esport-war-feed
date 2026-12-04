@@ -123,7 +123,7 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (199)
+## Nessuna parola esports nel titolo (201)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -134,6 +134,8 @@ _nessuno_
 | 04/12 | [🔴 LIVE: TH19 UNVEILED! Mech Golems, & CRAZIEST CHAOS! 🤖 New Hero](https://youtu.be/Ffld9SIsGPk) | ZORAVER GAMING | nessuna parola esports nel titolo |
 | 04/12 | [🔴 DAY 77 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 / TH19 Preparation / Clash of Clans](https://youtu.be/B9hzZBzc54k) | Modest Gaming | nessuna parola esports nel titolo |
 | 04/12 | [🔴 CWL Day 2 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/HsB1l3Y_JRw) | Michael329 | nessuna parola esports nel titolo |
+| 04/12 | [🔥LIVE // Face Cam🔥 // CWL 1 - 7 🏆 // Clash of Clans தமிழ் #clashofclans #coctamillive #hayday](https://youtu.be/4-S1ZmNPQbo) | TAMIZHAN YT - COC | nessuna parola esports nel titolo |
+| 04/12 | [🔥 TH19 CLAN WAR LEAGUE LIVE ⚔️ / Powerful War Attacks & 3-Star Hunt / Tamil Live](https://youtu.be/a1VMgczty5w) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 04/12 | [(DAY2) TH19 CWL TITAN III ATTACK STRATEGY I clash of clans](https://youtu.be/afpeBDzYW08) | Salz Gaming | nessuna parola esports nel titolo |
 | 04/12 | [TH19 Pro Match / Clash of Clans](https://youtu.be/PNBi23rmdGw) | Suzie Gaming | nessuna parola esports nel titolo |
 | 04/12 | [TH19 Might Just Be Too Easy With Fireball :)](https://youtu.be/dGnk_v2imW4) | Mxchaniclol | nessuna parola esports nel titolo |
