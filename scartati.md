@@ -126,7 +126,7 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (201)
+## Nessuna parola esports nel titolo (202)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -142,6 +142,7 @@ _nessuno_
 | 04/12 | [(DAY2) TH19 CWL TITAN III ATTACK STRATEGY I clash of clans](https://youtu.be/afpeBDzYW08) | Salz Gaming | nessuna parola esports nel titolo |
 | 04/12 | [TH19 Pro Match / Clash of Clans](https://youtu.be/PNBi23rmdGw) | Suzie Gaming | nessuna parola esports nel titolo |
 | 04/12 | [TH19 Might Just Be Too Easy With Fireball :)](https://youtu.be/dGnk_v2imW4) | Mxchaniclol | nessuna parola esports nel titolo |
+| 04/12 | [CWL WAR ATTACK LIVE 🔥 / Clan War League / Clash of Clans TH19](https://youtu.be/2FwCAbH8w7g) | RKx. Akash YT | nessuna parola esports nel titolo |
 | 04/12 | [ALL TH CWL ATTACKS (TH7 TO TH19) ⚔️ / CLASH OF CLANS LIVE / MOHIT GAMING](https://youtu.be/W38sKtlHJII) | MOHIT SHARMA | nessuna parola esports nel titolo |
 | 03/12 | [🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans](https://youtu.be/0QPy04M6K1k) | Salz Gaming | nessuna parola esports nel titolo |
 | 03/12 | [🔴LIVE - QUEEN LIMIT BERAKSI - TH19 - CLASH OF CLANS INDONESIA](https://youtu.be/HGfA622OKNg) | Geka 25 | nessuna parola esports nel titolo |
