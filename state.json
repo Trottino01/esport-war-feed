@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-04T19:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-04T17:00:29Z",
+  "th19 esports|": "2026-12-04T20:00:26Z",
   "th19 scrim|": "2026-12-04T17:15:25Z",
   "th19 war|completed": "2026-12-04T19:45:23Z",
   "th19|completed": "2026-12-04T19:45:23Z",
-  "th19|live": "2026-12-04T17:00:29Z"
+  "th19|live": "2026-12-04T20:00:26Z"
  },
  "quota": {
   "day": "2026-12-04",
-  "used": 2014
+  "used": 2215
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1809,6 +1809,12 @@
    "🔴 Ranked / War Hits / TH19 Grind #clashofclans #ccpartner @ClashChamps",
    "Michael329",
    "escluso da 'ranked'"
+  ],
+  "usOG_ydNHfY": [
+   "2026-12-04",
+   "Th19 CWL Live Hits  💀🔥 || Clash of Clans || COC DEVIL",
+   "COC Devil ",
+   "nessuna parola esports nel titolo"
   ],
   "usegd5eaXzU": [
    "2026-12-02",
@@ -4722,6 +4728,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "usOG_ydNHfY": [
+   "skip",
+   "2026-12-04"
   ],
   "usegd5eaXzU": [
    "skip",
