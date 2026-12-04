@@ -1602,6 +1602,13 @@ def _part_points(a, b, kind, g):
     return diff / avg
 
 
+def _hero_diff(ha, hb):
+    """Eroi diversi tra due eserciti. In guerra si portano sempre 4 eroi: se ne è stato letto uno in meno
+    (carta non vista), quello mancante non conta come diverso; un eroe scambiato con un altro sì."""
+    missing = max(0, MAX_HEROES - len(ha)) + max(0, MAX_HEROES - len(hb))
+    return max(0, len(ha ^ hb) - missing)
+
+
 def points_detail(a, b, g):
     """Punti di differenza tra due eserciti, per voce."""
     kinds = lambda x, k: {c for c in x["counts"] if card_kind(c) == k}
@@ -1611,9 +1618,9 @@ def points_detail(a, b, g):
         sa, sb = troop_shares(a, g), troop_shares(b, g)
         main = main_troops(a, g) | main_troops(b, g)
         diff = sum(abs(sa.get(c, 0.0) - sb.get(c, 0.0)) for c in main)
-        return {"eroi": g["eroi"] * len(kinds(a, "hero") ^ kinds(b, "hero")),
+        return {"eroi": g["eroi"] * _hero_diff(kinds(a, "hero"), kinds(b, "hero")),
                 "truppe principali": diff / max(g["principali"], 1e-6)}
-    out = {"eroi": g["eroi"] * len(kinds(a, "hero") ^ kinds(b, "hero")),
+    out = {"eroi": g["eroi"] * _hero_diff(kinds(a, "hero"), kinds(b, "hero")),
            "truppe": _part_points(a, b, "troop", g) / max(g["truppe"], 1e-6),
            "incantesimi": _part_points(a, b, "spell", g) / max(g["incantesimi"], 1e-6)}
     for k, w, lab in (("siege", g["assedio"], "assedio"), ("pet", g["animali"], "animali")):
@@ -1664,21 +1671,60 @@ def _cluster(items, dist, key):
     return clusters
 
 
+# Esercito mostrato in una riga: le carte presenti in almeno REP_SHARE degli attacchi della riga.
+# Eroi e animali a volte non si leggono (carta coperta o grigia): bastano meno attacchi, fino a 4 ciascuno.
+REP_SHARE = 0.5
+REP_HERO_SHARE = 0.25
+REP_PET_SHARE = 0.35
+MAX_HEROES = 4
+
+
+def _consensus(A):
+    """Esercito "medio" degli attacchi A: {carta: quantità più frequente}, nell'ordine della barra."""
+    n = len(A)
+    pres, pos = {}, {}
+    for a in A:
+        for c in a["counts"]:
+            pres[c] = pres.get(c, 0) + 1
+        for i, c in enumerate(a["cards"]):
+            pos.setdefault(c, []).append(i)
+    by_freq = lambda kind, share: sorted((c for c in pres if card_kind(c) == kind and pres[c] >= share * n),
+                                         key=lambda c: -pres[c])
+    cards = set(by_freq("hero", REP_HERO_SHARE)[:MAX_HEROES]) | set(by_freq("pet", REP_PET_SHARE)[:MAX_HEROES])
+    cards |= {c for c in pres if card_kind(c) not in ("hero", "pet") and pres[c] >= REP_SHARE * n}
+    out = {}
+    for c in sorted(cards, key=lambda c: float(np.median(pos[c])) if c in pos else 99):
+        vals = [a["counts"].get(c) for a in A if a["counts"].get(c) is not None]   # la più frequente
+        out[c] = max(set(vals), key=vals.count) if vals else None
+    return out
+
+
+def _merge_clusters(clusters, g):
+    """Unisce i gruppi i cui eserciti "medi" distano meno di 1 punto (il primo raggruppamento parte da un
+    esercito a caso del gruppo e può dividere eserciti quasi uguali)."""
+    clusters = [dict(cl) for cl in clusters]
+    while True:
+        reps = [{"counts": _consensus(cl["items"])} for cl in clusters]
+        best = None
+        for i in range(len(clusters)):
+            for j in range(i + 1, len(clusters)):
+                d = army_points(reps[i], reps[j], g)
+                if d < 1 and (best is None or d < best[0]):
+                    best = (d, i, j)
+        if best is None:
+            return clusters
+        _, i, j = best
+        clusters[i]["items"] = clusters[i]["items"] + clusters[j]["items"]
+        del clusters[j]
+
+
 def _row(A, equip, label=None, g=None):
-    """Una riga della tabella dagli attacchi A: l'esercito più frequente, quantità più frequenti, risultati."""
+    """Una riga della tabella dagli attacchi A: l'esercito "medio" (_consensus), quantità più frequenti, risultati."""
     keys = {}
     for a in A:
         keys.setdefault(_army_key(a), []).append(a)
-    main = max(keys.values(), key=len)[0]
-    pos = {}
-    for a in A:                                          # ordine della barra (quello più frequente)
-        for i, c in enumerate(a["cards"]):
-            pos.setdefault(c, []).append(i)
-    shown = sorted(main["cards"], key=lambda c: float(np.median(pos[c])))
-    nums = {}
-    for c in shown:                                      # quantità: la più frequente tra gli attacchi
-        vals = [a["counts"].get(c) for a in A if a["counts"].get(c) is not None]
-        nums[c] = max(set(vals), key=vals.count) if vals else None
+    nums = _consensus(A)
+    shown = list(nums)
     withst = [a["stars"] for a in A if a["stars"] is not None]
     main_set = set()
     if g is not None and g.get("modo", GROUPING_MODE) == "principali":
@@ -1720,7 +1766,7 @@ def build_table(ai, cfg):
     late = [a for a in atts if a["late"]]               # barra vista solo dopo aver schierato le truppe
     full = [a for a in atts if a["unknown"] == 0 and not a["late"]]
     groups = []
-    for cl in _cluster(full, lambda x, y: army_points(x, y, g), _army_key):
+    for cl in _merge_clusters(_cluster(full, lambda x, y: army_points(x, y, g), _army_key), g):
         A = cl["items"]
         known = [a for a in A if a["equip"]]
         # equipaggiamenti visti: varianti con gli stessi equipaggiamenti (gli eroi non visti non contano)
@@ -1906,7 +1952,7 @@ def render_table(tab, th=19):
         y += hh
     if tab.get("mode") == "principali":
         lines_txt = [f"Attacks are grouped by heroes and main troops (gold line: troops filling at least "
-                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space); the cards shown are the army used most in the group.",
+                     f"{tab.get('quota', 0.12) * 100:.0f}% of the army space); the cards shown are those used in most attacks of the group.",
                      "Spells, small troops, siege and pets can differ inside a row; different hero equipment makes a "
                      "different row. Equipment is known only when the stream opens it."]
     else:
