@@ -1826,8 +1826,10 @@ def build_table(ai, cfg):
                       f"{sum(1 for a in atts if a['unknown'] and not a['late'])} of them with cards not recognised yet, "
                       f"{len(late)} seen only after the troops were deployed; "
                       f"{n_rows} different armies, none used at least {min_att} times yet")
-    groups.sort(key=lambda r: (-r["n"], -r["triple"]))
+    groups.sort(key=lambda r: (-r["n"], -r["triple"]))          # gli eserciti più usati...
     groups = groups[:int(cfg.get("max_rows", 10))]
+    if str(cfg.get("ordine", "triple")).strip().lower() == "triple":
+        groups.sort(key=lambda r: (-r["triple"], -r["avg"], -r["n"]))   # ...in ordine di % di triple
     tot, _ = funnel(ai, days)
     return {"groups": groups, "n_att": len(full) + placed, "n_vid": len({a["video"] for a in full}), "days": days,
             "n_partial": sum(1 for a in atts if a["unknown"] and not a["late"]), "n_late": len(late) - placed,
@@ -2147,6 +2149,33 @@ def write_debug(ai, acfg, scfg):
         log(f"⚠️  Fogli di controllo non creati: {e}")
 
 
+def write_rows_debug(ai, tab):
+    """army_debug/righe/: per ogni riga della tabella, le barre lette (carte in verde) di alcuni attacchi e,
+    in righe.txt, in quanti attacchi della riga c'è ogni carta. Serve a capire una carta strana in una riga."""
+    rdir = DEBUG_OUT / "righe"
+    shutil.rmtree(rdir, ignore_errors=True)
+    rdir.mkdir(parents=True, exist_ok=True)
+    lines = []
+    for i, r in enumerate(tab["groups"], 1):
+        A = r["atts"]
+        pres = {}
+        for a in A:
+            for c in a["counts"]:
+                pres[c] = pres.get(c, 0) + 1
+        lines.append(f"Row {i}: {r['n']} attacks, 3-star {r['triple']:.0f}%")
+        for c, n in sorted(pres.items(), key=lambda kv: (-kv[1], kv[0])):
+            lines.append(f"   {n:3d}/{len(A)}  {c}{'' if c in r['shown'] else '   (not shown)'}")
+        for a in A[:8]:
+            v = ai.meta["videos"].get(a["video"], {})
+            sg = ai.meta["segments"].get(a["key"], {})
+            lines.append(f"     {v.get('url', a['video'])} at {ca.hms(sg.get('t0', 0))}  [{a['key']}]")
+            src = ai.root / "armies" / f"{a['key']}.jpg"
+            if src.exists():
+                shutil.copy(src, rdir / f"riga{i:02d}_{a['key']}.jpg")
+        lines.append("")
+    (rdir / "righe.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
     # le barre salvate si rileggono in War Video Archive (ci vuole tempo): qui si dice solo se ne mancano
     pending = refresh_pending(ai, float(scfg.get("days", 30)))
@@ -2172,6 +2201,10 @@ def run_stats(acfg, scfg, ai, post=True, out="army_stats.png"):
                 except Exception as e:
                     log(f"❌ Discord non accetta il messaggio ({e})")
         return 0
+    try:
+        write_rows_debug(ai, tab)
+    except Exception as e:
+        log(f"⚠️  Fogli delle righe non creati: {e}")
     img = render_table(tab, th)
     img.save(out)
     log(f"🖼️  Tabella: {len(tab['groups'])} eserciti da {tab['n_att']} attacchi → {out}")
