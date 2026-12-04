@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-03T23:00:24Z",
   "th19 scrim|": "2026-12-03T23:15:25Z",
-  "th19 war|completed": "2026-12-03T22:45:24Z",
-  "th19|completed": "2026-12-03T22:45:24Z",
+  "th19 war|completed": "2026-12-04T01:45:23Z",
+  "th19|completed": "2026-12-04T01:45:23Z",
   "th19|live": "2026-12-03T23:00:24Z"
  },
  "quota": {
   "day": "2026-12-03",
-  "used": 2814
+  "used": 3015
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -454,6 +454,12 @@
    "Paradox Breach ",
    "nessuna parola esports nel titolo"
   ],
+  "B9hzZBzc54k": [
+   "2026-12-04",
+   "🔴 DAY 77 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 | TH19 Preparation | Clash of Clans",
+   "Modest Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "BE3iyyerk8s": [
    "2026-12-02",
    "🔥 TH19 LIVE WAR ATTACK⚔️#ClashOfClans #TH19 #WarAttack #COCLive #OnlyGaming #LiveGaming #YouTubeLive",
@@ -795,6 +801,12 @@
    "🔴LIVE: TH19 UPDATE NOW!!! Clash of clans",
    "Salz Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "MWWqpAeIe2k": [
+   "2026-12-04",
+   "🔥LIVE Clash of clans TH19 /TH18 Base Visit With December CWL 🏆 | Clash Apprentice OP #COC #live",
+   "Clash Apprentice OP",
+   "escluso da 'base visit'"
   ],
   "NPxUuZR78AQ": [
    "2026-12-02",
@@ -2374,6 +2386,10 @@
    "2026-12-02",
    2
   ],
+  "B9hzZBzc54k": [
+   "skip",
+   "2026-12-04"
+  ],
   "BE3iyyerk8s": [
    "skip",
    "2026-12-02",
@@ -2906,6 +2922,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "MWWqpAeIe2k": [
+   "skip",
+   "2026-12-04"
   ],
   "MeC2lgx_JFA": [
    "posted",

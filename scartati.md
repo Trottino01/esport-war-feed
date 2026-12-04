@@ -6,10 +6,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 _nessuno_
 
-## Esclusi da una parola di exclude_in_title (107)
+## Esclusi da una parola di exclude_in_title (108)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 04/12 | [🔥LIVE Clash of clans TH19 /TH18 Base Visit With December CWL 🏆 / Clash Apprentice OP #COC #live](https://youtu.be/MWWqpAeIe2k) | Clash Apprentice OP | escluso da 'base visit' |
 | 03/12 | [🔴LIVE Base Visiting & Th19 Friendly Wars / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/4ftft0da6mA) | TechnoTitan Gaming | escluso da 'base visiting' |
 | 03/12 | [🔴 COC LIVE Day 247 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/dZKqhLYIhYE) | Choton Mukherje | escluso da 'ranked' |
 | 03/12 | [🔥Th19 Legend 3 Hits🔥/ Base Visit / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/fRYhm-Z-dEg) | CLASHER PB | escluso da 'base visit' |
@@ -118,10 +119,11 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (188)
+## Nessuna parola esports nel titolo (189)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 04/12 | [🔴 DAY 77 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 / TH19 Preparation / Clash of Clans](https://youtu.be/B9hzZBzc54k) | Modest Gaming | nessuna parola esports nel titolo |
 | 03/12 | [🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans](https://youtu.be/0QPy04M6K1k) | Salz Gaming | nessuna parola esports nel titolo |
 | 03/12 | [🔴LIVE - QUEEN LIMIT BERAKSI - TH19 - CLASH OF CLANS INDONESIA](https://youtu.be/HGfA622OKNg) | Geka 25 | nessuna parola esports nel titolo |
 | 03/12 | [🔴 CWL Day 1 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/9dZnI0lanfE) | Michael329 | nessuna parola esports nel titolo |
