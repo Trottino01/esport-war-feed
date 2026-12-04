@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-04T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-04T08:00:26Z",
+  "th19 esports|": "2026-12-04T11:00:24Z",
   "th19 scrim|": "2026-12-04T08:15:30Z",
   "th19 war|completed": "2026-12-04T10:45:24Z",
   "th19|completed": "2026-12-04T10:45:24Z",
-  "th19|live": "2026-12-04T08:00:26Z"
+  "th19|live": "2026-12-04T11:00:24Z"
  },
  "quota": {
   "day": "2026-12-04",
-  "used": 503
+  "used": 704
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -592,6 +592,12 @@
    "Michael329",
    "nessuna parola esports nel titolo"
   ],
+  "Ffld9SIsGPk": [
+   "2026-12-04",
+   "🔴 LIVE: TH19 UNVEILED! Mech Golems,  & CRAZIEST CHAOS! 🤖  New Hero",
+   "ZORAVER GAMING",
+   "nessuna parola esports nel titolo"
+  ],
   "FvK05ntsCtM": [
    "2026-12-02",
    "Clash of Clans | Th19 Upgrade | Chit Chat",
@@ -826,6 +832,12 @@
    "Clash Apprentice OP",
    "escluso da 'base visit'"
   ],
+  "MhOXMhZsah4": [
+   "2026-12-04",
+   "🔴 TH19 LIVE! PUSHING TO LEGEND LEAGUE 🏆 | Clash of Clans Global Rank Attack #Clashofclans #Live",
+   "Clash Apprentice OP",
+   "escluso da 'legend league'"
+  ],
   "NPxUuZR78AQ": [
    "2026-12-02",
    "🔴 LIVE | EL DESAFÍO HISPANO: SHOWMATCH TH19 ENTRE los MEJORES JUGADORES de la COMUNIDAD",
@@ -1010,6 +1022,12 @@
    "2026-12-02",
    "🔴LIVE:  ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans",
    "Quang Hiển IDOL",
+   "nessuna parola esports nel titolo"
+  ],
+  "W38sKtlHJII": [
+   "2026-12-04",
+   "ALL TH CWL ATTACKS (TH7 TO TH19) ⚔️\n | CLASH OF CLANS LIVE | MOHIT GAMING",
+   "MOHIT SHARMA ",
    "nessuna parola esports nel titolo"
   ],
   "WN8pNwV1G0c": [
@@ -2637,6 +2655,10 @@
    "short",
    "2026-11-24"
   ],
+  "Ffld9SIsGPk": [
+   "skip",
+   "2026-12-04"
+  ],
   "FvK05ntsCtM": [
    "skip",
    "2026-12-02",
@@ -2978,6 +3000,10 @@
   "Mh8omPv73YM": [
    "short",
    "2026-12-02"
+  ],
+  "MhOXMhZsah4": [
+   "skip",
+   "2026-12-04"
   ],
   "MuDhZz19Y_g": [
    "posted",
@@ -3349,6 +3375,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "W38sKtlHJII": [
+   "skip",
+   "2026-12-04"
   ],
   "W59_axBwjrY": [
    "posted",
