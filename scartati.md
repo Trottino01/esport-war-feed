@@ -8,13 +8,15 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 |---|---|---|---|
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (118)
+## Esclusi da una parola di exclude_in_title (120)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 05/12 | [🔴TH19 KOTH / GHOST SCENERY As Prize!!](https://youtu.be/93KL6v7HJPI) | TheBella | escluso da 'koth' |
 | 05/12 | [🔴 CoC Live / CWL All Base Visit & TH17 Max 3-Star Attacks! 🏰🔥 / Day 97](https://youtu.be/1ywiQCadvmU) | CoC Gaming Anil | escluso da 'base visit' |
+| 05/12 | [TH19 RANK HITS & Base Visit...🔥/ Official Stream](https://youtu.be/RkI8YwQyZDs) | INDIAN CLASHER | escluso da 'base visit' |
 | 05/12 | [Live Clash Apprentice OP Base Visit & TH19 Update #Live #clashofclans #TH19 @ClashApprenticeOP](https://youtu.be/lMWx9oLtv0Y) | Clash Apprentice OP | escluso da 'base visit' |
+| 05/12 | [Legend League / Dec Day 5 / Lalo / Th19](https://youtu.be/ZmD3cp6g9Tc) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 04/12 | [🔴 TH19 LIVE! PUSHING TO LEGEND LEAGUE 🏆 / Clash of Clans Global Rank Attack #Clashofclans #Live](https://youtu.be/MhOXMhZsah4) | Clash Apprentice OP | escluso da 'legend league' |
 | 04/12 | [🔴 COC LIVE Day 248 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/5SpOF45zZbY) | Choton Mukherje | escluso da 'ranked' |
 | 04/12 | [🔥LIVE Clash of clans TH19 /TH18 Base Visit With December CWL 🏆 / Clash Apprentice OP #COC #live](https://youtu.be/MWWqpAeIe2k) | Clash Apprentice OP | escluso da 'base visit' |

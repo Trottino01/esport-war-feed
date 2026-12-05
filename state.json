@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-05T13:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-05T11:00:24Z",
+  "th19 esports|": "2026-12-05T14:00:30Z",
   "th19 scrim|": "2026-12-05T11:15:30Z",
   "th19 war|completed": "2026-12-05T13:45:25Z",
   "th19|completed": "2026-12-05T13:45:25Z",
-  "th19|live": "2026-12-05T11:00:24Z"
+  "th19|live": "2026-12-05T14:00:30Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 1006
+  "used": 1207
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -970,6 +970,12 @@
    "TechnoTitan Gaming",
    "escluso da 'koth'"
   ],
+  "RkI8YwQyZDs": [
+   "2026-12-05",
+   "TH19 RANK HITS & Base Visit...🔥| Official Stream",
+   "INDIAN CLASHER",
+   "escluso da 'base visit'"
+  ],
   "S86_QTNqJpM": [
    "2026-12-02",
    "Th19 Live Legend and War Hits 💀🔥 || Clash of Clans || COC DEVIL",
@@ -1239,6 +1245,12 @@
    "Th19 Farming + Base Visiting 🔴|Road to 10K|",
    "KiRans' Clashing ",
    "escluso da 'farming'"
+  ],
+  "ZmD3cp6g9Tc": [
+   "2026-12-05",
+   "Legend League | Dec Day 5 | Lalo | Th19",
+   "Ryuta Clash of Clans",
+   "escluso da 'legend league'"
   ],
   "_1Hzsp_vWI4": [
    "2026-12-02",
@@ -3385,6 +3397,10 @@
    "short",
    "2026-12-02"
   ],
+  "RkI8YwQyZDs": [
+   "skip",
+   "2026-12-05"
+  ],
   "RmQhPagVIT0": [
    "short",
    "2026-12-02"
@@ -3785,6 +3801,10 @@
   "Zi_GtyqvNes": [
    "posted",
    "2026-12-02"
+  ],
+  "ZmD3cp6g9Tc": [
+   "skip",
+   "2026-12-05"
   ],
   "_1Hzsp_vWI4": [
    "skip",
