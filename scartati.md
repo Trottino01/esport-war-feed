@@ -2,9 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (0)
+## Parole esports nel titolo, ma scartati per altro (1)
 
-_nessuno_
+| Giorno | Video | Canale | Motivo |
+|---|---|---|---|
+| 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
 ## Esclusi da una parola di exclude_in_title (118)
 
