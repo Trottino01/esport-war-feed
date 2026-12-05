@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-05T14:00:30Z",
   "th19 scrim|": "2026-12-05T14:15:22Z",
-  "th19 war|completed": "2026-12-05T13:45:25Z",
-  "th19|completed": "2026-12-05T13:45:25Z",
+  "th19 war|completed": "2026-12-05T16:45:24Z",
+  "th19|completed": "2026-12-05T16:45:24Z",
   "th19|live": "2026-12-05T14:00:30Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 1308
+  "used": 1509
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -370,6 +370,12 @@
    "Pro Clashers",
    "nessuna parola esports nel titolo"
   ],
+  "89wau_VSjwg": [
+   "2026-12-05",
+   "I BROKE MAX TH19 With ONLY x10 YETIS! This Should Be ILLEGAL! 😱🔥",
+   "DRAGON SLAYER YT",
+   "nessuna parola esports nel titolo"
+  ],
   "8AQfJdPFgYk": [
    "2026-12-02",
    "ZERO SKILL NEEDED! This TH19 Spam is COMPLETELY BROKEN in Legend League! th19 attack strategy coc",
@@ -464,6 +470,12 @@
    "2026-12-02",
    "🏆 TOP 30 WORLD BEST TH19 WAR BASES WITH LINK | TH19 CWL BASE | TH19 LEGEND BASE | 2026 🔥",
    "KINGDOM OF COC",
+   "nessuna parola esports nel titolo"
+  ],
+  "ATZs18feXuM": [
+   "2026-12-05",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
    "nessuna parola esports nel titolo"
   ],
   "A_xZz2TQGho": [
@@ -2460,6 +2472,10 @@
    "2026-12-02",
    2
   ],
+  "89wau_VSjwg": [
+   "skip",
+   "2026-12-05"
+  ],
   "8AQfJdPFgYk": [
    "skip",
    "2026-12-02",
@@ -2579,6 +2595,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "ATZs18feXuM": [
+   "skip",
+   "2026-12-05"
   ],
   "AX2cPJsrEPw": [
    "posted",
