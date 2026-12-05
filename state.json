@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-05T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-05T08:00:23Z",
+  "th19 esports|": "2026-12-05T11:00:24Z",
   "th19 scrim|": "2026-12-05T08:15:23Z",
   "th19 war|completed": "2026-12-05T10:45:24Z",
   "th19|completed": "2026-12-05T10:45:24Z",
-  "th19|live": "2026-12-05T08:00:23Z"
+  "th19|live": "2026-12-05T11:00:24Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 502
+  "used": 703
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -393,6 +393,12 @@
    "CWL LIVE | TH19 LIVE ATTACKS + BASE VISITING | CLASH OF CLANS",
    "Gorkha Rocks COC",
    "escluso da 'base visiting'"
+  ],
+  "93KL6v7HJPI": [
+   "2026-12-05",
+   "🔴TH19 KOTH | GHOST SCENERY As Prize!!",
+   "TheBella",
+   "escluso da 'koth'"
   ],
   "985HMQG0MA8": [
    "2026-12-02",
@@ -1564,6 +1570,12 @@
    "Warlock Clashing",
    "escluso da 'base visiting'"
   ],
+  "lMWx9oLtv0Y": [
+   "2026-12-05",
+   "Live Clash Apprentice OP Base Visit & TH19 Update #Live #clashofclans  #TH19 @ClashApprenticeOP",
+   "Clash Apprentice OP",
+   "escluso da 'base visit'"
+  ],
   "lX_VJG3xpVo": [
    "2026-12-02",
    "Live Electro 33 to Legend III 🔥 | TH19 Rank Attack | Clash of Clans Live #Live #Clashofclans #viral",
@@ -2456,6 +2468,10 @@
   "9-KJtXcQzrY": [
    "posted",
    "2026-11-25"
+  ],
+  "93KL6v7HJPI": [
+   "skip",
+   "2026-12-05"
   ],
   "985HMQG0MA8": [
    "skip",
@@ -4322,6 +4338,10 @@
   "lGCzc5H7YpI": [
    "posted",
    "2026-11-24"
+  ],
+  "lMWx9oLtv0Y": [
+   "skip",
+   "2026-12-05"
   ],
   "lNAipjuWbow": [
    "old",
