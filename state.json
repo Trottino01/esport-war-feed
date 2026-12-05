@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-05T19:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-05T17:00:26Z",
+  "th19 esports|": "2026-12-05T20:00:22Z",
   "th19 scrim|": "2026-12-05T17:15:24Z",
   "th19 war|completed": "2026-12-05T19:45:22Z",
   "th19|completed": "2026-12-05T19:45:22Z",
-  "th19|live": "2026-12-05T17:00:26Z"
+  "th19|live": "2026-12-05T20:00:22Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 2011
+  "used": 2212
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1959,6 +1959,12 @@
    "War Klasik TH19 Dengan WWS 120x‼️",
    "PAP XGaming",
    "nessuna parola esports nel titolo"
+  ],
+  "wNfkJc2R7Y0": [
+   "2026-12-05",
+   "🔴MINI TORNEO TH19 | 30 JUGADORES LUCHANDO - 35$ EN PREMIOS",
+   "Sply 97",
+   "escluso da 'mini torneo'"
   ],
   "wpTd68OzQR0": [
    "2026-12-02",
@@ -4990,6 +4996,10 @@
   "wHTxt09Bkj0": [
    "short",
    "2026-11-28"
+  ],
+  "wNfkJc2R7Y0": [
+   "skip",
+   "2026-12-05"
   ],
   "wQOHB4AIBZs": [
    "short",
