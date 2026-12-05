@@ -135,10 +135,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (210)
+## Nessuna parola esports nel titolo (211)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 05/12 | [🔴 CWL Day 3 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/vI9rQyxtc3A) | Michael329 | nessuna parola esports nel titolo |
 | 05/12 | [🔥LIVE // Face Cam🔥 // CWL 1 - 7 🏆 // Clash of Clans தமிழ் #clashofclans #coctamillive #basereview](https://youtu.be/eFO2yxIEahk) | TAMIZHAN YT - COC | nessuna parola esports nel titolo |
 | 05/12 | [🔥 ¿ES el LALO el EJÉRCITO MÁS FUERTE del META? / UN DÍA en LIGA LEYENDA #1](https://youtu.be/sVJDmwPoZ-I) | Style_coc | nessuna parola esports nel titolo |
 | 05/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/ATZs18feXuM) | Eagle | nessuna parola esports nel titolo |
