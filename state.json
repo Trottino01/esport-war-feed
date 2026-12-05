@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-05T13:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-05T14:00:30Z",
+  "th19 esports|": "2026-12-05T17:00:26Z",
   "th19 scrim|": "2026-12-05T14:15:22Z",
   "th19 war|completed": "2026-12-05T16:45:24Z",
   "th19|completed": "2026-12-05T16:45:24Z",
-  "th19|live": "2026-12-05T14:00:30Z"
+  "th19|live": "2026-12-05T17:00:26Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 1509
+  "used": 1710
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -933,6 +933,12 @@
    "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
    "QUEENSKILL",
    "escluso da 'base visits'"
+  ],
+  "ONinfW9ejvQ": [
+   "2026-12-05",
+   "🔴 COC LIVE Day 249 TH19 Upgrade Full Review Wall Max | Base Visit + Ranked + 5x Giveaway",
+   "Choton Mukherje",
+   "escluso da 'ranked'"
   ],
   "P8ob0U06V_U": [
    "2026-12-03",
@@ -2843,6 +2849,10 @@
    "short",
    "2026-12-02"
   ],
+  "FFfduG8io3U": [
+   "posted",
+   "2026-12-05"
+  ],
   "FIUyUFNe0pQ": [
    "short",
    "2026-12-02"
@@ -3286,6 +3296,10 @@
   "OCpeSWHbJWc": [
    "posted",
    "2026-12-02"
+  ],
+  "ONinfW9ejvQ": [
+   "skip",
+   "2026-12-05"
   ],
   "OR790SQRC88": [
    "posted",
