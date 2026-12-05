@@ -131,11 +131,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (206)
+## Nessuna parola esports nel titolo (207)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 05/12 | [🔥LIVE // Face Cam🔥 // CWL 1 - 7 🏆 // Clash of Clans தமிழ் #clashofclans #coctamillive #basereview](https://youtu.be/eFO2yxIEahk) | TAMIZHAN YT - COC | nessuna parola esports nel titolo |
+| 05/12 | [TH19 Clash Of Clan](https://youtu.be/DE-RilcxX6g) | eQhy | nessuna parola esports nel titolo |
 | 05/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/gvalE_5bv8k) | Rj Gaming | nessuna parola esports nel titolo |
 | 04/12 | [🤯 ¡HAZ ESTO! LAS BASES MÁS TÓXICAS del META NO VOLVERÁN a SER un PROBLEMA](https://youtu.be/yCcTIhQ2uAI) | Style_coc | nessuna parola esports nel titolo |
 | 04/12 | [🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans](https://youtu.be/CE6yEJMEi6g) | Quang Hiển IDOL | nessuna parola esports nel titolo |

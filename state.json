@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-05T11:00:24Z",
   "th19 scrim|": "2026-12-05T11:15:30Z",
-  "th19 war|completed": "2026-12-05T10:45:24Z",
-  "th19|completed": "2026-12-05T10:45:24Z",
+  "th19 war|completed": "2026-12-05T13:45:25Z",
+  "th19|completed": "2026-12-05T13:45:25Z",
   "th19|live": "2026-12-05T11:00:24Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 805
+  "used": 1006
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -578,6 +578,12 @@
    "2026-12-02",
    "BASE REVIEWS AND ROAD TO MAX TH19 Clash of Clans LIVE",
    "Ranaji Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "DE-RilcxX6g": [
+   "2026-12-05",
+   "TH19 Clash Of Clan",
+   "eQhy",
    "nessuna parola esports nel titolo"
   ],
   "DI1U-e9Hmkk": [
@@ -2718,6 +2724,10 @@
   "DDXJxTvH-Z0": [
    "short",
    "2026-12-02"
+  ],
+  "DE-RilcxX6g": [
+   "skip",
+   "2026-12-05"
   ],
   "DI1U-e9Hmkk": [
    "skip",
