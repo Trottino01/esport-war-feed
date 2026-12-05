@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-05T08:00:23Z",
   "th19 scrim|": "2026-12-05T08:15:23Z",
-  "th19 war|completed": "2026-12-05T07:45:32Z",
-  "th19|completed": "2026-12-05T07:45:32Z",
+  "th19 war|completed": "2026-12-05T10:45:24Z",
+  "th19|completed": "2026-12-05T10:45:24Z",
   "th19|live": "2026-12-05T08:00:23Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 301
+  "used": 502
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -165,6 +165,12 @@
    "Legend League | Nov Day 21 | Lalo | Th19",
    "Ryuta Clash of Clans",
    "escluso da 'legend league'"
+  ],
+  "1ywiQCadvmU": [
+   "2026-12-05",
+   "🔴 CoC Live | CWL  All Base Visit & TH17 Max 3-Star Attacks! 🏰🔥 | Day 97",
+   "CoC Gaming Anil",
+   "escluso da 'base visit'"
   ],
   "21rsRt4JoWs": [
    "2026-12-04",
@@ -1402,6 +1408,12 @@
    "Princess of CoC",
    "nessuna parola esports nel titolo"
   ],
+  "eFO2yxIEahk": [
+   "2026-12-05",
+   "🔥LIVE || Face Cam🔥 || CWL 1 - 7 🏆 || Clash of Clans தமிழ் #clashofclans #coctamillive #basereview",
+   "TAMIZHAN YT - COC",
+   "nessuna parola esports nel titolo"
+  ],
   "eHyPDyoJewI": [
    "2026-12-02",
    "NONSTOP GIVEAWAY🎉⚡️// Clashofclans #coc",
@@ -2115,6 +2127,10 @@
   "1s8uhNvqajY": [
    "posted",
    "2026-11-27"
+  ],
+  "1ywiQCadvmU": [
+   "skip",
+   "2026-12-05"
   ],
   "2-4RDLwmnEI": [
    "posted",
@@ -4057,6 +4073,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "eFO2yxIEahk": [
+   "skip",
+   "2026-12-05"
   ],
   "eHyPDyoJewI": [
    "skip",

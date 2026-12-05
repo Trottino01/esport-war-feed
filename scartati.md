@@ -6,10 +6,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 _nessuno_
 
-## Esclusi da una parola di exclude_in_title (115)
+## Esclusi da una parola di exclude_in_title (116)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 05/12 | [🔴 CoC Live / CWL All Base Visit & TH17 Max 3-Star Attacks! 🏰🔥 / Day 97](https://youtu.be/1ywiQCadvmU) | CoC Gaming Anil | escluso da 'base visit' |
 | 04/12 | [🔴 TH19 LIVE! PUSHING TO LEGEND LEAGUE 🏆 / Clash of Clans Global Rank Attack #Clashofclans #Live](https://youtu.be/MhOXMhZsah4) | Clash Apprentice OP | escluso da 'legend league' |
 | 04/12 | [🔴 COC LIVE Day 248 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + Crazy December 2026](https://youtu.be/5SpOF45zZbY) | Choton Mukherje | escluso da 'ranked' |
 | 04/12 | [🔥LIVE Clash of clans TH19 /TH18 Base Visit With December CWL 🏆 / Clash Apprentice OP #COC #live](https://youtu.be/MWWqpAeIe2k) | Clash Apprentice OP | escluso da 'base visit' |
@@ -126,10 +127,11 @@ _nessuno_
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (205)
+## Nessuna parola esports nel titolo (206)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 05/12 | [🔥LIVE // Face Cam🔥 // CWL 1 - 7 🏆 // Clash of Clans தமிழ் #clashofclans #coctamillive #basereview](https://youtu.be/eFO2yxIEahk) | TAMIZHAN YT - COC | nessuna parola esports nel titolo |
 | 05/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/gvalE_5bv8k) | Rj Gaming | nessuna parola esports nel titolo |
 | 04/12 | [🤯 ¡HAZ ESTO! LAS BASES MÁS TÓXICAS del META NO VOLVERÁN a SER un PROBLEMA](https://youtu.be/yCcTIhQ2uAI) | Style_coc | nessuna parola esports nel titolo |
 | 04/12 | [🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans](https://youtu.be/CE6yEJMEi6g) | Quang Hiển IDOL | nessuna parola esports nel titolo |
