@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-06T07:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-06T08:00:25Z",
+  "th19 esports|": "2026-12-06T11:00:31Z",
   "th19 scrim|": "2026-12-06T08:15:23Z",
   "th19 war|completed": "2026-12-06T10:45:23Z",
   "th19|completed": "2026-12-06T10:45:23Z",
-  "th19|live": "2026-12-06T08:00:25Z"
+  "th19|live": "2026-12-06T11:00:31Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 502
+  "used": 703
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1227,6 +1227,12 @@
    "100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans",
    "CLASH SILU",
    "escluso da 'legend league'"
+  ],
+  "YKkPh0EmWP0": [
+   "2026-12-06",
+   "🔴 TH19 Legend III Rank Push LIVE With @ClashApprenticeOP !🏆| Clash of Clans #Coclive #verticallive",
+   "Clash Apprentice OP",
+   "nessuna parola esports nel titolo"
   ],
   "YWZ7yIHT_y8": [
    "2026-12-02",
@@ -3840,6 +3846,10 @@
   "Y55_prmWTQs": [
    "short",
    "2026-11-24"
+  ],
+  "YKkPh0EmWP0": [
+   "skip",
+   "2026-12-06"
   ],
   "YWZ7yIHT_y8": [
    "skip",

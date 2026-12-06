@@ -137,11 +137,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (216)
+## Nessuna parola esports nel titolo (217)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 06/12 | [🔴Inikah TH19 ??](https://youtu.be/X0SDsalGk0c) | Jarwo Gaming | nessuna parola esports nel titolo |
+| 06/12 | [🔴 TH19 Legend III Rank Push LIVE With @ClashApprenticeOP !🏆/ Clash of Clans #Coclive #verticallive](https://youtu.be/YKkPh0EmWP0) | Clash Apprentice OP | nessuna parola esports nel titolo |
 | 06/12 | [🔴 CWL Day 4 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/DEr6X5MVx68) | Michael329 | nessuna parola esports nel titolo |
 | 06/12 | [🔥Th19 Legend 2 Hits🔥/ ft. @INDIANCLASHER_7 / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/ukAWKZzoDCY) | CLASHER PB | nessuna parola esports nel titolo |
 | 06/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/e_pnNSm7jcs) | Legend Mode COC | nessuna parola esports nel titolo |
