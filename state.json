@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-06T07:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-06T05:00:25Z",
+  "th19 esports|": "2026-12-06T08:00:25Z",
   "th19 scrim|": "2026-12-06T05:15:24Z",
   "th19 war|completed": "2026-12-06T07:45:25Z",
   "th19|completed": "2026-12-06T07:45:25Z",
-  "th19|live": "2026-12-06T05:00:25Z"
+  "th19|live": "2026-12-06T08:00:25Z"
  },
  "quota": {
-  "day": "2026-12-05",
-  "used": 4017
+  "day": "2026-12-06",
+  "used": 201
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1479,6 +1479,12 @@
    "TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live",
    "Legend Mode COC",
    "nessuna parola esports nel titolo"
+  ],
+  "ecLgT3lbqMc": [
+   "2026-12-06",
+   "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
+   "QUEENSKILL",
+   "escluso da 'base visits'"
   ],
   "ej7MiMdC3vw": [
    "2026-12-02",
@@ -4237,6 +4243,10 @@
    "2026-12-02"
   ],
   "e_pnNSm7jcs": [
+   "skip",
+   "2026-12-06"
+  ],
+  "ecLgT3lbqMc": [
    "skip",
    "2026-12-06"
   ],

@@ -8,10 +8,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 |---|---|---|---|
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (123)
+## Esclusi da una parola di exclude_in_title (124)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 06/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/ecLgT3lbqMc) | QUEENSKILL | escluso da 'base visits' |
 | 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
 | 05/12 | [🔴TH19 KOTH / GHOST SCENERY As Prize!!](https://youtu.be/93KL6v7HJPI) | TheBella | escluso da 'koth' |
 | 05/12 | [🔴MINI TORNEO TH19 / 30 JUGADORES LUCHANDO - 35$ EN PREMIOS](https://youtu.be/wNfkJc2R7Y0) | Sply 97 | escluso da 'mini torneo' |
