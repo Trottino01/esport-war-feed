@@ -2,16 +2,18 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (1)
+## Parole esports nel titolo, ma scartati per altro (2)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (125)
+## Esclusi da una parola di exclude_in_title (126)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/--23pm4dpnw) | MaheshFF | escluso da 'th17 vs' |
 | 06/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/ecLgT3lbqMc) | QUEENSKILL | escluso da 'base visits' |
 | 06/12 | [Legend League / Dec Day 6 / Lalo / Th19](https://youtu.be/uuNsV3krxug) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
@@ -138,14 +140,16 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (220)
+## Nessuna parola esports nel titolo (222)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 06/12 | [🔴Inikah TH19 ??](https://youtu.be/X0SDsalGk0c) | Jarwo Gaming | nessuna parola esports nel titolo |
 | 06/12 | [🔴 TH19 Legend III Rank Push LIVE With @ClashApprenticeOP !🏆/ Clash of Clans #Coclive #verticallive](https://youtu.be/YKkPh0EmWP0) | Clash Apprentice OP | nessuna parola esports nel titolo |
+| 06/12 | [🔴 LIVE / TH19 Legend 1 Push with PEKKA + Electro Titan Spam!](https://youtu.be/ou30yO2fBjY) | Pol kolaya Gaming | nessuna parola esports nel titolo |
 | 06/12 | [🔴 CWL Day 4 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/DEr6X5MVx68) | Michael329 | nessuna parola esports nel titolo |
 | 06/12 | [🔥Th19 Legend 2 Hits🔥/ ft. @INDIANCLASHER_7 / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/ukAWKZzoDCY) | CLASHER PB | nessuna parola esports nel titolo |
+| 06/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/i-XvbgJu5dI) | Eagle | nessuna parola esports nel titolo |
 | 06/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/e_pnNSm7jcs) | Legend Mode COC | nessuna parola esports nel titolo |
 | 06/12 | [TERLALU OP! Strategi Balloon Ini Bikin Base TH 19 Rata Tanpa Ampun! / Clash of Clans](https://youtu.be/hceGMn6tK1k) | Aan Kancil | nessuna parola esports nel titolo |
 | 06/12 | [IN CHAMP CWL DAY-3 THESE BASES GIVES DEFENSE BEST TH19 BASES IN CWL ANTI META](https://youtu.be/MryCaRc_MsY) | Apex Gaming | nessuna parola esports nel titolo |

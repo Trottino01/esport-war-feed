@@ -59,17 +59,23 @@
  "last_recheck": "2026-12-06T13:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-06T14:00:23Z",
+  "th19 esports|": "2026-12-06T17:00:24Z",
   "th19 scrim|": "2026-12-06T14:15:22Z",
   "th19 war|completed": "2026-12-06T16:45:22Z",
   "th19|completed": "2026-12-06T16:45:22Z",
-  "th19|live": "2026-12-06T14:00:23Z"
+  "th19|live": "2026-12-06T17:00:24Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 1507
+  "used": 1708
  },
  "rejected": {
+  "--23pm4dpnw": [
+   "2026-12-06",
+   "🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles | Clash of Clans",
+   "MaheshFF",
+   "escluso da 'th17 vs'"
+  ],
   "-CjKHk_m89Y": [
    "2026-12-02",
    "Th19 Legend-II Attacks LIVE | CLASH OF CLANS   #clashofclanslive #coclive",
@@ -1564,6 +1570,12 @@
    "Princess of CoC",
    "escluso da 'ranked'"
   ],
+  "gr1osaCKF8U": [
+   "2026-12-06",
+   "🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ | E32 League | Clash of Clans LIVE 🏆",
+   "SHIVAAY gaming",
+   "nel titolo c'è TH15 e TH19"
+  ],
   "gvalE_5bv8k": [
    "2026-12-05",
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
@@ -1593,6 +1605,12 @@
    "🔴 COC LIVE Day 240 TH19 Upgrade Full Review + Wall Max | Base Visit + Clan Games",
    "Choton Mukherje",
    "escluso da 'base visit'"
+  ],
+  "i-XvbgJu5dI": [
+   "2026-12-06",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
+   "nessuna parola esports nel titolo"
   ],
   "i1JcFf3DxOg": [
    "2026-12-03",
@@ -1767,6 +1785,12 @@
    "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
    "QUEENSKILL",
    "escluso da 'base visits'"
+  ],
+  "ou30yO2fBjY": [
+   "2026-12-06",
+   "🔴 LIVE | TH19 Legend 1 Push with PEKKA + Electro Titan Spam!",
+   "Pol kolaya Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "p8HC4osxyUQ": [
    "2026-12-02",
@@ -2148,6 +2172,10 @@
   ]
  },
  "seen": {
+  "--23pm4dpnw": [
+   "skip",
+   "2026-12-06"
+  ],
   "-3GOuVUNonw": [
    "posted",
    "2026-11-27"
@@ -3082,6 +3110,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "I-qM2MyILJM": [
+   "short",
+   "2026-12-06"
   ],
   "I8qbTwN_oyU": [
    "skip",
@@ -4399,6 +4431,10 @@
    "posted",
    "2026-12-02"
   ],
+  "gr1osaCKF8U": [
+   "skip",
+   "2026-12-06"
+  ],
   "gvalE_5bv8k": [
    "skip",
    "2026-12-05",
@@ -4426,6 +4462,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "i-XvbgJu5dI": [
+   "skip",
+   "2026-12-06"
   ],
   "i1JcFf3DxOg": [
    "skip",
@@ -4723,6 +4763,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "ou30yO2fBjY": [
+   "skip",
+   "2026-12-06"
   ],
   "p8HC4osxyUQ": [
    "skip",
