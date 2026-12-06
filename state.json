@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-06T05:00:25Z",
   "th19 scrim|": "2026-12-06T05:15:24Z",
-  "th19 war|completed": "2026-12-06T04:45:25Z",
-  "th19|completed": "2026-12-06T04:45:25Z",
+  "th19 war|completed": "2026-12-06T07:45:25Z",
+  "th19|completed": "2026-12-06T07:45:25Z",
   "th19|live": "2026-12-06T05:00:25Z"
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 3816
+  "used": 4017
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1474,6 +1474,12 @@
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
   ],
+  "e_pnNSm7jcs": [
+   "2026-12-06",
+   "TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live",
+   "Legend Mode COC",
+   "nessuna parola esports nel titolo"
+  ],
   "ej7MiMdC3vw": [
    "2026-12-02",
    "🔥 1st CWL of TH19 IS HERE! 😱🔥 COC HARDCORE | ROAD TO 1K Subscribers ❤️ | Day16 LIVE",
@@ -1977,6 +1983,12 @@
    "🔴MINI TORNEO TH19 | 30 JUGADORES LUCHANDO - 35$ EN PREMIOS",
    "Sply 97",
    "escluso da 'mini torneo'"
+  ],
+  "wWAm2QUnsHg": [
+   "2026-12-06",
+   "CWL ATTACKS  AND TH19 BASE VISITS   #clashofclanslive #clashofclansbasevisiting #brawlstars",
+   "Rj Gaming",
+   "escluso da 'base visits'"
   ],
   "wpTd68OzQR0": [
    "2026-12-02",
@@ -4224,6 +4236,10 @@
    "short",
    "2026-12-02"
   ],
+  "e_pnNSm7jcs": [
+   "skip",
+   "2026-12-06"
+  ],
   "ej7MiMdC3vw": [
    "skip",
    "2026-12-02",
@@ -5035,6 +5051,10 @@
   "wSZPP5GF1wM": [
    "posted",
    "2026-11-29"
+  ],
+  "wWAm2QUnsHg": [
+   "skip",
+   "2026-12-06"
   ],
   "wW_9kus3gEk": [
    "posted",
