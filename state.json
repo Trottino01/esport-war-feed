@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-06T14:00:23Z",
   "th19 scrim|": "2026-12-06T14:15:22Z",
-  "th19 war|completed": "2026-12-06T13:45:23Z",
-  "th19|completed": "2026-12-06T13:45:23Z",
+  "th19 war|completed": "2026-12-06T16:45:22Z",
+  "th19|completed": "2026-12-06T16:45:22Z",
   "th19|live": "2026-12-06T14:00:23Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 1306
+  "used": 1507
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -568,6 +568,12 @@
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
+  "CLQ_Rs92RC8": [
+   "2026-12-06",
+   "FREE TH19  TOURNAMENT FOR REWARDS",
+   "MR PUNJABI YT COC",
+   "nessuna parola esports nel titolo"
+  ],
   "CQH_DXPOcOU": [
    "2026-12-02",
    "🔴 LIVE NOW! TH17 TO TH19 MAX?! 🔥 | Clash of Clans Progression | KAAGI PLAYZ",
@@ -945,6 +951,12 @@
    "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
    "QUEENSKILL",
    "escluso da 'base visits'"
+  ],
+  "OCc9eo_SfNQ": [
+   "2026-12-06",
+   "FREE TH19  TOURNAMENT FOR REWARDS",
+   "MR PUNJABI YT COC",
+   "nessuna parola esports nel titolo"
   ],
   "ONinfW9ejvQ": [
    "2026-12-05",
@@ -2811,6 +2823,10 @@
    "posted",
    "2026-12-02"
   ],
+  "CLQ_Rs92RC8": [
+   "skip",
+   "2026-12-06"
+  ],
   "CPinEscRnko": [
    "short",
    "2026-12-02"
@@ -3377,6 +3393,10 @@
   "O8zogeb46FU": [
    "posted",
    "2026-12-02"
+  ],
+  "OCc9eo_SfNQ": [
+   "skip",
+   "2026-12-06"
   ],
   "OCpeSWHbJWc": [
    "posted",
