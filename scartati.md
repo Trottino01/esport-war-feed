@@ -141,7 +141,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 |---|---|---|---|
 | 05/12 | [🔴 CWL Day 3 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/vI9rQyxtc3A) | Michael329 | nessuna parola esports nel titolo |
 | 05/12 | [🔥LIVE // Face Cam🔥 // CWL 1 - 7 🏆 // Clash of Clans தமிழ் #clashofclans #coctamillive #basereview](https://youtu.be/eFO2yxIEahk) | TAMIZHAN YT - COC | nessuna parola esports nel titolo |
-| 05/12 | [🔥 ¿ES el LALO el EJÉRCITO MÁS FUERTE del META? / UN DÍA en LIGA LEYENDA #1](https://youtu.be/sVJDmwPoZ-I) | Style_coc | nessuna parola esports nel titolo |
+| 05/12 | [🔥 NUEVA SERIE: UN DÍA en LIGA LEYENDA con LALO #1 ¿EL MEJOR EJÉRCITO del META?](https://youtu.be/sVJDmwPoZ-I) | Style_coc | nessuna parola esports nel titolo |
 | 05/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/ATZs18feXuM) | Eagle | nessuna parola esports nel titolo |
 | 05/12 | [TH19 Clash Of Clan](https://youtu.be/DE-RilcxX6g) | eQhy | nessuna parola esports nel titolo |
 | 05/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/gvalE_5bv8k) | Rj Gaming | nessuna parola esports nel titolo |

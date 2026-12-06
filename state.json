@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-02",
- "last_recheck": "2026-12-05T19:00:24Z",
+ "last_recheck": "2026-12-06T01:00:23Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-05T23:00:27Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-05",
-  "used": 2813
+  "used": 2814
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1842,7 +1842,7 @@
   ],
   "sVJDmwPoZ-I": [
    "2026-12-05",
-   "🔥 ¿ES el LALO el EJÉRCITO MÁS FUERTE del META? | UN DÍA en LIGA LEYENDA #1",
+   "🔥 NUEVA SERIE: UN DÍA en LIGA LEYENDA con LALO #1 ¿EL MEJOR EJÉRCITO del META?",
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
@@ -2493,7 +2493,7 @@
   "89wau_VSjwg": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "8AQfJdPFgYk": [
    "skip",
@@ -2618,7 +2618,7 @@
   "ATZs18feXuM": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "AX2cPJsrEPw": [
    "posted",
@@ -2786,7 +2786,7 @@
   "DE-RilcxX6g": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "DI1U-e9Hmkk": [
    "skip",
@@ -3315,7 +3315,7 @@
   "ONinfW9ejvQ": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "OR790SQRC88": [
    "posted",
@@ -3456,7 +3456,7 @@
   "RkI8YwQyZDs": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "RmQhPagVIT0": [
    "short",
@@ -3862,7 +3862,7 @@
   "ZmD3cp6g9Tc": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "_1Hzsp_vWI4": [
    "skip",
@@ -4810,7 +4810,7 @@
   "sVJDmwPoZ-I": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "sjSbt1stILg": [
    "posted",
@@ -4827,7 +4827,7 @@
   "t1s1aj1YS9Y": [
    "skip",
    "2026-12-05",
-   1
+   2
   ],
   "tts-WLTq4FU": [
    "posted",
@@ -4947,7 +4947,8 @@
   ],
   "vI9rQyxtc3A": [
    "skip",
-   "2026-12-05"
+   "2026-12-05",
+   1
   ],
   "vK2Ya8sRMws": [
    "skip",
@@ -5009,7 +5010,8 @@
   ],
   "wNfkJc2R7Y0": [
    "skip",
-   "2026-12-05"
+   "2026-12-05",
+   1
   ],
   "wQOHB4AIBZs": [
    "short",
