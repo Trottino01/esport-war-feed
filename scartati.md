@@ -142,7 +142,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (225)
+## Nessuna parola esports nel titolo (226)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -156,6 +156,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/i-XvbgJu5dI) | Eagle | nessuna parola esports nel titolo |
 | 06/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/e_pnNSm7jcs) | Legend Mode COC | nessuna parola esports nel titolo |
 | 06/12 | [TERLALU OP! Strategi Balloon Ini Bikin Base TH 19 Rata Tanpa Ampun! / Clash of Clans](https://youtu.be/hceGMn6tK1k) | Aan Kancil | nessuna parola esports nel titolo |
+| 06/12 | [LIVE: CWL Day 3 / Champion II Clan War League / Clash of Clans TH19 with AlyyON](https://youtu.be/texXypt3Zic) | Alyy On | nessuna parola esports nel titolo |
 | 06/12 | [IN CHAMP CWL DAY-3 THESE BASES GIVES DEFENSE BEST TH19 BASES IN CWL ANTI META](https://youtu.be/MryCaRc_MsY) | Apex Gaming | nessuna parola esports nel titolo |
 | 06/12 | [FREE TH19 TOURNAMENT FOR REWARDS](https://youtu.be/CLQ_Rs92RC8) | MR PUNJABI YT COC | nessuna parola esports nel titolo |
 | 06/12 | [FREE TH19 TOURNAMENT FOR REWARDS](https://youtu.be/OCc9eo_SfNQ) | MR PUNJABI YT COC | nessuna parola esports nel titolo |

@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-06T20:00:24Z",
   "th19 scrim|": "2026-12-06T20:15:24Z",
-  "th19 war|completed": "2026-12-06T19:45:32Z",
-  "th19|completed": "2026-12-06T19:45:32Z",
+  "th19 war|completed": "2026-12-06T22:45:23Z",
+  "th19|completed": "2026-12-06T22:45:23Z",
   "th19|live": "2026-12-06T20:00:24Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 2311
+  "used": 2512
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1959,6 +1959,12 @@
    "🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET | SORTEOS en los CHATS",
    "Style_coc",
    "war 1v1, non 5v5"
+  ],
+  "texXypt3Zic": [
+   "2026-12-06",
+   "LIVE: CWL Day 3 | Champion II Clan War League | Clash of Clans TH19 with AlyyON",
+   "Alyy On",
+   "nessuna parola esports nel titolo"
   ],
   "u4xeXCj-Cus": [
    "2026-12-02",
@@ -5052,6 +5058,10 @@
    "skip",
    "2026-12-05",
    2
+  ],
+  "texXypt3Zic": [
+   "skip",
+   "2026-12-06"
   ],
   "tts-WLTq4FU": [
    "posted",
