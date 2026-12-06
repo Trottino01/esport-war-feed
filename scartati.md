@@ -9,7 +9,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (128)
+## Esclusi da una parola di exclude_in_title (129)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/HMK1ljJViOc) | MaheshFF | escluso da 'th17 vs' |
 | 06/12 | [TH19 KOTH Clash of Clans #clashofclans #clashofclanslive #coclivestream #coc](https://youtu.be/bj_VGGxyBiM) | Ansh_007 | escluso da 'koth' |
 | 06/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/ecLgT3lbqMc) | QUEENSKILL | escluso da 'base visits' |
+| 06/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#21)](https://youtu.be/TOS2hSUcPLA) | Franche | escluso da 'ranked' |
 | 06/12 | [Legend League / Dec Day 6 / Lalo / Th19](https://youtu.be/uuNsV3krxug) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
 | 05/12 | [🔴TH19 KOTH / GHOST SCENERY As Prize!!](https://youtu.be/93KL6v7HJPI) | TheBella | escluso da 'koth' |

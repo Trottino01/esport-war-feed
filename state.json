@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-06T19:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-06T20:00:24Z",
+  "th19 esports|": "2026-12-06T23:00:29Z",
   "th19 scrim|": "2026-12-06T20:15:24Z",
   "th19 war|completed": "2026-12-06T22:45:23Z",
   "th19|completed": "2026-12-06T22:45:23Z",
-  "th19|live": "2026-12-06T20:00:24Z"
+  "th19|live": "2026-12-06T23:00:29Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 2512
+  "used": 2713
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1083,6 +1083,12 @@
    "Rank TH19",
    "Kakashi Coc",
    "nessuna parola esports nel titolo"
+  ],
+  "TOS2hSUcPLA": [
+   "2026-12-06",
+   "Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#21)",
+   "Franche",
+   "escluso da 'ranked'"
   ],
   "Tf7VsaMTUQA": [
    "2026-12-02",
@@ -3691,6 +3697,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "TOS2hSUcPLA": [
+   "skip",
+   "2026-12-06"
   ],
   "TRAc00075_c": [
    "posted",
