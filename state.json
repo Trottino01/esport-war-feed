@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-06T13:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-06T11:00:31Z",
+  "th19 esports|": "2026-12-06T14:00:23Z",
   "th19 scrim|": "2026-12-06T11:15:23Z",
   "th19 war|completed": "2026-12-06T13:45:23Z",
   "th19|completed": "2026-12-06T13:45:23Z",
-  "th19|live": "2026-12-06T11:00:31Z"
+  "th19|live": "2026-12-06T14:00:23Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "-CjKHk_m89Y": [
@@ -1558,6 +1558,12 @@
    "Rj Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "hceGMn6tK1k": [
+   "2026-12-06",
+   "TERLALU OP! Strategi Balloon Ini Bikin Base TH 19 Rata Tanpa Ampun! | Clash of Clans",
+   "Aan Kancil",
+   "nessuna parola esports nel titolo"
+  ],
   "hiKVKk7mPWA": [
    "2026-12-02",
    "🔴 COC LIVE Day 239 TH19 Upgrade Full Review + Wall Max | Base Visit + Ranked Attack",
@@ -1947,6 +1953,12 @@
    "🏰 FARM LOOT & MAX WALLS! 🔨 UPGRADING NEW TH19 BUILDINGS! 💰 | COC LIVE",
    "Enos Explores",
    "nessuna parola esports nel titolo"
+  ],
+  "uuNsV3krxug": [
+   "2026-12-06",
+   "Legend League | Dec Day 6 | Lalo | Th19",
+   "Ryuta Clash of Clans",
+   "escluso da 'legend league'"
   ],
   "v6NaplksX6E": [
    "2026-12-02",
@@ -4376,6 +4388,10 @@
    "posted",
    "2026-12-02"
   ],
+  "hceGMn6tK1k": [
+   "skip",
+   "2026-12-06"
+  ],
   "hiKVKk7mPWA": [
    "skip",
    "2026-12-02",
@@ -5012,6 +5028,10 @@
   "utHp0cQmGk0": [
    "short",
    "2026-12-02"
+  ],
+  "uuNsV3krxug": [
+   "skip",
+   "2026-12-06"
   ],
   "uy96GkQqa28": [
    "posted",
