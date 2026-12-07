@@ -9,11 +9,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (130)
+## Esclusi da una parola di exclude_in_title (131)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 07/12 | [👑 TH19 MAXING GRIND! 🧱 WALLS, BUILDINGS & HUGE LOOT FARMING!](https://youtu.be/JJtZ_xadch4) | Enos Explores | escluso da 'farming' |
+| 07/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/U2CayqOINXA) | QUEENSKILL | escluso da 'base visits' |
 | 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/--23pm4dpnw) | MaheshFF | escluso da 'th17 vs' |
 | 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/HMK1ljJViOc) | MaheshFF | escluso da 'th17 vs' |
 | 06/12 | [TH19 KOTH Clash of Clans #clashofclans #clashofclanslive #coclivestream #coc](https://youtu.be/bj_VGGxyBiM) | Ansh_007 | escluso da 'koth' |
