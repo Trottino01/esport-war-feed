@@ -153,12 +153,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (239)
+## Nessuna parola esports nel titolo (240)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 07/12 | [🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)](https://youtu.be/o3oRirRBOJA) | Ryuu Izuna | nessuna parola esports nel titolo |
 | 07/12 | [🔴LIVE: ចាប់ឈ្មោះការប្រកួត TOURNAMENT.!!!🔥 Clash of clans](https://youtu.be/eskhtA3wPZs) | Salz Gaming | nessuna parola esports nel titolo |
+| 07/12 | [🔴 Rankeds en Liga Leyendas (th19) y ¡PREMIOS DIARIOS! - Directo Clash of Clans](https://youtu.be/WpAR-5TNcyw) | Union E - Clash of Clans | nessuna parola esports nel titolo |
 | 07/12 | [🔥CWL HITS TH19 LIVE! 😱 / THE RACE TO MAX BEGINS!](https://youtu.be/bQ7P_QxTDYk) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 07/12 | [🏆 TH19 GOLD PASS GIVEAWAY TOURNAMENT! 🎁🔥 / WHO WILL BE THE CHAMPION? ⚔️ / CoC Sinhala LIVE](https://youtu.be/kcyfs0UJSnU) | LankaClashZone | nessuna parola esports nel titolo |
 | 07/12 | [🎉 **MJ GAMING ANNIVERSARY SPECIAL TOURNAMENT!** 🎉TH19 #clashofclans #supercell #livestream](https://youtu.be/blFg2i_oQl4) | MJ GAMING | nessuna parola esports nel titolo |

@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-07T19:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-07T17:00:28Z",
+  "th19 esports|": "2026-12-07T20:00:27Z",
   "th19 scrim|": "2026-12-07T17:15:37Z",
   "th19 war|completed": "2026-12-07T19:45:24Z",
   "th19|completed": "2026-12-07T19:45:24Z",
-  "th19|live": "2026-12-07T17:00:28Z"
+  "th19|live": "2026-12-07T20:00:27Z"
  },
  "quota": {
   "day": "2026-12-07",
-  "used": 2012
+  "used": 2213
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1202,6 +1202,12 @@
    "2026-12-02",
    "Apakah TH 19 Sulit ??",
    "Mei DaSuN",
+   "nessuna parola esports nel titolo"
+  ],
+  "WpAR-5TNcyw": [
+   "2026-12-07",
+   "🔴 Rankeds en Liga Leyendas (th19) y ¡PREMIOS DIARIOS! - Directo Clash of Clans",
+   "Union E - Clash of Clans",
    "nessuna parola esports nel titolo"
   ],
   "Ww_u-Ang-5E": [
@@ -4039,6 +4045,10 @@
   "WdeWoM8EMCM": [
    "posted",
    "2026-12-02"
+  ],
+  "WpAR-5TNcyw": [
+   "skip",
+   "2026-12-07"
   ],
   "Ww_u-Ang-5E": [
    "skip",
