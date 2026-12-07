@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-07T01:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-07T02:00:24Z",
+  "th19 esports|": "2026-12-07T05:00:25Z",
   "th19 scrim|": "2026-12-07T02:15:30Z",
   "th19 war|completed": "2026-12-07T04:45:23Z",
   "th19|completed": "2026-12-07T04:45:23Z",
-  "th19|live": "2026-12-07T02:00:24Z"
+  "th19|live": "2026-12-07T05:00:25Z"
  },
  "quota": {
   "day": "2026-12-06",
-  "used": 3515
+  "used": 3716
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -801,6 +801,12 @@
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "JJtZ_xadch4": [
+   "2026-12-07",
+   "👑 TH19 MAXING GRIND! 🧱 WALLS, BUILDINGS & HUGE LOOT FARMING!",
+   "Enos Explores",
+   "escluso da 'farming'"
   ],
   "JWGxHgBMWtw": [
    "2026-12-03",
@@ -2164,6 +2170,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "yIQ5jZMDM44": [
+   "2026-12-07",
+   "HyDrag Vẫn Là Lựa Chọn Sáng Suốt - TH19 Attack Clash of clans | Akari Gaming",
+   "Akari Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "ylfzzew3qoU": [
    "2026-12-02",
    "New Dragon Duke skin + Upgrade to Th19",
@@ -3246,6 +3258,10 @@
    "2026-12-02",
    2
   ],
+  "JJtZ_xadch4": [
+   "skip",
+   "2026-12-07"
+  ],
   "JWGxHgBMWtw": [
    "skip",
    "2026-12-03",
@@ -4173,6 +4189,10 @@
   "a_Rc8UsKUGw": [
    "posted",
    "2026-12-02"
+  ],
+  "aaZkda4zOfI": [
+   "short",
+   "2026-12-07"
   ],
   "abrGT27dWHU": [
    "skip",
@@ -5395,6 +5415,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "yIQ5jZMDM44": [
+   "skip",
+   "2026-12-07"
   ],
   "yNVjHpt3wfU": [
    "posted",
