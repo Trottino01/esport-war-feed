@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-07T13:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-07T14:00:26Z",
+  "th19 esports|": "2026-12-07T17:00:28Z",
   "th19 scrim|": "2026-12-07T14:15:24Z",
   "th19 war|completed": "2026-12-07T16:45:25Z",
   "th19|completed": "2026-12-07T16:45:25Z",
-  "th19|live": "2026-12-07T14:00:26Z"
+  "th19|live": "2026-12-07T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-07",
-  "used": 1508
+  "used": 1709
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -850,6 +850,12 @@
    "Princess of CoC",
    "nessuna parola esports nel titolo"
   ],
+  "K_Hcb38Sfuo": [
+   "2026-12-07",
+   "Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 | Clash of Clans | Zulmiclasher",
+   "Zulmi Clasher",
+   "escluso da 'legend league'"
+  ],
   "KaeOagUfnuc": [
    "2026-12-02",
    "🔴|LIVE| TH19 ATTACK CHALLENGE LIVE 🔥 | Friendly Challenges & Crazy 3 Stars! | Gaurav Gamer",
@@ -1468,6 +1474,12 @@
    "Ansh_007",
    "escluso da 'koth'"
   ],
+  "blFg2i_oQl4": [
+   "2026-12-07",
+   "🎉 **MJ GAMING ANNIVERSARY SPECIAL TOURNAMENT!** 🎉TH19 #clashofclans #supercell #livestream",
+   " MJ GAMING",
+   "nessuna parola esports nel titolo"
+  ],
   "c5Xi_tjFM8w": [
    "2026-12-02",
    "🔴LIVE:  ĐẠI CHIẾN TH19 WAR 🥰Giao Lưu Clash of Clans",
@@ -1527,6 +1539,12 @@
    "Daily Giveaways Day:1, CWL DAY 1, TH19 Grind #RushToMax and Yapping!",
    "Praby ",
    "nessuna parola esports nel titolo"
+  ],
+  "dqAj0DxWMw8": [
+   "2026-12-07",
+   "🔴 COC LIVE Day 250 TH19 Finally Legend 2 | Base Visit + Ranked + CWL Attack",
+   "Choton Mukherje",
+   "escluso da 'ranked'"
   ],
   "dsKm9WGERz8": [
    "2026-12-03",
@@ -1629,6 +1647,18 @@
    "🔥Ranked attack TH19 🔴 Live #ClashofClans #livestream #CoCLive #TH19 #TH19attackstrategy #liveCOC",
    "Princess of CoC",
    "escluso da 'ranked'"
+  ],
+  "gZdPsCsOrQI": [
+   "2026-12-07",
+   "LES P.E.K.K.A + TITANIDES VONT-ILS DOMINER LA MÉTA HDV19 ?",
+   "LEX - COC",
+   "nessuna parola esports nel titolo"
+  ],
+  "g_d6h9nYf6Y": [
+   "2026-12-07",
+   "🔴TH19 KOTH | GINGERBREAD SCENERY As Prize!!",
+   "TheBella",
+   "escluso da 'koth'"
   ],
   "gr1osaCKF8U": [
    "2026-12-06",
@@ -3393,6 +3423,10 @@
    "skip",
    "2026-12-07"
   ],
+  "K_Hcb38Sfuo": [
+   "skip",
+   "2026-12-07"
+  ],
   "KaeOagUfnuc": [
    "skip",
    "2026-12-02",
@@ -4352,6 +4386,10 @@
    "2026-12-06",
    2
   ],
+  "blFg2i_oQl4": [
+   "skip",
+   "2026-12-07"
+  ],
   "bw6xLhNPS2c": [
    "short",
    "2026-11-24"
@@ -4481,6 +4519,10 @@
   "dob0ZsEMocE": [
    "short",
    "2026-12-02"
+  ],
+  "dqAj0DxWMw8": [
+   "skip",
+   "2026-12-07"
   ],
   "dsKm9WGERz8": [
    "skip",
@@ -4621,6 +4663,14 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "gZdPsCsOrQI": [
+   "skip",
+   "2026-12-07"
+  ],
+  "g_d6h9nYf6Y": [
+   "skip",
+   "2026-12-07"
   ],
   "gmqCzBVEjhM": [
    "short",
