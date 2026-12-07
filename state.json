@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-07T13:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-07T11:00:26Z",
+  "th19 esports|": "2026-12-07T14:00:26Z",
   "th19 scrim|": "2026-12-07T11:15:25Z",
   "th19 war|completed": "2026-12-07T13:45:25Z",
   "th19|completed": "2026-12-07T13:45:25Z",
-  "th19|live": "2026-12-07T11:00:26Z"
+  "th19|live": "2026-12-07T14:00:26Z"
  },
  "quota": {
   "day": "2026-12-07",
-  "used": 1003
+  "used": 1204
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -842,6 +842,12 @@
    "2026-12-02",
    "🤯 ¡DECIDIDO! ESTE ES mi NUEVO EJÉRCITO en el TOP MUNDIAL de LIGA LEYENDA",
    "Style_coc",
+   "nessuna parola esports nel titolo"
+  ],
+  "KSLAMNDQgv0": [
+   "2026-12-07",
+   "Clash of Clans Live 🔴 CWL attacks🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive",
+   "Princess of CoC",
    "nessuna parola esports nel titolo"
   ],
   "KaeOagUfnuc": [
@@ -1738,6 +1744,12 @@
    "Clash Apprentice OP",
    "escluso da 'base visit'"
   ],
+  "lSvwbA67ycA": [
+   "2026-12-07",
+   "live stream th19 base visit clash of clans 07/12/2026",
+   "JB grg",
+   "escluso da 'base visit'"
+  ],
   "lX_VJG3xpVo": [
    "2026-12-02",
    "Live Electro 33 to Legend III 🔥 | TH19 Rank Attack | Clash of Clans Live #Live #Clashofclans #viral",
@@ -1809,6 +1821,12 @@
    "Th19 CWL Live Hits  💀🔥 || Clash of Clans || COC DEVIL",
    "COC Devil ",
    "nessuna parola esports nel titolo"
+  ],
+  "oILw0JaCiLc": [
+   "2026-12-07",
+   "FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans  #livestream #townhall19",
+   "GEET NEGI",
+   "escluso da 'base visit'"
   ],
   "oMqAT8GutMI": [
    "2026-12-07",
@@ -1899,6 +1917,12 @@
    "🚨 OFICIAL: NUEVA TEMPORADA + FECHA HABILIDAD LEGENDARIA + BASES de REGALO CWL y RANKED",
    "Style_coc",
    "escluso da 'ranked'"
+  ],
+  "q_l6bsP6JGU": [
+   "2026-12-07",
+   "🔴TH19 KOTH for Ghost Scenary | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "qbxKr7H6Qkc": [
    "2026-12-02",
@@ -2091,6 +2115,12 @@
    "🔴 LIVE | TH19 NEW EQUIPMENT FOR RC & KING/ BASE VIST",
    "Romeo Coc",
    "nessuna parola esports nel titolo"
+  ],
+  "vQzFBAu0FnI": [
+   "2026-12-07",
+   "Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 | Clash of Clans | Clasher-Rio",
+   "Clash with Rio",
+   "escluso da 'legend league'"
   ],
   "vfC8t_jQZko": [
    "2026-12-02",
@@ -3337,6 +3367,10 @@
    "short",
    "2026-11-24"
   ],
+  "KSLAMNDQgv0": [
+   "skip",
+   "2026-12-07"
+  ],
   "KaeOagUfnuc": [
    "skip",
    "2026-12-02",
@@ -4374,6 +4408,10 @@
    "2026-12-04",
    2
   ],
+  "dUD0cVgNiYU": [
+   "posted",
+   "2026-12-07"
+  ],
   "dVNjQkG39ww": [
    "posted",
    "2026-12-02"
@@ -4742,6 +4780,10 @@
    "short",
    "2026-12-04"
   ],
+  "lSvwbA67ycA": [
+   "skip",
+   "2026-12-07"
+  ],
   "lVhjoDIah74": [
    "short",
    "2026-11-24"
@@ -4874,6 +4916,10 @@
    "posted",
    "2026-12-02"
   ],
+  "oILw0JaCiLc": [
+   "skip",
+   "2026-12-07"
+  ],
   "oMqAT8GutMI": [
    "skip",
    "2026-12-07"
@@ -5003,6 +5049,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "q_l6bsP6JGU": [
+   "skip",
+   "2026-12-07"
   ],
   "qbxKr7H6Qkc": [
    "skip",
@@ -5275,6 +5325,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "vQzFBAu0FnI": [
+   "skip",
+   "2026-12-07"
   ],
   "va2bHX5dADY": [
    "short",

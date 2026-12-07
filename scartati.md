@@ -9,13 +9,17 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (132)
+## Esclusi da una parola di exclude_in_title (136)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 07/12 | [🔴TH19 KOTH for Ghost Scenary / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/q_l6bsP6JGU) | TechnoTitan Gaming | escluso da 'koth' |
 | 07/12 | [🔴 CWL Day 4 + Legend III Push / TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans](https://youtu.be/oMqAT8GutMI) | Clash Apprentice OP | escluso da 'base visit' |
 | 07/12 | [👑 TH19 MAXING GRIND! 🧱 WALLS, BUILDINGS & HUGE LOOT FARMING!](https://youtu.be/JJtZ_xadch4) | Enos Explores | escluso da 'farming' |
+| 07/12 | [live stream th19 base visit clash of clans 07/12/2026](https://youtu.be/lSvwbA67ycA) | JB grg | escluso da 'base visit' |
 | 07/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/U2CayqOINXA) | QUEENSKILL | escluso da 'base visits' |
+| 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
+| 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 | 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/--23pm4dpnw) | MaheshFF | escluso da 'th17 vs' |
 | 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/HMK1ljJViOc) | MaheshFF | escluso da 'th17 vs' |
 | 06/12 | [TH19 KOTH Clash of Clans #clashofclans #clashofclanslive #coclivestream #coc](https://youtu.be/bj_VGGxyBiM) | Ansh_007 | escluso da 'koth' |
@@ -146,12 +150,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (228)
+## Nessuna parola esports nel titolo (229)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 07/12 | [LALON TH19 #notifsawerON #mediashareON #clashofclans #coc](https://youtu.be/k5jDyC1_BA8) | WhoIsR7 | nessuna parola esports nel titolo |
 | 07/12 | [HyDrag Vẫn Là Lựa Chọn Sáng Suốt - TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/yIQ5jZMDM44) | Akari Gaming | nessuna parola esports nel titolo |
+| 07/12 | [Clash of Clans Live 🔴 CWL attacks🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive](https://youtu.be/KSLAMNDQgv0) | Princess of CoC | nessuna parola esports nel titolo |
 | 06/12 | [🤯 EL EJÉRCITO que ESTÁ REVOLUCIONANDO LIGA LEYENDA: ESCUADRÓN TITÁNICO](https://youtu.be/8ccYEVuok00) | Style_coc | nessuna parola esports nel titolo |
 | 06/12 | [🔴Inikah TH19 ??](https://youtu.be/X0SDsalGk0c) | Jarwo Gaming | nessuna parola esports nel titolo |
 | 06/12 | [🔴 TH19 Legend III Rank Push LIVE With @ClashApprenticeOP !🏆/ Clash of Clans #Coclive #verticallive](https://youtu.be/YKkPh0EmWP0) | Clash Apprentice OP | nessuna parola esports nel titolo |
