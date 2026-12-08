@@ -10,11 +10,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (146)
+## Esclusi da una parola di exclude_in_title (147)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 08/12 | [🔴TH19 KOTH / Winner Gets RC Skin / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/PCXLiZ3ZFM0) | TechnoTitan Gaming | escluso da 'koth' |
+| 08/12 | [🔴 COC LIVE Day 251 TH19 Finally Legend 2 / Base Visit + Ranked + CWL Attack](https://youtu.be/Cy0KayZIqxA) | Choton Mukherje | escluso da 'ranked' |
 | 08/12 | [TH19 KOTH🏆 // #Kakashi⚡️// #Clashfoclans #coc](https://youtu.be/AkpYR6NcRZg) | Clash with kakashi | escluso da 'koth' |
 | 08/12 | [TH19 KOTH🏆 // #Kakashi⚡️// #Clashfoclans #coc](https://youtu.be/_WkFlXGCgMo) | Clash with kakashi | escluso da 'koth' |
 | 08/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/UWdDpvR9p94) | QUEENSKILL | escluso da 'base visits' |
