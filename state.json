@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-08T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-08T08:00:27Z",
+  "th19 esports|": "2026-12-08T11:00:38Z",
   "th19 scrim|": "2026-12-08T08:15:23Z",
   "th19 war|completed": "2026-12-08T10:45:24Z",
   "th19|completed": "2026-12-08T10:45:24Z",
-  "th19|live": "2026-12-08T08:00:27Z"
+  "th19|live": "2026-12-08T11:00:38Z"
  },
  "quota": {
   "day": "2026-12-08",
-  "used": 502
+  "used": 703
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1185,6 +1185,12 @@
    "TH19 TOP 3 BEST ATTACKS! 🔥 INSANE 3 STAR STRATEGIES (Town Hall 19) Clash of Clans",
    "CLASH SILU",
    "nessuna parola esports nel titolo"
+  ],
+  "UWdDpvR9p94": [
+   "2026-12-08",
+   "TH19 Is Here With Queenskill 🔴|| Base visits and Friendly war #clashofclans #shortsfeed",
+   "QUEENSKILL",
+   "escluso da 'base visits'"
   ],
   "UwCbW3C6toE": [
    "2026-12-02",
@@ -4012,6 +4018,10 @@
    "2026-12-02",
    2
   ],
+  "UWdDpvR9p94": [
+   "skip",
+   "2026-12-08"
+  ],
   "UiQDgcQVccM": [
    "old",
    "2026-12-02"
@@ -4580,6 +4590,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "dSSLS4J_GmY": [
+   "short",
+   "2026-12-08"
   ],
   "dUD0cVgNiYU": [
    "posted",
