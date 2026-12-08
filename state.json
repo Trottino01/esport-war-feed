@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-08T20:00:27Z",
   "th19 scrim|": "2026-12-08T20:15:24Z",
-  "th19 war|completed": "2026-12-08T19:45:24Z",
-  "th19|completed": "2026-12-08T19:45:24Z",
+  "th19 war|completed": "2026-12-08T22:45:29Z",
+  "th19|completed": "2026-12-08T22:45:29Z",
   "th19|live": "2026-12-08T20:00:27Z"
  },
  "quota": {
   "day": "2026-12-08",
-  "used": 2314
+  "used": 2515
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -87,6 +87,12 @@
    "🔴 Ranked / War Hits / TH19 Grind #clashofclans #ccpartner @ClashChamps",
    "Michael329",
    "escluso da 'ranked'"
+  ],
+  "-XE2lmFky84": [
+   "2026-12-08",
+   "Th19 CWL Live Hits  💀🔥 || Clash of Clans || COC DEVIL",
+   "COC Devil ",
+   "nessuna parola esports nel titolo"
   ],
   "-rfrewQ6kE8": [
    "2026-12-02",
@@ -1894,6 +1900,12 @@
    "LankaClashZone",
    "nessuna parola esports nel titolo"
   ],
+  "kqt6WWDVsis": [
+   "2026-12-08",
+   "🔥LEGEND 2 HITS TH19 LIVE! 😱 | THE RACE TO MAX BEGINS!",
+   "Ranaji Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "l08W78zOV0o": [
    "2026-12-02",
    "🔴TH19 bases visit & recruit | Catch Pokémon! win Gold  Pass | Clash of Clans...",
@@ -2494,6 +2506,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "-XE2lmFky84": [
+   "skip",
+   "2026-12-08"
   ],
   "-lTPb_hPVxM": [
    "short",
@@ -5115,6 +5131,10 @@
   "kmtQlMctErs": [
    "short",
    "2026-12-02"
+  ],
+  "kqt6WWDVsis": [
+   "skip",
+   "2026-12-08"
   ],
   "l08W78zOV0o": [
    "skip",

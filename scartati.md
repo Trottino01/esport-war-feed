@@ -163,7 +163,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (249)
+## Nessuna parola esports nel titolo (251)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -173,7 +173,9 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 08/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/sC5BuSQwoZI) | QIRUVO | nessuna parola esports nel titolo |
 | 08/12 | [🔴 CWL Day 6 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/_y209Zsls5w) | Michael329 | nessuna parola esports nel titolo |
 | 08/12 | [🔴 CWL Day 5 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/dugXOiAF2sU) | Michael329 | nessuna parola esports nel titolo |
+| 08/12 | [🔥LEGEND 2 HITS TH19 LIVE! 😱 / THE RACE TO MAX BEGINS!](https://youtu.be/kqt6WWDVsis) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 08/12 | [🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/yX5Q_DehULc) | Anime SuperStar | nessuna parola esports nel titolo |
+| 08/12 | [Th19 CWL Live Hits 💀🔥 // Clash of Clans // COC DEVIL](https://youtu.be/-XE2lmFky84) | COC Devil | nessuna parola esports nel titolo |
 | 08/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/4SFFKH95QEI) | Eagle | nessuna parola esports nel titolo |
 | 08/12 | [HIGETUBE オンリーワンTH19 ONLYイベント2](https://youtu.be/xtMZ8k2s0rc) | HIGE TUBE TV | nessuna parola esports nel titolo |
 | 07/12 | [🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)](https://youtu.be/o3oRirRBOJA) | Ryuu Izuna | nessuna parola esports nel titolo |
