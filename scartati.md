@@ -156,10 +156,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (241)
+## Nessuna parola esports nel titolo (242)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 08/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/sC5BuSQwoZI) | QIRUVO | nessuna parola esports nel titolo |
 | 08/12 | [🔴 CWL Day 5 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/dugXOiAF2sU) | Michael329 | nessuna parola esports nel titolo |
 | 07/12 | [🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)](https://youtu.be/o3oRirRBOJA) | Ryuu Izuna | nessuna parola esports nel titolo |
 | 07/12 | [🔴LIVE: ចាប់ឈ្មោះការប្រកួត TOURNAMENT.!!!🔥 Clash of clans](https://youtu.be/eskhtA3wPZs) | Salz Gaming | nessuna parola esports nel titolo |

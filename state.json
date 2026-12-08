@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-08T08:00:27Z",
   "th19 scrim|": "2026-12-08T08:15:23Z",
-  "th19 war|completed": "2026-12-08T07:45:25Z",
-  "th19|completed": "2026-12-08T07:45:25Z",
+  "th19 war|completed": "2026-12-08T10:45:24Z",
+  "th19|completed": "2026-12-08T10:45:24Z",
   "th19|live": "2026-12-08T08:00:27Z"
  },
  "quota": {
   "day": "2026-12-08",
-  "used": 301
+  "used": 502
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -2084,6 +2084,12 @@
    "2026-12-02",
    "🔴 TH17 to TH19 MAX 🔥 LIVE! | Upgrade, Attack & Push Together | #ClashOfClans #COCLive #TH19",
    "Kaagi Playz",
+   "nessuna parola esports nel titolo"
+  ],
+  "sC5BuSQwoZI": [
+   "2026-12-08",
+   "🔴 LIVE | COC Meetup!⚔️ Join,Attack |TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator",
+   "QIRUVO",
    "nessuna parola esports nel titolo"
   ],
   "sILim2YIhR8": [
@@ -5367,6 +5373,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "sC5BuSQwoZI": [
+   "skip",
+   "2026-12-08"
   ],
   "sILim2YIhR8": [
    "skip",
