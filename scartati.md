@@ -10,7 +10,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (147)
+## Esclusi da una parola di exclude_in_title (148)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 08/12 | [TH19 KOTH🏆 // #Kakashi⚡️// #Clashfoclans #coc](https://youtu.be/AkpYR6NcRZg) | Clash with kakashi | escluso da 'koth' |
 | 08/12 | [TH19 KOTH🏆 // #Kakashi⚡️// #Clashfoclans #coc](https://youtu.be/_WkFlXGCgMo) | Clash with kakashi | escluso da 'koth' |
 | 08/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/UWdDpvR9p94) | QUEENSKILL | escluso da 'base visits' |
+| 08/12 | [TH17 & TH19 Ranked + CWL Clash of Clans](https://youtu.be/KWNisgf5PHQ) | TheyComing | escluso da 'ranked' |
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/FCdplwe-xb4) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/GLjZD7Ms4XY) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [AKU MENCOBA GAME YANG VIRAL BANGET!!! CLASH OF CLANS!!! BELAJAR ATTACK TH19 #clashofclans #shorts](https://youtu.be/Uu5xvyyHUds) | Grest Riyadi | escluso da '#shorts' |

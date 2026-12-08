@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-08T19:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-08T17:00:28Z",
+  "th19 esports|": "2026-12-08T20:00:27Z",
   "th19 scrim|": "2026-12-08T17:15:25Z",
   "th19 war|completed": "2026-12-08T19:45:24Z",
   "th19|completed": "2026-12-08T19:45:24Z",
-  "th19|live": "2026-12-08T17:00:28Z"
+  "th19|live": "2026-12-08T20:00:27Z"
  },
  "quota": {
   "day": "2026-12-08",
-  "used": 2013
+  "used": 2214
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -897,6 +897,12 @@
    "Clash of Clans Live 🔴 CWL attacks🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive",
    "Princess of CoC",
    "nessuna parola esports nel titolo"
+  ],
+  "KWNisgf5PHQ": [
+   "2026-12-08",
+   "TH17 & TH19 Ranked + CWL Clash of Clans",
+   "TheyComing",
+   "escluso da 'ranked'"
   ],
   "K_Hcb38Sfuo": [
    "2026-12-07",
@@ -3621,6 +3627,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "KWNisgf5PHQ": [
+   "skip",
+   "2026-12-08"
   ],
   "K_Hcb38Sfuo": [
    "skip",
