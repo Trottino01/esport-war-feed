@@ -159,11 +159,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (244)
+## Nessuna parola esports nel titolo (245)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 08/12 | [🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans](https://youtu.be/dBm43D984XY) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 08/12 | [🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans](https://youtu.be/DGN2av6upTU) | Salz Gaming | nessuna parola esports nel titolo |
 | 08/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/sC5BuSQwoZI) | QIRUVO | nessuna parola esports nel titolo |
 | 08/12 | [🔴 CWL Day 5 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/dugXOiAF2sU) | Michael329 | nessuna parola esports nel titolo |
 | 08/12 | [HIGETUBE オンリーワンTH19 ONLYイベント2](https://youtu.be/xtMZ8k2s0rc) | HIGE TUBE TV | nessuna parola esports nel titolo |
