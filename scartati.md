@@ -9,11 +9,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (140)
+## Esclusi da una parola di exclude_in_title (141)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/FCdplwe-xb4) | Rj Gaming | escluso da 'base visits' |
+| 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/GLjZD7Ms4XY) | Rj Gaming | escluso da 'base visits' |
 | 07/12 | [🔴TH19 KOTH / GINGERBREAD SCENERY As Prize!!](https://youtu.be/g_d6h9nYf6Y) | TheBella | escluso da 'koth' |
 | 07/12 | [🔴TH19 KOTH for Ghost Scenary / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/q_l6bsP6JGU) | TechnoTitan Gaming | escluso da 'koth' |
 | 07/12 | [🔴 CWL Day 4 + Legend III Push / TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans](https://youtu.be/oMqAT8GutMI) | Clash Apprentice OP | escluso da 'base visit' |
