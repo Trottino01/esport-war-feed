@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-07T23:00:24Z",
   "th19 scrim|": "2026-12-07T23:15:23Z",
-  "th19 war|completed": "2026-12-07T22:45:24Z",
-  "th19|completed": "2026-12-07T22:45:24Z",
+  "th19 war|completed": "2026-12-08T01:45:25Z",
+  "th19|completed": "2026-12-08T01:45:25Z",
   "th19|live": "2026-12-07T23:00:24Z"
  },
  "quota": {
   "day": "2026-12-07",
-  "used": 2815
+  "used": 3016
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1568,6 +1568,12 @@
    "2026-12-03",
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "dugXOiAF2sU": [
+   "2026-12-08",
+   "🔴 CWL Day 5 / TH19 Grind  #clashofclans #ccpartner @ClashChamps",
+   "Michael329",
    "nessuna parola esports nel titolo"
   ],
   "dwAtkbIIC5g": [
@@ -4587,6 +4593,10 @@
    "skip",
    "2026-12-03",
    2
+  ],
+  "dugXOiAF2sU": [
+   "skip",
+   "2026-12-08"
   ],
   "dwAtkbIIC5g": [
    "skip",
