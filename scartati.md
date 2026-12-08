@@ -10,13 +10,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (142)
+## Esclusi da una parola di exclude_in_title (143)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 08/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/UWdDpvR9p94) | QUEENSKILL | escluso da 'base visits' |
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/FCdplwe-xb4) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/GLjZD7Ms4XY) | Rj Gaming | escluso da 'base visits' |
+| 08/12 | [AKU MENCOBA GAME YANG VIRAL BANGET!!! CLASH OF CLANS!!! BELAJAR ATTACK TH19 #clashofclans #shorts](https://youtu.be/Uu5xvyyHUds) | Grest Riyadi | escluso da '#shorts' |
 | 07/12 | [🔴TH19 KOTH / GINGERBREAD SCENERY As Prize!!](https://youtu.be/g_d6h9nYf6Y) | TheBella | escluso da 'koth' |
 | 07/12 | [🔴TH19 KOTH for Ghost Scenary / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/q_l6bsP6JGU) | TechnoTitan Gaming | escluso da 'koth' |
 | 07/12 | [🔴 CWL Day 4 + Legend III Push / TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans](https://youtu.be/oMqAT8GutMI) | Clash Apprentice OP | escluso da 'base visit' |
@@ -157,10 +158,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (242)
+## Nessuna parola esports nel titolo (243)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 08/12 | [🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans](https://youtu.be/dBm43D984XY) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 08/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/sC5BuSQwoZI) | QIRUVO | nessuna parola esports nel titolo |
 | 08/12 | [🔴 CWL Day 5 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/dugXOiAF2sU) | Michael329 | nessuna parola esports nel titolo |
 | 07/12 | [🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)](https://youtu.be/o3oRirRBOJA) | Ryuu Izuna | nessuna parola esports nel titolo |
