@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-08T13:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-08T11:00:38Z",
+  "th19 esports|": "2026-12-08T14:00:28Z",
   "th19 scrim|": "2026-12-08T11:15:25Z",
   "th19 war|completed": "2026-12-08T13:45:24Z",
   "th19|completed": "2026-12-08T13:45:24Z",
-  "th19|live": "2026-12-08T11:00:38Z"
+  "th19|live": "2026-12-08T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-08",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1023,6 +1023,12 @@
    "💰 FARM LOOT & MAX WALLS! 🧱 BUILDING THE ULTIMATE TH19 BASE!",
    "Enos Explores",
    "nessuna parola esports nel titolo"
+  ],
+  "PCXLiZ3ZFM0": [
+   "2026-12-08",
+   "🔴TH19 KOTH | Winner Gets RC Skin | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "PIH8xn1ve48": [
    "2026-12-02",
@@ -2314,6 +2320,12 @@
    "KiRans' Clashing ",
    "escluso da 'farming'"
   ],
+  "xtMZ8k2s0rc": [
+   "2026-12-08",
+   "HIGETUBE オンリーワンTH19  ONLYイベント2",
+   "HIGE TUBE TV",
+   "nessuna parola esports nel titolo"
+  ],
   "xtuAAYsIGSc": [
    "2026-12-02",
    "🔴 CoC Live | TH17 vs TH19 Trophy Push & Base Visit! 🏆🔥 | Day 94",
@@ -2442,6 +2454,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "-x2c8cD3qao": [
+   "short",
+   "2026-12-08"
   ],
   "-zmC2Zygv5Q": [
    "short",
@@ -3514,6 +3530,10 @@
    "2026-12-02",
    2
   ],
+  "K2R0Lmsl-O8": [
+   "short",
+   "2026-12-08"
+  ],
   "K7btKCkt51o": [
    "posted",
    "2026-12-02"
@@ -3756,6 +3776,10 @@
    "skip",
    "2026-12-03",
    2
+  ],
+  "PCXLiZ3ZFM0": [
+   "skip",
+   "2026-12-08"
   ],
   "PFotjR6Pvbk": [
    "posted",
@@ -5741,6 +5765,10 @@
   "xsuu2gavTxc": [
    "short",
    "2026-12-02"
+  ],
+  "xtMZ8k2s0rc": [
+   "skip",
+   "2026-12-08"
   ],
   "xtuAAYsIGSc": [
    "skip",
