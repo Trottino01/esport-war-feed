@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-09T07:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-09T05:00:25Z",
+  "th19 esports|": "2026-12-09T08:00:24Z",
   "th19 scrim|": "2026-12-09T05:15:24Z",
   "th19 war|completed": "2026-12-09T07:45:23Z",
   "th19|completed": "2026-12-09T07:45:23Z",
-  "th19|live": "2026-12-09T05:00:25Z"
+  "th19|live": "2026-12-09T08:00:24Z"
  },
  "quota": {
-  "day": "2026-12-08",
-  "used": 4020
+  "day": "2026-12-09",
+  "used": 201
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -680,6 +680,12 @@
    "2026-12-02",
    "🔥 CLASH OF CLANS TH19 × BGMI LIVE 🔥 | இரண்டுமே இன்று! 😈 | ALPHA DEVEN LIVE #landscape",
    "AlphaDevenLIVE",
+   "nessuna parola esports nel titolo"
+  ],
+  "DxSq5S9rrFM": [
+   "2026-12-09",
+   "🔴 LIVE | COC Meetup!⚔️ Join,Attack |TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator",
+   "QIRUVO",
    "nessuna parola esports nel titolo"
   ],
   "EEttyGSqyQU": [
@@ -3319,6 +3325,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "DxSq5S9rrFM": [
+   "skip",
+   "2026-12-09"
   ],
   "EEttyGSqyQU": [
    "skip",
