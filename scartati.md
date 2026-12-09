@@ -10,10 +10,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (148)
+## Esclusi da una parola di exclude_in_title (151)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 09/12 | [🔴 CWL Day 5 + Legend III Push / TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans](https://youtu.be/qtxsHjU5Y_c) | Clash Apprentice OP | escluso da 'base visit' |
+| 09/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/TgCUwyIhwrM) | GEET NEGI | escluso da 'base visit' |
+| 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/l3PqLVl46Po) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [🔴TH19 KOTH / Winner Gets RC Skin / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/PCXLiZ3ZFM0) | TechnoTitan Gaming | escluso da 'koth' |
 | 08/12 | [🔴 COC LIVE Day 251 TH19 Finally Legend 2 / Base Visit + Ranked + CWL Attack](https://youtu.be/Cy0KayZIqxA) | Choton Mukherje | escluso da 'ranked' |
 | 08/12 | [TH19 KOTH🏆 // #Kakashi⚡️// #Clashfoclans #coc](https://youtu.be/AkpYR6NcRZg) | Clash with kakashi | escluso da 'koth' |
