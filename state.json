@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-02",
- "last_recheck": "2026-12-08T19:00:25Z",
+ "last_recheck": "2026-12-09T01:00:32Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-08T23:00:32Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-08",
-  "used": 2815
+  "used": 2816
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -2509,7 +2509,8 @@
   ],
   "-XE2lmFky84": [
    "skip",
-   "2026-12-08"
+   "2026-12-08",
+   1
   ],
   "-lTPb_hPVxM": [
    "short",
@@ -2735,7 +2736,8 @@
   ],
   "4SFFKH95QEI": [
    "skip",
-   "2026-12-08"
+   "2026-12-08",
+   1
   ],
   "4TzlOmEZMDo": [
    "posted",
@@ -3079,7 +3081,7 @@
   "AkpYR6NcRZg": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "AqTXpsYxLYM": [
    "short",
@@ -3226,7 +3228,7 @@
   "Cy0KayZIqxA": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "DD41Ur6Obnc": [
    "posted",
@@ -3249,7 +3251,7 @@
   "DGN2av6upTU": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "DI1U-e9Hmkk": [
    "skip",
@@ -3468,7 +3470,8 @@
   ],
   "HcSQ_7mRne4": [
    "skip",
-   "2026-12-08"
+   "2026-12-08",
+   1
   ],
   "Hl49QX-rMAw": [
    "short",
@@ -3646,7 +3649,8 @@
   ],
   "KWNisgf5PHQ": [
    "skip",
-   "2026-12-08"
+   "2026-12-08",
+   1
   ],
   "K_Hcb38Sfuo": [
    "skip",
@@ -3877,7 +3881,7 @@
   "PCXLiZ3ZFM0": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "PFotjR6Pvbk": [
    "posted",
@@ -4170,7 +4174,7 @@
   "Uu5xvyyHUds": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "UwCbW3C6toE": [
    "skip",
@@ -4479,7 +4483,7 @@
   "_WkFlXGCgMo": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "_ZNQkLppsuM": [
    "skip",
@@ -4507,7 +4511,8 @@
   ],
   "_y209Zsls5w": [
    "skip",
-   "2026-12-08"
+   "2026-12-08",
+   1
   ],
   "a1VMgczty5w": [
    "skip",
@@ -4727,7 +4732,7 @@
   "dBm43D984XY": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "dC2OeO_mgxE": [
    "skip",
@@ -5134,7 +5139,8 @@
   ],
   "kqt6WWDVsis": [
    "skip",
-   "2026-12-08"
+   "2026-12-08",
+   1
   ],
   "l08W78zOV0o": [
    "skip",
@@ -5882,7 +5888,7 @@
   "xtMZ8k2s0rc": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "xtuAAYsIGSc": [
    "skip",
@@ -5933,7 +5939,7 @@
   "yX5Q_DehULc": [
    "skip",
    "2026-12-08",
-   1
+   2
   ],
   "yZtP2GiodXU": [
    "posted",
