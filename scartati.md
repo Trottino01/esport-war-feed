@@ -169,10 +169,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (260)
+## Nessuna parola esports nel titolo (261)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 09/12 | [🚨 ASÍ FUNCIONA la NUEVA HABILIDAD LEGENDARIA + NUEVO EVENTO de FORJA con MINERALES GRATIS](https://youtu.be/9myWheBGCo4) | Style_coc | nessuna parola esports nel titolo |
 | 09/12 | [🔴Namatin Game Clash Of Clans dari TH1 sampai MAX TH19](https://youtu.be/dgVcEANtbTc) | Bocil EXE | nessuna parola esports nel titolo |
 | 09/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/QL0wUKQG64A) | Salz Gaming | nessuna parola esports nel titolo |
 | 09/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/DxSq5S9rrFM) | QIRUVO | nessuna parola esports nel titolo |
