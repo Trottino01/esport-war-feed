@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-09T07:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-09T08:00:24Z",
+  "th19 esports|": "2026-12-09T11:00:28Z",
   "th19 scrim|": "2026-12-09T08:15:24Z",
   "th19 war|completed": "2026-12-09T10:45:32Z",
   "th19|completed": "2026-12-09T10:45:32Z",
-  "th19|live": "2026-12-09T08:00:24Z"
+  "th19|live": "2026-12-09T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 503
+  "used": 704
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -2084,6 +2084,12 @@
    "2026-12-06",
    "🔴 LIVE | TH19 Legend 1 Push with PEKKA + Electro Titan Spam!",
    "Pol kolaya Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "oyGQHPa5gDw": [
+   "2026-12-09",
+   "Rank Attack TH19",
+   "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
   "p8HC4osxyUQ": [
@@ -5430,6 +5436,10 @@
    "skip",
    "2026-12-06",
    2
+  ],
+  "oyGQHPa5gDw": [
+   "skip",
+   "2026-12-09"
   ],
   "p8HC4osxyUQ": [
    "skip",
