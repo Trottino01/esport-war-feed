@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-09T19:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-09T17:00:35Z",
+  "th19 esports|": "2026-12-09T20:00:26Z",
   "th19 scrim|": "2026-12-09T17:15:25Z",
   "th19 war|completed": "2026-12-09T19:45:25Z",
   "th19|completed": "2026-12-09T19:45:25Z",
-  "th19|live": "2026-12-09T17:00:35Z"
+  "th19|live": "2026-12-09T20:00:26Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 2015
+  "used": 2216
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -694,6 +694,12 @@
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "DHMKOR_nibE": [
+   "2026-12-09",
+   "Th19 CWL Final Day Live Hits  💀🔥 || Clash of Clans || COC DEVIL",
+   "COC Devil ",
+   "nessuna parola esports nel titolo"
+  ],
   "DI1U-e9Hmkk": [
    "2026-12-02",
    "🔴 TH19 and Lower Accounts Grind  #clashofclans #ccpartner @ClashChamps",
@@ -1041,6 +1047,12 @@
    "Farming in Clash of Clans at TH19",
    "Master Hat ~ Clash of Clans",
    "escluso da 'farming'"
+  ],
+  "MJQTh99lR8s": [
+   "2026-12-09",
+   "🔴 LEGEND LEAGUE TH19",
+   "Jacob Clashes",
+   "escluso da 'legend league'"
   ],
   "MVxGTa2-19g": [
    "2026-12-02",
@@ -1622,6 +1634,12 @@
    "2026-12-02",
    "New TH19 Base Thủ 172 Cúp Rank Huyền Thoại 1 Clash of clans | Akari Gaming",
    "Akari Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "aUdp3ccedcM": [
+   "2026-12-09",
+   "Base and Clan Visit #visit #review #clanwar #cwl #league #th19 #barbarian #archer",
+   "Devil Gaming",
    "nessuna parola esports nel titolo"
   ],
   "ab3HQTxDZ64": [
@@ -2512,6 +2530,12 @@
    "AlphaDevenLIVE",
    "nessuna parola esports nel titolo"
   ],
+  "wzDbC_-_Acg": [
+   "2026-12-09",
+   "🔴 LIVE | TH19 Legend League Attacks with Hog Rider Squad",
+   "Pol kolaya Gaming",
+   "escluso da 'legend league'"
+  ],
   "x2qMx50yRck": [
    "2026-12-02",
    "Th19 Farming + Base Visiting 🔴|Road to 10K|",
@@ -2853,6 +2877,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "3k7ho7z9Ypg": [
+   "short",
+   "2026-12-09"
   ],
   "3ke6MDm0c7A": [
    "old",
@@ -3448,6 +3476,10 @@
    "2026-12-08",
    2
   ],
+  "DHMKOR_nibE": [
+   "skip",
+   "2026-12-09"
+  ],
   "DI1U-e9Hmkk": [
    "skip",
    "2026-12-02",
@@ -3945,6 +3977,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "MJQTh99lR8s": [
+   "skip",
+   "2026-12-09"
   ],
   "MLLqAxQzboI": [
    "posted",
@@ -4812,6 +4848,10 @@
   "aSH0mctmWiw": [
    "short",
    "2026-12-02"
+  ],
+  "aUdp3ccedcM": [
+   "skip",
+   "2026-12-09"
   ],
   "a_Rc8UsKUGw": [
    "posted",
@@ -6141,6 +6181,10 @@
   "wxN1d78bn7g": [
    "posted",
    "2026-11-25"
+  ],
+  "wzDbC_-_Acg": [
+   "skip",
+   "2026-12-09"
   ],
   "x2qMx50yRck": [
    "skip",

@@ -10,11 +10,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (158)
+## Esclusi da una parola di exclude_in_title (160)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 09/12 | [🔴Th19 KOTH / Winner Gets RC Skin / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CL5O3dKc5_g) | TechnoTitan Gaming | escluso da 'koth' |
+| 09/12 | [🔴 LIVE / TH19 Legend League Attacks with Hog Rider Squad](https://youtu.be/wzDbC_-_Acg) | Pol kolaya Gaming | escluso da 'legend league' |
+| 09/12 | [🔴 LEGEND LEAGUE TH19](https://youtu.be/MJQTh99lR8s) | Jacob Clashes | escluso da 'legend league' |
 | 09/12 | [🔴 DAY 252 COC LIVE / TH15 Ranked Attacks ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/QtgubtIfylQ) | Choton Mukherje | escluso da 'legend league' |
 | 09/12 | [🔴 CoC Live / Day 101 🏰 LIVE BASE VISIT! TH17 Trophy Push (vs TH17 & TH19) 3-Star! 🏆🔥](https://youtu.be/3bq_7j7kN5o) | CoC Gaming Anil | escluso da 'trophy push' |
 | 09/12 | [🔴 CWL Day 5 + Legend III Push / TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans](https://youtu.be/qtxsHjU5Y_c) | Clash Apprentice OP | escluso da 'base visit' |
@@ -173,7 +175,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/12 | [1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc](https://youtu.be/3eV2cAbKpIw) | Warlock Clashing | escluso da 'koth' |
 | 02/12 | [100% POWERFUL ATTACK in Legend League 🔥 th19 attack strategy (townhall 19) clash of clans](https://youtu.be/XpR3oAglujg) | CLASH SILU | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (266)
+## Nessuna parola esports nel titolo (268)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -188,10 +190,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 09/12 | [🔥LEGEND 2 HITS TH19 LIVE! 😱 / THE RACE TO MAX BEGINS!](https://youtu.be/_jtSg34eWuo) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 09/12 | [🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/ePI_gNCLoHM) | Anime SuperStar | nessuna parola esports nel titolo |
 | 09/12 | [Unbelievable.!!! TH19 Thrower Attack Strategy l Thrower attack l clash of clans](https://youtu.be/WN6WW3sApPU) | Salz Gaming | nessuna parola esports nel titolo |
+| 09/12 | [Th19 CWL Final Day Live Hits 💀🔥 // Clash of Clans // COC DEVIL](https://youtu.be/DHMKOR_nibE) | COC Devil | nessuna parola esports nel titolo |
 | 09/12 | [Rank Attack TH19](https://youtu.be/oyGQHPa5gDw) | Aco Vio | nessuna parola esports nel titolo |
 | 09/12 | [Clash of clans Th19 attacks live 💪💯](https://youtu.be/4OBqMYGA5Hg) | MR PUNJABI YT COC | nessuna parola esports nel titolo |
 | 09/12 | [Clash of Clans LIVE! Reviewing Viewer Bases, Clan Wars & TH19 Push 🚀 Join My Clan!](https://youtu.be/S5BOj0L0AKQ) | MBA GamingMG | nessuna parola esports nel titolo |
 | 09/12 | [CWL🔥 attacks day 6 🔴live #ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive](https://youtu.be/DdqHevAPUV0) | Princess of CoC | nessuna parola esports nel titolo |
+| 09/12 | [Base and Clan Visit #visit #review #clanwar #cwl #league #th19 #barbarian #archer](https://youtu.be/aUdp3ccedcM) | Devil Gaming | nessuna parola esports nel titolo |
 | 08/12 | [🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans](https://youtu.be/dBm43D984XY) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 08/12 | [🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans](https://youtu.be/DGN2av6upTU) | Salz Gaming | nessuna parola esports nel titolo |
 | 08/12 | [🔴 LIVE / TH19 Legend II Attacks with Hog Rider Squad / Clash of Clans](https://youtu.be/HcSQ_7mRne4) | Pol kolaya Gaming | nessuna parola esports nel titolo |
