@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-09T08:00:24Z",
   "th19 scrim|": "2026-12-09T08:15:24Z",
-  "th19 war|completed": "2026-12-09T07:45:23Z",
-  "th19|completed": "2026-12-09T07:45:23Z",
+  "th19 war|completed": "2026-12-09T10:45:32Z",
+  "th19|completed": "2026-12-09T10:45:32Z",
   "th19|live": "2026-12-09T08:00:24Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 302
+  "used": 503
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -194,6 +194,12 @@
    "2026-12-04",
    "CWL WAR ATTACK LIVE 🔥 | Clan War League | Clash of Clans TH19",
    "RKx. Akash YT",
+   "nessuna parola esports nel titolo"
+  ],
+  "2LiDL814xjA": [
+   "2026-12-09",
+   "🔴 CWL Day 7 / TH19 Grind  #clashofclans #ccpartner @ClashChamps",
+   "Michael329",
    "nessuna parola esports nel titolo"
   ],
   "2TedEVneVSo": [
@@ -1540,6 +1546,12 @@
    "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "ab3HQTxDZ64": [
+   "2026-12-09",
+   "live stream th19 base visit clash of clans 06/12/2026",
+   "JB grg",
+   "escluso da 'base visit'"
+  ],
   "abrGT27dWHU": [
    "2026-12-02",
    "After Update!! TH19 Thrower+Rocket Backpack Attack Strategy! Thrower Spam is STRONG l Clash of Clans",
@@ -2672,6 +2684,10 @@
   "2K0z4lOT70k": [
    "short",
    "2026-12-02"
+  ],
+  "2LiDL814xjA": [
+   "skip",
+   "2026-12-09"
   ],
   "2TedEVneVSo": [
    "skip",
@@ -4622,6 +4638,10 @@
   "aaZkda4zOfI": [
    "short",
    "2026-12-07"
+  ],
+  "ab3HQTxDZ64": [
+   "skip",
+   "2026-12-09"
   ],
   "abrGT27dWHU": [
    "skip",
