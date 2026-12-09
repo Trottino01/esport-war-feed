@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-09T14:00:38Z",
   "th19 scrim|": "2026-12-09T14:15:24Z",
-  "th19 war|completed": "2026-12-09T13:45:23Z",
-  "th19|completed": "2026-12-09T13:45:23Z",
+  "th19 war|completed": "2026-12-09T16:45:25Z",
+  "th19|completed": "2026-12-09T16:45:25Z",
   "th19|live": "2026-12-09T14:00:38Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 1311
+  "used": 1512
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1101,6 +1101,12 @@
    "🔴 COC LIVE Day 249 TH19 Upgrade Full Review Wall Max | Base Visit + Ranked + 5x Giveaway",
    "Choton Mukherje",
    "escluso da 'ranked'"
+  ],
+  "OgIvsHQpTg4": [
+   "2026-12-09",
+   "TH19 L1 Attacks LIVE! 🏆🔥 Snow Day Scenery Giveaway & Base Links | Clash of Clans",
+   "Say Nothing Gaming ",
+   "escluso da 'base links'"
   ],
   "P8ob0U06V_U": [
    "2026-12-03",
@@ -4002,6 +4008,10 @@
   "OTR0bT7i7Pc": [
    "short",
    "2026-12-02"
+  ],
+  "OgIvsHQpTg4": [
+   "skip",
+   "2026-12-09"
   ],
   "OrPa-_k8Eko": [
    "short",

@@ -10,7 +10,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (154)
+## Esclusi da una parola di exclude_in_title (155)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -18,6 +18,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 09/12 | [🔴 CoC Live / Day 101 🏰 LIVE BASE VISIT! TH17 Trophy Push (vs TH17 & TH19) 3-Star! 🏆🔥](https://youtu.be/3bq_7j7kN5o) | CoC Gaming Anil | escluso da 'trophy push' |
 | 09/12 | [🔴 CWL Day 5 + Legend III Push / TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans](https://youtu.be/qtxsHjU5Y_c) | Clash Apprentice OP | escluso da 'base visit' |
 | 09/12 | [live stream th19 base visit clash of clans 06/12/2026](https://youtu.be/ab3HQTxDZ64) | JB grg | escluso da 'base visit' |
+| 09/12 | [TH19 L1 Attacks LIVE! 🏆🔥 Snow Day Scenery Giveaway & Base Links / Clash of Clans](https://youtu.be/OgIvsHQpTg4) | Say Nothing Gaming | escluso da 'base links' |
 | 09/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/TgCUwyIhwrM) | GEET NEGI | escluso da 'base visit' |
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/l3PqLVl46Po) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [🔴TH19 KOTH / Winner Gets RC Skin / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/PCXLiZ3ZFM0) | TechnoTitan Gaming | escluso da 'koth' |
