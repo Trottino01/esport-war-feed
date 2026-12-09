@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-09T13:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-09T11:00:28Z",
+  "th19 esports|": "2026-12-09T14:00:38Z",
   "th19 scrim|": "2026-12-09T11:15:27Z",
   "th19 war|completed": "2026-12-09T13:45:23Z",
   "th19|completed": "2026-12-09T13:45:23Z",
-  "th19|live": "2026-12-09T11:00:28Z"
+  "th19|live": "2026-12-09T14:00:38Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 1008
+  "used": 1209
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -615,6 +615,12 @@
    "🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans",
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
+  ],
+  "CL5O3dKc5_g": [
+   "2026-12-09",
+   "🔴Th19 KOTH | Winner Gets RC Skin | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "CLQ_Rs92RC8": [
    "2026-12-06",
@@ -1696,6 +1702,12 @@
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
+  "dgVcEANtbTc": [
+   "2026-12-09",
+   "🔴Namatin Game Clash Of Clans dari TH1 sampai MAX TH19",
+   "Bocil EXE",
+   "nessuna parola esports nel titolo"
+  ],
   "dhrNyl9F13M": [
    "2026-12-02",
    "🔥LEGEND 2 HITS TH19 LIVE! 😱 | THE RACE TO MAX BEGINS!",
@@ -1754,6 +1766,12 @@
    "2026-12-02",
    "NONSTOP GIVEAWAY🎉⚡️// Clashofclans #coc",
    "Clash with kakashi",
+   "nessuna parola esports nel titolo"
+  ],
+  "ePI_gNCLoHM": [
+   "2026-12-09",
+   "🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
    "nessuna parola esports nel titolo"
   ],
   "eXu5mzmEu7o": [
@@ -3288,6 +3306,10 @@
   "CGpGsTgSKps": [
    "posted",
    "2026-12-02"
+  ],
+  "CL5O3dKc5_g": [
+   "skip",
+   "2026-12-09"
   ],
   "CLQ_Rs92RC8": [
    "skip",
@@ -4907,6 +4929,10 @@
    "old",
    "2026-12-02"
   ],
+  "dgVcEANtbTc": [
+   "skip",
+   "2026-12-09"
+  ],
   "dhrNyl9F13M": [
    "skip",
    "2026-12-02",
@@ -4988,6 +5014,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "ePI_gNCLoHM": [
+   "skip",
+   "2026-12-09"
   ],
   "eRMsAORalWI": [
    "posted",
