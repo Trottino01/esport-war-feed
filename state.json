@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-09T13:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-09T14:00:38Z",
+  "th19 esports|": "2026-12-09T17:00:35Z",
   "th19 scrim|": "2026-12-09T14:15:24Z",
   "th19 war|completed": "2026-12-09T16:45:25Z",
   "th19|completed": "2026-12-09T16:45:25Z",
-  "th19|live": "2026-12-09T14:00:38Z"
+  "th19|live": "2026-12-09T17:00:35Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 1512
+  "used": 1713
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1167,6 +1167,12 @@
    "🔴Th19 KOTH | Winner gets Book of Everything | #coclive #clashofclansbasevisiting #shortslive",
    "TechnoTitan Gaming",
    "escluso da 'koth'"
+  ],
+  "QtgubtIfylQ": [
+   "2026-12-09",
+   "🔴 DAY 252 COC LIVE | TH15 Ranked Attacks ⚔️ TH19 Legend League 2 Finally! 🏆 | Base Visits",
+   "Choton Mukherje",
+   "escluso da 'legend league'"
   ],
   "RkI8YwQyZDs": [
    "2026-12-05",
@@ -4125,6 +4131,10 @@
   "QkLbBCFBb5c": [
    "short",
    "2026-11-29"
+  ],
+  "QtgubtIfylQ": [
+   "skip",
+   "2026-12-09"
   ],
   "RF7jJjTCgDo": [
    "posted",
