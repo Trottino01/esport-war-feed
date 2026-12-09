@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-09T11:00:28Z",
   "th19 scrim|": "2026-12-09T11:15:27Z",
-  "th19 war|completed": "2026-12-09T10:45:32Z",
-  "th19|completed": "2026-12-09T10:45:32Z",
+  "th19 war|completed": "2026-12-09T13:45:23Z",
+  "th19|completed": "2026-12-09T13:45:23Z",
   "th19|live": "2026-12-09T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-09",
-  "used": 807
+  "used": 1008
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -226,6 +226,12 @@
    "CAPTAIN Clash of Clans",
    "nessuna parola esports nel titolo"
   ],
+  "3bq_7j7kN5o": [
+   "2026-12-09",
+   "🔴 CoC Live | Day 101 🏰 LIVE BASE VISIT! TH17 Trophy Push (vs TH17 & TH19) 3-Star! 🏆🔥",
+   "CoC Gaming Anil",
+   "escluso da 'trophy push'"
+  ],
   "3eV2cAbKpIw": [
    "2026-12-02",
    "1v1 koth TH19 Price pool 3k inr Clash of Clans #clashofclans #koth #coc",
@@ -255,6 +261,12 @@
    "The EASIEST TH19 Army For 3 Stars Every Time! (Full Guide)",
    "Ace",
    "escluso da 'guide'"
+  ],
+  "4OBqMYGA5Hg": [
+   "2026-12-09",
+   "Clash of clans Th19 attacks live 💪💯",
+   "MR PUNJABI YT COC",
+   "nessuna parola esports nel titolo"
   ],
   "4SFFKH95QEI": [
    "2026-12-08",
@@ -675,6 +687,12 @@
    "TH19 RANK PUSH TO LEGEND LEAGUE! 🏆🔥 Can I Reach Legend? | Clash of Clans",
    "AngelFallz Live",
    "escluso da 'legend league'"
+  ],
+  "DdqHevAPUV0": [
+   "2026-12-09",
+   "CWL🔥 attacks day 6 🔴live #ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive",
+   "Princess of CoC",
+   "nessuna parola esports nel titolo"
   ],
   "DkC5o5YLOU8": [
    "2026-12-02",
@@ -2748,6 +2766,10 @@
    "short",
    "2026-12-02"
   ],
+  "3bq_7j7kN5o": [
+   "skip",
+   "2026-12-09"
+  ],
   "3eV2cAbKpIw": [
    "skip",
    "2026-12-02",
@@ -2796,6 +2818,10 @@
   "4EurV4B8cbI": [
    "posted",
    "2026-12-02"
+  ],
+  "4OBqMYGA5Hg": [
+   "skip",
+   "2026-12-09"
   ],
   "4P9c_PlbRog": [
    "posted",
@@ -3354,6 +3380,10 @@
   "DdcJBa8GO9k": [
    "posted",
    "2026-12-02"
+  ],
+  "DdqHevAPUV0": [
+   "skip",
+   "2026-12-09"
   ],
   "DkC5o5YLOU8": [
    "skip",
