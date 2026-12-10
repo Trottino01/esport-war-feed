@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-10T14:00:26Z",
   "th19 scrim|": "2026-12-10T14:15:24Z",
-  "th19 war|completed": "2026-12-10T13:45:23Z",
-  "th19|completed": "2026-12-10T13:45:23Z",
+  "th19 war|completed": "2026-12-10T16:45:32Z",
+  "th19|completed": "2026-12-10T16:45:32Z",
   "th19|live": "2026-12-10T14:00:26Z"
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 1306
+  "used": 1507
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -345,6 +345,12 @@
    "CWL ATTACKS  AND TH19 BASE VISITS   #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
    "escluso da 'base visits'"
+  ],
+  "HGbDobYqaaE": [
+   "2026-12-10",
+   "🔴 LIVE | New Event & Equipment! TH19 PEKKA + Electro Titan Squad Attacks",
+   "Pol kolaya Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "HGfA622OKNg": [
    "2026-12-03",
@@ -2129,6 +2135,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "HGbDobYqaaE": [
+   "skip",
+   "2026-12-10"
   ],
   "HGfA622OKNg": [
    "skip",

@@ -78,7 +78,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
 | 03/12 | [CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy / Can We 3 Star? / Clash of Clans Tamil Live](https://youtu.be/bi_yNWNyMxs) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | escluso da 'th17 vs' |
 
-## Nessuna parola esports nel titolo (100)
+## Nessuna parola esports nel titolo (101)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -86,6 +86,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 10/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/h13R0TNZUnc) | Salz Gaming | nessuna parola esports nel titolo |
 | 10/12 | [🔴LIVE - TOURNAMENT GLOBAL COC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/oNEsmjQ-rAI) | Geka 25 | nessuna parola esports nel titolo |
 | 10/12 | [🔴 TH19 and Medal Event Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/FwlGSy2FoEI) | Michael329 | nessuna parola esports nel titolo |
+| 10/12 | [🔴 LIVE / New Event & Equipment! TH19 PEKKA + Electro Titan Squad Attacks](https://youtu.be/HGbDobYqaaE) | Pol kolaya Gaming | nessuna parola esports nel titolo |
 | 10/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/i0C29M2PnS0) | QIRUVO | nessuna parola esports nel titolo |
 | 10/12 | [🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/Wmvm3wh2nxc) | Anime SuperStar | nessuna parola esports nel titolo |
 | 10/12 | [TH19 live attacks! dragon duke + dragon rider + super baby dragon, clash of clans live @clashofclans](https://youtu.be/xpVm0rMgXTY) | Epic Plays | nessuna parola esports nel titolo |
