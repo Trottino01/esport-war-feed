@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 300
+  "used": 301
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1245,6 +1245,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "3gj5LDhcbas": [
+   "posted",
+   "2026-12-10"
   ],
   "3k7ho7z9Ypg": [
    "short",
