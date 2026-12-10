@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-10T13:00:25Z",
+ "last_recheck": "2026-12-10T19:00:25Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-10T17:00:24Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 1808
+  "used": 1810
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -219,6 +219,12 @@
    "🔴TH19 KOTH | GHOST SCENERY As Prize!!",
    "TheBella",
    "escluso da 'koth'"
+  ],
+  "9_gH4a29z0A": [
+   "2026-12-10",
+   "🔴 LIVE | PROBANDO la NUEVA HABILIDAD LEGENDARIA del REY BÁRBARO en FRIENDLY WARS",
+   "Style_coc",
+   "nessuna parola esports nel titolo"
   ],
   "9dZnI0lanfE": [
    "2026-12-03",
@@ -588,7 +594,7 @@
   ],
   "Wmvm3wh2nxc": [
    "2026-12-10",
-   "🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "🏰 TH0 to TH19 Journey Start! Day-3 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
    "Anime SuperStar",
    "nessuna parola esports nel titolo"
   ],
@@ -1183,7 +1189,8 @@
   ],
   "0YgTLEXZy4Y": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "0a8YYzbNh9E": [
    "skip",
@@ -1605,7 +1612,8 @@
   ],
   "8Fx5KmgPqHs": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "8NSLUjYfog8": [
    "skip",
@@ -1624,7 +1632,7 @@
   "8_1EupJAbPU": [
    "skip",
    "2026-12-10",
-   1
+   2
   ],
   "8ccYEVuok00": [
    "skip",
@@ -1650,7 +1658,8 @@
   ],
   "92g8El0DHN0": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "93KL6v7HJPI": [
    "skip",
@@ -1702,6 +1711,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "9_gH4a29z0A": [
+   "skip",
+   "2026-12-10"
   ],
   "9dZnI0lanfE": [
    "skip",
@@ -2100,7 +2113,8 @@
   ],
   "FwlGSy2FoEI": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "G0yRHBYG-4w": [
    "skip",
@@ -2180,7 +2194,8 @@
   ],
   "HGbDobYqaaE": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "HGfA622OKNg": [
    "skip",
@@ -2333,7 +2348,8 @@
   ],
   "JqHPCZSiqpE": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "JtukfiSS0gU": [
    "skip",
@@ -2848,7 +2864,8 @@
   ],
   "TXODMDNZdIU": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "Td8sH7ntBxk": [
    "short",
@@ -2957,7 +2974,8 @@
   ],
   "VBSUaI3WUqA": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "VDP6DCf4sJE": [
    "posted",
@@ -3035,7 +3053,8 @@
   ],
   "Wmvm3wh2nxc": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "WpAR-5TNcyw": [
    "skip",
@@ -3348,7 +3367,8 @@
   ],
   "aJgreNqgVFM": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "aQAe_D4ONIU": [
    "skip",
@@ -3811,7 +3831,8 @@
   ],
   "h13R0TNZUnc": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "hPBrK8e90o8": [
    "short",
@@ -3843,7 +3864,8 @@
   ],
   "hxOOe9dg8IQ": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "i-XvbgJu5dI": [
    "skip",
@@ -3853,7 +3875,7 @@
   "i0C29M2PnS0": [
    "skip",
    "2026-12-10",
-   1
+   2
   ],
   "i1JcFf3DxOg": [
    "skip",
@@ -4387,7 +4409,8 @@
   ],
   "rXVOveOhIW0": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "rixj2ZBukvQ": [
    "short",
@@ -4482,7 +4505,7 @@
   "tr7QfE4es3Q": [
    "skip",
    "2026-12-10",
-   1
+   2
   ],
   "tts-WLTq4FU": [
    "posted",
@@ -4785,7 +4808,7 @@
   "xpVm0rMgXTY": [
    "skip",
    "2026-12-10",
-   1
+   2
   ],
   "xr7mOmjIxZE": [
    "skip",

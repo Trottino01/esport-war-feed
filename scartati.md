@@ -79,7 +79,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
 | 03/12 | [CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy / Can We 3 Star? / Clash of Clans Tamil Live](https://youtu.be/bi_yNWNyMxs) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | escluso da 'th17 vs' |
 
-## Nessuna parola esports nel titolo (105)
+## Nessuna parola esports nel titolo (106)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -88,11 +88,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 10/12 | [🔴LIVE - TOURNAMENT GLOBAL COC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/oNEsmjQ-rAI) | Geka 25 | nessuna parola esports nel titolo |
 | 10/12 | [🔴 TH19 and Medal Event Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/FwlGSy2FoEI) | Michael329 | nessuna parola esports nel titolo |
 | 10/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/0YgTLEXZy4Y) | Tamil Clash Legends | nessuna parola esports nel titolo |
+| 10/12 | [🔴 LIVE / PROBANDO la NUEVA HABILIDAD LEGENDARIA del REY BÁRBARO en FRIENDLY WARS](https://youtu.be/9_gH4a29z0A) | Style_coc | nessuna parola esports nel titolo |
 | 10/12 | [🔴 LIVE / New Event & Equipment! TH19 PEKKA + Electro Titan Squad Attacks](https://youtu.be/8Fx5KmgPqHs) | Pol kolaya Gaming | nessuna parola esports nel titolo |
 | 10/12 | [🔴 LIVE / New Event & Equipment! TH19 PEKKA + Electro Titan Squad Attacks](https://youtu.be/HGbDobYqaaE) | Pol kolaya Gaming | nessuna parola esports nel titolo |
 | 10/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/i0C29M2PnS0) | QIRUVO | nessuna parola esports nel titolo |
 | 10/12 | [🔴 LIVE CLASH OF CLANS / TH19 GAMEPLAY 🔥 / NEW EVENT & BASE REVIEW #Clash of Clans #LiveCOC](https://youtu.be/TXODMDNZdIU) | Princess of CoC | nessuna parola esports nel titolo |
-| 10/12 | [🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/Wmvm3wh2nxc) | Anime SuperStar | nessuna parola esports nel titolo |
+| 10/12 | [🏰 TH0 to TH19 Journey Start! Day-3 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/Wmvm3wh2nxc) | Anime SuperStar | nessuna parola esports nel titolo |
 | 10/12 | [TH19 live attacks! dragon duke + dragon rider + super baby dragon, clash of clans live @clashofclans](https://youtu.be/xpVm0rMgXTY) | Epic Plays | nessuna parola esports nel titolo |
 | 10/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/VBSUaI3WUqA) | Eagle | nessuna parola esports nel titolo |
 | 10/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/JqHPCZSiqpE) | Legend Mode COC | nessuna parola esports nel titolo |
