@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-10T13:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-10T14:00:26Z",
+  "th19 esports|": "2026-12-10T17:00:24Z",
   "th19 scrim|": "2026-12-10T14:15:24Z",
   "th19 war|completed": "2026-12-10T16:45:32Z",
   "th19|completed": "2026-12-10T16:45:32Z",
-  "th19|live": "2026-12-10T14:00:26Z"
+  "th19|live": "2026-12-10T17:00:24Z"
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 1507
+  "used": 1708
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -86,6 +86,12 @@
    "2026-12-03",
    "🔴LIVE: CWL TITAN Livestream.!!!🔥 Clash of clans",
    "Salz Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "0YgTLEXZy4Y": [
+   "2026-12-10",
+   "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
+   "Tamil Clash Legends",
    "nessuna parola esports nel titolo"
   ],
   "1ywiQCadvmU": [
@@ -176,6 +182,12 @@
    "2026-12-05",
    "I BROKE MAX TH19 With ONLY x10 YETIS! This Should Be ILLEGAL! 😱🔥",
    "DRAGON SLAYER YT",
+   "nessuna parola esports nel titolo"
+  ],
+  "8Fx5KmgPqHs": [
+   "2026-12-10",
+   "🔴 LIVE | New Event & Equipment! TH19 PEKKA + Electro Titan Squad Attacks",
+   "Pol kolaya Gaming",
    "nessuna parola esports nel titolo"
   ],
   "8_1EupJAbPU": [
@@ -514,6 +526,12 @@
    "Franche",
    "escluso da 'ranked'"
   ],
+  "TXODMDNZdIU": [
+   "2026-12-10",
+   "🔴 LIVE CLASH OF CLANS | TH19 GAMEPLAY 🔥 | NEW  EVENT & BASE REVIEW #Clash of Clans #LiveCOC",
+   "Princess of CoC",
+   "nessuna parola esports nel titolo"
+  ],
   "TgCUwyIhwrM": [
    "2026-12-09",
    "FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans  #livestream #townhall19",
@@ -549,6 +567,12 @@
    "AKU MENCOBA GAME YANG VIRAL BANGET!!! CLASH OF CLANS!!! BELAJAR ATTACK TH19 #clashofclans #shorts",
    "Grest Riyadi",
    "escluso da '#shorts'"
+  ],
+  "VBSUaI3WUqA": [
+   "2026-12-10",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
+   "nessuna parola esports nel titolo"
   ],
   "W38sKtlHJII": [
    "2026-12-04",
@@ -801,6 +825,12 @@
    "TERLALU OP! Strategi Balloon Ini Bikin Base TH 19 Rata Tanpa Ampun! | Clash of Clans",
    "Aan Kancil",
    "nessuna parola esports nel titolo"
+  ],
+  "hxOOe9dg8IQ": [
+   "2026-12-10",
+   "🔴 DAY 253 COC LIVE | Craft Event + Friendly War ⚔️ TH19 Legend League 2 Finally! 🏆 | Base Visits",
+   "Choton Mukherje",
+   "escluso da 'legend league'"
   ],
   "i-XvbgJu5dI": [
    "2026-12-06",
@@ -1151,6 +1181,10 @@
    "2026-12-03",
    2
   ],
+  "0YgTLEXZy4Y": [
+   "skip",
+   "2026-12-10"
+  ],
   "0a8YYzbNh9E": [
    "skip",
    "2026-12-02",
@@ -1202,6 +1236,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "1iT37NT_3nE": [
+   "short",
+   "2026-12-10"
   ],
   "1pfvrhExDh4": [
    "skip",
@@ -1564,6 +1602,10 @@
   "8Dw_szyBW6Q": [
    "posted",
    "2026-12-02"
+  ],
+  "8Fx5KmgPqHs": [
+   "skip",
+   "2026-12-10"
   ],
   "8NSLUjYfog8": [
    "skip",
@@ -2804,6 +2846,10 @@
    "short",
    "2026-12-02"
   ],
+  "TXODMDNZdIU": [
+   "skip",
+   "2026-12-10"
+  ],
   "Td8sH7ntBxk": [
    "short",
    "2026-12-02"
@@ -2908,6 +2954,10 @@
   "V10Gpzr0nSs": [
    "posted",
    "2026-12-02"
+  ],
+  "VBSUaI3WUqA": [
+   "skip",
+   "2026-12-10"
   ],
   "VDP6DCf4sJE": [
    "posted",
@@ -3791,6 +3841,10 @@
    "2026-12-02",
    2
   ],
+  "hxOOe9dg8IQ": [
+   "skip",
+   "2026-12-10"
+  ],
   "i-XvbgJu5dI": [
    "skip",
    "2026-12-06",
@@ -3861,6 +3915,10 @@
   "jKQsSFaPiME": [
    "posted",
    "2026-11-25"
+  ],
+  "jQguv5kEq-A": [
+   "short",
+   "2026-12-10"
   ],
   "jWCP8Ahsej4": [
    "skip",
@@ -4188,6 +4246,10 @@
   "pMelNjRzxv4": [
    "short",
    "2026-12-01"
+  ],
+  "pNBlzC-ZF_o": [
+   "posted",
+   "2026-12-10"
   ],
   "pOqktLgJi0Q": [
    "short",
