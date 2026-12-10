@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-10T17:00:24Z",
   "th19 scrim|": "2026-12-10T17:15:24Z",
-  "th19 war|completed": "2026-12-10T16:45:32Z",
-  "th19|completed": "2026-12-10T16:45:32Z",
+  "th19 war|completed": "2026-12-10T19:45:24Z",
+  "th19|completed": "2026-12-10T19:45:24Z",
   "th19|live": "2026-12-10T17:00:24Z"
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 1810
+  "used": 2011
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -496,6 +496,12 @@
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "Qr_FHjFPFSo": [
+   "2026-12-10",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
+   "nessuna parola esports nel titolo"
+  ],
   "QtgubtIfylQ": [
    "2026-12-09",
    "🔴 DAY 252 COC LIVE | TH15 Ranked Attacks ⚔️ TH19 Legend League 2 Finally! 🏆 | Base Visits",
@@ -554,6 +560,12 @@
    "2026-12-03",
    "NEW TH19 UPDATE CLASH OF CLANS LIVE    #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "US0ApFx1QuA": [
+   "2026-12-10",
+   "🔴 LIVE: TH19 NEW META IS BROKEN! 🔥 3-Star War Attacks & Winter Hunt Grind",
+   "MBA GamingMG",
    "nessuna parola esports nel titolo"
   ],
   "UUEy578_6sY": [
@@ -2737,6 +2749,10 @@
    "short",
    "2026-11-29"
   ],
+  "Qr_FHjFPFSo": [
+   "skip",
+   "2026-12-10"
+  ],
   "QtgubtIfylQ": [
    "skip",
    "2026-12-09",
@@ -2934,6 +2950,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "US0ApFx1QuA": [
+   "skip",
+   "2026-12-10"
   ],
   "UUEy578_6sY": [
    "skip",
