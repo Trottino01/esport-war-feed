@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-10T07:00:23Z",
+ "last_recheck": "2026-12-10T13:00:25Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-10T11:00:23Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 801
+  "used": 803
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -195,6 +195,12 @@
    "CWL LIVE | TH19 LIVE ATTACKS + BASE VISITING | CLASH OF CLANS",
    "Gorkha Rocks COC",
    "escluso da 'base visiting'"
+  ],
+  "92g8El0DHN0": [
+   "2026-12-10",
+   "🤯 LOS MEJORES COMBOS de HABILIDADES con EL NUEVO HACHA INVERNAL",
+   "Style_coc",
+   "nessuna parola esports nel titolo"
   ],
   "93KL6v7HJPI": [
    "2026-12-05",
@@ -1533,7 +1539,8 @@
   ],
   "8_1EupJAbPU": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "8ccYEVuok00": [
    "skip",
@@ -1556,6 +1563,10 @@
   "9-KJtXcQzrY": [
    "posted",
    "2026-11-25"
+  ],
+  "92g8El0DHN0": [
+   "skip",
+   "2026-12-10"
   ],
   "93KL6v7HJPI": [
    "skip",
@@ -3717,7 +3728,8 @@
   ],
   "i0C29M2PnS0": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "i1JcFf3DxOg": [
    "skip",
@@ -4047,7 +4059,7 @@
   "oNEsmjQ-rAI": [
    "skip",
    "2026-12-10",
-   1
+   2
   ],
   "oTMGGPkwSPI": [
    "skip",
@@ -4333,7 +4345,8 @@
   ],
   "tr7QfE4es3Q": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "tts-WLTq4FU": [
    "posted",
@@ -4631,7 +4644,8 @@
   ],
   "xpVm0rMgXTY": [
    "skip",
-   "2026-12-10"
+   "2026-12-10",
+   1
   ],
   "xr7mOmjIxZE": [
    "skip",

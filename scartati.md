@@ -76,10 +76,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
 | 03/12 | [CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy / Can We 3 Star? / Clash of Clans Tamil Live](https://youtu.be/bi_yNWNyMxs) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | escluso da 'th17 vs' |
 
-## Nessuna parola esports nel titolo (95)
+## Nessuna parola esports nel titolo (96)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 10/12 | [🤯 LOS MEJORES COMBOS de HABILIDADES con EL NUEVO HACHA INVERNAL](https://youtu.be/92g8El0DHN0) | Style_coc | nessuna parola esports nel titolo |
 | 10/12 | [🔴LIVE - TOURNAMENT GLOBAL COC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/oNEsmjQ-rAI) | Geka 25 | nessuna parola esports nel titolo |
 | 10/12 | [🔴 LIVE / COC Meetup!⚔️ Join,Attack /TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator](https://youtu.be/i0C29M2PnS0) | QIRUVO | nessuna parola esports nel titolo |
 | 10/12 | [TH19 live attacks! dragon duke + dragon rider + super baby dragon, clash of clans live @clashofclans](https://youtu.be/xpVm0rMgXTY) | Epic Plays | nessuna parola esports nel titolo |
