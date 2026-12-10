@@ -75,10 +75,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 03/12 | [CWL LIVE / TH19 LIVE ATTACKS + BASE VISITING / CLASH OF CLANS](https://youtu.be/8dxpeu7D5ac) | Gorkha Rocks COC | escluso da 'base visiting' |
 | 03/12 | [CWL HAS BEGUN! 🔥 TH17 vs TH19 Attack Strategy / Can We 3 Star? / Clash of Clans Tamil Live](https://youtu.be/bi_yNWNyMxs) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | escluso da 'th17 vs' |
 
-## Nessuna parola esports nel titolo (91)
+## Nessuna parola esports nel titolo (92)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 10/12 | [🔴LIVE - TOURNAMENT GLOBAL COC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/oNEsmjQ-rAI) | Geka 25 | nessuna parola esports nel titolo |
 | 09/12 | [🚨 ASÍ FUNCIONA la NUEVA HABILIDAD LEGENDARIA + NUEVO EVENTO de FORJA con MINERALES GRATIS](https://youtu.be/9myWheBGCo4) | Style_coc | nessuna parola esports nel titolo |
 | 09/12 | [🔴Namatin Game Clash Of Clans dari TH1 sampai MAX TH19](https://youtu.be/dgVcEANtbTc) | Bocil EXE | nessuna parola esports nel titolo |
 | 09/12 | [🔴Main Clash Of Clans dari TH1 sampai MAX TH19](https://youtu.be/A8y_ShglZw4) | Bocil EXE | nessuna parola esports nel titolo |
