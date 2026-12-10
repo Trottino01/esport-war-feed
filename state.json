@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-10T13:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-10T11:00:23Z",
+  "th19 esports|": "2026-12-10T14:00:26Z",
   "th19 scrim|": "2026-12-10T11:15:24Z",
   "th19 war|completed": "2026-12-10T13:45:23Z",
   "th19|completed": "2026-12-10T13:45:23Z",
-  "th19|live": "2026-12-10T11:00:23Z"
+  "th19|live": "2026-12-10T14:00:26Z"
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -382,6 +382,12 @@
    "RKx. Akash YT",
    "nessuna parola esports nel titolo"
   ],
+  "JqHPCZSiqpE": [
+   "2026-12-10",
+   "TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live",
+   "Legend Mode COC",
+   "nessuna parola esports nel titolo"
+  ],
   "KSLAMNDQgv0": [
    "2026-12-07",
    "Clash of Clans Live 🔴 CWL attacks🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive",
@@ -550,6 +556,12 @@
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "Wmvm3wh2nxc": [
+   "2026-12-10",
+   "🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
   "WpAR-5TNcyw": [
    "2026-12-07",
    "🔴 Rankeds en Liga Leyendas (th19) y ¡PREMIOS DIARIOS! - Directo Clash of Clans",
@@ -609,6 +621,12 @@
    "🔥 TH19 CLAN WAR LEAGUE LIVE ⚔️ | Powerful War Attacks & 3-Star Hunt | Tamil Live",
    "Tamil Clash Legends",
    "nessuna parola esports nel titolo"
+  ],
+  "aJgreNqgVFM": [
+   "2026-12-10",
+   "🔴LIVE TH19 KOTH | Winner Gets Skin | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "aUdp3ccedcM": [
    "2026-12-09",
@@ -897,6 +915,12 @@
    "🔴 CWL Day 5 + Legend III Push | TH19 LIVE Base Visit With @Clashapprenticeop #Live #clashofclans",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "rXVOveOhIW0": [
+   "2026-12-10",
+   "🔴TH19 KOTH | GINGERBREAD SCENERY As Prize!!",
+   "TheBella",
+   "escluso da 'koth'"
   ],
   "sC5BuSQwoZI": [
    "2026-12-08",
@@ -2255,6 +2279,10 @@
    "short",
    "2026-11-24"
   ],
+  "JqHPCZSiqpE": [
+   "skip",
+   "2026-12-10"
+  ],
   "JtukfiSS0gU": [
    "skip",
    "2026-12-02",
@@ -2945,6 +2973,10 @@
    "posted",
    "2026-12-02"
   ],
+  "Wmvm3wh2nxc": [
+   "skip",
+   "2026-12-10"
+  ],
   "WpAR-5TNcyw": [
    "skip",
    "2026-12-07",
@@ -3061,6 +3093,10 @@
    "skip",
    "2026-12-06",
    2
+  ],
+  "YNjbX484rPs": [
+   "posted",
+   "2026-12-10"
   ],
   "YWZ7yIHT_y8": [
    "skip",
@@ -3249,6 +3285,10 @@
   "aJgEgvpki8o": [
    "posted",
    "2026-12-02"
+  ],
+  "aJgreNqgVFM": [
+   "skip",
+   "2026-12-10"
   ],
   "aQAe_D4ONIU": [
    "skip",
@@ -4273,6 +4313,10 @@
    "posted",
    "2026-12-06"
   ],
+  "rXVOveOhIW0": [
+   "skip",
+   "2026-12-10"
+  ],
   "rixj2ZBukvQ": [
    "short",
    "2026-11-24"
@@ -4563,6 +4607,10 @@
    "posted",
    "2026-11-25"
   ],
+  "w7Van2QXE-E": [
+   "posted",
+   "2026-12-10"
+  ],
   "wBfqlzPnaKI": [
    "old",
    "2026-12-02"
@@ -4699,6 +4747,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "y77SaHqIaWg": [
+   "posted",
+   "2026-12-10"
   ],
   "yCcTIhQ2uAI": [
    "skip",
