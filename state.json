@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-10T19:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-10T17:00:24Z",
+  "th19 esports|": "2026-12-10T20:00:25Z",
   "th19 scrim|": "2026-12-10T17:15:24Z",
   "th19 war|completed": "2026-12-10T19:45:24Z",
   "th19|completed": "2026-12-10T19:45:24Z",
-  "th19|live": "2026-12-10T17:00:24Z"
+  "th19|live": "2026-12-10T20:00:25Z"
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 2011
+  "used": 2212
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -633,6 +633,12 @@
    "Legend League | Dec Day 5 | Lalo | Th19",
    "Ryuta Clash of Clans",
    "escluso da 'legend league'"
+  ],
+  "_FCzAZz1eTg": [
+   "2026-12-10",
+   "Base and Clan Visit #visit #review #clanwar #cwl #league #th19 #barbarian #archer #lastCWLday",
+   "Devil Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "_WkFlXGCgMo": [
    "2026-12-08",
@@ -3291,6 +3297,10 @@
   "_9I6JwXHffs": [
    "short",
    "2026-12-07"
+  ],
+  "_FCzAZz1eTg": [
+   "skip",
+   "2026-12-10"
   ],
   "_HkfS6XAOlE": [
    "posted",
