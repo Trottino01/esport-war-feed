@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-11T14:00:28Z",
   "th19 scrim|": "2026-12-11T14:15:25Z",
-  "th19 war|completed": "2026-12-11T13:45:30Z",
-  "th19|completed": "2026-12-11T13:45:30Z",
+  "th19 war|completed": "2026-12-11T16:45:25Z",
+  "th19|completed": "2026-12-11T16:45:25Z",
   "th19|live": "2026-12-11T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 1107
+  "used": 1308
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -406,6 +406,12 @@
    "Clash Apprentice OP",
    "escluso da 'base visit'"
   ],
+  "McrJAVz39n8": [
+   "2026-12-11",
+   "🏰 TH0 to TH19 Journey Start! Day-4 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
   "MhOXMhZsah4": [
    "2026-12-04",
    "🔴 TH19 LIVE! PUSHING TO LEGEND LEAGUE 🏆 | Clash of Clans Global Rank Attack #Clashofclans #Live",
@@ -680,6 +686,12 @@
    "2026-12-07",
    "🎉 **MJ GAMING ANNIVERSARY SPECIAL TOURNAMENT!** 🎉TH19 #clashofclans #supercell #livestream",
    " MJ GAMING",
+   "nessuna parola esports nel titolo"
+  ],
+  "cHKW2SWmH7w": [
+   "2026-12-11",
+   "🔴 LIVE  PENDAFTARAN CWL GABUNGAN SEASON 3",
+   "Richo Stefano",
    "nessuna parola esports nel titolo"
   ],
   "dBm43D984XY": [
@@ -2492,6 +2504,10 @@
    "2026-12-04",
    2
   ],
+  "McrJAVz39n8": [
+   "skip",
+   "2026-12-11"
+  ],
   "MeC2lgx_JFA": [
    "posted",
    "2026-12-02"
@@ -3519,6 +3535,10 @@
   "cEGRaiG_WHc": [
    "old",
    "2026-12-02"
+  ],
+  "cHKW2SWmH7w": [
+   "skip",
+   "2026-12-11"
   ],
   "cHNYcqXpjoE": [
    "posted",
