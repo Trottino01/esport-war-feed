@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-11T13:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-11T14:00:28Z",
+  "th19 esports|": "2026-12-11T17:00:33Z",
   "th19 scrim|": "2026-12-11T14:15:25Z",
   "th19 war|completed": "2026-12-11T16:45:25Z",
   "th19|completed": "2026-12-11T16:45:25Z",
-  "th19|live": "2026-12-11T14:00:28Z"
+  "th19|live": "2026-12-11T17:00:33Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 1308
+  "used": 1509
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -610,6 +610,12 @@
    "Devil Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "_Up-wo1opDg": [
+   "2026-12-11",
+   "🔴 DAY 254 COC LIVE | Craft Event + War Attack ⚔️ TH19 Legend League 2 Finally! 🏆 | Base Visits",
+   "Choton Mukherje",
+   "escluso da 'legend league'"
+  ],
   "_WkFlXGCgMo": [
    "2026-12-08",
    "TH19 KOTH🏆 // #Kakashi⚡️// #Clashfoclans #coc",
@@ -855,6 +861,12 @@
    "Live Clash Apprentice OP Base Visit & TH19 Update #Live #clashofclans  #TH19 @ClashApprenticeOP",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "lMmItkQukfc": [
+   "2026-12-11",
+   "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
   ],
   "lSvwbA67ycA": [
    "2026-12-07",
@@ -3305,6 +3317,10 @@
    "2026-12-02",
    2
   ],
+  "_Up-wo1opDg": [
+   "skip",
+   "2026-12-11"
+  ],
   "_WkFlXGCgMo": [
    "skip",
    "2026-12-08",
@@ -3943,6 +3959,10 @@
    "old",
    "2026-12-02"
   ],
+  "iYxuBpf10hU": [
+   "short",
+   "2026-12-11"
+  ],
   "j0cdoRA-a0Y": [
    "skip",
    "2026-12-02",
@@ -4061,6 +4081,10 @@
    "2026-12-05",
    2
   ],
+  "lMmItkQukfc": [
+   "skip",
+   "2026-12-11"
+  ],
   "lNAipjuWbow": [
    "old",
    "2026-12-02"
@@ -4150,6 +4174,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "maj7di4lLSo": [
+   "short",
+   "2026-12-11"
   ],
   "mcOeIjfhYHg": [
    "posted",
