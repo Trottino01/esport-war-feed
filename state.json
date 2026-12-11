@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-11T17:00:33Z",
   "th19 scrim|": "2026-12-11T17:15:25Z",
-  "th19 war|completed": "2026-12-11T16:45:25Z",
-  "th19|completed": "2026-12-11T16:45:25Z",
+  "th19 war|completed": "2026-12-11T19:45:50Z",
+  "th19|completed": "2026-12-11T19:45:50Z",
   "th19|live": "2026-12-11T17:00:33Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 1610
+  "used": 1811
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -734,6 +734,12 @@
    "2026-12-07",
    "Clash of Clans 🔴Live Rank Push🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive",
    "Princess of CoC",
+   "nessuna parola esports nel titolo"
+  ],
+  "e9fI1iCj4NE": [
+   "2026-12-11",
+   "🔴LIVE - JSWFY, CRAZY CLASHER INDONESIA, SHOOK SQUADRON, ETC - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
    "nessuna parola esports nel titolo"
   ],
   "eFO2yxIEahk": [
@@ -3716,6 +3722,10 @@
   "e1n3I0qirQg": [
    "short",
    "2026-12-02"
+  ],
+  "e9fI1iCj4NE": [
+   "skip",
+   "2026-12-11"
   ],
   "eDTCuEH1RBs": [
    "skip",
