@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-11T07:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-11T07:59:35Z",
+  "th19 esports|": "2026-12-11T11:00:24Z",
   "th19 scrim|": "2026-12-11T08:15:24Z",
   "th19 war|completed": "2026-12-11T10:45:23Z",
   "th19|completed": "2026-12-11T10:45:23Z",
-  "th19|live": "2026-12-11T07:59:35Z"
+  "th19|live": "2026-12-11T11:00:24Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 300
+  "used": 501
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -788,6 +788,12 @@
    "2026-12-10",
    "🔴 LIVE | COC Meetup!⚔️ Join,Attack |TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator",
    "QIRUVO",
+   "nessuna parola esports nel titolo"
+  ],
+  "iQzI6VfpT3c": [
+   "2026-12-11",
+   "🔥Th19 Legend 3 Hits🔥| Road to 5K Subs - Clash of Clans Live.",
+   "CLASHER PB",
    "nessuna parola esports nel titolo"
   ],
   "k5jDyC1_BA8": [
@@ -3862,6 +3868,10 @@
   "iQWzpTkZW5A": [
    "short",
    "2026-12-02"
+  ],
+  "iQzI6VfpT3c": [
+   "skip",
+   "2026-12-11"
   ],
   "iVFGx1XfVQ8": [
    "short",
