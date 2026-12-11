@@ -74,11 +74,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 04/12 | [CLASH OF CLANS - FARMING HDV 19 !](https://youtu.be/ytFS8spoc0c) | GDCOC | escluso da 'farming' |
 | 04/12 | [BASE VISITS & Tips about TH19 join me #shorts #coc #live #shortslive #sumit007 #judoslothcoc](https://youtu.be/EhF2AhZOPII) | AE FUSION | escluso da '#shorts' |
 
-## Nessuna parola esports nel titolo (103)
+## Nessuna parola esports nel titolo (104)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 11/12 | [🤯 ¡ESTE NUEVO EJÉRCITO NO TIENE SENTIDO lo FUERTE QUE ESTÁ!](https://youtu.be/p8L6pzjmxF0) | Style_coc | nessuna parola esports nel titolo |
+| 11/12 | [😱 ROAD TO LEGEND 1! 🔥 TH19 LEGEND 2 ATTACKS! / COC LIVE](https://youtu.be/5iJ7rcSQQ7U) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 11/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ZnhZfu2u4qw) | Salz Gaming | nessuna parola esports nel titolo |
 | 11/12 | [🔥Th19 Legend 3 Hits🔥/ Road to 5K Subs - Clash of Clans Live.](https://youtu.be/iQzI6VfpT3c) | CLASHER PB | nessuna parola esports nel titolo |
 | 11/12 | [🔥 TH19 MAXING JOURNEY! 🧱 MAX WALLS & UPGRADE ALL BUILDINGS!](https://youtu.be/t2K8kmtTs7g) | Enos Explores | nessuna parola esports nel titolo |

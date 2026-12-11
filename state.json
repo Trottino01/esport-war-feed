@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-11T13:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-11T11:00:24Z",
+  "th19 esports|": "2026-12-11T14:00:28Z",
   "th19 scrim|": "2026-12-11T11:15:24Z",
   "th19 war|completed": "2026-12-11T13:45:30Z",
   "th19|completed": "2026-12-11T13:45:30Z",
-  "th19|live": "2026-12-11T11:00:24Z"
+  "th19|live": "2026-12-11T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 805
+  "used": 1006
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -141,6 +141,12 @@
    "🔴 COC LIVE Day 248 TH19 Upgrade Full Review Wall Max | Base Visit + Ranked + Crazy December 2026",
    "Choton Mukherje",
    "escluso da 'ranked'"
+  ],
+  "5iJ7rcSQQ7U": [
+   "2026-12-11",
+   "😱 ROAD TO LEGEND 1! 🔥 TH19 LEGEND 2 ATTACKS! | COC LIVE",
+   "PATLANisLIVE",
+   "nessuna parola esports nel titolo"
   ],
   "6skfEL5bHUU": [
    "2026-12-04",
@@ -1446,6 +1452,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "5iJ7rcSQQ7U": [
+   "skip",
+   "2026-12-11"
   ],
   "5wCglAPnRXU": [
    "old",
