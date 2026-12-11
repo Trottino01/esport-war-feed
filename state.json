@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-11T07:00:26Z",
+ "last_recheck": "2026-12-11T13:00:24Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-11T11:00:24Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 601
+  "used": 603
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -878,6 +878,12 @@
    "2026-12-09",
    "Rank Attack TH19",
    "Aco Vio",
+   "nessuna parola esports nel titolo"
+  ],
+  "p8L6pzjmxF0": [
+   "2026-12-11",
+   "🤯 ¡ESTE NUEVO EJÉRCITO NO TIENE SENTIDO lo FUERTE QUE ESTÁ!",
+   "Style_coc",
    "nessuna parola esports nel titolo"
   ],
   "q_l6bsP6JGU": [
@@ -2101,7 +2107,8 @@
   ],
   "Ghj8jEVIBTY": [
    "skip",
-   "2026-12-11"
+   "2026-12-11",
+   1
   ],
   "GifPGiFgqOw": [
    "skip",
@@ -3871,7 +3878,8 @@
   ],
   "iQzI6VfpT3c": [
    "skip",
-   "2026-12-11"
+   "2026-12-11",
+   1
   ],
   "iVFGx1XfVQ8": [
    "short",
@@ -4217,6 +4225,10 @@
    "2026-12-02",
    2
   ],
+  "p8L6pzjmxF0": [
+   "skip",
+   "2026-12-11"
+  ],
   "pEiDnfQFyrY": [
    "skip",
    "2026-12-02",
@@ -4465,7 +4477,8 @@
   ],
   "t2K8kmtTs7g": [
    "skip",
-   "2026-12-11"
+   "2026-12-11",
+   1
   ],
   "tARkZ2H8EeU": [
    "short",
