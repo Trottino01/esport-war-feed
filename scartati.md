@@ -73,10 +73,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 04/12 | [CLASH OF CLANS - FARMING HDV 19 !](https://youtu.be/ytFS8spoc0c) | GDCOC | escluso da 'farming' |
 | 04/12 | [BASE VISITS & Tips about TH19 join me #shorts #coc #live #shortslive #sumit007 #judoslothcoc](https://youtu.be/EhF2AhZOPII) | AE FUSION | escluso da '#shorts' |
 
-## Nessuna parola esports nel titolo (98)
+## Nessuna parola esports nel titolo (99)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 11/12 | [LIVE LAST DAY OF CWL DECEMBER MONTH PLAY WITH @Clashapprenticeop #clashofclans #verticallivestream](https://youtu.be/Ghj8jEVIBTY) | Clash Apprentice OP | nessuna parola esports nel titolo |
 | 10/12 | [🤯 LOS MEJORES COMBOS de HABILIDADES con EL NUEVO HACHA INVERNAL](https://youtu.be/92g8El0DHN0) | Style_coc | nessuna parola esports nel titolo |
 | 10/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/h13R0TNZUnc) | Salz Gaming | nessuna parola esports nel titolo |
 | 10/12 | [🔴LIVE - TOURNAMENT GLOBAL COC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/oNEsmjQ-rAI) | Geka 25 | nessuna parola esports nel titolo |
