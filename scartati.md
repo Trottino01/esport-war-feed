@@ -10,12 +10,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (60)
+## Esclusi da una parola di exclude_in_title (61)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 11/12 | [🔴 DAY 254 COC LIVE / Craft Event + War Attack ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/_Up-wo1opDg) | Choton Mukherje | escluso da 'legend league' |
 | 11/12 | [🔴 Clash of Clans Live / Day 103: Craft Event, Base Visit & TH17 vs TH18! ⚒️🔥](https://youtu.be/Vrb8nA3K0VQ) | CoC Gaming Anil | escluso da 'base visit' |
+| 11/12 | [ROAD TO MAX TH19! 💎 Live Farming & Unstoppable Attacks / Clash of Clans Live](https://youtu.be/BiTbNaxW4sQ) | Mr. CM Gamerz | escluso da 'farming' |
 | 10/12 | [🔴TH19 KOTH / GINGERBREAD SCENERY As Prize!!](https://youtu.be/rXVOveOhIW0) | TheBella | escluso da 'koth' |
 | 10/12 | [🔴LIVE TH19 KOTH / Winner Gets Skin / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/aJgreNqgVFM) | TechnoTitan Gaming | escluso da 'koth' |
 | 10/12 | [🔴 DAY 253 COC LIVE / Craft Event + Friendly War ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/hxOOe9dg8IQ) | Choton Mukherje | escluso da 'legend league' |

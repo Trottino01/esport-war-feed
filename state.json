@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-11T19:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-11T17:00:33Z",
+  "th19 esports|": "2026-12-11T20:00:28Z",
   "th19 scrim|": "2026-12-11T17:15:25Z",
   "th19 war|completed": "2026-12-11T19:45:50Z",
   "th19|completed": "2026-12-11T19:45:50Z",
-  "th19|live": "2026-12-11T17:00:33Z"
+  "th19|live": "2026-12-11T20:00:28Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 1811
+  "used": 2012
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -237,6 +237,12 @@
    "🔴 DAY 77 LIVE! 🧙 Grand Warden Skin Giveaway 🎁 | TH19 Preparation | Clash of Clans",
    "Modest Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "BiTbNaxW4sQ": [
+   "2026-12-11",
+   "ROAD TO MAX TH19! 💎 Live Farming & Unstoppable Attacks | Clash of Clans Live",
+   "Mr. CM Gamerz ",
+   "escluso da 'farming'"
   ],
   "CE6yEJMEi6g": [
    "2026-12-04",
@@ -1852,6 +1858,10 @@
   "BWoVQ34O6nA": [
    "posted",
    "2026-12-02"
+  ],
+  "BiTbNaxW4sQ": [
+   "skip",
+   "2026-12-11"
   ],
   "BoaheH61dDU": [
    "skip",
