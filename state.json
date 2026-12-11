@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-11T07:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-11T05:00:24Z",
+  "th19 esports|": "2026-12-11T07:59:35Z",
   "th19 scrim|": "2026-12-11T05:15:28Z",
   "th19 war|completed": "2026-12-11T07:45:23Z",
   "th19|completed": "2026-12-11T07:45:23Z",
-  "th19|live": "2026-12-11T05:00:24Z"
+  "th19|live": "2026-12-11T07:59:35Z"
  },
  "quota": {
   "day": "2026-12-10",
-  "used": 4017
+  "used": 4218
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -910,6 +910,12 @@
    "Style_coc",
    "war 1v1, non 5v5"
   ],
+  "t2K8kmtTs7g": [
+   "2026-12-11",
+   "🔥 TH19 MAXING JOURNEY! 🧱 MAX WALLS & UPGRADE ALL BUILDINGS!",
+   "Enos Explores",
+   "nessuna parola esports nel titolo"
+  ],
   "texXypt3Zic": [
    "2026-12-06",
    "LIVE: CWL Day 3 | Champion II Clan War League | Clash of Clans TH19 with AlyyON",
@@ -1196,6 +1202,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "2E1i0X42Jj8": [
+   "posted",
+   "2026-12-11"
   ],
   "2FwCAbH8w7g": [
    "skip",
@@ -4442,6 +4452,10 @@
    "skip",
    "2026-12-05",
    2
+  ],
+  "t2K8kmtTs7g": [
+   "skip",
+   "2026-12-11"
   ],
   "tARkZ2H8EeU": [
    "short",
