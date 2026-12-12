@@ -71,7 +71,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 05/12 | [Legend League / Dec Day 5 / Lalo / Th19](https://youtu.be/ZmD3cp6g9Tc) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 05/12 | [Clash Royale Live🔥/ Official Stream / #ClashRoyale #ClaimYourGold](https://youtu.be/RkI8YwQyZDs) | INDIAN CLASHER | escluso da 'clash royale' |
 
-## Nessuna parola esports nel titolo (109)
+## Nessuna parola esports nel titolo (111)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -83,8 +83,10 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 12/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/yM6AoeymhHI) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 12/12 | [🔴 LIVE / FINALES MANGO TOURNAMENT - DÍA 1: 1850$ en PREMIOS con los MEJORES EQUIPOS del MUNDO](https://youtu.be/yXA-8BR8FtY) | Style_coc | nessuna parola esports nel titolo |
 | 12/12 | [🔴 Clash of Clans LIVE! Reviewing Viewer Bases, Clan Wars & TH19 Push 🚀 Join My Clan!](https://youtu.be/wdv5zl0Q11I) | MBA GamingMG | nessuna parola esports nel titolo |
+| 12/12 | [🔴 ALTIN BİLET ÖDÜLLÜ TH 19 TURNUVASI / BİR ÇOK ÇEKİLİŞ / HEYECAN TAM GAZ / CLASH OF CLANS](https://youtu.be/RYCZkLKMO2E) | Dijital Krallık | nessuna parola esports nel titolo |
 | 12/12 | [🏰 TH0 to TH19 Journey Start! Day-5 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/fPgzaDnkzmI) | Anime SuperStar | nessuna parola esports nel titolo |
 | 12/12 | [【クラクラ】Mango Tournament Final Stage DAY1 日本語配信 Player's Cams On📸/ clash of clans](https://youtu.be/A87KCHNxo6s) | PLACEBO CoC | nessuna parola esports nel titolo |
+| 12/12 | [TH19 MOST POWERFUL WAR + LEGEND BASES WITH LINKS // TH19 WAR BASE ANTI 2 STAR](https://youtu.be/GioNj7yo1ws) | Gaming Dynasty | nessuna parola esports nel titolo |
 | 12/12 | [TH19 LEGEND LIVE ATTACKS🔥/ Official Stream / #ClashRoyale #FightTheHolidaySpirit](https://youtu.be/mpdvfmLRVm4) | INDIAN CLASHER | nessuna parola esports nel titolo |
 | 12/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/JWlLR6AV3_Q) | Legend Mode COC | nessuna parola esports nel titolo |
 | 12/12 | [New TH19 Base Thủ 2 Sao Rank Huyền Thoại 1 Hiệu Quả Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/Ir4KCUWXIsI) | Akari Gaming | nessuna parola esports nel titolo |

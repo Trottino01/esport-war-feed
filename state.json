@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-12T19:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-12T17:00:24Z",
+  "th19 esports|": "2026-12-12T20:00:23Z",
   "th19 scrim|": "2026-12-12T17:15:25Z",
   "th19 war|completed": "2026-12-12T19:45:24Z",
   "th19|completed": "2026-12-12T19:45:24Z",
-  "th19|live": "2026-12-12T17:00:24Z"
+  "th19|live": "2026-12-12T20:00:23Z"
  },
  "quota": {
   "day": "2026-12-12",
-  "used": 2011
+  "used": 2212
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -334,6 +334,12 @@
    "Clash Apprentice OP",
    "nessuna parola esports nel titolo"
   ],
+  "GioNj7yo1ws": [
+   "2026-12-12",
+   "TH19 MOST POWERFUL WAR + LEGEND BASES WITH LINKS  || TH19 WAR BASE ANTI 2 STAR",
+   "Gaming Dynasty",
+   "nessuna parola esports nel titolo"
+  ],
   "HGbDobYqaaE": [
    "2026-12-10",
    "🔴 LIVE | New Event & Equipment! TH19 PEKKA + Electro Titan Squad Attacks",
@@ -459,6 +465,12 @@
    "🔴 DAY 252 COC LIVE | TH15 Ranked Attacks ⚔️ TH19 Legend League 2 Finally! 🏆 | Base Visits",
    "Choton Mukherje",
    "escluso da 'legend league'"
+  ],
+  "RYCZkLKMO2E": [
+   "2026-12-12",
+   "🔴 ALTIN BİLET ÖDÜLLÜ TH 19 TURNUVASI | BİR ÇOK ÇEKİLİŞ | HEYECAN TAM GAZ | CLASH OF CLANS",
+   "Dijital Krallık",
+   "nessuna parola esports nel titolo"
   ],
   "RkI8YwQyZDs": [
    "2026-12-05",
@@ -2202,6 +2214,10 @@
    "2026-12-02",
    2
   ],
+  "GioNj7yo1ws": [
+   "skip",
+   "2026-12-12"
+  ],
   "GmRFA2Ty2is": [
    "skip",
    "2026-12-02",
@@ -2830,6 +2846,10 @@
   ],
   "RVuMBWJJntM": [
    "posted",
+   "2026-12-12"
+  ],
+  "RYCZkLKMO2E": [
+   "skip",
    "2026-12-12"
   ],
   "ResPoJexsak": [
@@ -3952,6 +3972,10 @@
   "gn4YpSOCQkA": [
    "posted",
    "2026-12-02"
+  ],
+  "gqGYIRa-4N4": [
+   "short",
+   "2026-12-12"
   ],
   "gr1osaCKF8U": [
    "skip",
