@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-12T07:00:23Z",
+ "last_recheck": "2026-12-12T13:00:25Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-12T11:00:23Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-12",
-  "used": 803
+  "used": 805
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -808,6 +808,12 @@
    "GEET NEGI",
    "escluso da 'koth'"
   ],
+  "n1nm5VfiuBQ": [
+   "2026-12-12",
+   "😱 ¡ADIÓS SÚPER YETIS! ESTE ES el NUEVO ATAQUE de SPAM MÁS ROTO del JUEGO",
+   "Style_coc",
+   "nessuna parola esports nel titolo"
+  ],
   "o3oRirRBOJA": [
    "2026-12-07",
    "🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)",
@@ -992,6 +998,12 @@
    "2026-12-08",
    "🏰 TH0 to TH19 Journey Start! Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
    "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
+  "yXA-8BR8FtY": [
+   "2026-12-12",
+   "🔴 LIVE | FINALES MANGO TOURNAMENT D1: 1.850$ en PREMIOS con los MEJORES EQUIPOS del MUNDO",
+   "Style_coc",
    "nessuna parola esports nel titolo"
   ]
  },
@@ -1659,7 +1671,8 @@
   ],
   "A87KCHNxo6s": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "A8y_ShglZw4": [
    "skip",
@@ -1905,7 +1918,8 @@
   ],
   "DJjymiAhNN0": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "DP0--skhcSg": [
    "skip",
@@ -2266,7 +2280,8 @@
   ],
   "JWlLR6AV3_Q": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "JciH1K5YVJQ": [
    "short",
@@ -3203,7 +3218,8 @@
   ],
   "ZiWgrZY93vg": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "Zi_GtyqvNes": [
    "posted",
@@ -4154,6 +4170,10 @@
    "2026-12-02",
    2
   ],
+  "n1nm5VfiuBQ": [
+   "skip",
+   "2026-12-12"
+  ],
   "n5IfUAftGRA": [
    "posted",
    "2026-12-06"
@@ -4779,7 +4799,8 @@
   ],
   "wdv5zl0Q11I": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "wpTd68OzQR0": [
    "skip",
@@ -4906,6 +4927,10 @@
    "skip",
    "2026-12-08",
    2
+  ],
+  "yXA-8BR8FtY": [
+   "skip",
+   "2026-12-12"
   ],
   "yZtP2GiodXU": [
    "posted",
