@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-12T13:00:25Z",
+ "last_recheck": "2026-12-12T19:00:24Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-12T17:00:24Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-12",
-  "used": 1810
+  "used": 1811
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -570,7 +570,7 @@
   ],
   "ZiWgrZY93vg": [
    "2026-12-12",
-   "MY FIRST LIVE STREAM (DAY 104) 🔴 TH17/18/19 3-STAR ATTACKS & CARD TRADING! 🎮)",
+   "MY FIRST LIVE STREAM (DAY 104) 🔴 TH17/18/19 3-STAR ATTACKS & CARD TRADING! 🎮",
    "CoC Gaming Anil",
    "nessuna parola esports nel titolo"
   ],
@@ -1074,7 +1074,7 @@
   ],
   "yXA-8BR8FtY": [
    "2026-12-12",
-   "🔴 LIVE | FINALES MANGO TOURNAMENT D1: 1.850$ en PREMIOS con los MEJORES EQUIPOS del MUNDO",
+   "🔴 LIVE | FINALES MANGO TOURNAMENT - DÍA 1: 1850$ en PREMIOS con los MEJORES EQUIPOS del MUNDO",
    "Style_coc",
    "nessuna parola esports nel titolo"
   ]
@@ -1174,7 +1174,8 @@
   ],
   "0iyit_ne9mE": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "0ufZtnEQsRo": [
    "skip",
@@ -1392,7 +1393,8 @@
   ],
   "4QzIWqVNbHw": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "4SFFKH95QEI": [
    "skip",
@@ -1537,7 +1539,8 @@
   ],
   "6lNbhdbvUiM": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "6skfEL5bHUU": [
    "skip",
@@ -1760,7 +1763,7 @@
   "A87KCHNxo6s": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "A8y_ShglZw4": [
    "skip",
@@ -2007,7 +2010,7 @@
   "DJjymiAhNN0": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "DP0--skhcSg": [
    "skip",
@@ -2114,7 +2117,8 @@
   ],
   "FLbzXHx7Bzc": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "FNPCHqCOEcw": [
    "short",
@@ -2331,7 +2335,8 @@
   ],
   "Ir4KCUWXIsI": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "IsAE_V79OyE": [
    "posted",
@@ -2377,7 +2382,7 @@
   "JWlLR6AV3_Q": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "JciH1K5YVJQ": [
    "short",
@@ -2478,7 +2483,8 @@
   ],
   "LC3xcivD164": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "LCJo2equpps": [
    "short",
@@ -3281,7 +3287,8 @@
   ],
   "YuvsdB8BlGs": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "Yz-GcFPjp6s": [
    "skip",
@@ -3331,7 +3338,7 @@
   "ZiWgrZY93vg": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "Zi_GtyqvNes": [
    "posted",
@@ -3652,7 +3659,8 @@
   ],
   "cv_4uxReJfw": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "d4HKS0Pxt8E": [
    "short",
@@ -3877,7 +3885,8 @@
   ],
   "fPgzaDnkzmI": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "fQuOoQaVysw": [
    "short",
@@ -3900,7 +3909,8 @@
   ],
   "ff9TRIZu_qQ": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "fhf2BD2Nb8w": [
    "short",
@@ -4283,7 +4293,8 @@
   ],
   "mpdvfmLRVm4": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "mrqTMT9rv0c": [
    "short",
@@ -4300,7 +4311,8 @@
   ],
   "n1nm5VfiuBQ": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "n5IfUAftGRA": [
    "posted",
@@ -4928,7 +4940,7 @@
   "wdv5zl0Q11I": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "wpTd68OzQR0": [
    "skip",
@@ -5036,7 +5048,8 @@
   ],
   "yM6AoeymhHI": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "yNVjHpt3wfU": [
    "posted",
@@ -5062,7 +5075,8 @@
   ],
   "yXA-8BR8FtY": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "yZtP2GiodXU": [
    "posted",
