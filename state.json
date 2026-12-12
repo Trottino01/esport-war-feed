@@ -60,14 +60,14 @@
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-12T05:00:24Z",
-  "th19 scrim|": "2026-12-12T02:15:24Z",
+  "th19 scrim|": "2026-12-12T05:15:23Z",
   "th19 war|completed": "2026-12-12T04:45:25Z",
   "th19|completed": "2026-12-12T04:45:25Z",
   "th19|live": "2026-12-12T05:00:24Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 3515
+  "used": 3615
  },
  "rejected": {
   "--23pm4dpnw": [
