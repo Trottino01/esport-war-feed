@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-12T05:00:24Z",
   "th19 scrim|": "2026-12-12T05:15:23Z",
-  "th19 war|completed": "2026-12-12T04:45:25Z",
-  "th19|completed": "2026-12-12T04:45:25Z",
+  "th19 war|completed": "2026-12-12T07:45:24Z",
+  "th19|completed": "2026-12-12T07:45:24Z",
   "th19|live": "2026-12-12T05:00:24Z"
  },
  "quota": {
   "day": "2026-12-11",
-  "used": 3616
+  "used": 3817
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -321,6 +321,12 @@
    "👑 TH19 MAXING GRIND! 🧱 WALLS, BUILDINGS & HUGE LOOT FARMING!",
    "Enos Explores",
    "escluso da 'farming'"
+  ],
+  "JWlLR6AV3_Q": [
+   "2026-12-12",
+   "TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live",
+   "Legend Mode COC",
+   "nessuna parola esports nel titolo"
   ],
   "JqHPCZSiqpE": [
    "2026-12-10",
@@ -2225,6 +2231,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "JWlLR6AV3_Q": [
+   "skip",
+   "2026-12-12"
   ],
   "JciH1K5YVJQ": [
    "short",

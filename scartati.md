@@ -68,10 +68,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 05/12 | [Legend League / Dec Day 5 / Lalo / Th19](https://youtu.be/ZmD3cp6g9Tc) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 05/12 | [Clash Royale Live🔥/ Official Stream / #ClashRoyale #ClaimYourGold](https://youtu.be/RkI8YwQyZDs) | INDIAN CLASHER | escluso da 'clash royale' |
 
-## Nessuna parola esports nel titolo (93)
+## Nessuna parola esports nel titolo (94)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 12/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/JWlLR6AV3_Q) | Legend Mode COC | nessuna parola esports nel titolo |
 | 11/12 | [🤯 ¡ESTE NUEVO EJÉRCITO NO TIENE SENTIDO lo FUERTE QUE ESTÁ!](https://youtu.be/p8L6pzjmxF0) | Style_coc | nessuna parola esports nel titolo |
 | 11/12 | [😱 ROAD TO LEGEND 1! 🔥 TH19 LEGEND 2 ATTACKS! / COC LIVE](https://youtu.be/5iJ7rcSQQ7U) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 11/12 | [🔴TH 19 İLE İLK TURNUVA BAŞLADI - TH19 ESPOR ÖDÜLLÜ TURNUVA - ALTIN BİLET ÇEKİLİŞİ - Clash of Clans](https://youtu.be/BYVzkmisJRc) | CBA Game | nessuna parola esports nel titolo |
