@@ -71,17 +71,19 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 05/12 | [Legend League / Dec Day 5 / Lalo / Th19](https://youtu.be/ZmD3cp6g9Tc) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 05/12 | [Clash Royale Live🔥/ Official Stream / #ClashRoyale #ClaimYourGold](https://youtu.be/RkI8YwQyZDs) | INDIAN CLASHER | escluso da 'clash royale' |
 
-## Nessuna parola esports nel titolo (111)
+## Nessuna parola esports nel titolo (113)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 12/12 | [😱 ¡ADIÓS SÚPER YETIS! ESTE ES el NUEVO ATAQUE de SPAM MÁS ROTO del JUEGO](https://youtu.be/n1nm5VfiuBQ) | Style_coc | nessuna parola esports nel titolo |
+| 12/12 | [🔴TH19 CANLI KLAN SAVAŞI - SOHBET MUHABBET - ORDU DENEMELERİ - ALTIN BİLET ÇEKİLİŞİ - Clash of Clans](https://youtu.be/e3pRcNfJo7g) | CBA Game | nessuna parola esports nel titolo |
 | 12/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ff9TRIZu_qQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 12/12 | [🔴LIVE - MANGO TOURNAMENT FINALS DAY 1 - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/4QzIWqVNbHw) | Geka 25 | nessuna parola esports nel titolo |
 | 12/12 | [🔴 TH19 and Medal Event Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/DJjymiAhNN0) | Michael329 | nessuna parola esports nel titolo |
 | 12/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/6lNbhdbvUiM) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 12/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/yM6AoeymhHI) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 12/12 | [🔴 LIVE / FINALES MANGO TOURNAMENT - DÍA 1: 1850$ en PREMIOS con los MEJORES EQUIPOS del MUNDO](https://youtu.be/yXA-8BR8FtY) | Style_coc | nessuna parola esports nel titolo |
+| 12/12 | [🔴 LIVE PENDAFTARAN CWL GABUNGAN SEASON 3](https://youtu.be/FWEG9nhAoMo) | Richo Stefano | nessuna parola esports nel titolo |
 | 12/12 | [🔴 Clash of Clans LIVE! Reviewing Viewer Bases, Clan Wars & TH19 Push 🚀 Join My Clan!](https://youtu.be/wdv5zl0Q11I) | MBA GamingMG | nessuna parola esports nel titolo |
 | 12/12 | [🔴 ALTIN BİLET ÖDÜLLÜ TH 19 TURNUVASI / BİR ÇOK ÇEKİLİŞ / HEYECAN TAM GAZ / CLASH OF CLANS](https://youtu.be/RYCZkLKMO2E) | Dijital Krallık | nessuna parola esports nel titolo |
 | 12/12 | [🏰 TH0 to TH19 Journey Start! Day-5 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/fPgzaDnkzmI) | Anime SuperStar | nessuna parola esports nel titolo |
