@@ -2,15 +2,14 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (3)
+## Parole esports nel titolo, ma scartati per altro (2)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 08/12 | [【クラクラ】オンリーワンカップ Only One Cup Esports Mode TH19 30v30 / Giveaway Time 3x Decision Dice🎉](https://youtu.be/EEttyGSqyQU) | PLACEBO CoC | war 30v30, non 5v5 |
 | 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
-| 05/12 | [🏆 GRAN MINITORNEO de TH19: 50$ en PREMIOS - 1 vs 1 con BRACKET / SORTEOS en los CHATS](https://youtu.be/t1s1aj1YS9Y) | Style_coc | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (56)
+## Esclusi da una parola di exclude_in_title (49)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -63,15 +62,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#21)](https://youtu.be/TOS2hSUcPLA) | Franche | escluso da 'ranked' |
 | 06/12 | [Legend League / Dec Day 6 / Lalo / Th19](https://youtu.be/uuNsV3krxug) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
-| 05/12 | [🔴TH19 KOTH / GHOST SCENERY As Prize!!](https://youtu.be/93KL6v7HJPI) | TheBella | escluso da 'koth' |
-| 05/12 | [🔴MINI TORNEO TH19 / 30 JUGADORES LUCHANDO - 35$ EN PREMIOS](https://youtu.be/wNfkJc2R7Y0) | Sply 97 | escluso da 'mini torneo' |
-| 05/12 | [🔴 CoC Live / CWL All Base Visit & TH17 Max 3-Star Attacks! 🏰🔥 / Day 97](https://youtu.be/1ywiQCadvmU) | CoC Gaming Anil | escluso da 'base visit' |
-| 05/12 | [🔴 COC LIVE Day 249 TH19 Upgrade Full Review Wall Max / Base Visit + Ranked + 5x Giveaway](https://youtu.be/ONinfW9ejvQ) | Choton Mukherje | escluso da 'ranked' |
-| 05/12 | [Live Clash Apprentice OP Base Visit & TH19 Update #Live #clashofclans #TH19 @ClashApprenticeOP](https://youtu.be/lMWx9oLtv0Y) | Clash Apprentice OP | escluso da 'base visit' |
-| 05/12 | [Legend League / Dec Day 5 / Lalo / Th19](https://youtu.be/ZmD3cp6g9Tc) | Ryuta Clash of Clans | escluso da 'legend league' |
-| 05/12 | [Clash Royale Live🔥/ Official Stream / #ClashRoyale #ClaimYourGold](https://youtu.be/RkI8YwQyZDs) | INDIAN CLASHER | escluso da 'clash royale' |
 
-## Nessuna parola esports nel titolo (113)
+## Nessuna parola esports nel titolo (106)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -181,10 +173,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [FREE TH19 TOURNAMENT FOR REWARDS](https://youtu.be/CLQ_Rs92RC8) | MR PUNJABI YT COC | nessuna parola esports nel titolo |
 | 06/12 | [FREE TH19 TOURNAMENT FOR REWARDS](https://youtu.be/OCc9eo_SfNQ) | MR PUNJABI YT COC | nessuna parola esports nel titolo |
 | 06/12 | [Daily Giveaways Day:2, Short Stream with TH19 Grind #RushToMax and Yapping!](https://youtu.be/_tjae6fry_0) | Praby | nessuna parola esports nel titolo |
-| 05/12 | [🔴 CWL Day 3 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/vI9rQyxtc3A) | Michael329 | nessuna parola esports nel titolo |
-| 05/12 | [🔥LIVE // Face Cam🔥 // CWL 1 - 7 🏆 // Clash of Clans தமிழ் #clashofclans #coctamillive #basereview](https://youtu.be/eFO2yxIEahk) | TAMIZHAN YT - COC | nessuna parola esports nel titolo |
-| 05/12 | [🔥 NUEVA SERIE: UN DÍA en LIGA LEYENDA con LALO #1 ¿EL MEJOR EJÉRCITO del META?](https://youtu.be/sVJDmwPoZ-I) | Style_coc | nessuna parola esports nel titolo |
-| 05/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/ATZs18feXuM) | Eagle | nessuna parola esports nel titolo |
-| 05/12 | [TH19 Clash Of Clan](https://youtu.be/DE-RilcxX6g) | eQhy | nessuna parola esports nel titolo |
-| 05/12 | [NEW TH19 UPDATE CLASH OF CLANS LIVE #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/gvalE_5bv8k) | Rj Gaming | nessuna parola esports nel titolo |
-| 05/12 | [I BROKE MAX TH19 With ONLY x10 YETIS! This Should Be ILLEGAL! 😱🔥](https://youtu.be/89wau_VSjwg) | DRAGON SLAYER YT | nessuna parola esports nel titolo |
