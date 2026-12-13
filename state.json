@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-12T19:00:24Z",
+ "last_recheck": "2026-12-13T01:00:23Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-12T23:00:25Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-12",
-  "used": 2813
+  "used": 2814
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -1109,7 +1109,7 @@
   "0iyit_ne9mE": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "0ufZtnEQsRo": [
    "skip",
@@ -1328,7 +1328,7 @@
   "4QzIWqVNbHw": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "4SFFKH95QEI": [
    "skip",
@@ -1474,7 +1474,7 @@
   "6lNbhdbvUiM": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "6skfEL5bHUU": [
    "skip",
@@ -2052,7 +2052,7 @@
   "FLbzXHx7Bzc": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "FNPCHqCOEcw": [
    "short",
@@ -2069,7 +2069,8 @@
   ],
   "FWEG9nhAoMo": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "FePa6EcX5Ik": [
    "short",
@@ -2142,7 +2143,8 @@
   ],
   "GioNj7yo1ws": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "GmRFA2Ty2is": [
    "skip",
@@ -2278,7 +2280,7 @@
   "Ir4KCUWXIsI": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "IsAE_V79OyE": [
    "posted",
@@ -2426,7 +2428,7 @@
   "LC3xcivD164": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "LCJo2equpps": [
    "short",
@@ -2776,7 +2778,8 @@
   ],
   "RYCZkLKMO2E": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "ResPoJexsak": [
    "short",
@@ -3234,7 +3237,7 @@
   "YuvsdB8BlGs": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "Yz-GcFPjp6s": [
    "skip",
@@ -3606,7 +3609,7 @@
   "cv_4uxReJfw": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "d4HKS0Pxt8E": [
    "short",
@@ -3739,7 +3742,8 @@
   ],
   "e3pRcNfJo7g": [
    "skip",
-   "2026-12-12"
+   "2026-12-12",
+   1
   ],
   "e9fI1iCj4NE": [
    "skip",
@@ -3836,7 +3840,7 @@
   "fPgzaDnkzmI": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "fQuOoQaVysw": [
    "short",
@@ -3860,7 +3864,7 @@
   "ff9TRIZu_qQ": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "fhf2BD2Nb8w": [
    "short",
@@ -4248,7 +4252,7 @@
   "mpdvfmLRVm4": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "mrqTMT9rv0c": [
    "short",
@@ -4266,7 +4270,7 @@
   "n1nm5VfiuBQ": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "n5IfUAftGRA": [
    "posted",
@@ -5003,7 +5007,7 @@
   "yM6AoeymhHI": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "yNVjHpt3wfU": [
    "posted",
@@ -5030,7 +5034,7 @@
   "yXA-8BR8FtY": [
    "skip",
    "2026-12-12",
-   1
+   2
   ],
   "yZtP2GiodXU": [
    "posted",
