@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-13T01:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-12T23:00:25Z",
+  "th19 esports|": "2026-12-13T02:00:31Z",
   "th19 scrim|": "2026-12-12T23:15:23Z",
   "th19 war|completed": "2026-12-13T01:45:24Z",
   "th19|completed": "2026-12-13T01:45:24Z",
-  "th19|live": "2026-12-12T23:00:25Z"
+  "th19|live": "2026-12-13T02:00:31Z"
  },
  "quota": {
   "day": "2026-12-12",
-  "used": 3014
+  "used": 3215
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -939,6 +939,12 @@
    "Legend League | Dec Day 6 | Lalo | Th19",
    "Ryuta Clash of Clans",
    "escluso da 'legend league'"
+  ],
+  "vMUMsQyBVCI": [
+   "2026-12-13",
+   "Rank Attack TH19",
+   "Aco Vio",
+   "nessuna parola esports nel titolo"
   ],
   "vQzFBAu0FnI": [
    "2026-12-07",
@@ -4789,6 +4795,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "vMUMsQyBVCI": [
+   "skip",
+   "2026-12-13"
   ],
   "vQzFBAu0FnI": [
    "skip",
