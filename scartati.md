@@ -66,12 +66,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [Legend League / Dec Day 6 / Lalo / Th19](https://youtu.be/uuNsV3krxug) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
 
-## Nessuna parola esports nel titolo (112)
+## Nessuna parola esports nel titolo (113)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 13/12 | [🔴 TH19 and Medal Event Grind / War Hits #clashofclans #ccpartner @ClashChamps](https://youtu.be/SyI-er-hEOk) | Michael329 | nessuna parola esports nel titolo |
 | 13/12 | [🏰 TH0 to TH19 Journey Start! Day-6 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/CJTOrCDVoOg) | Anime SuperStar | nessuna parola esports nel titolo |
+| 13/12 | [【クラクラ】Mango Tournament Final Stage DAY2 日本語配信 Player's Cams On📸/ clash of clans](https://youtu.be/IrZ9szWqpcU) | PLACEBO CoC | nessuna parola esports nel titolo |
 | 13/12 | [This TH19 Army Has WAY Too Much HP... It's INSANE!](https://youtu.be/ud-g48A7S2Y) | Aky16 Gaming | nessuna parola esports nel titolo |
 | 13/12 | [Rank Attack TH19](https://youtu.be/vMUMsQyBVCI) | Aco Vio | nessuna parola esports nel titolo |
 | 13/12 | [LIVE ATTACK IN TH19 WITH NEW EQUIPMENT! 🥶 INSANE NEW STRATEGY & 3 STAR ATTACKS / CLASH OF CLANS](https://youtu.be/8ZGvoIcbUqk) | Apex Gaming | nessuna parola esports nel titolo |
