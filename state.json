@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-13T11:00:23Z",
   "th19 scrim|": "2026-12-13T11:15:23Z",
-  "th19 war|completed": "2026-12-13T10:45:24Z",
-  "th19|completed": "2026-12-13T10:45:24Z",
+  "th19 war|completed": "2026-12-13T13:45:32Z",
+  "th19|completed": "2026-12-13T13:45:32Z",
   "th19|live": "2026-12-13T11:00:23Z"
  },
  "quota": {
   "day": "2026-12-13",
-  "used": 804
+  "used": 1005
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -579,6 +579,12 @@
    "🔴 DAY 255 COC LIVE | Craft Event ⚔️ TH19 Legend League 2 Finally! 🏆 | Full Base Visits + Farming",
    "Choton Mukherje",
    "escluso da 'legend league'"
+  ],
+  "ZRsEx5v4QY4": [
+   "2026-12-13",
+   "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
+   "Salz Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "ZiWgrZY93vg": [
    "2026-12-12",
@@ -3369,6 +3375,10 @@
   "ZPMqBdgSZjs": [
    "posted",
    "2026-12-02"
+  ],
+  "ZRsEx5v4QY4": [
+   "skip",
+   "2026-12-13"
   ],
   "ZUa3lQMQzWs": [
    "posted",
