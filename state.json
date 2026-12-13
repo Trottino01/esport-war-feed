@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-13T13:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-13T11:00:23Z",
+  "th19 esports|": "2026-12-13T14:00:28Z",
   "th19 scrim|": "2026-12-13T11:15:23Z",
   "th19 war|completed": "2026-12-13T13:45:32Z",
   "th19|completed": "2026-12-13T13:45:32Z",
-  "th19|live": "2026-12-13T11:00:23Z"
+  "th19|live": "2026-12-13T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-13",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -886,6 +886,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "nTsnkpu1ajo": [
+   "2026-12-13",
+   "🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! | Clash of Clans Tamil | NK GAMING LIVE",
+   "NK Gaming live ",
+   "nessuna parola esports nel titolo"
+  ],
   "o3oRirRBOJA": [
    "2026-12-07",
    "🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)",
@@ -952,6 +958,12 @@
    "Clash Apprentice OP",
    "escluso da 'base visit'"
   ],
+  "r0ltNH8NXB0": [
+   "2026-12-13",
+   "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
+  ],
   "rXVOveOhIW0": [
    "2026-12-10",
    "🔴TH19 KOTH | GINGERBREAD SCENERY As Prize!!",
@@ -962,6 +974,12 @@
    "2026-12-08",
    "🔴 LIVE | COC Meetup!⚔️ Join,Attack |TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator",
    "QIRUVO",
+   "nessuna parola esports nel titolo"
+  ],
+  "se2e9u40vmE": [
+   "2026-12-13",
+   "Rank Attack TH19",
+   "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
   "t2K8kmtTs7g": [
@@ -987,6 +1005,12 @@
    "CWL ATTACKS  AND TH19 BASE VISITS   #clashofclanslive #clashofclansbasevisiting #brawlstars",
    "Rj Gaming",
    "escluso da 'base visits'"
+  ],
+  "uQRpGg7yyJI": [
+   "2026-12-13",
+   "🏰 TH0 to TH19 Journey Start! Day-6 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
   ],
   "ud-g48A7S2Y": [
    "2026-12-13",
@@ -1064,6 +1088,12 @@
    "2026-12-12",
    "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
    "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
+  ],
+  "yPzyKXjxAEs": [
+   "2026-12-13",
+   "DONBLACK IS LIVE! 🔥 GRIND TH19",
+   "DONBLACK ",
    "nessuna parola esports nel titolo"
   ],
   "ySiR5ALIibQ": [
@@ -1831,6 +1861,10 @@
   "AuTya9-Xgc4": [
    "posted",
    "2026-11-28"
+  ],
+  "AzdGv0pGQGY": [
+   "short",
+   "2026-12-13"
   ],
   "B3NM0mbyXyc": [
    "skip",
@@ -4398,6 +4432,10 @@
    "posted",
    "2026-11-24"
   ],
+  "nTsnkpu1ajo": [
+   "skip",
+   "2026-12-13"
+  ],
   "nWS6NR7wKNs": [
    "posted",
    "2026-11-24"
@@ -4627,6 +4665,10 @@
    "2026-12-09",
    2
   ],
+  "r0ltNH8NXB0": [
+   "skip",
+   "2026-12-13"
+  ],
   "r3M8c32eHRQ": [
    "skip",
    "2026-12-02",
@@ -4737,6 +4779,10 @@
    "2026-12-05",
    2
   ],
+  "se2e9u40vmE": [
+   "skip",
+   "2026-12-13"
+  ],
   "sjSbt1stILg": [
    "posted",
    "2026-12-02"
@@ -4806,6 +4852,10 @@
   "uDuNwYMHUSM": [
    "posted",
    "2026-11-29"
+  ],
+  "uQRpGg7yyJI": [
+   "skip",
+   "2026-12-13"
   ],
   "uSNvJoUs0_U": [
    "posted",
@@ -5150,6 +5200,10 @@
   "yNr0nfaJbTo": [
    "short",
    "2026-12-02"
+  ],
+  "yPzyKXjxAEs": [
+   "skip",
+   "2026-12-13"
   ],
   "ySiR5ALIibQ": [
    "skip",
