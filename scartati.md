@@ -63,11 +63,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 06/12 | [Legend League / Dec Day 6 / Lalo / Th19](https://youtu.be/uuNsV3krxug) | Ryuta Clash of Clans | escluso da 'legend league' |
 | 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
 
-## Nessuna parola esports nel titolo (107)
+## Nessuna parola esports nel titolo (108)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 13/12 | [Rank Attack TH19](https://youtu.be/vMUMsQyBVCI) | Aco Vio | nessuna parola esports nel titolo |
+| 13/12 | [LIVE ATTACK IN TH19 WITH NEW EQUIPMENT! 🥶 INSANE NEW STRATEGY & 3 STAR ATTACKS / CLASH OF CLANS](https://youtu.be/8ZGvoIcbUqk) | Apex Gaming | nessuna parola esports nel titolo |
 | 12/12 | [😱 ¡ADIÓS SÚPER YETIS! ESTE ES el NUEVO ATAQUE de SPAM MÁS ROTO del JUEGO](https://youtu.be/n1nm5VfiuBQ) | Style_coc | nessuna parola esports nel titolo |
 | 12/12 | [🔴TH19 CANLI KLAN SAVAŞI - SOHBET MUHABBET - ORDU DENEMELERİ - ALTIN BİLET ÇEKİLİŞİ - Clash of Clans](https://youtu.be/e3pRcNfJo7g) | CBA Game | nessuna parola esports nel titolo |
 | 12/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ff9TRIZu_qQ) | Salz Gaming | nessuna parola esports nel titolo |
