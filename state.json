@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-13T13:00:26Z",
+ "last_recheck": "2026-12-13T19:00:23Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-13T17:00:24Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-13",
-  "used": 1809
+  "used": 1810
  },
  "rejected": {
   "--23pm4dpnw": [
@@ -618,7 +618,7 @@
   ],
   "_9gTD442WIw": [
    "2026-12-13",
-   "🎂 ESPECIAL 6° ANIVERSARIO del CANAL: +140 REGALOS y SORTEOS | GUERRA 50vs50 + MINITORNEO 50$ TH19",
+   "🎂 ESPECIAL 6° ANIVERSARIO del CANAL: +140 REGALOS y SORTEOS | GUERRA 50vs50 + MINITORNEO 50$ de TH19",
    "Style_coc",
    "war 50v50, non 5v5"
   ],
@@ -2030,7 +2030,7 @@
   "CJTOrCDVoOg": [
    "skip",
    "2026-12-13",
-   1
+   2
   ],
   "CL5O3dKc5_g": [
    "skip",
@@ -2073,7 +2073,8 @@
   ],
   "D1SQfoje8hM": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "DD41Ur6Obnc": [
    "posted",
@@ -2128,7 +2129,8 @@
   ],
   "DPvrupHHd6Y": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "DRxEqab-NSw": [
    "posted",
@@ -2464,7 +2466,7 @@
   "IrZ9szWqpcU": [
    "skip",
    "2026-12-13",
-   1
+   2
   ],
   "IsAE_V79OyE": [
    "posted",
@@ -2666,7 +2668,8 @@
   ],
   "Luab0DYHLjg": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "LvAoWWIlHzM": [
    "skip",
@@ -3205,7 +3208,7 @@
   "VErtHllKlgM": [
    "skip",
    "2026-12-13",
-   1
+   2
   ],
   "VHulAwFhPag": [
    "old",
@@ -3470,7 +3473,8 @@
   ],
   "ZRsEx5v4QY4": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "ZUa3lQMQzWs": [
    "posted",
@@ -3524,7 +3528,8 @@
   ],
   "_9gTD442WIw": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "_FCzAZz1eTg": [
    "skip",
@@ -3806,7 +3811,8 @@
   ],
   "ca9wjPzZjbQ": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "caW1c0oIMRY": [
    "posted",
@@ -4096,7 +4102,8 @@
   ],
   "g9_9lhrG-aM": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "gZdPsCsOrQI": [
    "skip",
@@ -4267,7 +4274,8 @@
   ],
   "jSoTWu3Mijc": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "jWCP8Ahsej4": [
    "skip",
@@ -4508,7 +4516,8 @@
   ],
   "nTsnkpu1ajo": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "nWS6NR7wKNs": [
    "posted",
@@ -4553,7 +4562,7 @@
   "oGpp96SdCZ8": [
    "skip",
    "2026-12-13",
-   1
+   2
   ],
   "oILw0JaCiLc": [
    "skip",
@@ -4652,7 +4661,8 @@
   ],
   "pkH1NdNYeG0": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "prQVKZ8JuW0": [
    "old",
@@ -4745,7 +4755,8 @@
   ],
   "r0ltNH8NXB0": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "r3M8c32eHRQ": [
    "skip",
@@ -4859,7 +4870,8 @@
   ],
   "se2e9u40vmE": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "sjSbt1stILg": [
    "posted",
@@ -4933,7 +4945,8 @@
   ],
   "uQRpGg7yyJI": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "uSNvJoUs0_U": [
    "posted",
@@ -5281,7 +5294,8 @@
   ],
   "yPzyKXjxAEs": [
    "skip",
-   "2026-12-13"
+   "2026-12-13",
+   1
   ],
   "ySiR5ALIibQ": [
    "skip",

@@ -6,7 +6,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
-| 13/12 | [🎂 ESPECIAL 6° ANIVERSARIO del CANAL: +140 REGALOS y SORTEOS / GUERRA 50vs50 + MINITORNEO 50$ TH19](https://youtu.be/_9gTD442WIw) | Style_coc | war 50v50, non 5v5 |
+| 13/12 | [🎂 ESPECIAL 6° ANIVERSARIO del CANAL: +140 REGALOS y SORTEOS / GUERRA 50vs50 + MINITORNEO 50$ de TH19](https://youtu.be/_9gTD442WIw) | Style_coc | war 50v50, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 08/12 | [【クラクラ】オンリーワンカップ Only One Cup Esports Mode TH19 30v30 / Giveaway Time 3x Decision Dice🎉](https://youtu.be/EEttyGSqyQU) | PLACEBO CoC | war 30v30, non 5v5 |
