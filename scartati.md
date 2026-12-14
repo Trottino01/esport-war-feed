@@ -17,8 +17,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 |---|---|---|---|
 | 14/12 | [(NL/ENG) CoC / GoWiWi Is Back?! Golem Witch Squad in TH19 Ranked !discord #supercellcreator #143](https://youtu.be/xkVHnFkq0s8) | Spekkie | escluso da 'ranked' |
 | 14/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#22)](https://youtu.be/fHoPQ7hDPXA) | Franche | escluso da 'ranked' |
-| 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/daTvpIm2MmA) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/JH8iv9XIIoE) | Master Hat ~ Clash of Clans | escluso da 'farming' |
+| 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/daTvpIm2MmA) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 13/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/oGpp96SdCZ8) | RKx. Akash YT | escluso da 'farming' |
 | 13/12 | [TH19 Koth #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/n8e7nlVumBA) | Endurably gamic | escluso da 'koth' |
 | 13/12 | [TH19 KOTH // #kakashi #Clashofclans #coc](https://youtu.be/g9_9lhrG-aM) | Clash with kakashi | escluso da 'koth' |
