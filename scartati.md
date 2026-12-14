@@ -2,7 +2,7 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (5)
+## Parole esports nel titolo, ma scartati per altro (4)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -10,9 +10,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 08/12 | [【クラクラ】オンリーワンカップ Only One Cup Esports Mode TH19 30v30 / Giveaway Time 3x Decision Dice🎉](https://youtu.be/EEttyGSqyQU) | PLACEBO CoC | war 30v30, non 5v5 |
-| 06/12 | [🔥 TH15 vs TH19 LIVE ATTACKS! ⚔️ / E32 League / Clash of Clans LIVE 🏆](https://youtu.be/gr1osaCKF8U) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 
-## Esclusi da una parola di exclude_in_title (52)
+## Esclusi da una parola di exclude_in_title (45)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -61,15 +60,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Zulmiclasher](https://youtu.be/K_Hcb38Sfuo) | Zulmi Clasher | escluso da 'legend league' |
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
-| 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/--23pm4dpnw) | MaheshFF | escluso da 'th17 vs' |
-| 06/12 | [🔥 TH17 vs TH19 LIVE WAR! ⚔️ CWL Attacks & Epic Battles / Clash of Clans](https://youtu.be/HMK1ljJViOc) | MaheshFF | escluso da 'th17 vs' |
-| 06/12 | [TH19 KOTH Clash of Clans #clashofclans #clashofclanslive #coclivestream #coc](https://youtu.be/bj_VGGxyBiM) | Ansh_007 | escluso da 'koth' |
-| 06/12 | [TH19 Is Here With Queenskill 🔴// Base visits and Friendly war #clashofclans #shortsfeed](https://youtu.be/ecLgT3lbqMc) | QUEENSKILL | escluso da 'base visits' |
-| 06/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#21)](https://youtu.be/TOS2hSUcPLA) | Franche | escluso da 'ranked' |
-| 06/12 | [Legend League / Dec Day 6 / Lalo / Th19](https://youtu.be/uuNsV3krxug) | Ryuta Clash of Clans | escluso da 'legend league' |
-| 06/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/wWAm2QUnsHg) | Rj Gaming | escluso da 'base visits' |
 
-## Nessuna parola esports nel titolo (126)
+## Nessuna parola esports nel titolo (111)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -184,18 +176,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Clash of Clans 🔴Live Rank Push🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive](https://youtu.be/dwAtkbIIC5g) | Princess of CoC | nessuna parola esports nel titolo |
 | 07/12 | [Clash of Clans Live 🔴 CWL attacks🔥#ClashofClans #livestream #CoC #TH19#TH19attackstrategy #CoCLive](https://youtu.be/KSLAMNDQgv0) | Princess of CoC | nessuna parola esports nel titolo |
 | 07/12 | [BEST WAR CLAN CWL⚡️// #Kakashi #Clashofclans #coc](https://youtu.be/ghNWaIxdip0) | Clash with kakashi | nessuna parola esports nel titolo |
-| 06/12 | [🤯 EL EJÉRCITO que ESTÁ REVOLUCIONANDO LIGA LEYENDA: ESCUADRÓN TITÁNICO](https://youtu.be/8ccYEVuok00) | Style_coc | nessuna parola esports nel titolo |
-| 06/12 | [🔴Inikah TH19 ??](https://youtu.be/X0SDsalGk0c) | Jarwo Gaming | nessuna parola esports nel titolo |
-| 06/12 | [🔴 TH19 Legend III Rank Push LIVE With @ClashApprenticeOP !🏆/ Clash of Clans #Coclive #verticallive](https://youtu.be/YKkPh0EmWP0) | Clash Apprentice OP | nessuna parola esports nel titolo |
-| 06/12 | [🔴 LIVE! LEGEND 3 to LEGEND 2! YETI +KING! +40 Push! 😱](https://youtu.be/_ZNQkLppsuM) | DRAGON SLAYER YT | nessuna parola esports nel titolo |
-| 06/12 | [🔴 LIVE / TH19 Legend 1 Push with PEKKA + Electro Titan Spam!](https://youtu.be/ou30yO2fBjY) | Pol kolaya Gaming | nessuna parola esports nel titolo |
-| 06/12 | [🔴 CWL Day 4 / TH19 Grind #clashofclans #ccpartner @ClashChamps](https://youtu.be/DEr6X5MVx68) | Michael329 | nessuna parola esports nel titolo |
-| 06/12 | [🔥Th19 Legend 2 Hits🔥/ ft. @INDIANCLASHER_7 / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/ukAWKZzoDCY) | CLASHER PB | nessuna parola esports nel titolo |
-| 06/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/i-XvbgJu5dI) | Eagle | nessuna parola esports nel titolo |
-| 06/12 | [TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live](https://youtu.be/e_pnNSm7jcs) | Legend Mode COC | nessuna parola esports nel titolo |
-| 06/12 | [TERLALU OP! Strategi Balloon Ini Bikin Base TH 19 Rata Tanpa Ampun! / Clash of Clans](https://youtu.be/hceGMn6tK1k) | Aan Kancil | nessuna parola esports nel titolo |
-| 06/12 | [LIVE: CWL Day 3 / Champion II Clan War League / Clash of Clans TH19 with AlyyON](https://youtu.be/texXypt3Zic) | Alyy On | nessuna parola esports nel titolo |
-| 06/12 | [IN CHAMP CWL DAY-3 THESE BASES GIVES DEFENSE BEST TH19 BASES IN CWL ANTI META](https://youtu.be/MryCaRc_MsY) | Apex Gaming | nessuna parola esports nel titolo |
-| 06/12 | [FREE TH19 TOURNAMENT FOR REWARDS](https://youtu.be/CLQ_Rs92RC8) | MR PUNJABI YT COC | nessuna parola esports nel titolo |
-| 06/12 | [FREE TH19 TOURNAMENT FOR REWARDS](https://youtu.be/OCc9eo_SfNQ) | MR PUNJABI YT COC | nessuna parola esports nel titolo |
-| 06/12 | [Daily Giveaways Day:2, Short Stream with TH19 Grind #RushToMax and Yapping!](https://youtu.be/_tjae6fry_0) | Praby | nessuna parola esports nel titolo |
