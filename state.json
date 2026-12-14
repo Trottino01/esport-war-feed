@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-14T14:00:28Z",
   "th19 scrim|": "2026-12-14T14:15:27Z",
-  "th19 war|completed": "2026-12-14T13:45:24Z",
-  "th19|completed": "2026-12-14T13:45:24Z",
+  "th19 war|completed": "2026-12-14T16:45:23Z",
+  "th19|completed": "2026-12-14T16:45:23Z",
   "th19|live": "2026-12-14T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-14",
-  "used": 1308
+  "used": 1509
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -136,10 +136,22 @@
    "Princess of CoC",
    "nessuna parola esports nel titolo"
   ],
+  "5MNPqpu_F6o": [
+   "2026-12-14",
+   "🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! | Clash of Clans Tamil | NK GAMING LIVE",
+   "NK Gaming live ",
+   "nessuna parola esports nel titolo"
+  ],
   "5iJ7rcSQQ7U": [
    "2026-12-11",
    "😱 ROAD TO LEGEND 1! 🔥 TH19 LEGEND 2 ATTACKS! | COC LIVE",
    "PATLANisLIVE",
+   "nessuna parola esports nel titolo"
+  ],
+  "5nUMbkZotLE": [
+   "2026-12-14",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
    "nessuna parola esports nel titolo"
   ],
   "6jlV6_Sr0ag": [
@@ -904,6 +916,12 @@
    "NK Gaming live ",
    "nessuna parola esports nel titolo"
   ],
+  "nXWD75pvLHk": [
+   "2026-12-14",
+   "🏰 TH0 to TH19 Journey Start! Day-7 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
   "o3oRirRBOJA": [
    "2026-12-07",
    "🔴【Clash of Clans】RATAIN BASE TH 19 GUA = Dapat Hadiah!! (Live-750)",
@@ -1506,6 +1524,10 @@
    "2026-12-02",
    2
   ],
+  "5MNPqpu_F6o": [
+   "skip",
+   "2026-12-14"
+  ],
   "5S2AfR-ucS0": [
    "skip",
    "2026-12-02",
@@ -1539,6 +1561,10 @@
    "skip",
    "2026-12-11",
    2
+  ],
+  "5nUMbkZotLE": [
+   "skip",
+   "2026-12-14"
   ],
   "5wCglAPnRXU": [
    "old",
@@ -1986,6 +2012,10 @@
   "C8IFkZPUk0g": [
    "short",
    "2026-11-24"
+  ],
+  "C9nuJdzkmP0": [
+   "short",
+   "2026-12-14"
   ],
   "CAUZ3c6iJyg": [
    "skip",
@@ -3067,6 +3097,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "TCKCE0v2698": [
+   "short",
+   "2026-12-14"
   ],
   "TOS2hSUcPLA": [
    "skip",
@@ -4550,6 +4584,10 @@
   "nWS6NR7wKNs": [
    "posted",
    "2026-11-24"
+  ],
+  "nXWD75pvLHk": [
+   "skip",
+   "2026-12-14"
   ],
   "nZSB4gb5q8U": [
    "posted",

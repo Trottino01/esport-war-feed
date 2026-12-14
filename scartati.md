@@ -65,15 +65,18 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (120)
+## Nessuna parola esports nel titolo (123)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 14/12 | [🤯 ¡DE LOCOS! 🏆 +300 COPAS con el EJÉRCITO MÁS ROTO del META](https://youtu.be/PHgffquhC9I) | Style_coc | nessuna parola esports nel titolo |
 | 14/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/BcY-V30Plt4) | Salz Gaming | nessuna parola esports nel titolo |
 | 14/12 | [🔴 LIVE NOW! TH19 Update id sall habe 😱 New Troops, Epic Attacks & More! / Clash of Clans Live](https://youtu.be/1Y9gTIx_e0I) | Al Amin coc Tricks | nessuna parola esports nel titolo |
+| 14/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/5MNPqpu_F6o) | NK Gaming live | nessuna parola esports nel titolo |
+| 14/12 | [🏰 TH0 to TH19 Journey Start! Day-7 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/nXWD75pvLHk) | Anime SuperStar | nessuna parola esports nel titolo |
 | 14/12 | [⚔️ FRIENDLY WAR (TH19) 🏆 LEGEND 1 MODIFIER 🕑 8 AM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | nessuna parola esports nel titolo |
 | 14/12 | [TH19 User Paduka Attack Winter Hunt #ClashOfClans #SupercellCreator](https://youtu.be/PaNytCC5REs) | Clash Clip | nessuna parola esports nel titolo |
+| 14/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/5nUMbkZotLE) | Eagle | nessuna parola esports nel titolo |
 | 14/12 | [New TH19 Base Thủ Tốt Rank Huyền Thoại 2 Hiệu Quả Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/bvQKjZXd_5M) | Akari Gaming | nessuna parola esports nel titolo |
 | 14/12 | [META BARU TH 19 Blizzard Axe Balloon Squad](https://youtu.be/1C2sgULCpk0) | Ryuu Izuna | nessuna parola esports nel titolo |
 | 14/12 | [BLIZARD🔥 KE SATH ATTACK 🔴 LIVE / CLASH OF CLANS / TH19 GAMEPLAY 🔥#ClashofClans #Livestream #blizard](https://youtu.be/5AwShFU_lb8) | Princess of CoC | nessuna parola esports nel titolo |
