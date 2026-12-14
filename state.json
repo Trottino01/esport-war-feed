@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-14T17:00:25Z",
   "th19 scrim|": "2026-12-14T17:15:26Z",
-  "th19 war|completed": "2026-12-14T16:45:23Z",
-  "th19|completed": "2026-12-14T16:45:23Z",
+  "th19 war|completed": "2026-12-14T19:45:26Z",
+  "th19|completed": "2026-12-14T19:45:26Z",
   "th19|live": "2026-12-14T17:00:25Z"
  },
  "quota": {
   "day": "2026-12-14",
-  "used": 1811
+  "used": 2012
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -724,6 +724,12 @@
    "Apex Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "cxzP6aVXsFQ": [
+   "2026-12-14",
+   "🔴|LIVE| TH19 ATTACK CHALLENGE LIVE 🔥 | Friendly Challenges & Crazy 3 Stars! | Gaurav Gamer",
+   "GAURAV GAMER",
+   "nessuna parola esports nel titolo"
+  ],
   "dBm43D984XY": [
    "2026-12-08",
    "🔴LIVE: Đại Chiến TH19 War 🥰Giao Lưu Clash of Clans",
@@ -903,6 +909,12 @@
    "KOTH TH19 LIVE STREAM & BASE VISIT #clashofclans  #livestream #townhall19",
    "GEET NEGI",
    "escluso da 'koth'"
+  ],
+  "mMQ_z9ByF48": [
+   "2026-12-14",
+   "Unlimited Loot! Best Farming Strategy! E-Drag Farming & Maxing TH19 Walls Live",
+   "PHASE GAMING",
+   "escluso da 'farming'"
   ],
   "mUDAdVbtSko": [
    "2026-12-14",
@@ -3911,6 +3923,10 @@
    "2026-12-12",
    2
   ],
+  "cxzP6aVXsFQ": [
+   "skip",
+   "2026-12-14"
+  ],
   "d4HKS0Pxt8E": [
    "short",
    "2026-12-02"
@@ -4535,6 +4551,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "mMQ_z9ByF48": [
+   "skip",
+   "2026-12-14"
   ],
   "mMmaCG_IaS4": [
    "skip",
