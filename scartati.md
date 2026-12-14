@@ -65,12 +65,16 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (115)
+## Nessuna parola esports nel titolo (119)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 14/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/BcY-V30Plt4) | Salz Gaming | nessuna parola esports nel titolo |
 | 14/12 | [🔴 LIVE NOW! TH19 Update id sall habe 😱 New Troops, Epic Attacks & More! / Clash of Clans Live](https://youtu.be/1Y9gTIx_e0I) | Al Amin coc Tricks | nessuna parola esports nel titolo |
+| 14/12 | [⚔️ FRIENDLY WAR (TH19) 🏆 LEGEND 1 MODIFIER 🕑 8 AM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | nessuna parola esports nel titolo |
+| 14/12 | [TH19 User Paduka Attack Winter Hunt #ClashOfClans #SupercellCreator](https://youtu.be/PaNytCC5REs) | Clash Clip | nessuna parola esports nel titolo |
+| 14/12 | [New TH19 Base Thủ Tốt Rank Huyền Thoại 2 Hiệu Quả Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/bvQKjZXd_5M) | Akari Gaming | nessuna parola esports nel titolo |
+| 14/12 | [META BARU TH 19 Blizzard Axe Balloon Squad](https://youtu.be/1C2sgULCpk0) | Ryuu Izuna | nessuna parola esports nel titolo |
 | 14/12 | [BLIZARD🔥 KE SATH ATTACK 🔴 LIVE / CLASH OF CLANS / TH19 GAMEPLAY 🔥#ClashofClans #Livestream #blizard](https://youtu.be/5AwShFU_lb8) | Princess of CoC | nessuna parola esports nel titolo |
 | 14/12 | [Ataques en WAR Y Probando Nuevo Ejercito en TH19 - CLASH OF CLANS](https://youtu.be/6jlV6_Sr0ag) | Aguilar355 - Clash Of Clans | nessuna parola esports nel titolo |
 | 13/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ZRsEx5v4QY4) | Salz Gaming | nessuna parola esports nel titolo |
