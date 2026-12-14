@@ -65,10 +65,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (119)
+## Nessuna parola esports nel titolo (120)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 14/12 | [🤯 ¡DE LOCOS! 🏆 +300 COPAS con el EJÉRCITO MÁS ROTO del META](https://youtu.be/PHgffquhC9I) | Style_coc | nessuna parola esports nel titolo |
 | 14/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/BcY-V30Plt4) | Salz Gaming | nessuna parola esports nel titolo |
 | 14/12 | [🔴 LIVE NOW! TH19 Update id sall habe 😱 New Troops, Epic Attacks & More! / Clash of Clans Live](https://youtu.be/1Y9gTIx_e0I) | Al Amin coc Tricks | nessuna parola esports nel titolo |
 | 14/12 | [⚔️ FRIENDLY WAR (TH19) 🏆 LEGEND 1 MODIFIER 🕑 8 AM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | nessuna parola esports nel titolo |
