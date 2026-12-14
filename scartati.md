@@ -61,10 +61,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (111)
+## Nessuna parola esports nel titolo (112)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 14/12 | [Ataques en WAR Y Probando Nuevo Ejercito en TH19 - CLASH OF CLANS](https://youtu.be/6jlV6_Sr0ag) | Aguilar355 - Clash Of Clans | nessuna parola esports nel titolo |
 | 13/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ZRsEx5v4QY4) | Salz Gaming | nessuna parola esports nel titolo |
 | 13/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ca9wjPzZjbQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 13/12 | [🔴LIVE - MANGO TOURNAMENT FINALS DAY 2 ( FACE CAM ON ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/Luab0DYHLjg) | Geka 25 | nessuna parola esports nel titolo |
