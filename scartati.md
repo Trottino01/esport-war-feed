@@ -2,12 +2,13 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (6)
+## Parole esports nel titolo, ma scartati per altro (7)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/mUDAdVbtSko) | Hydra ziya Gaming | war 10v10, non 5v5 |
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/ryFH1gt4-z8) | Hydra ziya Gaming | war 10v10, non 5v5 |
+| 14/12 | [⚔️Team Itzu vs Teram Carbon Show Match 🕒12 PM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | solo 'vs' nel titolo e nessun TH19 scritto |
 | 13/12 | [🎂 ESPECIAL 6° ANIVERSARIO del CANAL: +140 REGALOS y SORTEOS / GUERRA 50vs50 + MINITORNEO 50$ de TH19](https://youtu.be/_9gTD442WIw) | Style_coc | war 50v50, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
@@ -67,7 +68,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (125)
+## Nessuna parola esports nel titolo (124)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -78,7 +79,6 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 14/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/5MNPqpu_F6o) | NK Gaming live | nessuna parola esports nel titolo |
 | 14/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/FxShsayBQNQ) | NK Gaming live | nessuna parola esports nel titolo |
 | 14/12 | [🏰 TH0 to TH19 Journey Start! Day-7 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/nXWD75pvLHk) | Anime SuperStar | nessuna parola esports nel titolo |
-| 14/12 | [⚔️ FRIENDLY WAR (TH19) 🏆 LEGEND 1 MODIFIER 🕑 8 AM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | nessuna parola esports nel titolo |
 | 14/12 | [TH19 User Paduka Attack Winter Hunt #ClashOfClans #SupercellCreator](https://youtu.be/PaNytCC5REs) | Clash Clip | nessuna parola esports nel titolo |
 | 14/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/5nUMbkZotLE) | Eagle | nessuna parola esports nel titolo |
 | 14/12 | [New TH19 Base Thủ Tốt Rank Huyền Thoại 2 Hiệu Quả Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/bvQKjZXd_5M) | Akari Gaming | nessuna parola esports nel titolo |
