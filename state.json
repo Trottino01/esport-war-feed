@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-14T13:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-14T14:00:28Z",
+  "th19 esports|": "2026-12-14T17:00:25Z",
   "th19 scrim|": "2026-12-14T14:15:27Z",
   "th19 war|completed": "2026-12-14T16:45:23Z",
   "th19|completed": "2026-12-14T16:45:23Z",
-  "th19|live": "2026-12-14T14:00:28Z"
+  "th19|live": "2026-12-14T17:00:25Z"
  },
  "quota": {
   "day": "2026-12-14",
-  "used": 1509
+  "used": 1710
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -352,6 +352,12 @@
    "Michael329",
    "nessuna parola esports nel titolo"
   ],
+  "FxShsayBQNQ": [
+   "2026-12-14",
+   "🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! | Clash of Clans Tamil | NK GAMING LIVE",
+   "NK Gaming live ",
+   "nessuna parola esports nel titolo"
+  ],
   "GLjZD7Ms4XY": [
    "2026-12-08",
    "CWL ATTACKS  AND TH19 BASE VISITS   #clashofclanslive #clashofclansbasevisiting #brawlstars",
@@ -488,6 +494,12 @@
    "2026-12-09",
    "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
    "Salz Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "QT_aa-17gCA": [
+   "2026-12-14",
+   "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
+   "Tamil Clash Legends",
    "nessuna parola esports nel titolo"
   ],
   "Qr_FHjFPFSo": [
@@ -892,6 +904,12 @@
    "GEET NEGI",
    "escluso da 'koth'"
   ],
+  "mUDAdVbtSko": [
+   "2026-12-14",
+   "🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B | TH19 vs TH19 | CLASH OF CLANS LIV",
+   "Hydra ziya Gaming ",
+   "war 10v10, non 5v5"
+  ],
   "mpdvfmLRVm4": [
    "2026-12-12",
    "TH19 LEGEND LIVE ATTACKS🔥| Official Stream | #ClashRoyale #FightTheHolidaySpirit",
@@ -999,6 +1017,12 @@
    "🔴TH19 KOTH | GINGERBREAD SCENERY As Prize!!",
    "TheBella",
    "escluso da 'koth'"
+  ],
+  "ryFH1gt4-z8": [
+   "2026-12-14",
+   "🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B | TH19 vs TH19 | CLASH OF CLANS LIV",
+   "Hydra ziya Gaming ",
+   "war 10v10, non 5v5"
   ],
   "sC5BuSQwoZI": [
    "2026-12-08",
@@ -2281,6 +2305,10 @@
    "2026-12-10",
    2
   ],
+  "FxShsayBQNQ": [
+   "skip",
+   "2026-12-14"
+  ],
   "G0yRHBYG-4w": [
    "skip",
    "2026-12-02",
@@ -2953,6 +2981,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "QT_aa-17gCA": [
+   "skip",
+   "2026-12-14"
   ],
   "QXRR6kQzCSg": [
    "posted",
@@ -4515,6 +4547,10 @@
    "posted",
    "2026-12-02"
   ],
+  "mUDAdVbtSko": [
+   "skip",
+   "2026-12-14"
+  ],
   "mWQXb4u1iJo": [
    "skip",
    "2026-12-02",
@@ -4895,6 +4931,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "ryFH1gt4-z8": [
+   "skip",
+   "2026-12-14"
   ],
   "rz-M9MbmANE": [
    "posted",
@@ -5407,6 +5447,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "yoYxEwvIYYM": [
+   "posted",
+   "2026-12-14"
   ],
   "ytFS8spoc0c": [
    "skip",
