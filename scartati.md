@@ -11,13 +11,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 08/12 | [【クラクラ】オンリーワンカップ Only One Cup Esports Mode TH19 30v30 / Giveaway Time 3x Decision Dice🎉](https://youtu.be/EEttyGSqyQU) | PLACEBO CoC | war 30v30, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (48)
+## Esclusi da una parola di exclude_in_title (49)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 14/12 | [(NL/ENG) CoC / GoWiWi Is Back?! Golem Witch Squad in TH19 Ranked !discord #supercellcreator #143](https://youtu.be/xkVHnFkq0s8) | Spekkie | escluso da 'ranked' |
 | 14/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#22)](https://youtu.be/fHoPQ7hDPXA) | Franche | escluso da 'ranked' |
 | 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/daTvpIm2MmA) | Master Hat ~ Clash of Clans | escluso da 'farming' |
+| 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/JH8iv9XIIoE) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 13/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/oGpp96SdCZ8) | RKx. Akash YT | escluso da 'farming' |
 | 13/12 | [TH19 Koth #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/n8e7nlVumBA) | Endurably gamic | escluso da 'koth' |
 | 13/12 | [TH19 KOTH // #kakashi #Clashofclans #coc](https://youtu.be/g9_9lhrG-aM) | Clash with kakashi | escluso da 'koth' |
@@ -64,11 +65,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 07/12 | [Super Bowlers DESTROYING TH19 in Legend League I & Esports 🔥 / Clash of Clans / Clasher-Rio](https://youtu.be/vQzFBAu0FnI) | Clash with Rio | escluso da 'legend league' |
 | 07/12 | [FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans #livestream #townhall19](https://youtu.be/oILw0JaCiLc) | GEET NEGI | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (113)
+## Nessuna parola esports nel titolo (114)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 14/12 | [🔴 LIVE NOW! TH19 Update id sall habe 😱 New Troops, Epic Attacks & More! / Clash of Clans Live](https://youtu.be/1Y9gTIx_e0I) | Al Amin coc Tricks | nessuna parola esports nel titolo |
+| 14/12 | [BLIZARD🔥 KE SATH ATTACK 🔴 LIVE / CLASH OF CLANS / TH19 GAMEPLAY 🔥#ClashofClans #Livestream #blizard](https://youtu.be/5AwShFU_lb8) | Princess of CoC | nessuna parola esports nel titolo |
 | 14/12 | [Ataques en WAR Y Probando Nuevo Ejercito en TH19 - CLASH OF CLANS](https://youtu.be/6jlV6_Sr0ag) | Aguilar355 - Clash Of Clans | nessuna parola esports nel titolo |
 | 13/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ZRsEx5v4QY4) | Salz Gaming | nessuna parola esports nel titolo |
 | 13/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ca9wjPzZjbQ) | Salz Gaming | nessuna parola esports nel titolo |

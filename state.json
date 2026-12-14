@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-14T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-14T08:00:24Z",
+  "th19 esports|": "2026-12-14T11:00:28Z",
   "th19 scrim|": "2026-12-14T08:15:24Z",
   "th19 war|completed": "2026-12-14T10:45:24Z",
   "th19|completed": "2026-12-14T10:45:24Z",
-  "th19|live": "2026-12-14T08:00:24Z"
+  "th19|live": "2026-12-14T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-14",
-  "used": 502
+  "used": 703
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -122,6 +122,12 @@
    "2026-12-08",
    "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
    "Eagle ",
+   "nessuna parola esports nel titolo"
+  ],
+  "5AwShFU_lb8": [
+   "2026-12-14",
+   "BLIZARD🔥 KE SATH ATTACK 🔴 LIVE | CLASH OF CLANS | TH19 GAMEPLAY 🔥#ClashofClans #Livestream #blizard",
+   "Princess of CoC",
    "nessuna parola esports nel titolo"
   ],
   "5iJ7rcSQQ7U": [
@@ -357,6 +363,12 @@
    "【クラクラ】Mango Tournament Final Stage DAY2 日本語配信 Player's Cams On📸| clash of clans",
    "PLACEBO CoC",
    "nessuna parola esports nel titolo"
+  ],
+  "JH8iv9XIIoE": [
+   "2026-12-14",
+   "Farming in Clash of Clans at TH19",
+   "Master Hat ~ Clash of Clans",
+   "escluso da 'farming'"
   ],
   "JJtZ_xadch4": [
    "2026-12-07",
@@ -1430,6 +1442,10 @@
    "posted",
    "2026-12-02"
   ],
+  "5AwShFU_lb8": [
+   "skip",
+   "2026-12-14"
+  ],
   "5ERWNeO6XIc": [
    "posted",
    "2026-12-02"
@@ -2410,6 +2426,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "JH8iv9XIIoE": [
+   "skip",
+   "2026-12-14"
   ],
   "JJtZ_xadch4": [
    "skip",
