@@ -11,10 +11,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 08/12 | [【クラクラ】オンリーワンカップ Only One Cup Esports Mode TH19 30v30 / Giveaway Time 3x Decision Dice🎉](https://youtu.be/EEttyGSqyQU) | PLACEBO CoC | war 30v30, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (45)
+## Esclusi da una parola di exclude_in_title (46)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 14/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#22)](https://youtu.be/fHoPQ7hDPXA) | Franche | escluso da 'ranked' |
 | 13/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/oGpp96SdCZ8) | RKx. Akash YT | escluso da 'farming' |
 | 13/12 | [TH19 Koth #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/n8e7nlVumBA) | Endurably gamic | escluso da 'koth' |
 | 13/12 | [TH19 KOTH // #kakashi #Clashofclans #coc](https://youtu.be/g9_9lhrG-aM) | Clash with kakashi | escluso da 'koth' |
