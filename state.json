@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-15T02:00:26Z",
   "th19 scrim|": "2026-12-15T02:15:23Z",
-  "th19 war|completed": "2026-12-15T01:45:25Z",
-  "th19|completed": "2026-12-15T01:45:25Z",
+  "th19 war|completed": "2026-12-15T04:45:24Z",
+  "th19|completed": "2026-12-15T04:45:24Z",
   "th19|live": "2026-12-15T02:00:26Z"
  },
  "quota": {
   "day": "2026-12-14",
-  "used": 3316
+  "used": 3517
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -518,6 +518,12 @@
    "2026-12-13",
    "🔴 TH19 and Medal Event Grind / War Hits #clashofclans #ccpartner @ClashChamps",
    "Michael329",
+   "nessuna parola esports nel titolo"
+  ],
+  "TVxIXA9ciOo": [
+   "2026-12-15",
+   "LIVE 🔴 Clash of Clans Live War Attack 🔥 TH18 & TH19 3 Star Gameplay",
+   "only gaming 24hours",
    "nessuna parola esports nel titolo"
   ],
   "TXODMDNZdIU": [
@@ -3039,6 +3045,10 @@
   "TSp2V0GPs3M": [
    "posted",
    "2026-12-02"
+  ],
+  "TVxIXA9ciOo": [
+   "skip",
+   "2026-12-15"
   ],
   "TWpuGV3UdG8": [
    "short",
