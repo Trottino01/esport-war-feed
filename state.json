@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-15T01:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-14T23:00:24Z",
+  "th19 esports|": "2026-12-15T02:00:26Z",
   "th19 scrim|": "2026-12-14T23:15:31Z",
   "th19 war|completed": "2026-12-15T01:45:25Z",
   "th19|completed": "2026-12-15T01:45:25Z",
-  "th19|live": "2026-12-14T23:00:24Z"
+  "th19|live": "2026-12-15T02:00:26Z"
  },
  "quota": {
   "day": "2026-12-14",
-  "used": 3015
+  "used": 3216
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -909,6 +909,12 @@
    "🔴TH19 KOTH | GINGERBREAD SCENERY As Prize!!",
    "TheBella",
    "escluso da 'koth'"
+  ],
+  "rpSWhiDyCmk": [
+   "2026-12-15",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
+   "nessuna parola esports nel titolo"
   ],
   "ryFH1gt4-z8": [
    "2026-12-14",
@@ -3162,6 +3168,10 @@
    "2026-12-10",
    2
   ],
+  "VCRIX_UZwjQ": [
+   "short",
+   "2026-12-15"
+  ],
   "VDP6DCf4sJE": [
    "posted",
    "2026-12-02"
@@ -4817,6 +4827,10 @@
   "rmz4ICaOtM8": [
    "posted",
    "2026-11-28"
+  ],
+  "rpSWhiDyCmk": [
+   "skip",
+   "2026-12-15"
   ],
   "rplfVDKtJMI": [
    "posted",
