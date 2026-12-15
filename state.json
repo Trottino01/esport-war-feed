@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-15T19:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-15T17:00:24Z",
+  "th19 esports|": "2026-12-15T20:00:25Z",
   "th19 scrim|": "2026-12-15T17:15:24Z",
   "th19 war|completed": "2026-12-15T19:45:23Z",
   "th19|completed": "2026-12-15T19:45:23Z",
-  "th19|live": "2026-12-15T17:00:24Z"
+  "th19|live": "2026-12-15T20:00:25Z"
  },
  "quota": {
   "day": "2026-12-15",
-  "used": 2014
+  "used": 2215
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -201,6 +201,12 @@
    "🔴 CLASH OF CLANS BASE VISIT WITH @Clashapprenticeop #clashofclans  #verticallivestream #supercell",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "8qG751pvMyU": [
+   "2026-12-15",
+   "🔴 TH19 Farming Live 🔥 | Massive Loot & Resource Farming | Clash of Clans Live | Rkx.AkashYT",
+   "RKx. Akash YT",
+   "escluso da 'farming'"
   ],
   "8sd-3j86S4k": [
    "2026-12-13",
@@ -501,6 +507,12 @@
    "TH19 User Paduka Attack Winter Hunt #ClashOfClans #SupercellCreator",
    "Clash Clip",
    "nessuna parola esports nel titolo"
+  ],
+  "PpoPYXHbmys": [
+   "2026-12-15",
+   "Koth Th19 | Prize- Finals spot | Master Tushar #clashofclans #coc",
+   "Master Tushar",
+   "escluso da 'koth'"
   ],
   "QL0wUKQG64A": [
    "2026-12-09",
@@ -1749,6 +1761,10 @@
    "2026-12-03",
    2
   ],
+  "8qG751pvMyU": [
+   "skip",
+   "2026-12-15"
+  ],
   "8sd-3j86S4k": [
    "skip",
    "2026-12-13",
@@ -2948,6 +2964,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "PpoPYXHbmys": [
+   "skip",
+   "2026-12-15"
   ],
   "Ptr22wnsLWM": [
    "short",

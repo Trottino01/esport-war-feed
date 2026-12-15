@@ -14,12 +14,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 08/12 | [【クラクラ】オンリーワンカップ Only One Cup Esports Mode TH19 30v30 / Giveaway Time 3x Decision Dice🎉](https://youtu.be/EEttyGSqyQU) | PLACEBO CoC | war 30v30, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (42)
+## Esclusi da una parola di exclude_in_title (44)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/8qG751pvMyU) | RKx. Akash YT | escluso da 'farming' |
 | 15/12 | [🔴 LIVE TH19 Attack With BASE VISIT! 🏰 Drop Your Player Tag / Clash of Clans @ClashApprenticeOP](https://youtu.be/DMQ6N77QAhw) | Clash Apprentice OP | escluso da 'base visit' |
 | 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
+| 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
 | 14/12 | [(NL/ENG) CoC / GoWiWi Is Back?! Golem Witch Squad in TH19 Ranked !discord #supercellcreator #143](https://youtu.be/xkVHnFkq0s8) | Spekkie | escluso da 'ranked' |
 | 14/12 | [Unlimited Loot! Best Farming Strategy! E-Drag Farming & Maxing TH19 Walls Live](https://youtu.be/mMQ_z9ByF48) | PHASE GAMING | escluso da 'farming' |
 | 14/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#22)](https://youtu.be/fHoPQ7hDPXA) | Franche | escluso da 'ranked' |
