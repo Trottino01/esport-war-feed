@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-15T19:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-15T20:00:25Z",
+  "th19 esports|": "2026-12-15T23:00:24Z",
   "th19 scrim|": "2026-12-15T20:15:32Z",
   "th19 war|completed": "2026-12-15T22:45:23Z",
   "th19|completed": "2026-12-15T22:45:23Z",
-  "th19|live": "2026-12-15T20:00:25Z"
+  "th19|live": "2026-12-15T23:00:24Z"
  },
  "quota": {
   "day": "2026-12-15",
-  "used": 2516
+  "used": 2717
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -435,6 +435,12 @@
    "TH19 L1,L2 and L3 Attacks LIVE - Clash of Clans Live",
    "Legend Mode COC",
    "nessuna parola esports nel titolo"
+  ],
+  "JYf-9mZHjlk": [
+   "2026-12-15",
+   "🔴 TH19 Farming Live 🔥 | Massive Loot & Resource Farming | Clash of Clans Live | Rkx.AkashYT",
+   "RKx. Akash YT",
+   "escluso da 'farming'"
   ],
   "JqHPCZSiqpE": [
    "2026-12-10",
@@ -2579,6 +2585,10 @@
    "2026-12-12",
    2
   ],
+  "JYf-9mZHjlk": [
+   "skip",
+   "2026-12-15"
+  ],
   "JciH1K5YVJQ": [
    "short",
    "2026-12-01"
@@ -2785,6 +2795,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "MljdFK4bAcY": [
+   "short",
+   "2026-12-15"
   ],
   "MryCaRc_MsY": [
    "skip",
