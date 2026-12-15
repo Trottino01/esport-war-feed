@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-15T07:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-15T05:00:38Z",
+  "th19 esports|": "2026-12-15T08:00:22Z",
   "th19 scrim|": "2026-12-15T05:15:23Z",
   "th19 war|completed": "2026-12-15T07:45:23Z",
   "th19|completed": "2026-12-15T07:45:23Z",
-  "th19|live": "2026-12-15T05:00:38Z"
+  "th19|live": "2026-12-15T08:00:22Z"
  },
  "quota": {
-  "day": "2026-12-14",
-  "used": 4019
+  "day": "2026-12-15",
+  "used": 201
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -885,6 +885,12 @@
    "TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.",
    "Bengaluru Tamilan Gaming",
    "war 3v3, non 5v5"
+  ],
+  "oo1rM8hK0cc": [
+   "2026-12-15",
+   "The ONLY Army You Need at TH19… It's Ridiculously EASY!",
+   "Aky16 Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "oyGQHPa5gDw": [
    "2026-12-09",
@@ -4642,6 +4648,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "oo1rM8hK0cc": [
+   "skip",
+   "2026-12-15"
   ],
   "osaQwuF0_tk": [
    "skip",
