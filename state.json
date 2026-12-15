@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-15T07:00:23Z",
+ "last_recheck": "2026-12-15T13:00:26Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-15T11:00:30Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-15",
-  "used": 804
+  "used": 806
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -675,6 +675,12 @@
    "live stream th19 base visit clash of clans 06/12/2026",
    "JB grg",
    "escluso da 'base visit'"
+  ],
+  "aySLNZB84-U": [
+   "2026-12-15",
+   "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
+   "Salz Gaming",
+   "nessuna parola esports nel titolo"
   ],
   "bvQKjZXd_5M": [
    "2026-12-14",
@@ -2071,7 +2077,7 @@
   "DMQ6N77QAhw": [
    "skip",
    "2026-12-15",
-   1
+   2
   ],
   "DP0--skhcSg": [
    "skip",
@@ -2719,7 +2725,7 @@
   "NPyx9YGlrTo": [
    "skip",
    "2026-12-15",
-   1
+   2
   ],
   "NS0usmzse4A": [
    "skip",
@@ -2962,7 +2968,8 @@
   ],
   "RXnDDgf3Ljg": [
    "skip",
-   "2026-12-15"
+   "2026-12-15",
+   1
   ],
   "RYCZkLKMO2E": [
    "skip",
@@ -3081,7 +3088,7 @@
   "TVxIXA9ciOo": [
    "skip",
    "2026-12-15",
-   1
+   2
   ],
   "TWpuGV3UdG8": [
    "short",
@@ -3707,6 +3714,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "aySLNZB84-U": [
+   "skip",
+   "2026-12-15"
   ],
   "azUy6Ej0d4s": [
    "posted",
@@ -4669,7 +4680,8 @@
   ],
   "oo1rM8hK0cc": [
    "skip",
-   "2026-12-15"
+   "2026-12-15",
+   1
   ],
   "osaQwuF0_tk": [
    "skip",
@@ -4882,7 +4894,7 @@
   "rpSWhiDyCmk": [
    "skip",
    "2026-12-15",
-   1
+   2
   ],
   "rplfVDKtJMI": [
    "posted",
