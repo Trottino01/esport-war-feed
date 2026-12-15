@@ -59,10 +59,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/GLjZD7Ms4XY) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [AKU MENCOBA GAME YANG VIRAL BANGET!!! CLASH OF CLANS!!! BELAJAR ATTACK TH19 #clashofclans #shorts](https://youtu.be/Uu5xvyyHUds) | Grest Riyadi | escluso da '#shorts' |
 
-## Nessuna parola esports nel titolo (111)
+## Nessuna parola esports nel titolo (112)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 15/12 | [🔥 TH19 LIVE WAR ATTACK 🇧🇩 / Clash of Clans / Epic 3 Star Attack!](https://youtu.be/NPyx9YGlrTo) | Game Club BD | nessuna parola esports nel titolo |
 | 14/12 | [🤯 ¡DE LOCOS! 🏆 +300 COPAS con el EJÉRCITO MÁS ROTO del META](https://youtu.be/PHgffquhC9I) | Style_coc | nessuna parola esports nel titolo |
 | 14/12 | [🔴/LIVE/ TH19 ATTACK CHALLENGE LIVE 🔥 / Friendly Challenges & Crazy 3 Stars! / Gaurav Gamer](https://youtu.be/cxzP6aVXsFQ) | GAURAV GAMER | nessuna parola esports nel titolo |
 | 14/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/BcY-V30Plt4) | Salz Gaming | nessuna parola esports nel titolo |
