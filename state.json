@@ -60,14 +60,14 @@
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-15T17:00:24Z",
-  "th19 scrim|": "2026-12-15T14:15:26Z",
+  "th19 scrim|": "2026-12-15T17:15:24Z",
   "th19 war|completed": "2026-12-15T16:45:26Z",
   "th19|completed": "2026-12-15T16:45:26Z",
   "th19|live": "2026-12-15T17:00:24Z"
  },
  "quota": {
   "day": "2026-12-15",
-  "used": 1711
+  "used": 1812
  },
  "rejected": {
   "-XE2lmFky84": [
@@ -843,6 +843,12 @@
    "Clash of Clans CRAFT EVENT🔴LIVE | CLASH OF CLANS | TH19 GAMEPLAY 🔥#ClashofClans #Livestream #Blizard",
    "Princess of CoC",
    "nessuna parola esports nel titolo"
+  ],
+  "k57vMeBYODA": [
+   "2026-12-15",
+   "TH19 KOTH // #Kakashi #Clashofclans #coc",
+   "Clash with kakashi",
+   "escluso da 'koth'"
   ],
   "kqt6WWDVsis": [
    "2026-12-08",
@@ -4425,6 +4431,10 @@
   "k21PEYPqvek": [
    "posted",
    "2026-12-02"
+  ],
+  "k57vMeBYODA": [
+   "skip",
+   "2026-12-15"
   ],
   "k5jDyC1_BA8": [
    "skip",
