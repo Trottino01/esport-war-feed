@@ -60,11 +60,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 08/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/GLjZD7Ms4XY) | Rj Gaming | escluso da 'base visits' |
 | 08/12 | [AKU MENCOBA GAME YANG VIRAL BANGET!!! CLASH OF CLANS!!! BELAJAR ATTACK TH19 #clashofclans #shorts](https://youtu.be/Uu5xvyyHUds) | Grest Riyadi | escluso da '#shorts' |
 
-## Nessuna parola esports nel titolo (115)
+## Nessuna parola esports nel titolo (116)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 15/12 | [🔥 TH19 LIVE WAR ATTACK 🇧🇩 / Clash of Clans / Epic 3 Star Attack!](https://youtu.be/NPyx9YGlrTo) | Game Club BD | nessuna parola esports nel titolo |
+| 15/12 | [【クラクラ】その呪文、デュークに使いすぎてない!?フレイムブロワーでバルーンスクワッド全壊を狙おう!! Flame Blower Loon Squad Strategy!!#clashofclans](https://youtu.be/RXnDDgf3Ljg) | PLACEBO CoC | nessuna parola esports nel titolo |
 | 15/12 | [The ONLY Army You Need at TH19… It's Ridiculously EASY!](https://youtu.be/oo1rM8hK0cc) | Aky16 Gaming | nessuna parola esports nel titolo |
 | 15/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/rpSWhiDyCmk) | Eagle | nessuna parola esports nel titolo |
 | 15/12 | [LIVE 🔴 Clash of Clans Live War Attack 🔥 TH18 & TH19 3 Star Gameplay](https://youtu.be/TVxIXA9ciOo) | only gaming 24hours | nessuna parola esports nel titolo |
