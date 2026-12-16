@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-16T13:00:25Z",
+ "last_recheck": "2026-12-16T19:00:30Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-16T17:00:25Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 1808
+  "used": 1809
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -164,12 +164,6 @@
    "2026-12-12",
    "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
    "Tamil Clash Legends",
-   "nessuna parola esports nel titolo"
-  ],
-  "6t6J0aFViqo": [
-   "2026-12-16",
-   "Hybrid IS BACK With The NEW Legendary Equipment!",
-   "Ace Esports",
    "nessuna parola esports nel titolo"
   ],
   "7IOEoxH6T9I": [
@@ -456,9 +450,9 @@
   ],
   "MqwPmdjvO-E": [
    "2026-12-16",
-   "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
+   "🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans",
    "Salz Gaming",
-   "nessuna parola esports nel titolo"
+   "solo 'vs' nel titolo e nessun TH19 scritto"
   ],
   "NPyx9YGlrTo": [
    "2026-12-15",
@@ -1219,7 +1213,8 @@
   ],
   "1EQ27aywxSU": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "1OxpSTgm7js": [
    "skip",
@@ -1603,7 +1598,7 @@
    2
   ],
   "6t6J0aFViqo": [
-   "skip",
+   "posted",
    "2026-12-16"
   ],
   "6yiDzgO7mxw": [
@@ -2195,7 +2190,8 @@
   ],
   "EHkWL65-DU8": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "EJUondPi9Tg": [
    "posted",
@@ -2306,7 +2302,8 @@
   ],
   "GDbm9IE7bDc": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "GLZSp7hiOnw": [
    "short",
@@ -2383,7 +2380,8 @@
   ],
   "HA_9pTSEDbg": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "HE9o9ZOySRQ": [
    "posted",
@@ -2785,7 +2783,8 @@
   ],
   "MqwPmdjvO-E": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "MryCaRc_MsY": [
    "skip",
@@ -3229,7 +3228,8 @@
   ],
   "Tl0zCQE4CF0": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "TlVvtz-7FDI": [
    "short",
@@ -3599,7 +3599,8 @@
   ],
   "Z28FfOkgSqE": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "Z2ZO0v6nhdo": [
    "skip",
@@ -4427,7 +4428,8 @@
   ],
   "iPAmeyuSPx8": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "iQ8oc7GdNUg": [
    "posted",
@@ -4687,7 +4689,8 @@
   ],
   "mSFhdNk0Qd0": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "mUDAdVbtSko": [
    "skip",
@@ -4842,7 +4845,8 @@
   ],
   "ofOs-qzjNoA": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "ohZMWtZUde4": [
    "skip",
@@ -5152,7 +5156,8 @@
   ],
   "szZe9WyPJCA": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "t0-ZveAZmak": [
    "short",
