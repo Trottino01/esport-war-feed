@@ -57,12 +57,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/l3PqLVl46Po) | Rj Gaming | escluso da 'base visits' |
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/u-JonRrhJnQ) | Rj Gaming | escluso da 'base visits' |
 
-## Nessuna parola esports nel titolo (119)
+## Nessuna parola esports nel titolo (121)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 16/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | nessuna parola esports nel titolo |
+| 16/12 | [🔴LIVE - JSWFY, ALL RIGHT, TEAMFLEX, TJN REBORN - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/1EQ27aywxSU) | Geka 25 | nessuna parola esports nel titolo |
 | 16/12 | [💀 L2 BASES WON'T SURVIVE THIS?! 😱 TH19 ATTACK PRACTICE LIVE!](https://youtu.be/Tl0zCQE4CF0) | PATLANisLIVE | nessuna parola esports nel titolo |
+| 16/12 | [🏰 TH0 to TH19 Journey Start! Day-9 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/ofOs-qzjNoA) | Anime SuperStar | nessuna parola esports nel titolo |
 | 16/12 | [Hàng Loạt Tiểu Đội Cho Super Bowler Càn Nát Nhà TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/DsXmWIUaDhI) | Akari Gaming | nessuna parola esports nel titolo |
 | 16/12 | [Hybrid IS BACK With The NEW Legendary Equipment!](https://youtu.be/6t6J0aFViqo) | Ace Esports | nessuna parola esports nel titolo |
 | 15/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/aySLNZB84-U) | Salz Gaming | nessuna parola esports nel titolo |

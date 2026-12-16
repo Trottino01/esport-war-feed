@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-16T14:00:27Z",
   "th19 scrim|": "2026-12-16T14:11:46Z",
-  "th19 war|completed": "2026-12-16T13:45:34Z",
-  "th19|completed": "2026-12-16T13:45:34Z",
+  "th19 war|completed": "2026-12-16T16:45:40Z",
+  "th19|completed": "2026-12-16T16:45:40Z",
   "th19|live": "2026-12-16T14:00:27Z"
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 1306
+  "used": 1507
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -86,6 +86,12 @@
    "2026-12-14",
    "META BARU TH 19 Blizzard Axe Balloon Squad",
    "Ryuu Izuna",
+   "nessuna parola esports nel titolo"
+  ],
+  "1EQ27aywxSU": [
+   "2026-12-16",
+   "🔴LIVE - JSWFY, ALL RIGHT, TEAMFLEX, TJN REBORN - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
    "nessuna parola esports nel titolo"
   ],
   "1Y9gTIx_e0I": [
@@ -904,6 +910,12 @@
    "Bengaluru Tamilan Gaming",
    "war 3v3, non 5v5"
   ],
+  "ofOs-qzjNoA": [
+   "2026-12-16",
+   "🏰 TH0 to TH19 Journey Start! Day-9 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
   "oo1rM8hK0cc": [
    "2026-12-15",
    "The ONLY Army You Need at TH19… It's Ridiculously EASY!",
@@ -1180,6 +1192,10 @@
   "1CibpQhuOJk": [
    "short",
    "2026-12-02"
+  ],
+  "1EQ27aywxSU": [
+   "skip",
+   "2026-12-16"
   ],
   "1OxpSTgm7js": [
    "skip",
@@ -4787,6 +4803,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "ofOs-qzjNoA": [
+   "skip",
+   "2026-12-16"
   ],
   "ohZMWtZUde4": [
    "skip",
