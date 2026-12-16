@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-16T13:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-16T14:00:27Z",
+  "th19 esports|": "2026-12-16T17:00:25Z",
   "th19 scrim|": "2026-12-16T14:11:46Z",
   "th19 war|completed": "2026-12-16T16:45:40Z",
   "th19|completed": "2026-12-16T16:45:40Z",
-  "th19|live": "2026-12-16T14:00:27Z"
+  "th19|live": "2026-12-16T17:00:25Z"
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 1507
+  "used": 1708
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -358,6 +358,12 @@
    "NK Gaming live ",
    "nessuna parola esports nel titolo"
   ],
+  "GDbm9IE7bDc": [
+   "2026-12-16",
+   "CRONOS GRAMING LIVE | TH19 War Attacks | COC Live",
+   "Cronos Gaming - Clash-Of-Clans",
+   "nessuna parola esports nel titolo"
+  ],
   "GLoQH8sbSqs": [
    "2026-12-15",
    "DONBLACK IS LIVE! 🔥 GRIND TH19",
@@ -616,6 +622,12 @@
    "Choton Mukherje",
    "escluso da 'legend league'"
   ],
+  "Z28FfOkgSqE": [
+   "2026-12-16",
+   "Base and Clan Visit #review #visit #rating #th19 #winterarc #christmaseve #coc #warbegins #clanwar",
+   "Devil Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "ZRsEx5v4QY4": [
    "2026-12-13",
    "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
@@ -856,6 +868,12 @@
    "PHASE GAMING",
    "escluso da 'farming'"
   ],
+  "mSFhdNk0Qd0": [
+   "2026-12-16",
+   "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
+  ],
   "mUDAdVbtSko": [
    "2026-12-14",
    "🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B | TH19 vs TH19 | CLASH OF CLANS LIV",
@@ -974,6 +992,12 @@
    "2026-12-13",
    "Rank Attack TH19",
    "Aco Vio",
+   "nessuna parola esports nel titolo"
+  ],
+  "szZe9WyPJCA": [
+   "2026-12-16",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
    "nessuna parola esports nel titolo"
   ],
   "t2K8kmtTs7g": [
@@ -2280,6 +2304,10 @@
    "posted",
    "2026-12-16"
   ],
+  "GDbm9IE7bDc": [
+   "skip",
+   "2026-12-16"
+  ],
   "GLZSp7hiOnw": [
    "short",
    "2026-12-09"
@@ -3569,6 +3597,10 @@
    "2026-12-02",
    2
   ],
+  "Z28FfOkgSqE": [
+   "skip",
+   "2026-12-16"
+  ],
   "Z2ZO0v6nhdo": [
    "skip",
    "2026-12-02",
@@ -4653,6 +4685,10 @@
    "posted",
    "2026-12-02"
   ],
+  "mSFhdNk0Qd0": [
+   "skip",
+   "2026-12-16"
+  ],
   "mUDAdVbtSko": [
    "skip",
    "2026-12-14",
@@ -5113,6 +5149,10 @@
   "sxJeskQl9Po": [
    "posted",
    "2026-12-02"
+  ],
+  "szZe9WyPJCA": [
+   "skip",
+   "2026-12-16"
   ],
   "t0-ZveAZmak": [
    "short",
