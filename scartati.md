@@ -14,12 +14,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (39)
+## Esclusi da una parola di exclude_in_title (40)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 16/12 | [🔴TH19 KOTH / Winner Gets a Deco / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/EHkWL65-DU8) | TechnoTitan Gaming | escluso da 'koth' |
 | 16/12 | [🔥 TH19 RANK PUSH LIVE STREAM + BASE VISIT / Clash of Clans / TH 19 Gameplay! Scarface Gamer Live](https://youtu.be/HA_9pTSEDbg) | Scarface Gamer | escluso da 'base visit' |
+| 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
 | 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
 | 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/8qG751pvMyU) | RKx. Akash YT | escluso da 'farming' |
 | 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/JYf-9mZHjlk) | RKx. Akash YT | escluso da 'farming' |
@@ -58,7 +59,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/l3PqLVl46Po) | Rj Gaming | escluso da 'base visits' |
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/u-JonRrhJnQ) | Rj Gaming | escluso da 'base visits' |
 
-## Nessuna parola esports nel titolo (123)
+## Nessuna parola esports nel titolo (124)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -68,6 +69,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [🏰 TH0 to TH19 Journey Start! Day-9 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/ofOs-qzjNoA) | Anime SuperStar | nessuna parola esports nel titolo |
 | 16/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/szZe9WyPJCA) | Eagle | nessuna parola esports nel titolo |
 | 16/12 | [Hàng Loạt Tiểu Đội Cho Super Bowler Càn Nát Nhà TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/DsXmWIUaDhI) | Akari Gaming | nessuna parola esports nel titolo |
+| 16/12 | [FUN loot in clash of clans th7, th14, th12, th19 #clash of clans](https://youtu.be/MDpHF-i4LiE) | BLACK PIRATE | nessuna parola esports nel titolo |
 | 16/12 | [CRONOS GRAMING LIVE / TH19 War Attacks / COC Live](https://youtu.be/GDbm9IE7bDc) | Cronos Gaming - Clash-Of-Clans | nessuna parola esports nel titolo |
 | 16/12 | [Base and Clan Visit #review #visit #rating #th19 #winterarc #christmaseve #coc #warbegins #clanwar](https://youtu.be/Z28FfOkgSqE) | Devil Gaming | nessuna parola esports nel titolo |
 | 15/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/aySLNZB84-U) | Salz Gaming | nessuna parola esports nel titolo |

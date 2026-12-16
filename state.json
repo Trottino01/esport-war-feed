@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-16T17:00:25Z",
   "th19 scrim|": "2026-12-16T17:15:23Z",
-  "th19 war|completed": "2026-12-16T16:45:40Z",
-  "th19|completed": "2026-12-16T16:45:40Z",
+  "th19 war|completed": "2026-12-16T19:45:33Z",
+  "th19|completed": "2026-12-16T19:45:33Z",
   "th19|live": "2026-12-16T17:00:25Z"
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 1809
+  "used": 2010
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -436,6 +436,12 @@
    "Geka 25",
    "nessuna parola esports nel titolo"
   ],
+  "MDpHF-i4LiE": [
+   "2026-12-16",
+   "FUN loot in clash of clans th7, th14, th12, th19 #clash of clans",
+   "BLACK PIRATE",
+   "nessuna parola esports nel titolo"
+  ],
   "MJQTh99lR8s": [
    "2026-12-09",
    "🔴 LEGEND LEAGUE TH19",
@@ -687,6 +693,12 @@
    "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
    "Salz Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "bt_SYTkr6Lc": [
+   "2026-12-16",
+   "🔥 Clash of Clans LIVE | Road to Max TH19 | Farming & Wars",
+   "Zuvion Plays ",
+   "escluso da 'farming'"
   ],
   "bvQKjZXd_5M": [
    "2026-12-14",
@@ -2732,6 +2744,10 @@
    "2026-12-02",
    2
   ],
+  "MDpHF-i4LiE": [
+   "skip",
+   "2026-12-16"
+  ],
   "MJQTh99lR8s": [
    "skip",
    "2026-12-09",
@@ -3917,6 +3933,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "bt_SYTkr6Lc": [
+   "skip",
+   "2026-12-16"
   ],
   "bvQKjZXd_5M": [
    "skip",
