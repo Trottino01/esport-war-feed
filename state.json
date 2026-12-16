@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-16T13:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-16T11:00:29Z",
+  "th19 esports|": "2026-12-16T14:00:27Z",
   "th19 scrim|": "2026-12-16T11:15:26Z",
   "th19 war|completed": "2026-12-16T13:45:34Z",
   "th19|completed": "2026-12-16T13:45:34Z",
-  "th19|live": "2026-12-16T11:00:29Z"
+  "th19|live": "2026-12-16T14:00:27Z"
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -158,6 +158,12 @@
    "2026-12-12",
    "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
    "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
+  ],
+  "6t6J0aFViqo": [
+   "2026-12-16",
+   "Hybrid IS BACK With The NEW Legendary Equipment!",
+   "Ace Esports",
    "nessuna parola esports nel titolo"
   ],
   "7IOEoxH6T9I": [
@@ -315,6 +321,12 @@
    "🔴 LIVE | COC Meetup!⚔️ Join,Attack |TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator",
    "QIRUVO",
    "nessuna parola esports nel titolo"
+  ],
+  "EHkWL65-DU8": [
+   "2026-12-16",
+   "🔴TH19 KOTH | Winner Gets a Deco | Base Visits | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "FLbzXHx7Bzc": [
    "2026-12-12",
@@ -543,6 +555,12 @@
    "FRIENDLY WAR TH19 LIVE STREAM & BASE VISIT #clashofclans  #livestream #townhall19",
    "GEET NEGI",
    "escluso da 'base visit'"
+  ],
+  "Tl0zCQE4CF0": [
+   "2026-12-16",
+   "💀 L2 BASES WON'T SURVIVE THIS?! 😱 TH19 ATTACK PRACTICE LIVE!",
+   "PATLANisLIVE",
+   "nessuna parola esports nel titolo"
   ],
   "US0ApFx1QuA": [
    "2026-12-10",
@@ -1544,6 +1562,10 @@
    "2026-12-04",
    2
   ],
+  "6t6J0aFViqo": [
+   "skip",
+   "2026-12-16"
+  ],
   "6yiDzgO7mxw": [
    "skip",
    "2026-12-03",
@@ -2130,6 +2152,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "EHkWL65-DU8": [
+   "skip",
+   "2026-12-16"
   ],
   "EJUondPi9Tg": [
    "posted",
@@ -3156,6 +3182,10 @@
   "TkyQXSHg6ko": [
    "posted",
    "2026-12-02"
+  ],
+  "Tl0zCQE4CF0": [
+   "skip",
+   "2026-12-16"
   ],
   "TlVvtz-7FDI": [
    "short",
