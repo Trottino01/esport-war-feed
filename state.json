@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-16T07:00:29Z",
+ "last_recheck": "2026-12-16T13:00:25Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-16T11:00:29Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 802
+  "used": 804
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -422,6 +422,12 @@
    "2026-12-11",
    "🏰 TH0 to TH19 Journey Start! Day-4 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
    "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
+  "MqwPmdjvO-E": [
+   "2026-12-16",
+   "🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans",
+   "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
   "NPyx9YGlrTo": [
@@ -2091,7 +2097,7 @@
   "DsXmWIUaDhI": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "DtxIxSGZ954": [
    "skip",
@@ -2690,6 +2696,10 @@
   "MljdFK4bAcY": [
    "short",
    "2026-12-15"
+  ],
+  "MqwPmdjvO-E": [
+   "skip",
+   "2026-12-16"
   ],
   "MryCaRc_MsY": [
    "skip",
