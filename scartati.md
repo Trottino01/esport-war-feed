@@ -13,10 +13,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (36)
+## Esclusi da una parola di exclude_in_title (38)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 16/12 | [🔥 TH19 RANK PUSH LIVE STREAM + BASE VISIT / Clash of Clans / TH 19 Gameplay! Scarface Gamer Live](https://youtu.be/HA_9pTSEDbg) | Scarface Gamer | escluso da 'base visit' |
+| 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
 | 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/8qG751pvMyU) | RKx. Akash YT | escluso da 'farming' |
 | 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/JYf-9mZHjlk) | RKx. Akash YT | escluso da 'farming' |
 | 15/12 | [🔴 LIVE TH19 Attack With BASE VISIT! 🏰 Drop Your Player Tag / Clash of Clans @ClashApprenticeOP](https://youtu.be/DMQ6N77QAhw) | Clash Apprentice OP | escluso da 'base visit' |

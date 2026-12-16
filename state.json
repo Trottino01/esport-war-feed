@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-16T11:00:29Z",
   "th19 scrim|": "2026-12-16T11:15:26Z",
-  "th19 war|completed": "2026-12-16T10:45:31Z",
-  "th19|completed": "2026-12-16T10:45:31Z",
+  "th19 war|completed": "2026-12-16T13:45:34Z",
+  "th19|completed": "2026-12-16T13:45:34Z",
   "th19|live": "2026-12-16T11:00:29Z"
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 804
+  "used": 1005
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -357,6 +357,12 @@
    "TH19 MOST POWERFUL WAR + LEGEND BASES WITH LINKS  || TH19 WAR BASE ANTI 2 STAR",
    "Gaming Dynasty",
    "nessuna parola esports nel titolo"
+  ],
+  "HA_9pTSEDbg": [
+   "2026-12-16",
+   "🔥 TH19 RANK PUSH LIVE STREAM + BASE VISIT | Clash of Clans | TH 19 Gameplay! Scarface Gamer Live",
+   "Scarface Gamer",
+   "escluso da 'base visit'"
   ],
   "HGbDobYqaaE": [
    "2026-12-10",
@@ -777,6 +783,12 @@
    "🔴 LIVE | COC Meetup!⚔️ Join,Attack |TH19 Gameplay #COCLive #TH19 #ClashOfClansLive #SupercellCreator",
    "QIRUVO",
    "nessuna parola esports nel titolo"
+  ],
+  "iPAmeyuSPx8": [
+   "2026-12-16",
+   "Live : TH19 KOTH Event + Giveaway!!!💥",
+   "SHEN Clash Of Clans",
+   "escluso da 'koth'"
   ],
   "iQzI6VfpT3c": [
    "2026-12-11",
@@ -2298,6 +2310,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "HA_9pTSEDbg": [
+   "skip",
+   "2026-12-16"
   ],
   "HE9o9ZOySRQ": [
    "posted",
@@ -4331,6 +4347,10 @@
    "old",
    "2026-12-02"
   ],
+  "iPAmeyuSPx8": [
+   "skip",
+   "2026-12-16"
+  ],
   "iQ8oc7GdNUg": [
    "posted",
    "2026-12-02"
@@ -5259,6 +5279,10 @@
   "vpgQ9qhh8Wc": [
    "posted",
    "2026-11-25"
+  ],
+  "vrOAvxXPgQo": [
+   "posted",
+   "2026-12-16"
   ],
   "vsc8dX_mbyk": [
    "skip",
