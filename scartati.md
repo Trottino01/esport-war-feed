@@ -54,10 +54,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/l3PqLVl46Po) | Rj Gaming | escluso da 'base visits' |
 | 09/12 | [CWL ATTACKS AND TH19 BASE VISITS #clashofclanslive #clashofclansbasevisiting #brawlstars](https://youtu.be/u-JonRrhJnQ) | Rj Gaming | escluso da 'base visits' |
 
-## Nessuna parola esports nel titolo (115)
+## Nessuna parola esports nel titolo (116)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 16/12 | [Hàng Loạt Tiểu Đội Cho Super Bowler Càn Nát Nhà TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/DsXmWIUaDhI) | Akari Gaming | nessuna parola esports nel titolo |
 | 15/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/aySLNZB84-U) | Salz Gaming | nessuna parola esports nel titolo |
 | 15/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/TMt_rGXV1w8) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 15/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/f6QkRoUzAN0) | Tamil Clash Legends | nessuna parola esports nel titolo |
