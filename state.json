@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-17T13:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-17T11:00:28Z",
+  "th19 esports|": "2026-12-17T14:00:48Z",
   "th19 scrim|": "2026-12-17T11:15:28Z",
   "th19 war|completed": "2026-12-17T13:45:23Z",
   "th19|completed": "2026-12-17T13:45:23Z",
-  "th19|live": "2026-12-17T11:00:28Z"
+  "th19|live": "2026-12-17T14:00:48Z"
  },
  "quota": {
   "day": "2026-12-17",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -650,6 +650,12 @@
    "2026-12-12",
    "🔴TH19 CANLI KLAN SAVAŞI - SOHBET MUHABBET - ORDU DENEMELERİ - ALTIN BİLET ÇEKİLİŞİ - Clash of Clans",
    "CBA Game",
+   "nessuna parola esports nel titolo"
+  ],
+  "e4BJkU_haOs": [
+   "2026-12-17",
+   "LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? | TH19 LIVE",
+   "PATLANisLIVE",
    "nessuna parola esports nel titolo"
   ],
   "e9fI1iCj4NE": [
@@ -1556,6 +1562,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "8Om9SgKggvs": [
+   "posted",
+   "2026-12-17"
   ],
   "8TJ2XQoCzRA": [
    "short",
@@ -2780,6 +2790,10 @@
    "short",
    "2026-12-02"
   ],
+  "OdnNnPjOgTE": [
+   "short",
+   "2026-12-17"
+  ],
   "OgIvsHQpTg4": [
    "skip",
    "2026-12-09",
@@ -3469,6 +3483,10 @@
    "2026-12-02",
    2
   ],
+  "YWuWHHN6bw0": [
+   "posted",
+   "2026-12-17"
+  ],
   "YZSKc8wsaUo": [
    "skip",
    "2026-12-02",
@@ -4064,6 +4082,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "e4BJkU_haOs": [
+   "skip",
+   "2026-12-17"
   ],
   "e9fI1iCj4NE": [
    "skip",
