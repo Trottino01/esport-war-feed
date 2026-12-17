@@ -6,7 +6,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
-| 17/12 | [🔴 LIVE / GUERRA 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
+| 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/mUDAdVbtSko) | Hydra ziya Gaming | war 10v10, non 5v5 |
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/ryFH1gt4-z8) | Hydra ziya Gaming | war 10v10, non 5v5 |
@@ -15,7 +15,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (31)
+## Esclusi da una parola di exclude_in_title (32)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinador Mango / Clash of Clans](https://youtu.be/Ffx1tLkhxKs) | shioN WU CoC | escluso da 'mini torneo' |
 | 17/12 | [🔥 LIVE COC BASE VISITING / TH4 TO TH19 😍 / All Town Hall Bases / Hydra Ziya Gaming](https://youtu.be/gYl2odckwZ0) | Hydra ziya Gaming | escluso da 'base visiting' |
 | 17/12 | [Unlimited Loot! Best Farming Strategy! Maxing TH19 Walls Live](https://youtu.be/CrcxFReiUmg) | PHASE GAMING | escluso da 'farming' |
+| 17/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/G5IozN22lDM) | Clash with kakashi | escluso da 'koth' |
 | 16/12 | [🔴TH19 KOTH / Winner Gets a Deco / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/EHkWL65-DU8) | TechnoTitan Gaming | escluso da 'koth' |
 | 16/12 | [🔥 TH19 RANK PUSH LIVE STREAM + BASE VISIT / Clash of Clans / TH 19 Gameplay! Scarface Gamer Live](https://youtu.be/HA_9pTSEDbg) | Scarface Gamer | escluso da 'base visit' |
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
@@ -55,9 +56,9 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
-| 17/12 | [🤯 EL MEJOR JUGADOR CHINO me ENSEÑA su NUEVA CAMINATA del REY con HACHA](https://youtu.be/EFmqeiBfufs) | Style_coc | nessuna parola esports nel titolo |
+| 17/12 | [🤯 EL MEJOR JUGADOR de CHINA me ENSEÑA su NUEVA CAMINATA del REY con HACHA](https://youtu.be/EFmqeiBfufs) | Style_coc | nessuna parola esports nel titolo |
 | 17/12 | [🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans](https://youtu.be/xSQfE-MQYyU) | Salz Gaming | nessuna parola esports nel titolo |
-| 17/12 | [🔥Th19 Legend 3 Hits🔥ft. @INDIANCLASHER_7 / Road to 5K Subs - Clash of Clans Live.](https://youtu.be/Qc4rukwNYfg) | CLASHER PB | nessuna parola esports nel titolo |
+| 17/12 | [🔥Th19 Legend 3 Hits🔥/ Road to 5K Subs - Clash of Clans Live.](https://youtu.be/Qc4rukwNYfg) | CLASHER PB | nessuna parola esports nel titolo |
 | 17/12 | [🔥 TH19 LIVE WAR & ATTACKS ⚔️ / CLASH OF CLANS LIVE / ROAD TO 3 STARS 🏆](https://youtu.be/vX4ewB04OiM) | PSYCHO GAMING | nessuna parola esports nel titolo |
 | 17/12 | [🔥 TH19 LIVE GAMEPLAY / Root Rider + Electro Titan Attack / Clash of Clans #clashofclans](https://youtu.be/Sd1ldQzpdik) | Epic Plays | nessuna parola esports nel titolo |
 | 17/12 | [🏰 TH19 MAXING JOURNEY! ⚒️ EVERY UPGRADE TAKES US CLOSER!](https://youtu.be/VnpG4DU2na8) | Enos Explores | nessuna parola esports nel titolo |

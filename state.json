@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-17T13:00:24Z",
+ "last_recheck": "2026-12-17T19:00:24Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-17T17:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-17",
-  "used": 1809
+  "used": 1811
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -96,7 +96,7 @@
   ],
   "1S_3VAyGpkE": [
    "2026-12-17",
-   "🔴 LIVE | GUERRA 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA",
+   "🔴 LIVE | DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA",
    "Style_coc",
    "war 50v50, non 5v5"
   ],
@@ -276,7 +276,7 @@
   ],
   "EFmqeiBfufs": [
    "2026-12-17",
-   "🤯 EL MEJOR JUGADOR CHINO me ENSEÑA su NUEVA CAMINATA del REY con HACHA",
+   "🤯 EL MEJOR JUGADOR de CHINA me ENSEÑA su NUEVA CAMINATA del REY con HACHA",
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
@@ -315,6 +315,12 @@
    "🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! | Clash of Clans Tamil | NK GAMING LIVE",
    "NK Gaming live ",
    "nessuna parola esports nel titolo"
+  ],
+  "G5IozN22lDM": [
+   "2026-12-17",
+   "TH19 KOTH // #Kakashi #Clashofclans #coc",
+   "Clash with kakashi",
+   "escluso da 'koth'"
   ],
   "GDbm9IE7bDc": [
    "2026-12-16",
@@ -456,7 +462,7 @@
   ],
   "Qc4rukwNYfg": [
    "2026-12-17",
-   "🔥Th19 Legend 3 Hits🔥ft. @INDIANCLASHER_7 | Road to 5K Subs - Clash of Clans Live.",
+   "🔥Th19 Legend 3 Hits🔥| Road to 5K Subs - Clash of Clans Live.",
    "CLASHER PB",
    "nessuna parola esports nel titolo"
   ],
@@ -1143,7 +1149,8 @@
   ],
   "1S_3VAyGpkE": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "1Uc7JIA5XQk": [
    "skip",
@@ -1396,7 +1403,8 @@
   ],
   "5EFIrJL_G58": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "5ERWNeO6XIc": [
    "posted",
@@ -2123,7 +2131,8 @@
   ],
   "EFmqeiBfufs": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "EHkWL65-DU8": [
    "skip",
@@ -2212,7 +2221,7 @@
   "Ffx1tLkhxKs": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "FvK05ntsCtM": [
    "skip",
@@ -2233,6 +2242,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "G5IozN22lDM": [
+   "skip",
+   "2026-12-17"
   ],
   "G5ZoV6dZLjc": [
    "short",
@@ -2981,7 +2994,8 @@
   ],
   "Qc4rukwNYfg": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "QeSQAJdlf0Q": [
    "short",
@@ -3093,7 +3107,8 @@
   ],
   "Sd1ldQzpdik": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "Sfve1p1OPO8": [
    "posted",
@@ -3360,7 +3375,7 @@
   "VnpG4DU2na8": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "Vrb8nA3K0VQ": [
    "skip",
@@ -4143,7 +4158,8 @@
   ],
   "e4BJkU_haOs": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "e9fI1iCj4NE": [
    "skip",
@@ -4369,7 +4385,8 @@
   ],
   "hZTx7Q0qZGU": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "hceGMn6tK1k": [
    "skip",
@@ -5362,7 +5379,8 @@
   ],
   "vX4ewB04OiM": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "va2bHX5dADY": [
    "short",
@@ -5523,7 +5541,8 @@
   ],
   "xSQfE-MQYyU": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "xcCTUvbx6B4": [
    "posted",
