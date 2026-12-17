@@ -58,7 +58,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [Hàng Loạt Tiểu Đội Cho Super Bowler Càn Nát Nhà TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/DsXmWIUaDhI) | Akari Gaming | nessuna parola esports nel titolo |
 | 16/12 | [FUN loot in clash of clans th7, th14, th12, th19 #clash of clans](https://youtu.be/MDpHF-i4LiE) | BLACK PIRATE | nessuna parola esports nel titolo |
 | 16/12 | [CRONOS GRAMING LIVE / TH19 War Attacks / COC Live](https://youtu.be/GDbm9IE7bDc) | Cronos Gaming - Clash-Of-Clans | nessuna parola esports nel titolo |
-| 16/12 | [Base and Clan Visit #review #visit #rating #th19 #winterarc #christmaseve #coc #warbegins #clanwar](https://youtu.be/Z28FfOkgSqE) | Devil Gaming | nessuna parola esports nel titolo |
+| 16/12 | [Base and Clan Visit + FreeFire Room #review #visit #rating #th19 #winterarc #coc #warbegins #clanwar](https://youtu.be/Z28FfOkgSqE) | Devil Gaming | nessuna parola esports nel titolo |
 | 15/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/aySLNZB84-U) | Salz Gaming | nessuna parola esports nel titolo |
 | 15/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/TMt_rGXV1w8) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 15/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/f6QkRoUzAN0) | Tamil Clash Legends | nessuna parola esports nel titolo |

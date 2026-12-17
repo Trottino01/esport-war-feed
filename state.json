@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-10",
- "last_recheck": "2026-12-16T19:00:30Z",
+ "last_recheck": "2026-12-17T01:00:23Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-16T23:00:24Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-16",
-  "used": 2811
+  "used": 2812
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -516,7 +516,7 @@
   ],
   "Z28FfOkgSqE": [
    "2026-12-16",
-   "Base and Clan Visit #review #visit #rating #th19 #winterarc #christmaseve #coc #warbegins #clanwar",
+   "Base and Clan Visit + FreeFire Room #review #visit #rating #th19 #winterarc #coc #warbegins #clanwar",
    "Devil Gaming",
    "nessuna parola esports nel titolo"
   ],
@@ -1046,7 +1046,7 @@
   "1EQ27aywxSU": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "1OxpSTgm7js": [
    "skip",
@@ -2023,7 +2023,7 @@
   "EHkWL65-DU8": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "EJUondPi9Tg": [
    "posted",
@@ -2135,7 +2135,7 @@
   "GDbm9IE7bDc": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "GLZSp7hiOnw": [
    "short",
@@ -2213,7 +2213,7 @@
   "HA_9pTSEDbg": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "HE9o9ZOySRQ": [
    "posted",
@@ -2566,7 +2566,8 @@
   ],
   "MDpHF-i4LiE": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "MJQTh99lR8s": [
    "skip",
@@ -2620,7 +2621,7 @@
   "MqwPmdjvO-E": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "MryCaRc_MsY": [
    "skip",
@@ -3065,7 +3066,7 @@
   "Tl0zCQE4CF0": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "TlVvtz-7FDI": [
    "short",
@@ -3436,7 +3437,7 @@
   "Z28FfOkgSqE": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "Z2ZO0v6nhdo": [
    "skip",
@@ -3756,7 +3757,8 @@
   ],
   "bt_SYTkr6Lc": [
    "skip",
-   "2026-12-16"
+   "2026-12-16",
+   1
   ],
   "bvQKjZXd_5M": [
    "skip",
@@ -4273,7 +4275,7 @@
   "iPAmeyuSPx8": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "iQ8oc7GdNUg": [
    "posted",
@@ -4534,7 +4536,7 @@
   "mSFhdNk0Qd0": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "mUDAdVbtSko": [
    "skip",
@@ -4690,7 +4692,7 @@
   "ofOs-qzjNoA": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "ohZMWtZUde4": [
    "skip",
@@ -5001,7 +5003,7 @@
   "szZe9WyPJCA": [
    "skip",
    "2026-12-16",
-   1
+   2
   ],
   "t0-ZveAZmak": [
    "short",
