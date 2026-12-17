@@ -14,10 +14,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (27)
+## Esclusi da una parola di exclude_in_title (28)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 17/12 | [Unlimited Loot! Best Farming Strategy! Maxing TH19 Walls Live](https://youtu.be/CrcxFReiUmg) | PHASE GAMING | escluso da 'farming' |
 | 16/12 | [🔴TH19 KOTH / Winner Gets a Deco / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/EHkWL65-DU8) | TechnoTitan Gaming | escluso da 'koth' |
 | 16/12 | [🔥 TH19 RANK PUSH LIVE STREAM + BASE VISIT / Clash of Clans / TH 19 Gameplay! Scarface Gamer Live](https://youtu.be/HA_9pTSEDbg) | Scarface Gamer | escluso da 'base visit' |
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
