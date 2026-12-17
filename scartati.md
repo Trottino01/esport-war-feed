@@ -2,10 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (7)
+## Parole esports nel titolo, ma scartati per altro (8)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 17/12 | [🔴 LIVE / GUERRA 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/mUDAdVbtSko) | Hydra ziya Gaming | war 10v10, non 5v5 |
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/ryFH1gt4-z8) | Hydra ziya Gaming | war 10v10, non 5v5 |
@@ -49,11 +50,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 10/12 | [🔴 DAY 253 COC LIVE / Craft Event + Friendly War ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/hxOOe9dg8IQ) | Choton Mukherje | escluso da 'legend league' |
 | 10/12 | [🔴 CLASH OF CLANS BASE VISIT WITH @Clashapprenticeop #clashofclans #verticallivestream #supercell](https://youtu.be/8_1EupJAbPU) | Clash Apprentice OP | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (111)
+## Nessuna parola esports nel titolo (112)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 17/12 | [🤯 EL MEJOR JUGADOR CHINO me ENSEÑA su NUEVA CAMINATA del REY con HACHA](https://youtu.be/EFmqeiBfufs) | Style_coc | nessuna parola esports nel titolo |
+| 17/12 | [🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans](https://youtu.be/xSQfE-MQYyU) | Salz Gaming | nessuna parola esports nel titolo |
 | 17/12 | [🏰 TH19 MAXING JOURNEY! ⚒️ EVERY UPGRADE TAKES US CLOSER!](https://youtu.be/VnpG4DU2na8) | Enos Explores | nessuna parola esports nel titolo |
 | 17/12 | [Leo Rank Huyền Thoại 1 Chưa Bao Giờ Khỏe Như Vậy TH19 Clash of clans / Akari Gaming](https://youtu.be/V9zNJTURLNk) | Akari Gaming | nessuna parola esports nel titolo |
 | 17/12 | [LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? / TH19 LIVE](https://youtu.be/e4BJkU_haOs) | PATLANisLIVE | nessuna parola esports nel titolo |
