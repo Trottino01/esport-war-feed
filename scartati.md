@@ -50,12 +50,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 10/12 | [🔴 DAY 253 COC LIVE / Craft Event + Friendly War ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/hxOOe9dg8IQ) | Choton Mukherje | escluso da 'legend league' |
 | 10/12 | [🔴 CLASH OF CLANS BASE VISIT WITH @Clashapprenticeop #clashofclans #verticallivestream #supercell](https://youtu.be/8_1EupJAbPU) | Clash Apprentice OP | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (112)
+## Nessuna parola esports nel titolo (113)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 17/12 | [🤯 EL MEJOR JUGADOR CHINO me ENSEÑA su NUEVA CAMINATA del REY con HACHA](https://youtu.be/EFmqeiBfufs) | Style_coc | nessuna parola esports nel titolo |
 | 17/12 | [🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans](https://youtu.be/xSQfE-MQYyU) | Salz Gaming | nessuna parola esports nel titolo |
+| 17/12 | [🔥 TH19 LIVE WAR & ATTACKS ⚔️ / CLASH OF CLANS LIVE / ROAD TO 3 STARS 🏆](https://youtu.be/vX4ewB04OiM) | PSYCHO GAMING | nessuna parola esports nel titolo |
 | 17/12 | [🏰 TH19 MAXING JOURNEY! ⚒️ EVERY UPGRADE TAKES US CLOSER!](https://youtu.be/VnpG4DU2na8) | Enos Explores | nessuna parola esports nel titolo |
 | 17/12 | [Leo Rank Huyền Thoại 1 Chưa Bao Giờ Khỏe Như Vậy TH19 Clash of clans / Akari Gaming](https://youtu.be/V9zNJTURLNk) | Akari Gaming | nessuna parola esports nel titolo |
 | 17/12 | [LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? / TH19 LIVE](https://youtu.be/e4BJkU_haOs) | PATLANisLIVE | nessuna parola esports nel titolo |
