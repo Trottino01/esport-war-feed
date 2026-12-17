@@ -53,7 +53,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 10/12 | [🔴 DAY 253 COC LIVE / Craft Event + Friendly War ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/hxOOe9dg8IQ) | Choton Mukherje | escluso da 'legend league' |
 | 10/12 | [🔴 CLASH OF CLANS BASE VISIT WITH @Clashapprenticeop #clashofclans #verticallivestream #supercell](https://youtu.be/8_1EupJAbPU) | Clash Apprentice OP | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (117)
+## Nessuna parola esports nel titolo (118)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -67,6 +67,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [Leo Rank Huyền Thoại 1 Chưa Bao Giờ Khỏe Như Vậy TH19 Clash of clans / Akari Gaming](https://youtu.be/V9zNJTURLNk) | Akari Gaming | nessuna parola esports nel titolo |
 | 17/12 | [LEGEND LIVE HITS ! 😱🔥 / TH19 First Upgrade LIVE / #ClashofClans #live](https://youtu.be/5EFIrJL_G58) | CLASHLORD SAZID | nessuna parola esports nel titolo |
 | 17/12 | [LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? / TH19 LIVE](https://youtu.be/e4BJkU_haOs) | PATLANisLIVE | nessuna parola esports nel titolo |
+| 17/12 | [Base and Clan Visit #review #visit #th19 #doomsday #coc #clanwar](https://youtu.be/Xym2PuPvKMw) | Devil Gaming | nessuna parola esports nel titolo |
 | 16/12 | [🔴LIVE - JSWFY, ALL RIGHT, TEAMFLEX, TJN REBORN - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/1EQ27aywxSU) | Geka 25 | nessuna parola esports nel titolo |
 | 16/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/mSFhdNk0Qd0) | Tamil Clash Legends | nessuna parola esports nel titolo |
 | 16/12 | [💀 L2 BASES WON'T SURVIVE THIS?! 😱 TH19 ATTACK PRACTICE LIVE!](https://youtu.be/Tl0zCQE4CF0) | PATLANisLIVE | nessuna parola esports nel titolo |
