@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-17T13:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-17T14:00:48Z",
+  "th19 esports|": "2026-12-17T17:00:28Z",
   "th19 scrim|": "2026-12-17T14:15:26Z",
   "th19 war|completed": "2026-12-17T16:45:25Z",
   "th19|completed": "2026-12-17T16:45:25Z",
-  "th19|live": "2026-12-17T14:00:48Z"
+  "th19|live": "2026-12-17T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-17",
-  "used": 1508
+  "used": 1709
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -116,6 +116,12 @@
    "2026-12-14",
    "BLIZARD🔥 KE SATH ATTACK 🔴 LIVE | CLASH OF CLANS | TH19 GAMEPLAY 🔥#ClashofClans #Livestream #blizard",
    "Princess of CoC",
+   "nessuna parola esports nel titolo"
+  ],
+  "5EFIrJL_G58": [
+   "2026-12-17",
+   "LEGEND LIVE HITS ! 😱🔥 | TH19 First Upgrade LIVE | #ClashofClans #live",
+   "CLASHLORD SAZID",
    "nessuna parola esports nel titolo"
   ],
   "5MNPqpu_F6o": [
@@ -448,6 +454,12 @@
    "Tamil Clash Legends",
    "nessuna parola esports nel titolo"
   ],
+  "Qc4rukwNYfg": [
+   "2026-12-17",
+   "🔥Th19 Legend 3 Hits🔥ft. @INDIANCLASHER_7 | Road to 5K Subs - Clash of Clans Live.",
+   "CLASHER PB",
+   "nessuna parola esports nel titolo"
+  ],
   "Qr_FHjFPFSo": [
    "2026-12-10",
    "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
@@ -464,6 +476,12 @@
    "2026-12-12",
    "🔴 ALTIN BİLET ÖDÜLLÜ TH 19 TURNUVASI | BİR ÇOK ÇEKİLİŞ | HEYECAN TAM GAZ | CLASH OF CLANS",
    "Dijital Krallık",
+   "nessuna parola esports nel titolo"
+  ],
+  "Sd1ldQzpdik": [
+   "2026-12-17",
+   "🔥 TH19 LIVE GAMEPLAY | Root Rider + Electro Titan Attack | Clash of Clans #clashofclans",
+   "Epic Plays",
    "nessuna parola esports nel titolo"
   ],
   "SyI-er-hEOk": [
@@ -717,6 +735,12 @@
    "Friendly war Th 19 Leged Hits🌚🔥 #tournament #Clashofclans #coc #supercell #aura",
    "Aura is live",
    "nessuna parola esports nel titolo"
+  ],
+  "hZTx7Q0qZGU": [
+   "2026-12-17",
+   "🔴 DAY 256 COC LIVE | Ranked ⚔️ War TH19 Legend League 2 Finally! 🏆 | Full Base Visits",
+   "Choton Mukherje",
+   "escluso da 'legend league'"
   ],
   "hr57MBK-wT0": [
    "2026-12-15",
@@ -1369,6 +1393,10 @@
    "skip",
    "2026-12-14",
    2
+  ],
+  "5EFIrJL_G58": [
+   "skip",
+   "2026-12-17"
   ],
   "5ERWNeO6XIc": [
    "posted",
@@ -2951,6 +2979,10 @@
    "2026-12-02",
    2
   ],
+  "Qc4rukwNYfg": [
+   "skip",
+   "2026-12-17"
+  ],
   "QeSQAJdlf0Q": [
    "short",
    "2026-12-16"
@@ -3058,6 +3090,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "Sd1ldQzpdik": [
+   "skip",
+   "2026-12-17"
   ],
   "Sfve1p1OPO8": [
    "posted",
@@ -4330,6 +4366,10 @@
   "hPWMWok0Bo8": [
    "posted",
    "2026-12-02"
+  ],
+  "hZTx7Q0qZGU": [
+   "skip",
+   "2026-12-17"
   ],
   "hceGMn6tK1k": [
    "skip",
