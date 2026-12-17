@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-17T07:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-17T08:00:24Z",
+  "th19 esports|": "2026-12-17T11:00:28Z",
   "th19 scrim|": "2026-12-17T08:15:23Z",
   "th19 war|completed": "2026-12-17T10:45:25Z",
   "th19|completed": "2026-12-17T10:45:25Z",
-  "th19|live": "2026-12-17T08:00:24Z"
+  "th19|live": "2026-12-17T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-17",
-  "used": 502
+  "used": 703
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -2674,6 +2674,10 @@
   "N1Xb4FTh1NY": [
    "posted",
    "2026-11-24"
+  ],
+  "N5gXKm8U3OI": [
+   "short",
+   "2026-12-17"
   ],
   "NIHXalSwGp8": [
    "short",
