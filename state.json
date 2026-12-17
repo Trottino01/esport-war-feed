@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-17T07:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-17T05:00:30Z",
+  "th19 esports|": "2026-12-17T08:00:24Z",
   "th19 scrim|": "2026-12-17T05:15:25Z",
   "th19 war|completed": "2026-12-17T07:45:23Z",
   "th19|completed": "2026-12-17T07:45:23Z",
-  "th19|live": "2026-12-17T05:00:30Z"
+  "th19|live": "2026-12-17T08:00:24Z"
  },
  "quota": {
-  "day": "2026-12-16",
-  "used": 4016
+  "day": "2026-12-17",
+  "used": 201
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -512,6 +512,12 @@
    "2026-12-13",
    "Clash of Clans With Princess FW 🔴 LIVE | CLASH OF CLANS | TH19 GAMEPLAY 🔥#ClashofClans #Livestream",
    "Princess of CoC",
+   "nessuna parola esports nel titolo"
+  ],
+  "VnpG4DU2na8": [
+   "2026-12-17",
+   "🏰 TH19 MAXING JOURNEY! ⚒️ EVERY UPGRADE TAKES US CLOSER!",
+   "Enos Explores",
    "nessuna parola esports nel titolo"
   ],
   "Vrb8nA3K0VQ": [
@@ -3259,6 +3265,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "VnpG4DU2na8": [
+   "skip",
+   "2026-12-17"
   ],
   "Vrb8nA3K0VQ": [
    "skip",
