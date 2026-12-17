@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-17T17:00:28Z",
   "th19 scrim|": "2026-12-17T17:15:25Z",
-  "th19 war|completed": "2026-12-17T16:45:25Z",
-  "th19|completed": "2026-12-17T16:45:25Z",
+  "th19 war|completed": "2026-12-17T19:45:25Z",
+  "th19|completed": "2026-12-17T19:45:25Z",
   "th19|live": "2026-12-17T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-17",
-  "used": 1811
+  "used": 2012
  },
  "rejected": {
   "0YgTLEXZy4Y": [
@@ -208,6 +208,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "9hUCPQKPG70": [
+   "2026-12-17",
+   "Koth Th19 Finals | Prize- Gold Pass, Future Scenery💥 | Master Tushar #clashofclans #coc",
+   "Master Tushar",
+   "escluso da 'koth'"
+  ],
   "A87KCHNxo6s": [
    "2026-12-12",
    "【クラクラ】Mango Tournament Final Stage DAY1 日本語配信 Player's Cams On📸| clash of clans",
@@ -303,6 +309,12 @@
    "🔥$50 Dólares Mini Torneo Th19, Patrocinador Mango | Clash of Clans",
    "shioN WU CoC",
    "escluso da 'mini torneo'"
+  ],
+  "FhfFUOY02i4": [
+   "2026-12-17",
+   "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
   ],
   "FwlGSy2FoEI": [
    "2026-12-10",
@@ -1751,6 +1763,10 @@
    "2026-12-02",
    2
   ],
+  "9hUCPQKPG70": [
+   "skip",
+   "2026-12-17"
+  ],
   "9mXHqlLCBrs": [
    "skip",
    "2026-12-02",
@@ -2222,6 +2238,10 @@
    "skip",
    "2026-12-17",
    2
+  ],
+  "FhfFUOY02i4": [
+   "skip",
+   "2026-12-17"
   ],
   "FvK05ntsCtM": [
    "skip",
