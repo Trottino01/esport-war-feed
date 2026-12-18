@@ -50,7 +50,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 11/12 | [🔴 Clash of Clans Live / Day 103: Craft Event, Base Visit & TH17 vs TH18! ⚒️🔥](https://youtu.be/Vrb8nA3K0VQ) | CoC Gaming Anil | escluso da 'base visit' |
 | 11/12 | [ROAD TO MAX TH19! 💎 Live Farming & Unstoppable Attacks / Clash of Clans Live](https://youtu.be/BiTbNaxW4sQ) | Mr. CM Gamerz | escluso da 'farming' |
 
-## Nessuna parola esports nel titolo (106)
+## Nessuna parola esports nel titolo (107)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -60,6 +60,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 18/12 | [【クラクラ】懐かしの戦術😲クイヒーディガホグが返ってきた！TH19Eスポーツモードで全壊連発🔥QC Hybrid Is BACK!! #clashofclans](https://youtu.be/4aHKsOxouGg) | PLACEBO CoC | nessuna parola esports nel titolo |
 | 18/12 | [TH19 Pekka smash Legends 1 !!](https://youtu.be/kp0bhikxYyo) | Lv99AJ | nessuna parola esports nel titolo |
 | 18/12 | [Mẹo Hay Rìu Bão Tuyết + Ngựa Gậy Gỗ: King Phá Nát Lõi Base TH19 / Clash of Clans / Akari Gaming](https://youtu.be/AhSzqltfW20) | Akari Gaming | nessuna parola esports nel titolo |
+| 18/12 | [LEGEND LIVE HITS ! 😱🔥 / TH19 First Upgrade LIVE / #ClashofClans #live](https://youtu.be/55s9cK6ghYo) | CLASHLORD SAZID | nessuna parola esports nel titolo |
 | 17/12 | [🤯 EL MEJOR JUGADOR de CHINA me ENSEÑA su NUEVA CAMINATA del REY con HACHA](https://youtu.be/EFmqeiBfufs) | Style_coc | nessuna parola esports nel titolo |
 | 17/12 | [🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans](https://youtu.be/xSQfE-MQYyU) | Salz Gaming | nessuna parola esports nel titolo |
 | 17/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/FhfFUOY02i4) | Geka 25 | nessuna parola esports nel titolo |

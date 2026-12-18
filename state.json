@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-18T14:00:31Z",
   "th19 scrim|": "2026-12-18T14:15:30Z",
-  "th19 war|completed": "2026-12-18T13:45:28Z",
-  "th19|completed": "2026-12-18T13:45:28Z",
+  "th19 war|completed": "2026-12-18T16:45:49Z",
+  "th19|completed": "2026-12-18T16:45:49Z",
   "th19|live": "2026-12-18T14:00:31Z"
  },
  "quota": {
   "day": "2026-12-18",
-  "used": 1311
+  "used": 1512
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -110,6 +110,12 @@
    "2026-12-18",
    "【クラクラ】懐かしの戦術😲クイヒーディガホグが返ってきた！TH19Eスポーツモードで全壊連発🔥QC Hybrid Is BACK!! #clashofclans",
    "PLACEBO CoC",
+   "nessuna parola esports nel titolo"
+  ],
+  "55s9cK6ghYo": [
+   "2026-12-18",
+   "LEGEND LIVE HITS ! 😱🔥 | TH19 First Upgrade LIVE | #ClashofClans #live",
+   "CLASHLORD SAZID",
    "nessuna parola esports nel titolo"
   ],
   "5AwShFU_lb8": [
@@ -1323,6 +1329,10 @@
   "51q-1Z7aljw": [
    "posted",
    "2026-12-11"
+  ],
+  "55s9cK6ghYo": [
+   "skip",
+   "2026-12-18"
   ],
   "59XidBMUGPk": [
    "skip",
@@ -2890,6 +2900,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "PnfjTSLJWd8": [
+   "short",
+   "2026-12-18"
   ],
   "PpoPYXHbmys": [
    "skip",
