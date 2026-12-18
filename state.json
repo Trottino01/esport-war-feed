@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-18T11:00:28Z",
   "th19 scrim|": "2026-12-18T11:15:28Z",
-  "th19 war|completed": "2026-12-18T10:45:28Z",
-  "th19|completed": "2026-12-18T10:45:28Z",
+  "th19 war|completed": "2026-12-18T13:45:28Z",
+  "th19|completed": "2026-12-18T13:45:28Z",
   "th19|live": "2026-12-18T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-18",
-  "used": 806
+  "used": 1007
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -806,6 +806,12 @@
    "2026-12-13",
    "TH19 LEGEND LIVE ATTACKS🔥| Official Stream | Clash of Clans Live",
    "INDIAN CLASHER",
+   "nessuna parola esports nel titolo"
+  ],
+  "quhauR6R07o": [
+   "2026-12-18",
+   "🔴 CLAN WAR ATTACKS LIVE ⚔️ | 3 STAR ATTACK STRATEGY | CLASH OF CLANS LIVE | MOHIT GAMING",
+   "MOHIT SHARMA ",
    "nessuna parola esports nel titolo"
   ],
   "r0ltNH8NXB0": [
@@ -4994,6 +5000,10 @@
    "skip",
    "2026-12-09",
    2
+  ],
+  "quhauR6R07o": [
+   "skip",
+   "2026-12-18"
   ],
   "r0ltNH8NXB0": [
    "skip",
