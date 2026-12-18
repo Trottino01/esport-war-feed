@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-18T19:59:11Z",
   "th19 scrim|": "2026-12-18T20:15:33Z",
-  "th19 war|completed": "2026-12-18T19:45:29Z",
-  "th19|completed": "2026-12-18T19:45:29Z",
+  "th19 war|completed": "2026-12-18T22:45:44Z",
+  "th19|completed": "2026-12-18T22:45:44Z",
   "th19|live": "2026-12-18T19:59:11Z"
  },
  "quota": {
   "day": "2026-12-18",
-  "used": 2317
+  "used": 2518
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -98,6 +98,12 @@
    "2026-12-14",
    "🔴 LIVE NOW! TH19 Update id sall habe 😱 New Troops, Epic Attacks & More! | Clash of Clans Live",
    "Al Amin coc Tricks",
+   "nessuna parola esports nel titolo"
+  ],
+  "1a7xvB6-8s0": [
+   "2026-12-18",
+   "🔥 TH19 LIVE WAR & ATTACKS ⚔️ | CLASH OF CLANS LIVE | ROAD TO 3 STARS 🏆",
+   "PSYCHO GAMING",
    "nessuna parola esports nel titolo"
   ],
   "4QzIWqVNbHw": [
@@ -1141,6 +1147,10 @@
   "1ZCqwvH5tBM": [
    "old",
    "2026-12-02"
+  ],
+  "1a7xvB6-8s0": [
+   "skip",
+   "2026-12-18"
   ],
   "1ab2oKBwwi4": [
    "skip",
@@ -3450,6 +3460,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "WSjsYLoL70Q": [
+   "short",
+   "2026-12-18"
   ],
   "WU47OXEKZQ0": [
    "posted",
