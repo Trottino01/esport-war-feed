@@ -15,10 +15,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (29)
+## Esclusi da una parola di exclude_in_title (30)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 18/12 | [TH19 KOTH // #kakashi #clashofclans #coc](https://youtu.be/eWBvhuXWog0) | Clash with kakashi | escluso da 'koth' |
 | 17/12 | [🔴 DAY 256 COC LIVE / Ranked ⚔️ War TH19 Legend League 2 Finally! 🏆 / Full Base Visits](https://youtu.be/hZTx7Q0qZGU) | Choton Mukherje | escluso da 'legend league' |
 | 17/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinador Mango / Clash of Clans](https://youtu.be/Ffx1tLkhxKs) | shioN WU CoC | escluso da 'mini torneo' |
 | 17/12 | [🔥 LIVE COC BASE VISITING / TH4 TO TH19 😍 / All Town Hall Bases / Hydra Ziya Gaming](https://youtu.be/gYl2odckwZ0) | Hydra ziya Gaming | escluso da 'base visiting' |
