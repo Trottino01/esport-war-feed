@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-17T19:00:24Z",
+ "last_recheck": "2026-12-18T01:00:29Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-17T23:00:38Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-17",
-  "used": 2814
+  "used": 2815
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -1036,7 +1036,7 @@
   "1S_3VAyGpkE": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "1Uc7JIA5XQk": [
    "skip",
@@ -1290,7 +1290,7 @@
   "5EFIrJL_G58": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "5ERWNeO6XIc": [
    "posted",
@@ -1639,7 +1639,8 @@
   ],
   "9hUCPQKPG70": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "9mXHqlLCBrs": [
    "skip",
@@ -2022,7 +2023,7 @@
   "EFmqeiBfufs": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "EHkWL65-DU8": [
    "skip",
@@ -2115,7 +2116,8 @@
   ],
   "FhfFUOY02i4": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "FvK05ntsCtM": [
    "skip",
@@ -2139,7 +2141,8 @@
   ],
   "G5IozN22lDM": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "G5ZoV6dZLjc": [
    "short",
@@ -2889,7 +2892,7 @@
   "Qc4rukwNYfg": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "QeSQAJdlf0Q": [
    "short",
@@ -3002,7 +3005,7 @@
   "Sd1ldQzpdik": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "Sfve1p1OPO8": [
    "posted",
@@ -3430,7 +3433,8 @@
   ],
   "Xym2PuPvKMw": [
    "skip",
-   "2026-12-17"
+   "2026-12-17",
+   1
   ],
   "Y50QgSiUMfY": [
    "posted",
@@ -4065,7 +4069,7 @@
   "e4BJkU_haOs": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "e9fI1iCj4NE": [
    "skip",
@@ -4292,7 +4296,7 @@
   "hZTx7Q0qZGU": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "hceGMn6tK1k": [
    "skip",
@@ -5286,7 +5290,7 @@
   "vX4ewB04OiM": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "va2bHX5dADY": [
    "short",
@@ -5448,7 +5452,7 @@
   "xSQfE-MQYyU": [
    "skip",
    "2026-12-17",
-   1
+   2
   ],
   "xcCTUvbx6B4": [
    "posted",
