@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-18T07:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-18T05:00:28Z",
+  "th19 esports|": "2026-12-18T08:00:28Z",
   "th19 scrim|": "2026-12-18T05:15:46Z",
   "th19 war|completed": "2026-12-18T07:45:30Z",
   "th19|completed": "2026-12-18T07:45:30Z",
-  "th19|live": "2026-12-18T05:00:28Z"
+  "th19|live": "2026-12-18T08:00:28Z"
  },
  "quota": {
-  "day": "2026-12-17",
-  "used": 4018
+  "day": "2026-12-18",
+  "used": 201
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -705,6 +705,12 @@
    "TH19 KOTH // #Kakashi #Clashofclans #coc",
    "Clash with kakashi",
    "escluso da 'koth'"
+  ],
+  "kp0bhikxYyo": [
+   "2026-12-18",
+   "TH19 Pekka smash Legends 1 !!",
+   "Lv99AJ",
+   "nessuna parola esports nel titolo"
   ],
   "lMmItkQukfc": [
    "2026-12-11",
@@ -4507,6 +4513,10 @@
   "kn5N4eBQf0E": [
    "posted",
    "2026-12-15"
+  ],
+  "kp0bhikxYyo": [
+   "skip",
+   "2026-12-18"
   ],
   "kqt6WWDVsis": [
    "skip",
