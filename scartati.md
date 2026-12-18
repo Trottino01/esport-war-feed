@@ -52,12 +52,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 11/12 | [🔴 Clash of Clans Live / Day 103: Craft Event, Base Visit & TH17 vs TH18! ⚒️🔥](https://youtu.be/Vrb8nA3K0VQ) | CoC Gaming Anil | escluso da 'base visit' |
 | 11/12 | [ROAD TO MAX TH19! 💎 Live Farming & Unstoppable Attacks / Clash of Clans Live](https://youtu.be/BiTbNaxW4sQ) | Mr. CM Gamerz | escluso da 'farming' |
 
-## Nessuna parola esports nel titolo (110)
+## Nessuna parola esports nel titolo (112)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 18/12 | [🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans](https://youtu.be/SI7EKUpJnBM) | Salz Gaming | nessuna parola esports nel titolo |
+| 18/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/mqXHKmZE67g) | Geka 25 | nessuna parola esports nel titolo |
 | 18/12 | [🔴 CLAN WAR ATTACKS LIVE ⚔️ / 3 STAR ATTACK STRATEGY / CLASH OF CLANS LIVE / MOHIT GAMING](https://youtu.be/quhauR6R07o) | MOHIT SHARMA | nessuna parola esports nel titolo |
+| 18/12 | [🔴 Ataques Chill en Rankeds Liga Leyendas (th19) y ¡PREMIOS DIARIOS! - Directo Clash of Clans](https://youtu.be/b9mRfTU_B64) | Union E - Clash of Clans | nessuna parola esports nel titolo |
 | 18/12 | [🔥 TODOS los ESCUADRONES de MEJOR a PEOR y NIVEL MÍNIMO de CADA UNO](https://youtu.be/rFkS2x3TIew) | Style_coc | nessuna parola esports nel titolo |
 | 18/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/GaEej9MNoVY) | NK Gaming live | nessuna parola esports nel titolo |
 | 18/12 | [【クラクラ】懐かしの戦術😲クイヒーディガホグが返ってきた！TH19Eスポーツモードで全壊連発🔥QC Hybrid Is BACK!! #clashofclans](https://youtu.be/4aHKsOxouGg) | PLACEBO CoC | nessuna parola esports nel titolo |

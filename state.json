@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-18T17:00:29Z",
   "th19 scrim|": "2026-12-18T17:15:42Z",
-  "th19 war|completed": "2026-12-18T16:45:49Z",
-  "th19|completed": "2026-12-18T16:45:49Z",
+  "th19 war|completed": "2026-12-18T19:45:29Z",
+  "th19|completed": "2026-12-18T19:45:29Z",
   "th19|live": "2026-12-18T17:00:29Z"
  },
  "quota": {
   "day": "2026-12-18",
-  "used": 1815
+  "used": 2016
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -598,6 +598,12 @@
    "Salz Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "b9mRfTU_B64": [
+   "2026-12-18",
+   "🔴 Ataques Chill en Rankeds Liga Leyendas (th19) y ¡PREMIOS DIARIOS! - Directo Clash of Clans",
+   "Union E - Clash of Clans",
+   "nessuna parola esports nel titolo"
+  ],
   "bt_SYTkr6Lc": [
    "2026-12-16",
    "🔥 Clash of Clans LIVE | Road to Max TH19 | Farming & Wars",
@@ -794,6 +800,12 @@
    "2026-12-12",
    "TH19 LEGEND LIVE ATTACKS🔥| Official Stream | #ClashRoyale #FightTheHolidaySpirit",
    "INDIAN CLASHER",
+   "nessuna parola esports nel titolo"
+  ],
+  "mqXHKmZE67g": [
+   "2026-12-18",
+   "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
    "nessuna parola esports nel titolo"
   ],
   "n1nm5VfiuBQ": [
@@ -3900,6 +3912,10 @@
    "2026-12-02",
    2
   ],
+  "b9mRfTU_B64": [
+   "skip",
+   "2026-12-18"
+  ],
   "bAe6cWFh8g0": [
    "posted",
    "2026-11-29"
@@ -4813,6 +4829,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "mqXHKmZE67g": [
+   "skip",
+   "2026-12-18"
   ],
   "mrqTMT9rv0c": [
    "short",
