@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-18T19:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-18T19:59:11Z",
+  "th19 esports|": "2026-12-18T23:00:27Z",
   "th19 scrim|": "2026-12-18T20:15:33Z",
   "th19 war|completed": "2026-12-18T22:45:44Z",
   "th19|completed": "2026-12-18T22:45:44Z",
-  "th19|live": "2026-12-18T19:59:11Z"
+  "th19|live": "2026-12-18T23:00:27Z"
  },
  "quota": {
   "day": "2026-12-18",
-  "used": 2518
+  "used": 2719
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -291,6 +291,18 @@
    "🔴TH19 KOTH | Winner Gets a Deco | Base Visits | #coclive #clashofclansbasevisiting #shortslive",
    "TechnoTitan Gaming",
    "escluso da 'koth'"
+  ],
+  "EQ8zrfFyqN0": [
+   "2026-12-18",
+   "ROAD TO LEGEND LEAGUE I! P.E.K.K.A Titan Squad in Action! | TH19 | Clash of Clans | Esports Training",
+   "Miță",
+   "escluso da 'legend league'"
+  ],
+  "Em9PJQ-n9P0": [
+   "2026-12-18",
+   "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 09 - CLASH OF CLANS",
+   "SUCRAM COC BR",
+   "nessuna parola esports nel titolo"
   ],
   "FLbzXHx7Bzc": [
    "2026-12-12",
@@ -2158,6 +2170,10 @@
    "posted",
    "2026-12-07"
   ],
+  "EQ8zrfFyqN0": [
+   "skip",
+   "2026-12-18"
+  ],
   "ESTFVELjt2E": [
    "posted",
    "2026-12-03"
@@ -2171,6 +2187,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "Em9PJQ-n9P0": [
+   "skip",
+   "2026-12-18"
   ],
   "EnsAF4obhP8": [
    "old",
@@ -5504,6 +5524,10 @@
    "skip",
    "2026-12-17",
    2
+  ],
+  "vY34gzo5fK8": [
+   "short",
+   "2026-12-18"
   ],
   "va2bHX5dADY": [
    "short",
