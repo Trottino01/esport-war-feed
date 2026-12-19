@@ -50,10 +50,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 12/12 | [🔴 CoC Live: Can TH17 3-Star MAX TH19? ⚔️ Live Base Visits / Day 105](https://youtu.be/FLbzXHx7Bzc) | CoC Gaming Anil | escluso da 'base visits' |
 | 12/12 | [NEW EASIEST TH19 Army For 3 Stars Every Time! (Full Guide)](https://youtu.be/LC3xcivD164) | Ace | escluso da 'guide' |
 
-## Nessuna parola esports nel titolo (103)
+## Nessuna parola esports nel titolo (104)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 19/12 | [New TH19 Base Thủ Tốt Rank Huyền Thoại 1 Sao Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/QeUTs6GzljA) | Akari Gaming | nessuna parola esports nel titolo |
 | 18/12 | [🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans](https://youtu.be/SI7EKUpJnBM) | Salz Gaming | nessuna parola esports nel titolo |
 | 18/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/mqXHKmZE67g) | Geka 25 | nessuna parola esports nel titolo |
 | 18/12 | [🔴 CLAN WAR ATTACKS LIVE ⚔️ / 3 STAR ATTACK STRATEGY / CLASH OF CLANS LIVE / MOHIT GAMING](https://youtu.be/quhauR6R07o) | MOHIT SHARMA | nessuna parola esports nel titolo |

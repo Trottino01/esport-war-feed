@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-19T01:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-19T02:00:29Z",
+  "th19 esports|": "2026-12-19T05:00:26Z",
   "th19 scrim|": "2026-12-19T02:15:46Z",
   "th19 war|completed": "2026-12-19T04:45:27Z",
   "th19|completed": "2026-12-19T04:45:27Z",
-  "th19|live": "2026-12-19T02:00:29Z"
+  "th19|live": "2026-12-19T05:00:26Z"
  },
  "quota": {
   "day": "2026-12-18",
-  "used": 3520
+  "used": 3721
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -446,6 +446,12 @@
    "2026-12-17",
    "🔥Th19 Legend 3 Hits🔥| Road to 5K Subs - Clash of Clans Live.",
    "CLASHER PB",
+   "nessuna parola esports nel titolo"
+  ],
+  "QeUTs6GzljA": [
+   "2026-12-19",
+   "New TH19 Base Thủ Tốt Rank Huyền Thoại 1 Sao Tháng 12 2026 Clash of clans | Akari Gaming",
+   "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
   "RXnDDgf3Ljg": [
@@ -2973,6 +2979,10 @@
   "QeSQAJdlf0Q": [
    "short",
    "2026-12-16"
+  ],
+  "QeUTs6GzljA": [
+   "skip",
+   "2026-12-19"
   ],
   "QkLbBCFBb5c": [
    "short",
