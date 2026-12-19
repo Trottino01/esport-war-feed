@@ -59,17 +59,23 @@
  "last_recheck": "2026-12-19T19:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-19T20:00:29Z",
+  "th19 esports|": "2026-12-19T23:00:29Z",
   "th19 scrim|": "2026-12-19T20:15:27Z",
   "th19 war|completed": "2026-12-19T22:45:27Z",
   "th19|completed": "2026-12-19T22:45:27Z",
-  "th19|live": "2026-12-19T20:00:29Z"
+  "th19|live": "2026-12-19T23:00:29Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 2511
+  "used": 2712
  },
  "rejected": {
+  "0_CLQS-z4UY": [
+   "2026-12-19",
+   "🔴TH 19 ESPOR MOD TURNUVA ALTIN BİLET ÖDÜL - GALATASARAY SON PİŞMANLIK KLAN ÇEKİLİŞİ - Clash of Clans",
+   "CBA Game",
+   "nessuna parola esports nel titolo"
+  ],
   "0iyit_ne9mE": [
    "2026-12-12",
    "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 08 - CLASH OF CLANS",
@@ -712,6 +718,12 @@
    "Hydra ziya Gaming ",
    "escluso da 'base visiting'"
   ],
+  "g_1aR7yKW_0": [
+   "2026-12-19",
+   "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 10 - CLASH OF CLANS",
+   "SUCRAM COC BR",
+   "nessuna parola esports nel titolo"
+  ],
   "hJb1_jGOvn0": [
    "2026-12-13",
    "Friendly war Th 19 Leged Hits🌚🔥 #tournament #Clashofclans #coc #supercell #aura",
@@ -1065,6 +1077,10 @@
    "skip",
    "2026-12-10",
    2
+  ],
+  "0_CLQS-z4UY": [
+   "skip",
+   "2026-12-19"
   ],
   "0a8YYzbNh9E": [
    "skip",
@@ -4466,6 +4482,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "g_1aR7yKW_0": [
+   "skip",
+   "2026-12-19"
   ],
   "g_d6h9nYf6Y": [
    "skip",
