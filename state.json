@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-19T17:00:28Z",
   "th19 scrim|": "2026-12-19T17:15:27Z",
-  "th19 war|completed": "2026-12-19T16:45:29Z",
-  "th19|completed": "2026-12-19T16:45:29Z",
+  "th19 war|completed": "2026-12-19T19:45:28Z",
+  "th19|completed": "2026-12-19T19:45:28Z",
   "th19|live": "2026-12-19T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 1809
+  "used": 2010
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -1622,6 +1622,10 @@
    "skip",
    "2026-12-10",
    2
+  ],
+  "8MNYVcynd_o": [
+   "posted",
+   "2026-12-19"
   ],
   "8NSLUjYfog8": [
    "skip",
