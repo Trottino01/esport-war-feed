@@ -15,7 +15,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (33)
+## Esclusi da una parola di exclude_in_title (30)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -49,11 +49,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 12/12 | [🔴 DAY 255 COC LIVE / Craft Event ⚔️ TH19 Legend League 2 Finally! 🏆 / Full Base Visits + Farming](https://youtu.be/YuvsdB8BlGs) | Choton Mukherje | escluso da 'legend league' |
 | 12/12 | [🔴 CoC Live: Can TH17 3-Star MAX TH19? ⚔️ Live Base Visits / Day 105](https://youtu.be/FLbzXHx7Bzc) | CoC Gaming Anil | escluso da 'base visits' |
 | 12/12 | [NEW EASIEST TH19 Army For 3 Stars Every Time! (Full Guide)](https://youtu.be/LC3xcivD164) | Ace | escluso da 'guide' |
-| 11/12 | [🔴 DAY 254 COC LIVE / Craft Event + War Attack ⚔️ TH19 Legend League 2 Finally! 🏆 / Base Visits](https://youtu.be/_Up-wo1opDg) | Choton Mukherje | escluso da 'legend league' |
-| 11/12 | [🔴 Clash of Clans Live / Day 103: Craft Event, Base Visit & TH17 vs TH18! ⚒️🔥](https://youtu.be/Vrb8nA3K0VQ) | CoC Gaming Anil | escluso da 'base visit' |
-| 11/12 | [ROAD TO MAX TH19! 💎 Live Farming & Unstoppable Attacks / Clash of Clans Live](https://youtu.be/BiTbNaxW4sQ) | Mr. CM Gamerz | escluso da 'farming' |
 
-## Nessuna parola esports nel titolo (114)
+## Nessuna parola esports nel titolo (103)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -160,14 +157,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 12/12 | [MY FIRST LIVE STREAM (DAY 104) 🔴 TH17/18/19 3-STAR ATTACKS & CARD TRADING! 🎮](https://youtu.be/ZiWgrZY93vg) | CoC Gaming Anil | nessuna parola esports nel titolo |
 | 12/12 | [LIVE ATTACK IN TH19 WITH NEW EQUIPMENT! 🥶 INSANE NEW STRATEGY & 3 STAR ATTACKS / CLASH OF CLANS](https://youtu.be/cv_4uxReJfw) | Apex Gaming | nessuna parola esports nel titolo |
 | 12/12 | [FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 08 - CLASH OF CLANS](https://youtu.be/0iyit_ne9mE) | SUCRAM COC BR | nessuna parola esports nel titolo |
-| 11/12 | [🤯 ¡ESTE NUEVO EJÉRCITO NO TIENE SENTIDO lo FUERTE QUE ESTÁ!](https://youtu.be/p8L6pzjmxF0) | Style_coc | nessuna parola esports nel titolo |
-| 11/12 | [😱 ROAD TO LEGEND 1! 🔥 TH19 LEGEND 2 ATTACKS! / COC LIVE](https://youtu.be/5iJ7rcSQQ7U) | PATLANisLIVE | nessuna parola esports nel titolo |
-| 11/12 | [🔴TH 19 İLE İLK TURNUVA BAŞLADI - TH19 ESPOR ÖDÜLLÜ TURNUVA - ALTIN BİLET ÇEKİLİŞİ - Clash of Clans](https://youtu.be/BYVzkmisJRc) | CBA Game | nessuna parola esports nel titolo |
-| 11/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/ZnhZfu2u4qw) | Salz Gaming | nessuna parola esports nel titolo |
-| 11/12 | [🔴LIVE - JSWFY, CRAZY CLASHER INDONESIA, SHOOK SQUADRON, ETC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/e9fI1iCj4NE) | Geka 25 | nessuna parola esports nel titolo |
-| 11/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/lMmItkQukfc) | Tamil Clash Legends | nessuna parola esports nel titolo |
-| 11/12 | [🔴 LIVE PENDAFTARAN CWL GABUNGAN SEASON 3](https://youtu.be/cHKW2SWmH7w) | Richo Stefano | nessuna parola esports nel titolo |
-| 11/12 | [🔥Th19 Legend 3 Hits🔥/ Road to 5K Subs - Clash of Clans Live.](https://youtu.be/iQzI6VfpT3c) | CLASHER PB | nessuna parola esports nel titolo |
-| 11/12 | [🔥 TH19 MAXING JOURNEY! 🧱 MAX WALLS & UPGRADE ALL BUILDINGS!](https://youtu.be/t2K8kmtTs7g) | Enos Explores | nessuna parola esports nel titolo |
-| 11/12 | [🏰 TH0 to TH19 Journey Start! Day-4 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/McrJAVz39n8) | Anime SuperStar | nessuna parola esports nel titolo |
-| 11/12 | [LIVE LAST DAY OF CWL DECEMBER MONTH PLAY WITH @Clashapprenticeop #clashofclans #verticallivestream](https://youtu.be/Ghj8jEVIBTY) | Clash Apprentice OP | nessuna parola esports nel titolo |
