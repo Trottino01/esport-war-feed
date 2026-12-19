@@ -19,7 +19,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
-| 19/12 | [TH19 LEGEND Hits & Base Visiting🔥/ Official Stream / Clash of Clans Live](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'base visiting' |
+| 19/12 | [THE GREAT HOLIDAY DELIVERY - Hay Day🔥/ #HayDay #HolidayDelivery](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'hay day' |
 | 18/12 | [🔴 DAY 257 COC LIVE / Ranked ⚔️ Raid Attack TH19 Legend League 2 Finally! 🏆 / Full Base Visits](https://youtu.be/VzWN4FnpKQg) | Choton Mukherje | escluso da 'legend league' |
 | 18/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/fB80ANJhzzQ) | FAY | escluso da 'ranked' |
 | 18/12 | [TH19 KOTH // #kakashi #clashofclans #coc](https://youtu.be/eWBvhuXWog0) | Clash with kakashi | escluso da 'koth' |

@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-19T07:00:44Z",
+ "last_recheck": "2026-12-19T13:00:38Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-19T11:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 803
+  "used": 804
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -90,9 +90,9 @@
   ],
   "1QV-3QyDrWw": [
    "2026-12-19",
-   "TH19 LEGEND Hits & Base Visiting🔥| Official Stream | Clash of Clans Live",
+   "THE GREAT HOLIDAY DELIVERY - Hay Day🔥| #HayDay #HolidayDelivery",
    "INDIAN CLASHER",
-   "escluso da 'base visiting'"
+   "escluso da 'hay day'"
   ],
   "1S_3VAyGpkE": [
    "2026-12-17",
@@ -1071,7 +1071,8 @@
   ],
   "1QV-3QyDrWw": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "1S_3VAyGpkE": [
    "skip",
@@ -2997,7 +2998,7 @@
   "QeUTs6GzljA": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "QkLbBCFBb5c": [
    "short",
