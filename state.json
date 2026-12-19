@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-19T13:00:38Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-19T14:00:43Z",
+  "th19 esports|": "2026-12-19T17:00:28Z",
   "th19 scrim|": "2026-12-19T14:15:28Z",
   "th19 war|completed": "2026-12-19T16:45:29Z",
   "th19|completed": "2026-12-19T16:45:29Z",
-  "th19|live": "2026-12-19T14:00:43Z"
+  "th19|live": "2026-12-19T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 1507
+  "used": 1708
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -454,6 +454,12 @@
    "Tamil Clash Legends",
    "nessuna parola esports nel titolo"
   ],
+  "QZBImd2XG_A": [
+   "2026-12-19",
+   "LE SMASHER EST BEAUCOUP TROP FORT EN HDV19 !",
+   "LEX - COC",
+   "nessuna parola esports nel titolo"
+  ],
   "Qc4rukwNYfg": [
    "2026-12-17",
    "🔥Th19 Legend 3 Hits🔥| Road to 5K Subs - Clash of Clans Live.",
@@ -819,6 +825,12 @@
    "🔴 TH19 Farming Live 🔥 | Massive Loot & Resource Farming | Clash of Clans Live | Rkx.AkashYT",
    "RKx. Akash YT",
    "escluso da 'farming'"
+  ],
+  "oK17l94uHOI": [
+   "2026-12-19",
+   "SUPER YETI IS TOO OP! 😈 Easy 3 Star at TH19?",
+   "BRAVO Gaming ",
+   "nessuna parola esports nel titolo"
   ],
   "oZ6dNNtculs": [
    "2026-12-13",
@@ -3025,6 +3037,10 @@
    "posted",
    "2026-12-02"
   ],
+  "QZBImd2XG_A": [
+   "skip",
+   "2026-12-19"
+  ],
   "QbeugchE0w8": [
    "skip",
    "2026-12-02",
@@ -4593,6 +4609,10 @@
    "posted",
    "2026-12-13"
   ],
+  "itmrK__6g_E": [
+   "short",
+   "2026-12-19"
+  ],
   "j0cdoRA-a0Y": [
    "skip",
    "2026-12-02",
@@ -4981,6 +5001,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "oK17l94uHOI": [
+   "skip",
+   "2026-12-19"
   ],
   "oMqAT8GutMI": [
    "skip",
@@ -5789,6 +5813,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "yFqwXG2a_5w": [
+   "posted",
+   "2026-12-19"
   ],
   "yIQ5jZMDM44": [
    "skip",
