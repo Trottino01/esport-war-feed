@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-19T13:00:38Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-19T11:00:28Z",
+  "th19 esports|": "2026-12-19T14:00:43Z",
   "th19 scrim|": "2026-12-19T11:15:28Z",
   "th19 war|completed": "2026-12-19T13:45:34Z",
   "th19|completed": "2026-12-19T13:45:34Z",
-  "th19|live": "2026-12-19T11:00:28Z"
+  "th19|live": "2026-12-19T14:00:43Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 1004
+  "used": 1205
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -880,6 +880,12 @@
    "Aky16 Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "vIbIxiKqxPA": [
+   "2026-12-19",
+   "🔴LIVE TH19 KOTH | GIVEAWAYS | Base Visits | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
+  ],
   "vMUMsQyBVCI": [
    "2026-12-13",
    "Rank Attack TH19",
@@ -896,6 +902,12 @@
    "2026-12-12",
    "🔴 Clash of Clans LIVE! Reviewing Viewer Bases, Clan Wars & TH19 Push 🚀 Join My Clan!",
    "MBA GamingMG",
+   "nessuna parola esports nel titolo"
+  ],
+  "xIl2kPCPDlo": [
+   "2026-12-19",
+   "LEGEND LIVE HITS ! 😱🔥 | TH19 First Upgrade LIVE | #ClashofClans #live",
+   "CLASHLORD SAZID",
    "nessuna parola esports nel titolo"
   ],
   "xSQfE-MQYyU": [
@@ -1106,6 +1118,10 @@
   "1ewvEotlCTk": [
    "short",
    "2026-12-14"
+  ],
+  "1g-bXctsxlg": [
+   "short",
+   "2026-12-19"
   ],
   "1haBdpmZDwI": [
    "short",
@@ -5460,6 +5476,10 @@
    "2026-12-05",
    2
   ],
+  "vIbIxiKqxPA": [
+   "skip",
+   "2026-12-19"
+  ],
   "vK2Ya8sRMws": [
    "skip",
    "2026-12-02",
@@ -5639,6 +5659,10 @@
   "xFaFFjNqK1g": [
    "old",
    "2026-12-02"
+  ],
+  "xIl2kPCPDlo": [
+   "skip",
+   "2026-12-19"
   ],
   "xLbXVW1jKkQ": [
    "skip",
