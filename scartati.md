@@ -16,11 +16,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (32)
+## Esclusi da una parola di exclude_in_title (33)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 19/12 | [🔴LIVE TH19 KOTH / GIVEAWAYS / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/vIbIxiKqxPA) | TechnoTitan Gaming | escluso da 'koth' |
+| 19/12 | [(NL/ENG) CoC / One month at TH19: how far did I get? + ranked hits !discord #supercellcreator #145](https://youtu.be/K-w-V7R6UMg) | Spekkie | escluso da 'ranked' |
 | 19/12 | [THE GREAT HOLIDAY DELIVERY - Hay Day🔥/ #HayDay #HolidayDelivery](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'hay day' |
 | 18/12 | [🔴 DAY 257 COC LIVE / Ranked ⚔️ Raid Attack TH19 Legend League 2 Finally! 🏆 / Full Base Visits](https://youtu.be/VzWN4FnpKQg) | Choton Mukherje | escluso da 'legend league' |
 | 18/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/fB80ANJhzzQ) | FAY | escluso da 'ranked' |

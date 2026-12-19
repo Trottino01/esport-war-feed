@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-19T19:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-19T17:00:28Z",
+  "th19 esports|": "2026-12-19T20:00:29Z",
   "th19 scrim|": "2026-12-19T17:15:27Z",
   "th19 war|completed": "2026-12-19T19:45:28Z",
   "th19|completed": "2026-12-19T19:45:28Z",
-  "th19|live": "2026-12-19T17:00:28Z"
+  "th19|live": "2026-12-19T20:00:29Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 2010
+  "used": 2211
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -393,6 +393,12 @@
    "🔴 TH19 Farming Live 🔥 | Massive Loot & Resource Farming | Clash of Clans Live | Rkx.AkashYT",
    "RKx. Akash YT",
    "escluso da 'farming'"
+  ],
+  "K-w-V7R6UMg": [
+   "2026-12-19",
+   "[NL/ENG] CoC | One month at TH19: how far did I get? + ranked hits !discord #supercellcreator #145",
+   "Spekkie",
+   "escluso da 'ranked'"
   ],
   "LC3xcivD164": [
    "2026-12-12",
@@ -2611,6 +2617,10 @@
   "JyU-6JOUo_8": [
    "old",
    "2026-12-02"
+  ],
+  "K-w-V7R6UMg": [
+   "skip",
+   "2026-12-19"
   ],
   "K050oiUjx0c": [
    "skip",
