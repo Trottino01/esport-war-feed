@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-19T07:00:44Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-19T05:00:26Z",
+  "th19 esports|": "2026-12-19T08:00:44Z",
   "th19 scrim|": "2026-12-19T05:15:28Z",
   "th19 war|completed": "2026-12-19T07:45:28Z",
   "th19|completed": "2026-12-19T07:45:28Z",
-  "th19|live": "2026-12-19T05:00:26Z"
+  "th19|live": "2026-12-19T08:00:44Z"
  },
  "quota": {
-  "day": "2026-12-18",
-  "used": 4022
+  "day": "2026-12-19",
+  "used": 201
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -87,6 +87,12 @@
    "🔴LIVE - JSWFY, ALL RIGHT, TEAMFLEX, TJN REBORN - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
    "nessuna parola esports nel titolo"
+  ],
+  "1QV-3QyDrWw": [
+   "2026-12-19",
+   "TH19 LEGEND Hits & Base Visiting🔥| Official Stream | Clash of Clans Live",
+   "INDIAN CLASHER",
+   "escluso da 'base visiting'"
   ],
   "1S_3VAyGpkE": [
    "2026-12-17",
@@ -1063,6 +1069,10 @@
    "posted",
    "2026-12-11"
   ],
+  "1QV-3QyDrWw": [
+   "skip",
+   "2026-12-19"
+  ],
   "1S_3VAyGpkE": [
    "skip",
    "2026-12-17",
@@ -1202,6 +1212,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "3eaMvXR2vog": [
+   "short",
+   "2026-12-19"
   ],
   "3gj5LDhcbas": [
    "posted",
@@ -4652,6 +4666,10 @@
   "lAaSX7fWM8E": [
    "posted",
    "2026-12-18"
+  ],
+  "lAtgmak_OsM": [
+   "short",
+   "2026-12-19"
   ],
   "lCeogiiwlrA": [
    "skip",
