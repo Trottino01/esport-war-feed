@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-19T13:00:38Z",
+ "last_recheck": "2026-12-19T19:00:26Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-19T17:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 1808
+  "used": 1809
  },
  "rejected": {
   "0iyit_ne9mE": [
@@ -1120,7 +1120,7 @@
   "1QV-3QyDrWw": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "1S_3VAyGpkE": [
    "skip",
@@ -2463,7 +2463,8 @@
   ],
   "IFQbu4v2Qfo": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "IGKXi5YwRZQ": [
    "skip",
@@ -3039,7 +3040,8 @@
   ],
   "QZBImd2XG_A": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "QbeugchE0w8": [
    "skip",
@@ -3532,7 +3534,8 @@
   ],
   "WxnvS2Gm_zw": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "X0SDsalGk0c": [
    "skip",
@@ -4919,7 +4922,8 @@
   ],
   "n2Ungzj8U54": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "n5IfUAftGRA": [
    "posted",
@@ -4958,7 +4962,8 @@
   ],
   "n_NQ8a8QQPs": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "ngi_Zirzokw": [
    "posted",
@@ -5004,7 +5009,8 @@
   ],
   "oK17l94uHOI": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "oMqAT8GutMI": [
    "skip",
@@ -5542,7 +5548,8 @@
   ],
   "vIbIxiKqxPA": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "vK2Ya8sRMws": [
    "skip",
@@ -5726,7 +5733,8 @@
   ],
   "xIl2kPCPDlo": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "xLbXVW1jKkQ": [
    "skip",
