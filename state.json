@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-20T07:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-20T05:00:31Z",
+  "th19 esports|": "2026-12-20T08:00:28Z",
   "th19 scrim|": "2026-12-20T05:15:43Z",
   "th19 war|completed": "2026-12-20T07:45:28Z",
   "th19|completed": "2026-12-20T07:45:28Z",
-  "th19|live": "2026-12-20T05:00:31Z"
+  "th19|live": "2026-12-20T08:00:28Z"
  },
  "quota": {
-  "day": "2026-12-19",
-  "used": 4016
+  "day": "2026-12-20",
+  "used": 201
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -273,6 +273,12 @@
    "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 09 - CLASH OF CLANS",
    "SUCRAM COC BR",
    "nessuna parola esports nel titolo"
+  ],
+  "EoAdyx7Vvjk": [
+   "2026-12-20",
+   "Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator",
+   "Endurably gamic",
+   "war 1v1, non 5v5"
   ],
   "FXb7IWsdbyI": [
    "2026-12-20",
@@ -971,6 +977,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "0j0JtKsMIIc": [
+   "posted",
+   "2026-12-20"
   ],
   "0ufZtnEQsRo": [
    "skip",
@@ -2093,6 +2103,10 @@
   "EnsAF4obhP8": [
    "old",
    "2026-12-02"
+  ],
+  "EoAdyx7Vvjk": [
+   "skip",
+   "2026-12-20"
   ],
   "F2pDsoK0-f8": [
    "short",
