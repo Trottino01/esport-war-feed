@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-20T07:00:28Z",
+ "last_recheck": "2026-12-20T13:00:26Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-20T11:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 802
+  "used": 804
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -171,6 +171,12 @@
    "⚔️Team Itzu vs Teram Carbon Show Match 🕒12 PM EST#clashofclans",
    "Dj Husla",
    "solo 'vs' nel titolo e nessun TH19 scritto"
+  ],
+  "848cA9XIyKA": [
+   "2026-12-20",
+   "🔥 LAS MEJORES BASES y LOS MEJORES EJÉRCITOS para CADA LIGA LEYENDA",
+   "Style_coc",
+   "nessuna parola esports nel titolo"
   ],
   "8ZGvoIcbUqk": [
    "2026-12-13",
@@ -1496,6 +1502,10 @@
    "posted",
    "2026-12-02"
   ],
+  "848cA9XIyKA": [
+   "skip",
+   "2026-12-20"
+  ],
   "84drorkfsHo": [
    "skip",
    "2026-12-02",
@@ -1584,7 +1594,7 @@
   "8rss3A4eAhE": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "8sd-3j86S4k": [
    "skip",
@@ -2106,7 +2116,8 @@
   ],
   "EoAdyx7Vvjk": [
    "skip",
-   "2026-12-20"
+   "2026-12-20",
+   1
   ],
   "F2pDsoK0-f8": [
    "short",
@@ -2159,7 +2170,7 @@
   "FXb7IWsdbyI": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "FePa6EcX5Ik": [
    "short",
