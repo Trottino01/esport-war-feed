@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-20T13:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-20T14:00:26Z",
+  "th19 esports|": "2026-12-20T17:00:28Z",
   "th19 scrim|": "2026-12-20T14:15:27Z",
   "th19 war|completed": "2026-12-20T16:45:28Z",
   "th19|completed": "2026-12-20T16:45:28Z",
-  "th19|live": "2026-12-20T14:00:26Z"
+  "th19|live": "2026-12-20T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 1507
+  "used": 1708
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -392,6 +392,12 @@
    "2026-12-19",
    "One Month at TH19: Ranked Hits + Checking My Day 1 Plan | Clash of Clans Stream",
    "Spekkie",
+   "escluso da 'ranked'"
+  ],
+  "K8Vftyq-PDI": [
+   "2026-12-20",
+   "Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans",
+   "YashiClashYT",
    "escluso da 'ranked'"
   ],
   "Luab0DYHLjg": [
@@ -794,6 +800,12 @@
    "2026-12-15",
    "The ONLY Army You Need at TH19… It's Ridiculously EASY!",
    "Aky16 Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "pfh-RWphCrY": [
+   "2026-12-20",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
    "nessuna parola esports nel titolo"
   ],
   "pkH1NdNYeG0": [
@@ -2607,6 +2619,10 @@
   "K7btKCkt51o": [
    "posted",
    "2026-12-02"
+  ],
+  "K8Vftyq-PDI": [
+   "skip",
+   "2026-12-20"
   ],
   "KAyCtPZ-uzs": [
    "posted",
@@ -5115,6 +5131,10 @@
   "pVEFYw3xpsQ": [
    "posted",
    "2026-11-24"
+  ],
+  "pfh-RWphCrY": [
+   "skip",
+   "2026-12-20"
   ],
   "pkH1NdNYeG0": [
    "skip",
