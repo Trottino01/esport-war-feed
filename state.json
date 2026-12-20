@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-19T23:00:29Z",
   "th19 scrim|": "2026-12-19T23:15:27Z",
-  "th19 war|completed": "2026-12-19T22:45:27Z",
-  "th19|completed": "2026-12-19T22:45:27Z",
+  "th19 war|completed": "2026-12-20T01:45:28Z",
+  "th19|completed": "2026-12-20T01:45:28Z",
   "th19|live": "2026-12-19T23:00:29Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 2813
+  "used": 3014
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -183,6 +183,12 @@
    "🔴 TH19 Farming Live 🔥 | Massive Loot & Resource Farming | Clash of Clans Live | Rkx.AkashYT",
    "RKx. Akash YT",
    "escluso da 'farming'"
+  ],
+  "8rss3A4eAhE": [
+   "2026-12-20",
+   "Rank Attack TH18-19",
+   "Aco Vio",
+   "nessuna parola esports nel titolo"
   ],
   "8sd-3j86S4k": [
    "2026-12-13",
@@ -1558,6 +1564,10 @@
    "skip",
    "2026-12-15",
    2
+  ],
+  "8rss3A4eAhE": [
+   "skip",
+   "2026-12-20"
   ],
   "8sd-3j86S4k": [
    "skip",
