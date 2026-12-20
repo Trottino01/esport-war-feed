@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-20T13:00:26Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-20T11:00:28Z",
+  "th19 esports|": "2026-12-20T14:00:26Z",
   "th19 scrim|": "2026-12-20T11:15:28Z",
   "th19 war|completed": "2026-12-20T13:45:29Z",
   "th19|completed": "2026-12-20T13:45:29Z",
-  "th19|live": "2026-12-20T11:00:28Z"
+  "th19|live": "2026-12-20T14:00:26Z"
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -292,6 +292,12 @@
    "Endurably gamic",
    "war 1v1, non 5v5"
   ],
+  "FK4loaH9WUs": [
+   "2026-12-20",
+   "🏰 TH0 to TH19 Journey Start! Day-11 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
   "FXb7IWsdbyI": [
    "2026-12-20",
    "🔴 LIVE! 💰 MILLIONS OF LOOT & EPIC UPGRADES! 🔥 TH19 MAXING JOURNEY! 🏰 | COC",
@@ -339,6 +345,12 @@
    "🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! | Clash of Clans Tamil | NK GAMING LIVE",
    "NK Gaming live ",
    "nessuna parola esports nel titolo"
+  ],
+  "Gqr1vBNh6fY": [
+   "2026-12-20",
+   "NEW King Charge Trick GOES CRAZY With Lalo In Esports!",
+   "Ace Esports",
+   "non è TH19 / Clash of Clans"
   ],
   "HA_9pTSEDbg": [
    "2026-12-16",
@@ -783,6 +795,12 @@
    "TH19 LEGEND LIVE ATTACKS🔥| Official Stream | Clash of Clans Live",
    "INDIAN CLASHER",
    "nessuna parola esports nel titolo"
+  ],
+  "qePPU7abrIQ": [
+   "2026-12-20",
+   "🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? | Clash of Clans",
+   "SHIVAAY gaming",
+   "nel titolo c'è TH15 e TH19"
   ],
   "quhauR6R07o": [
    "2026-12-18",
@@ -2150,6 +2168,10 @@
    "short",
    "2026-12-02"
   ],
+  "FK4loaH9WUs": [
+   "skip",
+   "2026-12-20"
+  ],
   "FK7SP-JdKKs": [
    "short",
    "2026-11-26"
@@ -2303,6 +2325,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "Gqr1vBNh6fY": [
+   "skip",
+   "2026-12-20"
   ],
   "GwCAQpHU-Cg": [
    "short",
@@ -4402,6 +4428,10 @@
    "2026-12-13",
    2
   ],
+  "gD7L2Q5w-o0": [
+   "short",
+   "2026-12-20"
+  ],
   "gYl2odckwZ0": [
    "skip",
    "2026-12-17",
@@ -5160,6 +5190,10 @@
    "2026-12-02",
    2
   ],
+  "qePPU7abrIQ": [
+   "skip",
+   "2026-12-20"
+  ],
   "qgj0xpigDGE": [
    "skip",
    "2026-12-02",
@@ -5293,6 +5327,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "sP-PmJRckw4": [
+   "posted",
+   "2026-12-20"
   ],
   "sPaSTCu_K1Q": [
    "skip",

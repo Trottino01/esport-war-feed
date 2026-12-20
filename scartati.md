@@ -2,11 +2,13 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (11)
+## Parole esports nel titolo, ma scartati per altro (13)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/3-7wukkIhg8) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
+| 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
+| 20/12 | [NEW King Charge Trick GOES CRAZY With Lalo In Esports!](https://youtu.be/Gqr1vBNh6fY) | Ace Esports | non è TH19 / Clash of Clans |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
@@ -53,12 +55,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 Koth #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/n8e7nlVumBA) | Endurably gamic | escluso da 'koth' |
 | 13/12 | [TH19 KOTH // #kakashi #Clashofclans #coc](https://youtu.be/g9_9lhrG-aM) | Clash with kakashi | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (95)
+## Nessuna parola esports nel titolo (96)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 20/12 | [🔴 LIVE! 💰 MILLIONS OF LOOT & EPIC UPGRADES! 🔥 TH19 MAXING JOURNEY! 🏰 / COC](https://youtu.be/FXb7IWsdbyI) | Enos Explores | nessuna parola esports nel titolo |
 | 20/12 | [🔥 LAS MEJORES BASES y LOS MEJORES EJÉRCITOS para CADA LIGA LEYENDA](https://youtu.be/848cA9XIyKA) | Style_coc | nessuna parola esports nel titolo |
+| 20/12 | [🏰 TH0 to TH19 Journey Start! Day-11 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/FK4loaH9WUs) | Anime SuperStar | nessuna parola esports nel titolo |
 | 20/12 | [Rank Attack TH18-19](https://youtu.be/8rss3A4eAhE) | Aco Vio | nessuna parola esports nel titolo |
 | 19/12 | [🔴TH 19 ESPOR MOD TURNUVA ALTIN BİLET ÖDÜL - GALATASARAY SON PİŞMANLIK KLAN ÇEKİLİŞİ - Clash of Clans](https://youtu.be/0_CLQS-z4UY) | CBA Game | nessuna parola esports nel titolo |
 | 19/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/n_NQ8a8QQPs) | NK Gaming live | nessuna parola esports nel titolo |
