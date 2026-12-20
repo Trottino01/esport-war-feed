@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-20T01:00:37Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-20T02:00:31Z",
+  "th19 esports|": "2026-12-20T05:00:31Z",
   "th19 scrim|": "2026-12-20T02:15:33Z",
   "th19 war|completed": "2026-12-20T04:45:38Z",
   "th19|completed": "2026-12-20T04:45:38Z",
-  "th19|live": "2026-12-20T02:00:31Z"
+  "th19|live": "2026-12-20T05:00:31Z"
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 3514
+  "used": 3715
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -272,6 +272,12 @@
    "2026-12-18",
    "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 09 - CLASH OF CLANS",
    "SUCRAM COC BR",
+   "nessuna parola esports nel titolo"
+  ],
+  "FXb7IWsdbyI": [
+   "2026-12-20",
+   "🔴 LIVE! 💰 MILLIONS OF LOOT & EPIC UPGRADES! 🔥 TH19 MAXING JOURNEY! 🏰 | COC",
+   "Enos Explores",
    "nessuna parola esports nel titolo"
   ],
   "Ffx1tLkhxKs": [
@@ -2134,6 +2140,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "FXb7IWsdbyI": [
+   "skip",
+   "2026-12-20"
   ],
   "FePa6EcX5Ik": [
    "short",
@@ -4056,6 +4066,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "dIyQFvnXJj0": [
+   "short",
+   "2026-12-20"
   ],
   "dSSLS4J_GmY": [
    "short",
