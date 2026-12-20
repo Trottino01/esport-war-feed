@@ -6,7 +6,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
-| 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN: GUERRA 50vs50 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
+| 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/mUDAdVbtSko) | Hydra ziya Gaming | war 10v10, non 5v5 |
@@ -21,8 +21,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 19/12 | [🔴LIVE TH19 KOTH / GIVEAWAYS / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/vIbIxiKqxPA) | TechnoTitan Gaming | escluso da 'koth' |
-| 19/12 | [(NL/ENG) CoC / One month at TH19: how far did I get? + ranked hits !discord #supercellcreator #145](https://youtu.be/K-w-V7R6UMg) | Spekkie | escluso da 'ranked' |
 | 19/12 | [THE GREAT HOLIDAY DELIVERY - Hay Day🔥/ #HayDay #HolidayDelivery](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'hay day' |
+| 19/12 | [One Month at TH19: Ranked Hits + Checking My Day 1 Plan / Clash of Clans Stream](https://youtu.be/K-w-V7R6UMg) | Spekkie | escluso da 'ranked' |
 | 18/12 | [🔴 DAY 257 COC LIVE / Ranked ⚔️ Raid Attack TH19 Legend League 2 Finally! 🏆 / Full Base Visits](https://youtu.be/VzWN4FnpKQg) | Choton Mukherje | escluso da 'legend league' |
 | 18/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/fB80ANJhzzQ) | FAY | escluso da 'ranked' |
 | 18/12 | [TH19 KOTH // #kakashi #clashofclans #coc](https://youtu.be/eWBvhuXWog0) | Clash with kakashi | escluso da 'koth' |

@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-19T19:00:26Z",
+ "last_recheck": "2026-12-20T01:00:37Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-19T23:00:29Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-19",
-  "used": 2812
+  "used": 2813
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -342,7 +342,7 @@
   ],
   "K-w-V7R6UMg": [
    "2026-12-19",
-   "[NL/ENG] CoC | One month at TH19: how far did I get? + ranked hits !discord #supercellcreator #145",
+   "One Month at TH19: Ranked Hits + Checking My Day 1 Plan | Clash of Clans Stream",
    "Spekkie",
    "escluso da 'ranked'"
   ],
@@ -492,7 +492,7 @@
   ],
   "WxnvS2Gm_zw": [
    "2026-12-19",
-   "🔴 LIVE | ESPECIAL CUMPLE CARBONFIN: GUERRA 50vs50 ENTRE los MEJORES JUGADORES del MUNDO",
+   "🔴 LIVE | ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO",
    "Style_coc",
    "war 50v50, non 5v5"
   ],
@@ -942,7 +942,8 @@
   ],
   "0_CLQS-z4UY": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "0a8YYzbNh9E": [
    "skip",
@@ -2352,7 +2353,7 @@
   "IFQbu4v2Qfo": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "IGKXi5YwRZQ": [
    "skip",
@@ -2498,7 +2499,8 @@
   ],
   "K-w-V7R6UMg": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "K050oiUjx0c": [
    "skip",
@@ -2933,7 +2935,7 @@
   "QZBImd2XG_A": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "QbeugchE0w8": [
    "skip",
@@ -3427,7 +3429,7 @@
   "WxnvS2Gm_zw": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "X0SDsalGk0c": [
    "skip",
@@ -4347,7 +4349,8 @@
   ],
   "g_1aR7yKW_0": [
    "skip",
-   "2026-12-19"
+   "2026-12-19",
+   1
   ],
   "g_d6h9nYf6Y": [
    "skip",
@@ -4819,7 +4822,7 @@
   "n2Ungzj8U54": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "n5IfUAftGRA": [
    "posted",
@@ -4859,7 +4862,7 @@
   "n_NQ8a8QQPs": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "ngi_Zirzokw": [
    "posted",
@@ -4906,7 +4909,7 @@
   "oK17l94uHOI": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "oMqAT8GutMI": [
    "skip",
@@ -5445,7 +5448,7 @@
   "vIbIxiKqxPA": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "vK2Ya8sRMws": [
    "skip",
@@ -5630,7 +5633,7 @@
   "xIl2kPCPDlo": [
    "skip",
    "2026-12-19",
-   1
+   2
   ],
   "xLbXVW1jKkQ": [
    "skip",
