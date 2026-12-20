@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-20T17:00:28Z",
   "th19 scrim|": "2026-12-20T17:15:34Z",
-  "th19 war|completed": "2026-12-20T16:45:28Z",
-  "th19|completed": "2026-12-20T16:45:28Z",
+  "th19 war|completed": "2026-12-20T19:45:28Z",
+  "th19|completed": "2026-12-20T19:45:28Z",
   "th19|live": "2026-12-20T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 1809
+  "used": 2010
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -471,6 +471,12 @@
    "New TH19 Base Thủ Tốt Rank Huyền Thoại 1 Sao Tháng 12 2026 Clash of clans | Akari Gaming",
    "Akari Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "QrTRfl4eHYA": [
+   "2026-12-20",
+   "TH19 QC Super Bowler: Legend League Live! 🎳🔥",
+   "Arpit Ck",
+   "escluso da 'legend league'"
   ],
   "RXnDDgf3Ljg": [
    "2026-12-15",
@@ -920,6 +926,12 @@
    "2026-12-13",
    "DONBLACK IS LIVE! 🔥 GRIND TH19",
    "DONBLACK ",
+   "nessuna parola esports nel titolo"
+  ],
+  "zT1i2Qk8f5c": [
+   "2026-12-20",
+   "🔴 TH19 LIVE  WAR  Atck 🔥 | Clash of Clans Gameplay | VIRAL LEGACY",
+   "🔥 VIRAL LEGACY 👑",
    "nessuna parola esports nel titolo"
   ]
  },
@@ -3074,6 +3086,10 @@
   "QkLbBCFBb5c": [
    "short",
    "2026-11-29"
+  ],
+  "QrTRfl4eHYA": [
+   "skip",
+   "2026-12-20"
   ],
   "Qr_FHjFPFSo": [
    "skip",
@@ -5977,6 +5993,10 @@
   "zNGFpPIa6RA": [
    "posted",
    "2026-12-09"
+  ],
+  "zT1i2Qk8f5c": [
+   "skip",
+   "2026-12-20"
   ],
   "zVGo_zmqdJE": [
    "skip",

@@ -20,11 +20,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/8sd-3j86S4k) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 | 13/12 | [TH19 tournament 3 vs 3 Tamil. Giveaway / Subscribe & support.](https://youtu.be/oZ6dNNtculs) | Bengaluru Tamilan Gaming | war 3v3, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (31)
+## Esclusi da una parola di exclude_in_title (32)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
+| 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
 | 19/12 | [🔴LIVE TH19 KOTH / GIVEAWAYS / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/vIbIxiKqxPA) | TechnoTitan Gaming | escluso da 'koth' |
 | 19/12 | [THE GREAT HOLIDAY DELIVERY - Hay Day🔥/ #HayDay #HolidayDelivery](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'hay day' |
 | 19/12 | [One Month at TH19: Ranked Hits + Checking My Day 1 Plan / Clash of Clans Stream](https://youtu.be/K-w-V7R6UMg) | Spekkie | escluso da 'ranked' |
@@ -56,11 +57,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 Koth #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/n8e7nlVumBA) | Endurably gamic | escluso da 'koth' |
 | 13/12 | [TH19 KOTH // #kakashi #Clashofclans #coc](https://youtu.be/g9_9lhrG-aM) | Clash with kakashi | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (98)
+## Nessuna parola esports nel titolo (99)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 20/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/48BQdqPsw6U) | Geka 25 | nessuna parola esports nel titolo |
+| 20/12 | [🔴 TH19 LIVE WAR Atck 🔥 / Clash of Clans Gameplay / VIRAL LEGACY](https://youtu.be/zT1i2Qk8f5c) | 🔥 VIRAL LEGACY 👑 | nessuna parola esports nel titolo |
 | 20/12 | [🔴 LIVE! 💰 MILLIONS OF LOOT & EPIC UPGRADES! 🔥 TH19 MAXING JOURNEY! 🏰 / COC](https://youtu.be/FXb7IWsdbyI) | Enos Explores | nessuna parola esports nel titolo |
 | 20/12 | [🔥 LAS MEJORES BASES y LOS MEJORES EJÉRCITOS para CADA LIGA LEYENDA](https://youtu.be/848cA9XIyKA) | Style_coc | nessuna parola esports nel titolo |
 | 20/12 | [🏰 TH0 to TH19 Journey Start! Day-11 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/FK4loaH9WUs) | Anime SuperStar | nessuna parola esports nel titolo |
