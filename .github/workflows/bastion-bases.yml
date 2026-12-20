@@ -1,0 +1,79 @@
+name: Bastion Base Library
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Cerca Base"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: bastion-base-export
+  cancel-in-progress: false
+jobs:
+  export:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read the latest Base Finder cache
+        uses: actions/cache/restore@v5
+        with:
+          path: base_index
+          key: bastion-read-base-${{ github.run_id }}
+          restore-keys: base-index-v1-
+      - name: Read the YouTube catalog
+        uses: actions/cache/restore@v5
+        with:
+          path: yt_catalog
+          key: bastion-read-yt-${{ github.run_id }}
+          restore-keys: yt-catalog-v1-
+      - name: Export only base metadata
+        env:
+          PUBLIC_KEY: MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAxokhRXr3GXdmcBwbbcWH24QW5xG1PIY1sx4p+7/FhbKUp3Xy9Av8pVX4VhptpoziavdoSyHpnwRsuvwTqPbJD9AdpSzz3Iuvor8IzPRZDP9PqzCVfCwB/2xebyAx3hzrslAIR/qbxw5pN93C0mkauhaRlGy75mpjfsyelRYOEWsg/SPVrm+Zz2JuKAOwOU05ZlEr/022pgxaa1TJHhLjrTtnW9RRN84DD8dNmspQfWGSqBUluX3In+KDZRALwJO8b1XdAFqfj4CiKbCToo86hb8kll8hnzl/9epHrgescWvxey6sadyNdp1VbAFri3zfbXi6efzl0YJ+7eSAK7Ihp53Hyye385vRNIm+o48ICRpBRTZWqMXhptTLQZKk5DZznTPlAMTxQS6epPBjSMP2l5s47XiAW9Grm3eE9FZOOBzegKj0ndm7EaNO9FmC9Vz+vQ+PHfL6sI0w6IfKtntbOnRLfVPJXz3qF2F+qD3jd+DuavcoD2XEA9wDICYUGtJ1AgMBAAE=
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs'),crypto=require('node:crypto');
+          const pub=crypto.createPublicKey({key:Buffer.from(process.env.PUBLIC_KEY.trim(),'base64'),format:'der',type:'spki'});
+          if(pub.asymmetricKeyType!=='rsa'||pub.asymmetricKeyDetails.modulusLength<2048)throw Error('Generate this workflow in Library first');
+          function read(dir,name){
+            const f=dir+'/'+name;
+            if(!fs.existsSync(f))return {};
+            if(!fs.lstatSync(dir).isDirectory()||!fs.lstatSync(f).isFile()||fs.statSync(f).size>268435456)throw Error('Invalid cache file');
+            return JSON.parse(fs.readFileSync(f,'utf8'));
+          }
+          const base=read('base_index','meta.json'),catalog=read('yt_catalog','catalog.json');
+          if(base.entries&&base.version!==1)throw Error('Unexpected base index version');
+          const out={format:'bastion-base-feed-1',exportedAt:new Date().toISOString(),entries:Object.create(null),items:Object.create(null)};
+          const pick=(obj,names)=>Object.fromEntries(names.filter(k=>Object.hasOwn(obj,k)).map(k=>[k,obj[k]]));
+          const is19=s=>typeof s==='string'&&/^https?:\/\/link\.clashofclans\.com\//i.test(s)&&/id=TH19(?:%3A|:|_|-)/i.test(s);
+          for(const [key,e] of Object.entries(base.entries||{})){
+            if(!e||!/^[a-zA-Z0-9_-]{1,150}$/.test(key)||!(is19(e.link)||e.links?.some?.(is19)))continue;
+            const r=pick(e,['th','link','jump','ts','guess','video_only']);
+            if(Array.isArray(e.links))r.links=e.links.filter(is19);
+            if(/^https:\/\/(?:i\.ytimg\.com|img\.youtube\.com)\//.test(e.img||''))r.img=e.img;
+            out.entries[key]=r;
+          }
+          for(const [key,v] of Object.entries(catalog.items||{})){
+            if(!v||!/^[a-zA-Z0-9_-]{11}$/.test(key))continue;
+            const all=Array.isArray(v.links)&&v.links.length?v.links:[[v.link,null]];
+            const links=all.filter(p=>is19(Array.isArray(p)?p[0]:p));
+            if(!links.length)continue;
+            const r=pick(v,['title','channel','ts']);
+            if(all.length===1)r.thumb=v.thumb;
+            out.items[key]={...r,links};
+          }
+          if(!Object.keys(out.entries).length&&!Object.keys(out.items).length)throw Error('No TH19 layouts in cache. Run Cerca Base first.');
+          const key=crypto.randomBytes(32),iv=crypto.randomBytes(12);
+          const cipher=crypto.createCipheriv('aes-256-gcm',key,iv);
+          const payload=Buffer.concat([cipher.update(JSON.stringify(out),'utf8'),cipher.final(),cipher.getAuthTag()]);
+          const wrapped=crypto.publicEncrypt({key:pub,oaepHash:'sha256',padding:crypto.constants.RSA_PKCS1_OAEP_PADDING},key);
+          fs.writeFileSync('bastion-bases.json',JSON.stringify({format:'bastion-encrypted-1',wrapped:wrapped.toString('base64'),iv:iv.toString('base64'),data:payload.toString('base64')}),{flag:'wx'});
+          NODE
+      - name: Upload the encrypted snapshot
+        uses: actions/upload-artifact@v7
+        with:
+          name: bastion-bases
+          path: bastion-bases.json
+          retention-days: 2
+          if-no-files-found: error
