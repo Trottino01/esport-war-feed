@@ -57,7 +57,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 13/12 | [TH19 Koth #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/n8e7nlVumBA) | Endurably gamic | escluso da 'koth' |
 | 13/12 | [TH19 KOTH // #kakashi #Clashofclans #coc](https://youtu.be/g9_9lhrG-aM) | Clash with kakashi | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (99)
+## Nessuna parola esports nel titolo (100)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -68,6 +68,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [🏰 TH0 to TH19 Journey Start! Day-11 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/FK4loaH9WUs) | Anime SuperStar | nessuna parola esports nel titolo |
 | 20/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/pfh-RWphCrY) | Eagle | nessuna parola esports nel titolo |
 | 20/12 | [Rank Attack TH18-19](https://youtu.be/8rss3A4eAhE) | Aco Vio | nessuna parola esports nel titolo |
+| 20/12 | [Rank Attack TH18-19](https://youtu.be/HEWTb0yfja0) | Aco Vio | nessuna parola esports nel titolo |
 | 19/12 | [🔴TH 19 ESPOR MOD TURNUVA ALTIN BİLET ÖDÜL - GALATASARAY SON PİŞMANLIK KLAN ÇEKİLİŞİ - Clash of Clans](https://youtu.be/0_CLQS-z4UY) | CBA Game | nessuna parola esports nel titolo |
 | 19/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/n_NQ8a8QQPs) | NK Gaming live | nessuna parola esports nel titolo |
 | 19/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/IFQbu4v2Qfo) | Eagle | nessuna parola esports nel titolo |
