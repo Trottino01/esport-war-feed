@@ -2,10 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (10)
+## Parole esports nel titolo, ma scartati per altro (11)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/3-7wukkIhg8) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
