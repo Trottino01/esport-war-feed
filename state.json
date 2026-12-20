@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-20T14:00:26Z",
   "th19 scrim|": "2026-12-20T14:15:27Z",
-  "th19 war|completed": "2026-12-20T13:45:29Z",
-  "th19|completed": "2026-12-20T13:45:29Z",
+  "th19 war|completed": "2026-12-20T16:45:28Z",
+  "th19|completed": "2026-12-20T16:45:28Z",
   "th19|live": "2026-12-20T14:00:26Z"
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 1306
+  "used": 1507
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -117,6 +117,12 @@
    "🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? | Clash of Clans",
    "SHIVAAY gaming",
    "nel titolo c'è TH15 e TH19"
+  ],
+  "48BQdqPsw6U": [
+   "2026-12-20",
+   "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
   ],
   "4aHKsOxouGg": [
    "2026-12-18",
@@ -1254,6 +1260,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "48BQdqPsw6U": [
+   "skip",
+   "2026-12-20"
   ],
   "48_aYXTMGCk": [
    "posted",
@@ -5832,6 +5842,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "yLthgcoZXiI": [
+   "short",
+   "2026-12-20"
   ],
   "yM6AoeymhHI": [
    "skip",
