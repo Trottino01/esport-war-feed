@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-21T13:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-21T14:00:41Z",
+  "th19 esports|": "2026-12-21T17:00:37Z",
   "th19 scrim|": "2026-12-21T14:15:43Z",
   "th19 war|completed": "2026-12-21T16:45:30Z",
   "th19|completed": "2026-12-21T16:45:30Z",
-  "th19|live": "2026-12-21T14:00:41Z"
+  "th19|live": "2026-12-21T17:00:37Z"
  },
  "quota": {
   "day": "2026-12-21",
-  "used": 1508
+  "used": 1709
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -206,6 +206,12 @@
    "2026-12-20",
    "Rank Attack TH18-19",
    "Aco Vio",
+   "nessuna parola esports nel titolo"
+  ],
+  "9F9aENHmm5c": [
+   "2026-12-21",
+   "This NEW TH19 Army Makes 3 Stars TOO EASY! TH19 Attack Strategy",
+   "Ranaji Gaming",
    "nessuna parola esports nel titolo"
   ],
   "9hUCPQKPG70": [
@@ -556,6 +562,12 @@
    "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "cG5lMQSBL_o": [
+   "2026-12-21",
+   "Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans",
+   "YashiClashYT",
+   "escluso da 'ranked'"
+  ],
   "cxzP6aVXsFQ": [
    "2026-12-14",
    "🔴|LIVE| TH19 ATTACK CHALLENGE LIVE 🔥 | Friendly Challenges & Crazy 3 Stars! | Gaurav Gamer",
@@ -615,6 +627,12 @@
    "Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#22)",
    "Franche",
    "escluso da 'ranked'"
+  ],
+  "g8EWc3ADgl8": [
+   "2026-12-21",
+   "TH19 Legend League 1, 2, 3 Base : 100% UNBEATABLE Layout🔥TOP 10 BEST TH19 BASE for WAR + RANKED MODE",
+   "Gaming Dynasty",
+   "escluso da 'legend league'"
   ],
   "gYl2odckwZ0": [
    "2026-12-17",
@@ -1437,6 +1455,10 @@
    "short",
    "2026-12-04"
   ],
+  "7bMh2x1fBZU": [
+   "posted",
+   "2026-12-21"
+  ],
   "7dpO4qKJD5o": [
    "skip",
    "2026-12-02",
@@ -1584,6 +1606,10 @@
   "98nP__SYcTk": [
    "short",
    "2026-11-26"
+  ],
+  "9F9aENHmm5c": [
+   "skip",
+   "2026-12-21"
   ],
   "9HMu_TFf41Q": [
    "skip",
@@ -2903,6 +2929,10 @@
    "2026-12-15",
    2
   ],
+  "PqFbLsZK8Dw": [
+   "posted",
+   "2026-12-21"
+  ],
   "Ptr22wnsLWM": [
    "short",
    "2026-11-24"
@@ -3249,6 +3279,10 @@
   "UN_rOUYWsZs": [
    "posted",
    "2026-12-14"
+  ],
+  "UP2XONKofyI": [
+   "posted",
+   "2026-12-21"
   ],
   "UQo_v07_SeI": [
    "skip",
@@ -3995,6 +4029,10 @@
    "old",
    "2026-12-02"
   ],
+  "cG5lMQSBL_o": [
+   "skip",
+   "2026-12-21"
+  ],
   "cHKW2SWmH7w": [
    "skip",
    "2026-12-11",
@@ -4384,6 +4422,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "g8EWc3ADgl8": [
+   "skip",
+   "2026-12-21"
   ],
   "g9_9lhrG-aM": [
    "skip",
@@ -5543,6 +5585,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "vVReqvMBbcU": [
+   "short",
+   "2026-12-21"
   ],
   "vX4ewB04OiM": [
    "skip",

@@ -16,11 +16,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/ryFH1gt4-z8) | Hydra ziya Gaming | war 10v10, non 5v5 |
 | 14/12 | [⚔️Team Itzu vs Teram Carbon Show Match 🕒12 PM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (32)
+## Esclusi da una parola di exclude_in_title (34)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 21/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/cG5lMQSBL_o) | YashiClashYT | escluso da 'ranked' |
 | 21/12 | [TH19 Mini Tournament Highlights 👊🏻 #clashofclans #coctournament #cocesports #clashofclanstamil #th19](https://youtu.be/_Imhn5F2vM8) | SN ClashFire | escluso da 'mini tournament' |
+| 21/12 | [TH19 Legend League 1, 2, 3 Base : 100% UNBEATABLE Layout🔥TOP 10 BEST TH19 BASE for WAR + RANKED MODE](https://youtu.be/g8EWc3ADgl8) | Gaming Dynasty | escluso da 'legend league' |
 | 21/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#23)](https://youtu.be/dbbCzZa5w34) | Franche | escluso da 'ranked' |
 | 21/12 | [KOTH AND FW WITH SUBSCRIBERS⚡️// #kakashi #clashofclans #coc](https://youtu.be/eg396co4w3Q) | Clash with kakashi | escluso da 'koth' |
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
@@ -53,12 +55,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/JH8iv9XIIoE) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/daTvpIm2MmA) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 
-## Nessuna parola esports nel titolo (83)
+## Nessuna parola esports nel titolo (84)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 21/12 | [🤯 ¿POR QUÉ LOS JUGADORES PROS ya NO USAN DUQUE DRAGÓN en SUS ATAQUES?](https://youtu.be/8h4H8VCRb78) | Style_coc | nessuna parola esports nel titolo |
 | 21/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/WpNU_8Xh77I) | Geka 25 | nessuna parola esports nel titolo |
+| 21/12 | [This NEW TH19 Army Makes 3 Stars TOO EASY! TH19 Attack Strategy](https://youtu.be/9F9aENHmm5c) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 21/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/vkhPewRXVOE) | Eagle | nessuna parola esports nel titolo |
 | 20/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/48BQdqPsw6U) | Geka 25 | nessuna parola esports nel titolo |
 | 20/12 | [🔴 TH19 LIVE WAR Atck 🔥 / Clash of Clans Gameplay / VIRAL LEGACY](https://youtu.be/zT1i2Qk8f5c) | 🔥 VIRAL LEGACY 👑 | nessuna parola esports nel titolo |
