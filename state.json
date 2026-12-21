@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-21T13:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-21T11:00:28Z",
+  "th19 esports|": "2026-12-21T14:00:41Z",
   "th19 scrim|": "2026-12-21T11:15:29Z",
   "th19 war|completed": "2026-12-21T13:45:29Z",
   "th19|completed": "2026-12-21T13:45:29Z",
-  "th19|live": "2026-12-21T11:00:28Z"
+  "th19|live": "2026-12-21T14:00:41Z"
  },
  "quota": {
   "day": "2026-12-21",
-  "used": 1004
+  "used": 1205
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -495,6 +495,12 @@
    "🔴 DAY 257 COC LIVE | Ranked ⚔️ Raid Attack TH19 Legend League 2 Finally! 🏆 | Full Base Visits",
    "Choton Mukherje",
    "escluso da 'legend league'"
+  ],
+  "WpNU_8Xh77I": [
+   "2026-12-21",
+   "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
   ],
   "WxnvS2Gm_zw": [
    "2026-12-19",
@@ -2102,6 +2108,10 @@
    "short",
    "2026-11-24"
   ],
+  "Feo_iUiHC0Q": [
+   "posted",
+   "2026-12-21"
+  ],
   "Ffld9SIsGPk": [
    "skip",
    "2026-12-04",
@@ -3403,6 +3413,10 @@
    "skip",
    "2026-12-07",
    2
+  ],
+  "WpNU_8Xh77I": [
+   "skip",
+   "2026-12-21"
   ],
   "Ww_u-Ang-5E": [
    "skip",
