@@ -16,10 +16,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/ryFH1gt4-z8) | Hydra ziya Gaming | war 10v10, non 5v5 |
 | 14/12 | [⚔️Team Itzu vs Teram Carbon Show Match 🕒12 PM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (29)
+## Esclusi da una parola di exclude_in_title (30)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 21/12 | [TH19 Mini Tournament Highlights 👊🏻 #clashofclans #coctournament #cocesports #clashofclanstamil #th19](https://youtu.be/_Imhn5F2vM8) | SN ClashFire | escluso da 'mini tournament' |
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
 | 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
 | 19/12 | [🔴LIVE TH19 KOTH / GIVEAWAYS / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/vIbIxiKqxPA) | TechnoTitan Gaming | escluso da 'koth' |
