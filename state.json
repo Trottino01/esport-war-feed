@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-21T17:00:37Z",
   "th19 scrim|": "2026-12-21T17:15:27Z",
-  "th19 war|completed": "2026-12-21T16:45:30Z",
-  "th19|completed": "2026-12-21T16:45:30Z",
+  "th19 war|completed": "2026-12-21T19:45:29Z",
+  "th19|completed": "2026-12-21T19:45:29Z",
   "th19|live": "2026-12-21T17:00:37Z"
  },
  "quota": {
   "day": "2026-12-21",
-  "used": 1810
+  "used": 2011
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -644,6 +644,12 @@
    "2026-12-19",
    "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 10 - CLASH OF CLANS",
    "SUCRAM COC BR",
+   "nessuna parola esports nel titolo"
+  ],
+  "gqwPM_cg65U": [
+   "2026-12-21",
+   "TH19 FW ගහලා තෑගි දිනමු | Knightfall COC x Azura COC Live #SupercellPartner #GiftedBySupercell #coc",
+   "Knightfall COC",
    "nessuna parola esports nel titolo"
   ],
   "hZTx7Q0qZGU": [
@@ -4483,6 +4489,10 @@
   "gqGYIRa-4N4": [
    "short",
    "2026-12-12"
+  ],
+  "gqwPM_cg65U": [
+   "skip",
+   "2026-12-21"
   ],
   "gr1osaCKF8U": [
    "skip",
