@@ -1382,7 +1382,7 @@ def telegram_collect(tcfg: dict, cat: Catalog, th_ok=("TH19",)):
                 continue
             key = f"{cl}-{src['id']}"
             if key not in items:
-                items[key] = {"chan": chan, "post": src["id"], "photos": photos, "links": links, "ts": src["ts"]}
+                items[key] = {"bastion_same_post": src is p, "chan": chan, "post": src["id"], "photos": photos, "links": links, "ts": src["ts"]}
                 n_new += 1
         if got or n_new:
             cat.changed = True
@@ -1571,7 +1571,7 @@ def x_check(tid, extra_links=(), th_ok=("TH19",)):
     if not any(th_of(l) in th_ok for l in links):
         ths = sorted({th_of(l) or "?" for l in links})
         return {"item": None, "msg": f"⚠️ {ref} has no TH19 base (found: {', '.join(ths)})."}
-    item = {"chan": post["author"], "post": str(tid), "url": url, "ts": post["ts"], "links": links,
+    item = {"bastion_same_post": bool(post["links"]), "chan": post["author"], "post": str(tid), "url": url, "ts": post["ts"], "links": links,
             "photos": [[n, u, False] for n, u in enumerate(post["photos"])]}
     return {"item": item, "msg": "", "who": who, "url": url}
 
@@ -1755,6 +1755,41 @@ def index_telegram(idx: Index, cat: Catalog, deadline, th_ok=("TH19",)):
     return index_posts(idx, cat, "tg", deadline, th_ok)
 
 
+def _bastion_capture(idx, source, it, e, img, used):
+    """Optional public, same-post TH19 still. Never hold up normal indexing on errors."""
+    try:
+        if (source not in ("tg", "x") or not it.get("bastion_same_post")
+                or len(it["photos"]) != 1 or len(it["links"]) != 1
+                or it["photos"][0][2] or e.get("th") != "TH19"
+                or it["links"][0] != e.get("link") or not used.startswith("https://")
+                or e.get("guess") or e.get("video_only") or not e.get("area")):
+            return
+        import hashlib
+        folder = idx.root / "bastion_frames"
+        if folder.is_symlink():
+            return
+        folder.mkdir(exist_ok=True)
+        x0, y0, x1, y1 = e["area"]
+        if x1 - x0 < 640 or y1 - y0 < 420:
+            return
+        # Preserve the bot's own crop and avoid artificial upscaling.
+        jpeg = base_crop(img, None, out_w=0, area=e["area"])
+        if not jpeg or len(jpeg) > 1024 * 1024:
+            return
+        digest = hashlib.sha256(jpeg).hexdigest()
+        target = folder / (digest + ".jpg")
+        if not target.exists():
+            if sum(p.stat().st_size for p in folder.glob("*.jpg")) + len(jpeg) > 36 * 1024 * 1024:
+                return
+            with target.open("xb") as f:
+                f.write(jpeg)
+        e["bastion_sha"] = digest
+        e["bastion_time"] = int(time.time())
+        idx.changed = True
+    except Exception as exc:
+        print("Bastion skipped one capture:", type(exc).__name__)
+
+
 def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), only=None, report=None):
     """Aggiunge all'archivio le foto dei post (Telegram "tg" o X "x") salvati nel catalogo."""
     added = 0
@@ -1821,6 +1856,7 @@ def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), onl
             if report is not None:
                 report.append((n, "ok"))
             e = idx.meta["entries"][ekey]
+            _bastion_capture(idx, source, it, e, img, used)
             if source == "tg":
                 e["tg"] = [it["chan"], it["post"], n]
             if all_links and len(all_links) > 1:
