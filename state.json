@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-20T19:00:46Z",
+ "last_recheck": "2026-12-21T01:00:30Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-20T23:00:29Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 2811
+  "used": 2812
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -321,12 +321,6 @@
    "🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! | Clash of Clans Tamil | NK GAMING LIVE",
    "NK Gaming live ",
    "nessuna parola esports nel titolo"
-  ],
-  "Gqr1vBNh6fY": [
-   "2026-12-20",
-   "NEW King Charge Trick GOES CRAZY With Lalo In Esports!",
-   "Ace Esports",
-   "non è TH19 / Clash of Clans"
   ],
   "HA_9pTSEDbg": [
    "2026-12-16",
@@ -1059,7 +1053,7 @@
   "3-7wukkIhg8": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "30ppnOhCjfY": [
    "skip",
@@ -1139,7 +1133,7 @@
   "48BQdqPsw6U": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "48_aYXTMGCk": [
    "posted",
@@ -1419,7 +1413,7 @@
   "848cA9XIyKA": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "84drorkfsHo": [
    "skip",
@@ -2058,7 +2052,7 @@
   "FK4loaH9WUs": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "FK7SP-JdKKs": [
    "short",
@@ -2215,9 +2209,8 @@
    2
   ],
   "Gqr1vBNh6fY": [
-   "skip",
-   "2026-12-20",
-   1
+   "posted",
+   "2026-12-21"
   ],
   "GwCAQpHU-Cg": [
    "short",
@@ -2247,7 +2240,8 @@
   ],
   "HEWTb0yfja0": [
    "skip",
-   "2026-12-20"
+   "2026-12-20",
+   1
   ],
   "HFHx8MUW86w": [
    "skip",
@@ -2494,7 +2488,7 @@
   "K8Vftyq-PDI": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "KAyCtPZ-uzs": [
    "posted",
@@ -2943,7 +2937,8 @@
   ],
   "QrTRfl4eHYA": [
    "skip",
-   "2026-12-20"
+   "2026-12-20",
+   1
   ],
   "Qr_FHjFPFSo": [
    "skip",
@@ -5011,7 +5006,7 @@
   "pfh-RWphCrY": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "pkH1NdNYeG0": [
    "skip",
@@ -5100,7 +5095,7 @@
   "qePPU7abrIQ": [
    "skip",
    "2026-12-20",
-   1
+   2
   ],
   "qgj0xpigDGE": [
    "skip",
@@ -5850,7 +5845,8 @@
   ],
   "zT1i2Qk8f5c": [
    "skip",
-   "2026-12-20"
+   "2026-12-20",
+   1
   ],
   "zVGo_zmqdJE": [
    "skip",
