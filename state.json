@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-21T14:00:41Z",
   "th19 scrim|": "2026-12-21T14:15:43Z",
-  "th19 war|completed": "2026-12-21T13:45:29Z",
-  "th19|completed": "2026-12-21T13:45:29Z",
+  "th19 war|completed": "2026-12-21T16:45:30Z",
+  "th19|completed": "2026-12-21T16:45:30Z",
   "th19|live": "2026-12-21T14:00:41Z"
  },
  "quota": {
   "day": "2026-12-21",
-  "used": 1307
+  "used": 1508
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -782,6 +782,12 @@
    "2026-12-17",
    "🔥 TH19 LIVE WAR & ATTACKS ⚔️ | CLASH OF CLANS LIVE | ROAD TO 3 STARS 🏆",
    "PSYCHO GAMING",
+   "nessuna parola esports nel titolo"
+  ],
+  "vkhPewRXVOE": [
+   "2026-12-21",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
    "nessuna parola esports nel titolo"
   ],
   "xIl2kPCPDlo": [
@@ -5564,6 +5570,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "vkhPewRXVOE": [
+   "skip",
+   "2026-12-21"
   ],
   "vpgQ9qhh8Wc": [
    "posted",

@@ -53,12 +53,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/JH8iv9XIIoE) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/daTvpIm2MmA) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 
-## Nessuna parola esports nel titolo (82)
+## Nessuna parola esports nel titolo (83)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 21/12 | [🤯 ¿POR QUÉ LOS JUGADORES PROS ya NO USAN DUQUE DRAGÓN en SUS ATAQUES?](https://youtu.be/8h4H8VCRb78) | Style_coc | nessuna parola esports nel titolo |
 | 21/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/WpNU_8Xh77I) | Geka 25 | nessuna parola esports nel titolo |
+| 21/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/vkhPewRXVOE) | Eagle | nessuna parola esports nel titolo |
 | 20/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/48BQdqPsw6U) | Geka 25 | nessuna parola esports nel titolo |
 | 20/12 | [🔴 TH19 LIVE WAR Atck 🔥 / Clash of Clans Gameplay / VIRAL LEGACY](https://youtu.be/zT1i2Qk8f5c) | 🔥 VIRAL LEGACY 👑 | nessuna parola esports nel titolo |
 | 20/12 | [🔴 LIVE! 💰 MILLIONS OF LOOT & EPIC UPGRADES! 🔥 TH19 MAXING JOURNEY! 🏰 / COC](https://youtu.be/FXb7IWsdbyI) | Enos Explores | nessuna parola esports nel titolo |
