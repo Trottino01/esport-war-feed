@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-21T01:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-20T23:00:29Z",
+  "th19 esports|": "2026-12-21T01:57:27Z",
   "th19 scrim|": "2026-12-20T23:15:27Z",
   "th19 war|completed": "2026-12-21T01:45:25Z",
   "th19|completed": "2026-12-21T01:45:25Z",
-  "th19|live": "2026-12-20T23:00:29Z"
+  "th19|live": "2026-12-21T01:57:27Z"
  },
  "quota": {
   "day": "2026-12-20",
-  "used": 3012
+  "used": 3212
  },
  "rejected": {
   "0_CLQS-z4UY": [
