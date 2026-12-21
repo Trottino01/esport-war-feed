@@ -28,8 +28,9 @@ jobs:
           path: yt_catalog
           key: bastion-read-yt-${{ github.run_id }}
           restore-keys: yt-catalog-v1-
-      - name: Export only base metadata
+      - name: Export base metadata and public stills
         env:
+          BASTION_EVENT: ${{ github.event_name }}
           PUBLIC_KEY: MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAxokhRXr3GXdmcBwbbcWH24QW5xG1PIY1sx4p+7/FhbKUp3Xy9Av8pVX4VhptpoziavdoSyHpnwRsuvwTqPbJD9AdpSzz3Iuvor8IzPRZDP9PqzCVfCwB/2xebyAx3hzrslAIR/qbxw5pN93C0mkauhaRlGy75mpjfsyelRYOEWsg/SPVrm+Zz2JuKAOwOU05ZlEr/022pgxaa1TJHhLjrTtnW9RRN84DD8dNmspQfWGSqBUluX3In+KDZRALwJO8b1XdAFqfj4CiKbCToo86hb8kll8hnzl/9epHrgescWvxey6sadyNdp1VbAFri3zfbXi6efzl0YJ+7eSAK7Ihp53Hyye385vRNIm+o48ICRpBRTZWqMXhptTLQZKk5DZznTPlAMTxQS6epPBjSMP2l5s47XiAW9Grm3eE9FZOOBzegKj0ndm7EaNO9FmC9Vz+vQ+PHfL6sI0w6IfKtntbOnRLfVPJXz3qF2F+qD3jd+DuavcoD2XEA9wDICYUGtJ1AgMBAAE=
         run: |
           node <<'NODE'
@@ -51,7 +52,7 @@ jobs:
             if(!e||!/^[a-zA-Z0-9_-]{1,150}$/.test(key)||!(is19(e.link)||e.links?.some?.(is19)))continue;
             const r=pick(e,['th','link','jump','ts','guess','video_only']);
             if(Array.isArray(e.links))r.links=e.links.filter(is19);
-            if(/^https:\/\/(?:i\.ytimg\.com|img\.youtube\.com)\//.test(e.img||''))r.img=e.img;
+            if(/^https:\/\/(?:i\.ytimg\.com|img\.youtube\.com|cdn\d+\.cdn-telegram\.org|cdn\d+\.telegram-cdn\.org|pbs\.twimg\.com)\//.test(e.img||''))r.img=e.img;
             out.entries[key]=r;
           }
           for(const [key,v] of Object.entries(catalog.items||{})){
@@ -64,6 +65,28 @@ jobs:
             out.items[key]={...r,links};
           }
           if(!Object.keys(out.entries).length&&!Object.keys(out.items).length)throw Error('No TH19 layouts in cache. Run Cerca Base first.');
+          // Cap the recurring transfer. A manual run can include the full weekly cache.
+          let remaining=(process.env.BASTION_EVENT==='workflow_dispatch'?36:3)*1024*1024;
+          const folder='base_index/bastion_frames';
+          if(fs.existsSync(folder)&&fs.lstatSync(folder).isDirectory()){
+            const cutoff=process.env.BASTION_EVENT==='workflow_dispatch'?0:Date.now()/1000-3600;
+            const ids=Object.keys(out.entries).filter(k=>/^(tg|x)_/.test(k)&&base.entries[k].bastion_sha)
+              .sort((a,b)=>base.entries[b].bastion_time-base.entries[a].bastion_time);
+            const used=new Set();
+            for(const id of ids){
+              const e=base.entries[id],hash=e.bastion_sha;
+              if(!(e.bastion_time>=cutoff)||!/^[a-f0-9]{64}$/.test(hash)||used.has(hash)||e.guess||e.video_only||e.links?.length||!is19(e.link))continue;
+              const file=folder+'/'+hash+'.jpg';
+              if(!fs.existsSync(file))continue;
+              const stat=fs.lstatSync(file);
+              if(!stat.isFile()||stat.size>Math.min(remaining,1048576))continue;
+              const data=fs.readFileSync(file);
+              if(crypto.createHash('sha256').update(data).digest('hex')!==hash)continue;
+              out.entries[id].crop=data.toString('base64');
+              used.add(hash);remaining-=data.length;
+            }
+            console.log('Public base captures included:',used.size);
+          }
           const key=crypto.randomBytes(32),iv=crypto.randomBytes(12);
           const cipher=crypto.createCipheriv('aes-256-gcm',key,iv);
           const payload=Buffer.concat([cipher.update(JSON.stringify(out),'utf8'),cipher.final(),cipher.getAuthTag()]);
