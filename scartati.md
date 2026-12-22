@@ -52,15 +52,18 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
 | 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (78)
+## Nessuna parola esports nel titolo (81)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 22/12 | [🤯 ¿VOLVIÓ el MIXTO de MINEROS y MONTAPUERCOS? 🏆 UN DÍA en LEYENDA #2](https://youtu.be/YKqm-7UPf_w) | Style_coc | nessuna parola esports nel titolo |
+| 22/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/pVjv7rdJ87U) | Geka 25 | nessuna parola esports nel titolo |
 | 22/12 | [🏆 JOIN CWL, WIN GOLD PASS! TH19 PLAYERS WANTED/ COC LIVE](https://youtu.be/hheuxfVyciw) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 22/12 | [直播上瘾啊](https://youtu.be/6p0f9F1c-2U) | 北美三星之途 | nessuna parola esports nel titolo |
 | 22/12 | [কে হবে TH19 Tournament-এর Champion?! 🔥](https://youtu.be/mZOmNMnwGZQ) | EMR9 COC | nessuna parola esports nel titolo |
+| 22/12 | [LIVE ATTACK IN TH19 WITH NEW EQUIPMENT! 🥶 INSANE NEW STRATEGY & 3 STAR ATTACKS / CLASH OF CLANS](https://youtu.be/6zVRgFXvH4s) | MS Clashers | nessuna parola esports nel titolo |
 | 22/12 | [Công Tước Kẹp Bộ Thẻ Vẫn Bá Đạo Khi Đánh Sui Lalo TH19 Clash of clans / Akari Gaming](https://youtu.be/-Xlct8k7yu4) | Akari Gaming | nessuna parola esports nel titolo |
+| 22/12 | [Clash Of Clans 🔥with PRINCESS 🔴 LIVE war attacks🔥 #ClashOfClans #Livestream #YouTubeLive #LiveHindi](https://youtu.be/3vhIc3uKOBw) | Princess of CoC | nessuna parola esports nel titolo |
 | 22/12 | [Clash Of Clans 🔥with PRINCESS 🔴 LIVE War Attacks 🔥#ClashOfClans #Livestream #YouTubeLive #LiveHindi](https://youtu.be/DiGL2wSGLe4) | Princess of CoC | nessuna parola esports nel titolo |
 | 22/12 | [5 MIN = 50 BASE CLEAR 😱 TH19 Clan War LIVE / COC India Domination 🔥](https://youtu.be/iiD283IdY7w) | 🔥 VIRAL LEGACY 👑 | nessuna parola esports nel titolo |
 | 21/12 | [🤯 ¿POR QUÉ LOS JUGADORES PROS ya NO USAN DUQUE DRAGÓN en SUS ATAQUES?](https://youtu.be/8h4H8VCRb78) | Style_coc | nessuna parola esports nel titolo |
