@@ -13,10 +13,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (29)
+## Esclusi da una parola di exclude_in_title (30)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 22/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 110: 🎯](https://youtu.be/VH_LYOpQzYo) | CoC Gaming Anil | escluso da 'base visit' |
 | 21/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/cG5lMQSBL_o) | YashiClashYT | escluso da 'ranked' |
 | 21/12 | [TH19 Mini Tournament Highlights 👊🏻 #clashofclans #coctournament #cocesports #clashofclanstamil #th19](https://youtu.be/_Imhn5F2vM8) | SN ClashFire | escluso da 'mini tournament' |
 | 21/12 | [TH19 Legend League 1, 2, 3 Base : 100% UNBEATABLE Layout🔥TOP 10 BEST TH19 BASE for WAR + RANKED MODE](https://youtu.be/g8EWc3ADgl8) | Gaming Dynasty | escluso da 'legend league' |

@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-22T05:00:30Z",
   "th19 scrim|": "2026-12-22T05:15:47Z",
-  "th19 war|completed": "2026-12-22T04:45:27Z",
-  "th19|completed": "2026-12-22T04:45:27Z",
+  "th19 war|completed": "2026-12-22T07:45:28Z",
+  "th19|completed": "2026-12-22T07:45:28Z",
   "th19|live": "2026-12-22T05:00:30Z"
  },
  "quota": {
   "day": "2026-12-21",
-  "used": 3816
+  "used": 4017
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -429,6 +429,12 @@
    "Leo Rank Huyền Thoại 1 Chưa Bao Giờ Khỏe Như Vậy TH19 Clash of clans | Akari Gaming",
    "Akari Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "VH_LYOpQzYo": [
+   "2026-12-22",
+   "🔴 CoC Live | Best TH17 Attack Strategy All Base Visit  DAY 110: 🎯",
+   "CoC Gaming Anil",
+   "escluso da 'base visit'"
   ],
   "VnpG4DU2na8": [
    "2026-12-17",
@@ -3268,6 +3274,10 @@
    "skip",
    "2026-12-13",
    2
+  ],
+  "VH_LYOpQzYo": [
+   "skip",
+   "2026-12-22"
   ],
   "VHulAwFhPag": [
    "old",
