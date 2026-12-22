@@ -2,7 +2,7 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (9)
+## Parole esports nel titolo, ma scartati per altro (6)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -12,11 +12,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
-| 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/mUDAdVbtSko) | Hydra ziya Gaming | war 10v10, non 5v5 |
-| 14/12 | [🔥 HYDRA ESPORTS INTERNAL 10v10 FRIENDLY WAR ⚔️ TEAM A vs TEAM B / TH19 vs TH19 / CLASH OF CLANS LIV](https://youtu.be/ryFH1gt4-z8) | Hydra ziya Gaming | war 10v10, non 5v5 |
-| 14/12 | [⚔️Team Itzu vs Teram Carbon Show Match 🕒12 PM EST#clashofclans](https://youtu.be/7N-Q_xr_au0) | Dj Husla | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (34)
+## Esclusi da una parola di exclude_in_title (29)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -49,13 +46,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 15/12 | [🔴 LIVE TH19 Attack With BASE VISIT! 🏰 Drop Your Player Tag / Clash of Clans @ClashApprenticeOP](https://youtu.be/DMQ6N77QAhw) | Clash Apprentice OP | escluso da 'base visit' |
 | 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
 | 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
-| 14/12 | [(NL/ENG) CoC / GoWiWi Is Back?! Golem Witch Squad in TH19 Ranked !discord #supercellcreator #143](https://youtu.be/xkVHnFkq0s8) | Spekkie | escluso da 'ranked' |
-| 14/12 | [Unlimited Loot! Best Farming Strategy! E-Drag Farming & Maxing TH19 Walls Live](https://youtu.be/mMQ_z9ByF48) | PHASE GAMING | escluso da 'farming' |
-| 14/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#22)](https://youtu.be/fHoPQ7hDPXA) | Franche | escluso da 'ranked' |
-| 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/JH8iv9XIIoE) | Master Hat ~ Clash of Clans | escluso da 'farming' |
-| 14/12 | [Farming in Clash of Clans at TH19](https://youtu.be/daTvpIm2MmA) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 
-## Nessuna parola esports nel titolo (85)
+## Nessuna parola esports nel titolo (71)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -130,17 +122,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 15/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/rpSWhiDyCmk) | Eagle | nessuna parola esports nel titolo |
 | 15/12 | [LIVE 🔴 Clash of Clans Live War Attack 🔥 TH18 & TH19 3 Star Gameplay](https://youtu.be/TVxIXA9ciOo) | only gaming 24hours | nessuna parola esports nel titolo |
 | 15/12 | [DONBLACK IS LIVE! 🔥 GRIND TH19](https://youtu.be/GLoQH8sbSqs) | DONBLACK | nessuna parola esports nel titolo |
-| 14/12 | [🤯 ¡DE LOCOS! 🏆 +300 COPAS con el EJÉRCITO MÁS ROTO del META](https://youtu.be/PHgffquhC9I) | Style_coc | nessuna parola esports nel titolo |
-| 14/12 | [🔴/LIVE/ TH19 ATTACK CHALLENGE LIVE 🔥 / Friendly Challenges & Crazy 3 Stars! / Gaurav Gamer](https://youtu.be/cxzP6aVXsFQ) | GAURAV GAMER | nessuna parola esports nel titolo |
-| 14/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/BcY-V30Plt4) | Salz Gaming | nessuna parola esports nel titolo |
-| 14/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/QT_aa-17gCA) | Tamil Clash Legends | nessuna parola esports nel titolo |
-| 14/12 | [🔴 LIVE NOW! TH19 Update id sall habe 😱 New Troops, Epic Attacks & More! / Clash of Clans Live](https://youtu.be/1Y9gTIx_e0I) | Al Amin coc Tricks | nessuna parola esports nel titolo |
-| 14/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/5MNPqpu_F6o) | NK Gaming live | nessuna parola esports nel titolo |
-| 14/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/FxShsayBQNQ) | NK Gaming live | nessuna parola esports nel titolo |
-| 14/12 | [🏰 TH0 to TH19 Journey Start! Day-7 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/nXWD75pvLHk) | Anime SuperStar | nessuna parola esports nel titolo |
-| 14/12 | [TH19 User Paduka Attack Winter Hunt #ClashOfClans #SupercellCreator](https://youtu.be/PaNytCC5REs) | Clash Clip | nessuna parola esports nel titolo |
-| 14/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/5nUMbkZotLE) | Eagle | nessuna parola esports nel titolo |
-| 14/12 | [New TH19 Base Thủ Tốt Rank Huyền Thoại 2 Hiệu Quả Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/bvQKjZXd_5M) | Akari Gaming | nessuna parola esports nel titolo |
-| 14/12 | [META BARU TH 19 Blizzard Axe Balloon Squad](https://youtu.be/1C2sgULCpk0) | Ryuu Izuna | nessuna parola esports nel titolo |
-| 14/12 | [BLIZARD🔥 KE SATH ATTACK 🔴 LIVE / CLASH OF CLANS / TH19 GAMEPLAY 🔥#ClashofClans #Livestream #blizard](https://youtu.be/5AwShFU_lb8) | Princess of CoC | nessuna parola esports nel titolo |
-| 14/12 | [Ataques en WAR Y Probando Nuevo Ejercito en TH19 - CLASH OF CLANS](https://youtu.be/6jlV6_Sr0ag) | Aguilar355 - Clash Of Clans | nessuna parola esports nel titolo |
