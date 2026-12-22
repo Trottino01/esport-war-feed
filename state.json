@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-22T07:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-22T05:00:30Z",
+  "th19 esports|": "2026-12-22T08:00:27Z",
   "th19 scrim|": "2026-12-22T05:15:47Z",
   "th19 war|completed": "2026-12-22T07:45:28Z",
   "th19|completed": "2026-12-22T07:45:28Z",
-  "th19|live": "2026-12-22T05:00:30Z"
+  "th19|live": "2026-12-22T08:00:27Z"
  },
  "quota": {
-  "day": "2026-12-21",
-  "used": 4017
+  "day": "2026-12-22",
+  "used": 201
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -608,6 +608,12 @@
    "2026-12-16",
    "🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 | Can We Get 3 Stars? | Clash of Clans Tamil",
    "Tamil Clash Legends",
+   "nessuna parola esports nel titolo"
+  ],
+  "mZOmNMnwGZQ": [
+   "2026-12-22",
+   "কে হবে TH19 Tournament-এর Champion?! 🔥",
+   "EMR9 COC",
    "nessuna parola esports nel titolo"
   ],
   "mqXHKmZE67g": [
@@ -4644,6 +4650,10 @@
    "2026-12-18",
    2
   ],
+  "kqG1ol_Fwvs": [
+   "short",
+   "2026-12-22"
+  ],
   "kqt6WWDVsis": [
    "skip",
    "2026-12-08",
@@ -4799,6 +4809,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "mZOmNMnwGZQ": [
+   "skip",
+   "2026-12-22"
   ],
   "maj7di4lLSo": [
    "short",
