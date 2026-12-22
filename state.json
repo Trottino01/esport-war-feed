@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-22T13:00:32Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-22T14:00:32Z",
+  "th19 esports|": "2026-12-22T17:00:32Z",
   "th19 scrim|": "2026-12-22T14:15:29Z",
   "th19 war|completed": "2026-12-22T16:45:47Z",
   "th19|completed": "2026-12-22T16:45:47Z",
-  "th19|live": "2026-12-22T14:00:32Z"
+  "th19|live": "2026-12-22T17:00:32Z"
  },
  "quota": {
   "day": "2026-12-22",
-  "used": 1506
+  "used": 1707
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -364,6 +364,12 @@
    "Altron",
    "nessuna parola esports nel titolo"
   ],
+  "OMdb7591vSQ": [
+   "2026-12-22",
+   "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
+   "FAY",
+   "escluso da 'ranked'"
+  ],
   "PpoPYXHbmys": [
    "2026-12-15",
    "Koth Th19 | Prize- Finals spot | Master Tushar #clashofclans #coc",
@@ -610,6 +616,12 @@
    "SHEN Clash Of Clans",
    "escluso da 'koth'"
   ],
+  "iiD283IdY7w": [
+   "2026-12-22",
+   "5 MIN = 50 BASE CLEAR 😱 TH19 Clan War LIVE | COC India Domination 🔥",
+   "🔥 VIRAL LEGACY 👑",
+   "nessuna parola esports nel titolo"
+  ],
   "k57vMeBYODA": [
    "2026-12-15",
    "TH19 KOTH // #Kakashi #Clashofclans #coc",
@@ -705,6 +717,12 @@
    "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
    "Eagle ",
    "nessuna parola esports nel titolo"
+  ],
+  "sYienU-E9A4": [
+   "2026-12-22",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
   ],
   "szZe9WyPJCA": [
    "2026-12-16",
@@ -2772,6 +2790,10 @@
    "posted",
    "2026-12-02"
   ],
+  "OMdb7591vSQ": [
+   "skip",
+   "2026-12-22"
+  ],
   "ONinfW9ejvQ": [
    "skip",
    "2026-12-05",
@@ -4038,6 +4060,10 @@
    "short",
    "2026-12-16"
   ],
+  "cotYS2JViJA": [
+   "posted",
+   "2026-12-22"
+  ],
   "crUHNlJZZDA": [
    "posted",
    "2026-12-02"
@@ -4586,6 +4612,10 @@
   "iYxuBpf10hU": [
    "short",
    "2026-12-11"
+  ],
+  "iiD283IdY7w": [
+   "skip",
+   "2026-12-22"
   ],
   "issLEQ1CNl0": [
    "posted",
@@ -5354,6 +5384,10 @@
    "skip",
    "2026-12-05",
    2
+  ],
+  "sYienU-E9A4": [
+   "skip",
+   "2026-12-22"
   ],
   "se2e9u40vmE": [
    "skip",
