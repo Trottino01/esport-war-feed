@@ -47,11 +47,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
 | 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (72)
+## Nessuna parola esports nel titolo (73)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 22/12 | [直播上瘾啊](https://youtu.be/6p0f9F1c-2U) | 北美三星之途 | nessuna parola esports nel titolo |
+| 22/12 | [Công Tước Kẹp Bộ Thẻ Vẫn Bá Đạo Khi Đánh Sui Lalo TH19 Clash of clans / Akari Gaming](https://youtu.be/-Xlct8k7yu4) | Akari Gaming | nessuna parola esports nel titolo |
 | 21/12 | [🤯 ¿POR QUÉ LOS JUGADORES PROS ya NO USAN DUQUE DRAGÓN en SUS ATAQUES?](https://youtu.be/8h4H8VCRb78) | Style_coc | nessuna parola esports nel titolo |
 | 21/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/WpNU_8Xh77I) | Geka 25 | nessuna parola esports nel titolo |
 | 21/12 | [This NEW TH19 Army Makes 3 Stars TOO EASY! TH19 Attack Strategy](https://youtu.be/9F9aENHmm5c) | Ranaji Gaming | nessuna parola esports nel titolo |
