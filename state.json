@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-22T13:00:32Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-22T11:00:46Z",
+  "th19 esports|": "2026-12-22T14:00:32Z",
   "th19 scrim|": "2026-12-22T11:15:29Z",
   "th19 war|completed": "2026-12-22T13:45:30Z",
   "th19|completed": "2026-12-22T13:45:30Z",
-  "th19|live": "2026-12-22T11:00:46Z"
+  "th19|live": "2026-12-22T14:00:32Z"
  },
  "quota": {
   "day": "2026-12-22",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -310,6 +310,12 @@
    "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
+  "HaRqLnhbl-4": [
+   "2026-12-22",
+   "🔴Base Visiting & Reviews with TH19 Live Farming  - Clash Of Clans",
+   "INVINCIBLES COC",
+   "escluso da 'farming'"
+  ],
   "IFQbu4v2Qfo": [
    "2026-12-19",
    "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
@@ -423,6 +429,12 @@
    "💀 L2 BASES WON'T SURVIVE THIS?! 😱 TH19 ATTACK PRACTICE LIVE!",
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
+  ],
+  "UBy7iODB1s8": [
+   "2026-12-22",
+   "TH19 KOTH NIGHT 2x SPOOKY SCENERY PRIZES🎁 IGN MoRtaL Coc | Clash of clans #clashofclans #supercell",
+   "IGN MoRtaL Coc",
+   "escluso da 'koth'"
   ],
   "UYnwkaRaFwg": [
    "2026-12-15",
@@ -579,6 +591,12 @@
    "🔴 DAY 256 COC LIVE | Ranked ⚔️ War TH19 Legend League 2 Finally! 🏆 | Full Base Visits",
    "Choton Mukherje",
    "escluso da 'legend league'"
+  ],
+  "hheuxfVyciw": [
+   "2026-12-22",
+   "🏆 JOIN CWL, WIN GOLD PASS! TH19 PLAYERS WANTED| COC LIVE",
+   "PATLANisLIVE",
+   "nessuna parola esports nel titolo"
   ],
   "hr57MBK-wT0": [
    "2026-12-15",
@@ -2265,6 +2283,10 @@
    "posted",
    "2026-11-27"
   ],
+  "HaRqLnhbl-4": [
+   "skip",
+   "2026-12-22"
+  ],
   "HcSQ_7mRne4": [
    "skip",
    "2026-12-08",
@@ -3185,6 +3207,10 @@
   "U69nHTxV8LY": [
    "short",
    "2026-12-02"
+  ],
+  "UBy7iODB1s8": [
+   "skip",
+   "2026-12-22"
   ],
   "UDkVbQODNp8": [
    "skip",
@@ -4469,6 +4495,10 @@
    "skip",
    "2026-12-06",
    2
+  ],
+  "hheuxfVyciw": [
+   "skip",
+   "2026-12-22"
   ],
   "hiKVKk7mPWA": [
    "skip",

@@ -13,11 +13,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (30)
+## Esclusi da una parola di exclude_in_title (32)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 22/12 | [🔴Base Visiting & Reviews with TH19 Live Farming - Clash Of Clans](https://youtu.be/HaRqLnhbl-4) | INVINCIBLES COC | escluso da 'farming' |
 | 22/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 110: 🎯](https://youtu.be/VH_LYOpQzYo) | CoC Gaming Anil | escluso da 'base visit' |
+| 22/12 | [TH19 KOTH NIGHT 2x SPOOKY SCENERY PRIZES🎁 IGN MoRtaL Coc / Clash of clans #clashofclans #supercell](https://youtu.be/UBy7iODB1s8) | IGN MoRtaL Coc | escluso da 'koth' |
 | 21/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/cG5lMQSBL_o) | YashiClashYT | escluso da 'ranked' |
 | 21/12 | [TH19 Mini Tournament Highlights 👊🏻 #clashofclans #coctournament #cocesports #clashofclanstamil #th19](https://youtu.be/_Imhn5F2vM8) | SN ClashFire | escluso da 'mini tournament' |
 | 21/12 | [TH19 Legend League 1, 2, 3 Base : 100% UNBEATABLE Layout🔥TOP 10 BEST TH19 BASE for WAR + RANKED MODE](https://youtu.be/g8EWc3ADgl8) | Gaming Dynasty | escluso da 'legend league' |
@@ -48,10 +50,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
 | 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (75)
+## Nessuna parola esports nel titolo (76)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 22/12 | [🏆 JOIN CWL, WIN GOLD PASS! TH19 PLAYERS WANTED/ COC LIVE](https://youtu.be/hheuxfVyciw) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 22/12 | [直播上瘾啊](https://youtu.be/6p0f9F1c-2U) | 北美三星之途 | nessuna parola esports nel titolo |
 | 22/12 | [কে হবে TH19 Tournament-এর Champion?! 🔥](https://youtu.be/mZOmNMnwGZQ) | EMR9 COC | nessuna parola esports nel titolo |
 | 22/12 | [Công Tước Kẹp Bộ Thẻ Vẫn Bá Đạo Khi Đánh Sui Lalo TH19 Clash of clans / Akari Gaming](https://youtu.be/-Xlct8k7yu4) | Akari Gaming | nessuna parola esports nel titolo |
