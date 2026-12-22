@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-22T02:00:28Z",
   "th19 scrim|": "2026-12-22T02:15:29Z",
-  "th19 war|completed": "2026-12-22T01:45:30Z",
-  "th19|completed": "2026-12-22T01:45:30Z",
+  "th19 war|completed": "2026-12-22T04:45:27Z",
+  "th19|completed": "2026-12-22T04:45:27Z",
   "th19|live": "2026-12-22T02:00:28Z"
  },
  "quota": {
   "day": "2026-12-21",
-  "used": 3313
+  "used": 3514
  },
  "rejected": {
   "0_CLQS-z4UY": [
@@ -140,6 +140,12 @@
    "2026-12-15",
    "🏰 TH0 to TH19 Journey Start! Day-8 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
    "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
+  "6p0f9F1c-2U": [
+   "2026-12-22",
+   "直播上瘾啊",
+   "北美三星之途",
    "nessuna parola esports nel titolo"
   ],
   "848cA9XIyKA": [
@@ -1279,6 +1285,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "6p0f9F1c-2U": [
+   "skip",
+   "2026-12-22"
   ],
   "6skfEL5bHUU": [
    "skip",
