@@ -52,10 +52,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
 | 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (77)
+## Nessuna parola esports nel titolo (78)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 22/12 | [🤯 ¿VOLVIÓ el MIXTO de MINEROS y MONTAPUERCOS? 🏆 UN DÍA en LEYENDA #2](https://youtu.be/YKqm-7UPf_w) | Style_coc | nessuna parola esports nel titolo |
 | 22/12 | [🏆 JOIN CWL, WIN GOLD PASS! TH19 PLAYERS WANTED/ COC LIVE](https://youtu.be/hheuxfVyciw) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 22/12 | [直播上瘾啊](https://youtu.be/6p0f9F1c-2U) | 北美三星之途 | nessuna parola esports nel titolo |
 | 22/12 | [কে হবে TH19 Tournament-এর Champion?! 🔥](https://youtu.be/mZOmNMnwGZQ) | EMR9 COC | nessuna parola esports nel titolo |
