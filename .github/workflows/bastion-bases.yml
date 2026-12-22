@@ -62,9 +62,23 @@ jobs:
             if(!links.length)continue;
             const r=pick(v,['title','channel','ts']);
             if(all.length===1)r.thumb=v.thumb;
+            // Length in seconds. The automatic stills 1, 2 and 3 are at 25, 50 and 75% of it.
+            if(Number.isInteger(v.dur)&&v.dur>0)r.dur=v.dur;
             out.items[key]={...r,links};
           }
-          if(!Object.keys(out.entries).length&&!Object.keys(out.items).length)throw Error('No TH19 layouts in cache. Run Cerca Base first.');
+          // Posts of the catalog with exactly one link, and that link is TH19. Some of them have no usable photo, so
+          // the image index does not contain them. A post with several links stays out: it does not say which base is which.
+          for(const name of ['tg_items','x_items','m_items']){
+            out[name]=Object.create(null);
+            for(const [key,p] of Object.entries(catalog[name]||{})){
+              if(!/^[a-zA-Z0-9_-]{1,120}$/.test(key)||!Array.isArray(p?.links)||p.links.length!==1||!is19(p.links[0]))continue;
+              const url=name==='tg_items'&&/^\w{1,64}$/.test(p.chan)&&Number.isInteger(p.post)?'https://t.me/'+p.chan+'/'+p.post
+                :name==='x_items'&&/^https:\/\/(?:x|twitter)\.com\/\w{1,20}\/status\/\d{5,25}$/.test(p.url||'')?p.url:'';
+              out[name][key]={...pick(p,['chan','ts','links']),url};
+            }
+          }
+          if(!['entries','items','tg_items','x_items','m_items'].some(k=>Object.keys(out[k]).length))throw Error('No TH19 layouts in cache. Run Cerca Base first.');
+          console.log('Catalog posts with one link:',['tg_items','x_items','m_items'].map(k=>k.slice(0,-6)+' '+Object.keys(out[k]).length).join(' · '));
           // Cap the recurring transfer. A manual run can include the full weekly cache.
           let remaining=(process.env.BASTION_EVENT==='workflow_dispatch'?36:3)*1024*1024;
           const folder='base_index/bastion_frames';
