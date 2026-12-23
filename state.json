@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-23T02:00:27Z",
   "th19 scrim|": "2026-12-23T02:15:29Z",
-  "th19 war|completed": "2026-12-23T01:45:36Z",
-  "th19|completed": "2026-12-23T01:45:36Z",
+  "th19 war|completed": "2026-12-23T04:45:27Z",
+  "th19|completed": "2026-12-23T04:45:27Z",
   "th19|live": "2026-12-23T02:00:27Z"
  },
  "quota": {
   "day": "2026-12-22",
-  "used": 3312
+  "used": 3513
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -477,6 +477,12 @@
    "LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? | TH19 LIVE",
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
+  ],
+  "eFw4YMESajI": [
+   "2026-12-23",
+   "BASE VISIT LIVE 🔥 | TH1–TH19 Amazing Bases | Clash of Clans | Hydra Ziya Gaming",
+   "Hydra ziya Gaming ",
+   "escluso da 'base visit'"
   ],
   "eWBvhuXWog0": [
    "2026-12-18",
@@ -4189,6 +4195,10 @@
    "skip",
    "2026-12-05",
    2
+  ],
+  "eFw4YMESajI": [
+   "skip",
+   "2026-12-23"
   ],
   "eHyPDyoJewI": [
    "skip",
