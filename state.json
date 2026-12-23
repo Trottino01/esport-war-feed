@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-18",
- "last_recheck": "2026-12-22T19:00:29Z",
+ "last_recheck": "2026-12-23T01:00:50Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-22T23:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-22",
-  "used": 2810
+  "used": 2811
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -432,7 +432,7 @@
   ],
   "YKqm-7UPf_w": [
    "2026-12-22",
-   "🤯 ¿VOLVIÓ el MIXTO de MINEROS y MONTAPUERCOS? 🏆 UN DÍA en LEYENDA #2",
+   "🤯 ¿VOLVIÓ el QUEEN WALK MIXTO en TH19? 🏆 UN DÍA en LEYENDA #2",
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
@@ -1016,7 +1016,8 @@
   ],
   "3vhIc3uKOBw": [
    "skip",
-   "2026-12-22"
+   "2026-12-22",
+   1
   ],
   "4-S1ZmNPQbo": [
    "skip",
@@ -1288,7 +1289,8 @@
   ],
   "6zVRgFXvH4s": [
    "skip",
-   "2026-12-22"
+   "2026-12-22",
+   1
   ],
   "71AmFC7u9OA": [
    "short",
@@ -1888,7 +1890,7 @@
   "DiGL2wSGLe4": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "DkC5o5YLOU8": [
    "skip",
@@ -2217,7 +2219,7 @@
   "HaRqLnhbl-4": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "HcSQ_7mRne4": [
    "skip",
@@ -2707,7 +2709,7 @@
   "OMdb7591vSQ": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "ONinfW9ejvQ": [
    "skip",
@@ -3148,7 +3150,7 @@
   "UBy7iODB1s8": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "UDkVbQODNp8": [
    "skip",
@@ -3501,7 +3503,7 @@
   "YKqm-7UPf_w": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "YNjbX484rPs": [
    "posted",
@@ -4446,7 +4448,7 @@
   "hheuxfVyciw": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "hiKVKk7mPWA": [
    "skip",
@@ -4538,7 +4540,7 @@
   "iiD283IdY7w": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "issLEQ1CNl0": [
    "posted",
@@ -5059,7 +5061,8 @@
   ],
   "pVjv7rdJ87U": [
    "skip",
-   "2026-12-22"
+   "2026-12-22",
+   1
   ],
   "pfh-RWphCrY": [
    "skip",
@@ -5315,7 +5318,7 @@
   "sYienU-E9A4": [
    "skip",
    "2026-12-22",
-   1
+   2
   ],
   "se2e9u40vmE": [
    "skip",
