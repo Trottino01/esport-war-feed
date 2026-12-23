@@ -14,14 +14,16 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (33)
+## Esclusi da una parola di exclude_in_title (35)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 23/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/hvFlg5GdryA) | Tamil Clash Legends | escluso da 'legend league' |
+| 23/12 | [🔴 DAY 260 COC LIVE / Ranked Attack ⚔️ TH19 + TH15 / Legend League 2 🏆 / Full Base Visits](https://youtu.be/Cparg54Qvv8) | Choton Mukherje | escluso da 'legend league' |
 | 23/12 | [🔥$70 Dólares Mini Torneo Th19, Patrocinadoras Fressi, DamadeGuerra y China / Clash of Clans](https://youtu.be/MBrqXmXaxj0) | shioN WU CoC | escluso da 'mini torneo' |
 | 23/12 | [UPGRADING TH19 Wall's 😱🔥 / BASE VISIT & FUN LIVE / #ClashofClans #live](https://youtu.be/uPwPwApqCHk) | CLASHLORD SAZID | escluso da 'base visit' |
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/eFw4YMESajI) | Hydra ziya Gaming | escluso da 'base visit' |
+| 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/xpvMjv_8c8k) | Hydra ziya Gaming | escluso da 'base visit' |
 | 22/12 | [🔴Base Visiting & Reviews with TH19 Live Farming - Clash Of Clans](https://youtu.be/HaRqLnhbl-4) | INVINCIBLES COC | escluso da 'farming' |
 | 22/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/sYienU-E9A4) | Tamil Clash Legends | escluso da 'legend league' |
 | 22/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 110: 🎯](https://youtu.be/VH_LYOpQzYo) | CoC Gaming Anil | escluso da 'base visit' |
@@ -52,13 +54,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
 | 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (72)
+## Nessuna parola esports nel titolo (73)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 23/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/co2TXXt80_8) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/ff6vIJRiFQs) | Geka 25 | nessuna parola esports nel titolo |
 | 23/12 | [coc like malayalam easy attack th19 😂 #moco #clashofclans](https://youtu.be/K6MnAJDd1O0) | LUFFY777 1M | nessuna parola esports nel titolo |
+| 23/12 | [TH19 Base-A 3 Star Panna Mudiyuma? 🔥 / Clash of Clans Tamil Live](https://youtu.be/KrMC2lBy3ms) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | nessuna parola esports nel titolo |
 | 23/12 | [LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? / TH19 LIVE](https://youtu.be/lDHQP8INdsY) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 23/12 | [FW WITH SUBSCRIBERS🛑// #Kakashi #Clashofclans #coc](https://youtu.be/KOxsG67ttnc) | Clash with kakashi | nessuna parola esports nel titolo |
 | 23/12 | [AKU MAIN COC DARI TH1 SAMPAI TH19 TANPA TOP UP - Clash of clans](https://youtu.be/lqFq6TXysdM) | Amin Mutohar Murawi | nessuna parola esports nel titolo |

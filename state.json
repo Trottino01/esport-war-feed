@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-23T13:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-23T14:00:29Z",
+  "th19 esports|": "2026-12-23T17:00:31Z",
   "th19 scrim|": "2026-12-23T14:15:28Z",
   "th19 war|completed": "2026-12-23T16:45:27Z",
   "th19|completed": "2026-12-23T16:45:27Z",
-  "th19|live": "2026-12-23T14:00:29Z"
+  "th19|live": "2026-12-23T17:00:31Z"
  },
  "quota": {
   "day": "2026-12-23",
-  "used": 1508
+  "used": 1709
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -195,6 +195,12 @@
    "Mẹo Hay Rìu Bão Tuyết + Ngựa Gậy Gỗ: King Phá Nát Lõi Base TH19 | Clash of Clans | Akari Gaming",
    "Akari Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "Cparg54Qvv8": [
+   "2026-12-23",
+   "🔴 DAY 260 COC LIVE | Ranked Attack ⚔️ TH19 + TH15 | Legend League 2 🏆 | Full Base Visits",
+   "Choton Mukherje",
+   "escluso da 'legend league'"
   ],
   "CrcxFReiUmg": [
    "2026-12-17",
@@ -332,6 +338,12 @@
    "2026-12-23",
    "FW WITH SUBSCRIBERS🛑// #Kakashi #Clashofclans #coc",
    "Clash with kakashi",
+   "nessuna parola esports nel titolo"
+  ],
+  "KrMC2lBy3ms": [
+   "2026-12-23",
+   "TH19 Base-A 3 Star Panna Mudiyuma? 🔥 | Clash of Clans Tamil Live",
+   "𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠",
    "nessuna parola esports nel titolo"
   ],
   "MBrqXmXaxj0": [
@@ -735,6 +747,12 @@
    "🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans",
    "Salz Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "xpvMjv_8c8k": [
+   "2026-12-23",
+   "BASE VISIT LIVE 🔥 | TH1–TH19 Amazing Bases | Clash of Clans | Hydra Ziya Gaming",
+   "Hydra ziya Gaming ",
+   "escluso da 'base visit'"
   ],
   "zT1i2Qk8f5c": [
    "2026-12-20",
@@ -1862,6 +1880,10 @@
    "2026-12-02",
    2
   ],
+  "Cparg54Qvv8": [
+   "skip",
+   "2026-12-23"
+  ],
   "CrcxFReiUmg": [
    "skip",
    "2026-12-17",
@@ -2566,6 +2588,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "KrMC2lBy3ms": [
+   "skip",
+   "2026-12-23"
   ],
   "Kwhez4y53-I": [
    "skip",
@@ -5365,6 +5391,10 @@
    "posted",
    "2026-12-06"
   ],
+  "rV3ZlkWSYJU": [
+   "short",
+   "2026-12-23"
+  ],
   "rXVOveOhIW0": [
    "skip",
    "2026-12-10",
@@ -5916,6 +5946,10 @@
    "skip",
    "2026-12-10",
    2
+  ],
+  "xpvMjv_8c8k": [
+   "skip",
+   "2026-12-23"
   ],
   "xr7mOmjIxZE": [
    "skip",
