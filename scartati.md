@@ -13,7 +13,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (34)
+## Esclusi da una parola di exclude_in_title (29)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -46,13 +46,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [🔥 TH19 RANK PUSH LIVE STREAM + BASE VISIT / Clash of Clans / TH 19 Gameplay! Scarface Gamer Live](https://youtu.be/HA_9pTSEDbg) | Scarface Gamer | escluso da 'base visit' |
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
 | 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
-| 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/8qG751pvMyU) | RKx. Akash YT | escluso da 'farming' |
-| 15/12 | [🔴 TH19 Farming Live 🔥 / Massive Loot & Resource Farming / Clash of Clans Live / Rkx.AkashYT](https://youtu.be/JYf-9mZHjlk) | RKx. Akash YT | escluso da 'farming' |
-| 15/12 | [🔴 LIVE TH19 Attack With BASE VISIT! 🏰 Drop Your Player Tag / Clash of Clans @ClashApprenticeOP](https://youtu.be/DMQ6N77QAhw) | Clash Apprentice OP | escluso da 'base visit' |
-| 15/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/k57vMeBYODA) | Clash with kakashi | escluso da 'koth' |
-| 15/12 | [Koth Th19 / Prize- Finals spot / Master Tushar #clashofclans #coc](https://youtu.be/PpoPYXHbmys) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (81)
+## Nessuna parola esports nel titolo (66)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -122,18 +117,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [FUN loot in clash of clans th7, th14, th12, th19 #clash of clans](https://youtu.be/MDpHF-i4LiE) | BLACK PIRATE | nessuna parola esports nel titolo |
 | 16/12 | [CRONOS GRAMING LIVE / TH19 War Attacks / COC Live](https://youtu.be/GDbm9IE7bDc) | Cronos Gaming - Clash-Of-Clans | nessuna parola esports nel titolo |
 | 16/12 | [Base and Clan Visit + FreeFire Room #review #visit #rating #th19 #winterarc #coc #warbegins #clanwar](https://youtu.be/Z28FfOkgSqE) | Devil Gaming | nessuna parola esports nel titolo |
-| 15/12 | [🔴LIVE: ប្រកួត TOURNAMENT COC KH.!!!🔥 Clash of clans](https://youtu.be/aySLNZB84-U) | Salz Gaming | nessuna parola esports nel titolo |
-| 15/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/TMt_rGXV1w8) | Tamil Clash Legends | nessuna parola esports nel titolo |
-| 15/12 | [🔴 TH19 LEGEND 2 LIVE! Queen Charge + Super Bowlers 🔥 / Can We Get 3 Stars? / Clash of Clans Tamil](https://youtu.be/f6QkRoUzAN0) | Tamil Clash Legends | nessuna parola esports nel titolo |
-| 15/12 | [🔴 LIVE CWL RECRUITMENT / FREE GOLD PASS GIVEAWAY 🏆 / TH19 & TH18 Players Needed! / Clash of Clans](https://youtu.be/hr57MBK-wT0) | Altron | nessuna parola esports nel titolo |
-| 15/12 | [🔴 FREE GOLD PASS GIVEAWAY 🏆 / LIVE CWL REQUIRMENT 🏆 / TH19 & TH18 Players Needed! / Clash of Clans](https://youtu.be/NoOPDksf07s) | Altron | nessuna parola esports nel titolo |
-| 15/12 | [🔥 ¡CAMBIÓ TODO! 🏆 TOP 5 EJÉRCITOS MÁS FUERTES del NUEVO META + LINKS](https://youtu.be/tyQeKYIeDCo) | Style_coc | nessuna parola esports nel titolo |
-| 15/12 | [🔥 TH19 LIVE WAR ATTACK 🇧🇩 / Clash of Clans / Epic 3 Star Attack!](https://youtu.be/NPyx9YGlrTo) | Game Club BD | nessuna parola esports nel titolo |
-| 15/12 | [🔥 TH19 LIVE GAMEPLAY / Root Rider + Electro Titan Attack / Clash of Clans #clashofclans](https://youtu.be/ddNTdOcGsYM) | Epic Plays | nessuna parola esports nel titolo |
-| 15/12 | [🏰 TH0 to TH19 Journey Start! Day-8 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/6RZEEB8wcUk) | Anime SuperStar | nessuna parola esports nel titolo |
-| 15/12 | [【クラクラ】その呪文、デュークに使いすぎてない!?フレイムブロワーでバルーンスクワッド全壊を狙おう!! Flame Blower Loon Squad Strategy!!#clashofclans](https://youtu.be/RXnDDgf3Ljg) | PLACEBO CoC | nessuna parola esports nel titolo |
-| 15/12 | [The ONLY Army You Need at TH19… It's Ridiculously EASY!](https://youtu.be/oo1rM8hK0cc) | Aky16 Gaming | nessuna parola esports nel titolo |
-| 15/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/UYnwkaRaFwg) | Eagle | nessuna parola esports nel titolo |
-| 15/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/rpSWhiDyCmk) | Eagle | nessuna parola esports nel titolo |
-| 15/12 | [LIVE 🔴 Clash of Clans Live War Attack 🔥 TH18 & TH19 3 Star Gameplay](https://youtu.be/TVxIXA9ciOo) | only gaming 24hours | nessuna parola esports nel titolo |
-| 15/12 | [DONBLACK IS LIVE! 🔥 GRIND TH19](https://youtu.be/GLoQH8sbSqs) | DONBLACK | nessuna parola esports nel titolo |
