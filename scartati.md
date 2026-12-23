@@ -13,10 +13,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 | 16/12 | [🔴LIVE: ប្រកួត NON TEAM vs Nonstop KPT l Final.!!!🔥 Clash of clans](https://youtu.be/MqwPmdjvO-E) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 
-## Esclusi da una parola di exclude_in_title (30)
+## Esclusi da una parola di exclude_in_title (31)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 23/12 | [🔥$70 Dólares Mini Torneo Th19, Patrocinadoras Fressi, DamadeGuerra y China / Clash of Clans](https://youtu.be/MBrqXmXaxj0) | shioN WU CoC | escluso da 'mini torneo' |
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/eFw4YMESajI) | Hydra ziya Gaming | escluso da 'base visit' |
 | 22/12 | [🔴Base Visiting & Reviews with TH19 Live Farming - Clash Of Clans](https://youtu.be/HaRqLnhbl-4) | INVINCIBLES COC | escluso da 'farming' |
 | 22/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/sYienU-E9A4) | Tamil Clash Legends | escluso da 'legend league' |

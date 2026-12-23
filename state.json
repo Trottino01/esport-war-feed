@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-23T05:00:29Z",
   "th19 scrim|": "2026-12-23T05:15:28Z",
-  "th19 war|completed": "2026-12-23T04:45:27Z",
-  "th19|completed": "2026-12-23T04:45:27Z",
+  "th19 war|completed": "2026-12-23T07:45:27Z",
+  "th19|completed": "2026-12-23T07:45:27Z",
   "th19|live": "2026-12-23T05:00:29Z"
  },
  "quota": {
   "day": "2026-12-22",
-  "used": 3815
+  "used": 4016
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -321,6 +321,12 @@
    "Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans",
    "YashiClashYT",
    "escluso da 'ranked'"
+  ],
+  "MBrqXmXaxj0": [
+   "2026-12-23",
+   "🔥$70 Dólares Mini Torneo Th19, Patrocinadoras Fressi, DamadeGuerra y China | Clash of Clans",
+   "shioN WU CoC",
+   "escluso da 'mini torneo'"
   ],
   "MDpHF-i4LiE": [
    "2026-12-16",
@@ -2562,6 +2568,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "MBrqXmXaxj0": [
+   "skip",
+   "2026-12-23"
   ],
   "MDpHF-i4LiE": [
    "skip",
