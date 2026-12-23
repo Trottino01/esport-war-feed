@@ -2,10 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (6)
+## Parole esports nel titolo, ma scartati per altro (7)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/3-7wukkIhg8) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
@@ -50,11 +51,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
 | 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (67)
+## Nessuna parola esports nel titolo (69)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 23/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/co2TXXt80_8) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 23/12 | [coc like malayalam easy attack th19 😂 #moco #clashofclans](https://youtu.be/K6MnAJDd1O0) | LUFFY777 1M | nessuna parola esports nel titolo |
+| 23/12 | [LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? / TH19 LIVE](https://youtu.be/lDHQP8INdsY) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 22/12 | [🤯 ¿VOLVIÓ el QUEEN WALK MIXTO en TH19? 🏆 UN DÍA en LEYENDA #2](https://youtu.be/YKqm-7UPf_w) | Style_coc | nessuna parola esports nel titolo |
 | 22/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/pVjv7rdJ87U) | Geka 25 | nessuna parola esports nel titolo |
 | 22/12 | [🏆 JOIN CWL, WIN GOLD PASS! TH19 PLAYERS WANTED/ COC LIVE](https://youtu.be/hheuxfVyciw) | PATLANisLIVE | nessuna parola esports nel titolo |
