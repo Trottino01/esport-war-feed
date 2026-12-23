@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-23T19:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-23T17:00:31Z",
+  "th19 esports|": "2026-12-23T19:59:07Z",
   "th19 scrim|": "2026-12-23T17:15:29Z",
   "th19 war|completed": "2026-12-23T19:45:27Z",
   "th19|completed": "2026-12-23T19:45:27Z",
-  "th19|live": "2026-12-23T17:00:31Z"
+  "th19|live": "2026-12-23T19:59:07Z"
  },
  "quota": {
   "day": "2026-12-23",
-  "used": 2011
+  "used": 2212
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -483,6 +483,12 @@
    "TH19 Mini Tournament Highlights 👊🏻 #clashofclans #coctournament #cocesports #clashofclanstamil #th19",
    "SN ClashFire",
    "escluso da 'mini tournament'"
+  ],
+  "_swEVAMGOv0": [
+   "2026-12-23",
+   "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
+   "Eagle ",
+   "nessuna parola esports nel titolo"
   ],
   "b9mRfTU_B64": [
    "2026-12-18",
@@ -3863,6 +3869,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "_swEVAMGOv0": [
+   "skip",
+   "2026-12-23"
   ],
   "_tjae6fry_0": [
    "skip",
