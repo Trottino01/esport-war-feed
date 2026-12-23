@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-23T07:00:46Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-23T08:00:30Z",
+  "th19 esports|": "2026-12-23T11:00:36Z",
   "th19 scrim|": "2026-12-23T08:15:28Z",
   "th19 war|completed": "2026-12-23T10:45:26Z",
   "th19|completed": "2026-12-23T10:45:26Z",
-  "th19|live": "2026-12-23T08:00:30Z"
+  "th19|live": "2026-12-23T11:00:36Z"
  },
  "quota": {
   "day": "2026-12-23",
-  "used": 501
+  "used": 702
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -544,6 +544,12 @@
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
   ],
+  "hvFlg5GdryA": [
+   "2026-12-23",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
+  ],
   "iPAmeyuSPx8": [
    "2026-12-16",
    "Live : TH19 KOTH Event + Giveaway!!!💥",
@@ -707,6 +713,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "-DdRBG2JZz0": [
+   "short",
+   "2026-12-23"
   ],
   "-VhsLcVQ8Fg": [
    "skip",
@@ -968,6 +978,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "2vt4hrzpmCs": [
+   "short",
+   "2026-12-23"
   ],
   "3-7wukkIhg8": [
    "skip",
@@ -4494,6 +4508,10 @@
    "2026-12-02",
    2
   ],
+  "hvFlg5GdryA": [
+   "skip",
+   "2026-12-23"
+  ],
   "hvmC2yPNjCA": [
    "skip",
    "2026-12-02",
@@ -5886,6 +5904,10 @@
   "yTnxhtOqstg": [
    "old",
    "2026-12-02"
+  ],
+  "yUaFuR6-JAk": [
+   "short",
+   "2026-12-23"
   ],
   "yX5Q_DehULc": [
    "skip",
