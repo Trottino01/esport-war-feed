@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-23T17:00:31Z",
   "th19 scrim|": "2026-12-23T17:15:29Z",
-  "th19 war|completed": "2026-12-23T16:45:27Z",
-  "th19|completed": "2026-12-23T16:45:27Z",
+  "th19 war|completed": "2026-12-23T19:45:27Z",
+  "th19|completed": "2026-12-23T19:45:27Z",
   "th19|live": "2026-12-23T17:00:31Z"
  },
  "quota": {
   "day": "2026-12-23",
-  "used": 1810
+  "used": 2011
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -430,6 +430,12 @@
    "CoC Gaming Anil",
    "escluso da 'base visit'"
   ],
+  "VSr2aGN9QwY": [
+   "2026-12-23",
+   "LIVE 🔥 Best 3 Star Attack Strategy | TH15-TH19 | Clash of Clans Live | It's Fighter 9",
+   "Fighter",
+   "nessuna parola esports nel titolo"
+  ],
   "VnpG4DU2na8": [
    "2026-12-17",
    "🏰 TH19 MAXING JOURNEY! ⚒️ EVERY UPGRADE TAKES US CLOSER!",
@@ -507,6 +513,12 @@
    "Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#23)",
    "Franche",
    "escluso da 'ranked'"
+  ],
+  "dul7jv2sDVk": [
+   "2026-12-23",
+   "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
   ],
   "e4BJkU_haOs": [
    "2026-12-17",
@@ -2750,6 +2762,10 @@
    "posted",
    "2026-12-02"
   ],
+  "MwGwnTBrvUc": [
+   "short",
+   "2026-12-23"
+  ],
   "N1Xb4FTh1NY": [
    "posted",
    "2026-11-24"
@@ -3407,6 +3423,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "VSr2aGN9QwY": [
+   "skip",
+   "2026-12-23"
   ],
   "VYjnq26kcuc": [
    "skip",
@@ -4268,6 +4288,10 @@
    "skip",
    "2026-12-08",
    2
+  ],
+  "dul7jv2sDVk": [
+   "skip",
+   "2026-12-23"
   ],
   "dwAtkbIIC5g": [
    "skip",

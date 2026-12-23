@@ -54,14 +54,16 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
 | 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (73)
+## Nessuna parola esports nel titolo (75)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 23/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/co2TXXt80_8) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/ff6vIJRiFQs) | Geka 25 | nessuna parola esports nel titolo |
+| 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/dul7jv2sDVk) | Geka 25 | nessuna parola esports nel titolo |
 | 23/12 | [coc like malayalam easy attack th19 😂 #moco #clashofclans](https://youtu.be/K6MnAJDd1O0) | LUFFY777 1M | nessuna parola esports nel titolo |
 | 23/12 | [TH19 Base-A 3 Star Panna Mudiyuma? 🔥 / Clash of Clans Tamil Live](https://youtu.be/KrMC2lBy3ms) | 𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠 | nessuna parola esports nel titolo |
+| 23/12 | [LIVE 🔥 Best 3 Star Attack Strategy / TH15-TH19 / Clash of Clans Live / It's Fighter 9](https://youtu.be/VSr2aGN9QwY) | Fighter | nessuna parola esports nel titolo |
 | 23/12 | [LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? / TH19 LIVE](https://youtu.be/lDHQP8INdsY) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 23/12 | [FW WITH SUBSCRIBERS🛑// #Kakashi #Clashofclans #coc](https://youtu.be/KOxsG67ttnc) | Clash with kakashi | nessuna parola esports nel titolo |
 | 23/12 | [AKU MAIN COC DARI TH1 SAMPAI TH19 TANPA TOP UP - Clash of clans](https://youtu.be/lqFq6TXysdM) | Amin Mutohar Murawi | nessuna parola esports nel titolo |
