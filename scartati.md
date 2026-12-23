@@ -50,10 +50,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 16/12 | [🔥 Clash of Clans LIVE / Road to Max TH19 / Farming & Wars](https://youtu.be/bt_SYTkr6Lc) | Zuvion Plays | escluso da 'farming' |
 | 16/12 | [Live : TH19 KOTH Event + Giveaway!!!💥](https://youtu.be/iPAmeyuSPx8) | SHEN Clash Of Clans | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (66)
+## Nessuna parola esports nel titolo (67)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 23/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/co2TXXt80_8) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 22/12 | [🤯 ¿VOLVIÓ el QUEEN WALK MIXTO en TH19? 🏆 UN DÍA en LEYENDA #2](https://youtu.be/YKqm-7UPf_w) | Style_coc | nessuna parola esports nel titolo |
 | 22/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/pVjv7rdJ87U) | Geka 25 | nessuna parola esports nel titolo |
 | 22/12 | [🏆 JOIN CWL, WIN GOLD PASS! TH19 PLAYERS WANTED/ COC LIVE](https://youtu.be/hheuxfVyciw) | PATLANisLIVE | nessuna parola esports nel titolo |
