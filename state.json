@@ -60,14 +60,14 @@
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-24T13:59:37Z",
-  "th19 scrim|": "2026-12-24T11:15:28Z",
+  "th19 scrim|": "2026-12-24T14:15:31Z",
   "th19 war|completed": "2026-12-24T13:45:30Z",
   "th19|completed": "2026-12-24T13:45:30Z",
   "th19|live": "2026-12-24T13:59:37Z"
  },
  "quota": {
   "day": "2026-12-24",
-  "used": 1206
+  "used": 1307
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -657,6 +657,12 @@
    "SUPER YETI IS TOO OP! 😈 Easy 3 Star at TH19?",
    "BRAVO Gaming ",
    "nessuna parola esports nel titolo"
+  ],
+  "oSHcvcjM3eU": [
+   "2026-12-24",
+   "🔴LIVE: (E-SPORT) 👉Salz Gaming vs CAMBODIA🔥👉Salz Gaming vs Cam E-sports l Clash of clans",
+   "Salz Gaming",
+   "non è TH19 / Clash of Clans"
   ],
   "pVjv7rdJ87U": [
    "2026-12-22",
@@ -5205,6 +5211,10 @@
    "skip",
    "2026-12-10",
    2
+  ],
+  "oSHcvcjM3eU": [
+   "skip",
+   "2026-12-24"
   ],
   "oTMGGPkwSPI": [
    "skip",
