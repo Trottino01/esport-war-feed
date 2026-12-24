@@ -49,12 +49,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/G5IozN22lDM) | Clash with kakashi | escluso da 'koth' |
 | 17/12 | [Koth Th19 Finals / Prize- Gold Pass, Future Scenery💥 / Master Tushar #clashofclans #coc](https://youtu.be/9hUCPQKPG70) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (69)
+## Nessuna parola esports nel titolo (70)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 24/12 | [Rank Attack TH19 - ADA GIVEAWAY](https://youtu.be/XyxQFjvot7c) | Aco Vio | nessuna parola esports nel titolo |
 | 24/12 | [Rank Attack TH18-19](https://youtu.be/QDY7cn_WXXE) | Aco Vio | nessuna parola esports nel titolo |
+| 24/12 | [King Kẹp Rìu Bão Tuyết Mở Base Làm Trùm TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/_-CLZJfDPKM) | Akari Gaming | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/co2TXXt80_8) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/dul7jv2sDVk) | Geka 25 | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/ff6vIJRiFQs) | Geka 25 | nessuna parola esports nel titolo |
