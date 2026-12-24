@@ -52,17 +52,19 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/G5IozN22lDM) | Clash with kakashi | escluso da 'koth' |
 | 17/12 | [Koth Th19 Finals / Prize- Gold Pass, Future Scenery💥 / Master Tushar #clashofclans #coc](https://youtu.be/9hUCPQKPG70) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (74)
+## Nessuna parola esports nel titolo (76)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 24/12 | [🔥 EL ATAQUE FAVORITO de los CHINOS que ESTÁ DOMINANDO el META](https://youtu.be/VcC-vc1lHS4) | Style_coc | nessuna parola esports nel titolo |
 | 24/12 | [【クラクラ】使用率激減のドラドライダーで驚異の全壊率!?この編成まだまだ強かった🐲Hydra Is BACK?! Insane 3-Star Rate #clashofclans](https://youtu.be/k3sxDSs6q2s) | PLACEBO CoC | nessuna parola esports nel titolo |
+| 24/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/Kvxme4vhx4U) | Eagle | nessuna parola esports nel titolo |
 | 24/12 | [Rank Attack TH19 - ADA GIVEAWAY](https://youtu.be/XyxQFjvot7c) | Aco Vio | nessuna parola esports nel titolo |
 | 24/12 | [Rank Attack TH18-19](https://youtu.be/QDY7cn_WXXE) | Aco Vio | nessuna parola esports nel titolo |
 | 24/12 | [Partidos De All Right / TH19](https://youtu.be/hY-UuEz6l7o) | Lipe Clash Of Clans | nessuna parola esports nel titolo |
 | 24/12 | [NEW TRICK IS UNSTOPPABLE! Best TH19 Strongest Attack Strategy I Clash of Clans](https://youtu.be/J1Gy8TJSHTE) | CLASH SILU | nessuna parola esports nel titolo |
 | 24/12 | [King Kẹp Rìu Bão Tuyết Mở Base Làm Trùm TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/_-CLZJfDPKM) | Akari Gaming | nessuna parola esports nel titolo |
+| 24/12 | [FW WITH SUBSCRIBERS🛑// #kakashi #Clashofclans #coc](https://youtu.be/9SBAFCBdeMg) | Clash with kakashi | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/co2TXXt80_8) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/dul7jv2sDVk) | Geka 25 | nessuna parola esports nel titolo |
 | 23/12 | [🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/ff6vIJRiFQs) | Geka 25 | nessuna parola esports nel titolo |
