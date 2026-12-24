@@ -2,11 +2,12 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (7)
+## Parole esports nel titolo, ma scartati per altro (8)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 24/12 | [🔴LIVE: (E-SPORT) 👉Salz Gaming vs CAMBODIA🔥👉Salz Gaming vs Cam E-sports l Clash of clans](https://youtu.be/oSHcvcjM3eU) | Salz Gaming | non è TH19 / Clash of Clans |
+| 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 | 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/3-7wukkIhg8) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
@@ -14,13 +15,16 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (35)
+## Esclusi da una parola di exclude_in_title (38)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 24/12 | [🔴TH19 KOTH LIVE / Massive Giveaway / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CQva0FBtdFA) | TechnoTitan Gaming | escluso da 'koth' |
+| 24/12 | [🔴Merry Christmas🥳Base Visiting & TH19 Live Pushing - Clash Of Clans!](https://youtu.be/Gvzl0DKXylA) | INVINCIBLES COC | escluso da 'base visiting' |
 | 24/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/dc4tY2ndpHc) | Tamil Clash Legends | escluso da 'legend league' |
 | 24/12 | [🔴 DAY 261 COC LIVE / Ranked Attack ⚔️ TH19 Legend 2 Hits + New Event 🏆 / Full Base Visits](https://youtu.be/BBaQI6doF18) | Choton Mukherje | escluso da 'ranked' |
+| 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/kLmnfsu0zYo) | HSN COC | escluso da 'legend league' |
+| 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/xlranjFF1MI) | HSN COC | escluso da 'legend league' |
 | 24/12 | [TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆/ IGN MoRtaL Coc #clashofclans #supercell](https://youtu.be/c8zRDSVg3zQ) | IGN MoRtaL Coc | escluso da 'koth' |
 | 23/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/hvFlg5GdryA) | Tamil Clash Legends | escluso da 'legend league' |
 | 23/12 | [🔴 DAY 260 COC LIVE / Ranked Attack ⚔️ TH19 + TH15 / Legend League 2 🏆 / Full Base Visits](https://youtu.be/Cparg54Qvv8) | Choton Mukherje | escluso da 'legend league' |

@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-24T17:00:31Z",
   "th19 scrim|": "2026-12-24T17:15:26Z",
-  "th19 war|completed": "2026-12-24T16:45:29Z",
-  "th19|completed": "2026-12-24T16:45:29Z",
+  "th19 war|completed": "2026-12-24T19:45:43Z",
+  "th19|completed": "2026-12-24T19:45:43Z",
   "th19|live": "2026-12-24T17:00:31Z"
  },
  "quota": {
   "day": "2026-12-24",
-  "used": 1811
+  "used": 2012
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -292,6 +292,12 @@
    "NK Gaming live ",
    "nessuna parola esports nel titolo"
   ],
+  "Gvzl0DKXylA": [
+   "2026-12-24",
+   "🔴Merry Christmas🥳Base Visiting & TH19 Live Pushing - Clash Of Clans!",
+   "INVINCIBLES COC",
+   "escluso da 'base visiting'"
+  ],
   "HEWTb0yfja0": [
    "2026-12-20",
    "Rank Attack TH18-19",
@@ -357,6 +363,12 @@
    "🔥$70 Dólares Mini Torneo Th19, Patrocinadoras Fressi, DamadeGuerra y China | Clash of Clans",
    "shioN WU CoC",
    "escluso da 'mini torneo'"
+  ],
+  "OIclz9DfO9s": [
+   "2026-12-24",
+   "Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏",
+   "fun facts (kivi)gaming",
+   "war 19v19, non 5v5"
   ],
   "OMdb7591vSQ": [
    "2026-12-22",
@@ -640,6 +652,12 @@
    "PLACEBO CoC",
    "nessuna parola esports nel titolo"
   ],
+  "kLmnfsu0zYo": [
+   "2026-12-24",
+   "🔴 Clash of Clans LIVE | TH19 Legend League Attacks & Trophy Push",
+   "HSN COC",
+   "escluso da 'legend league'"
+  ],
   "kp0bhikxYyo": [
    "2026-12-18",
    "TH19 Pekka smash Legends 1 !!",
@@ -771,6 +789,12 @@
    "🔴LIVE: Clash of Clans Livestream Now...!!!🔥 Clash of clans",
    "Salz Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "xlranjFF1MI": [
+   "2026-12-24",
+   "🔴 Clash of Clans LIVE | TH19 Legend League Attacks & Trophy Push",
+   "HSN COC",
+   "escluso da 'legend league'"
   ],
   "xpvMjv_8c8k": [
    "2026-12-23",
@@ -2314,6 +2338,10 @@
    "posted",
    "2026-12-21"
   ],
+  "Gvzl0DKXylA": [
+   "skip",
+   "2026-12-24"
+  ],
   "GwCAQpHU-Cg": [
    "short",
    "2026-12-02"
@@ -2900,6 +2928,10 @@
   "OCpeSWHbJWc": [
    "posted",
    "2026-12-02"
+  ],
+  "OIclz9DfO9s": [
+   "skip",
+   "2026-12-24"
   ],
   "OMdb7591vSQ": [
    "skip",
@@ -4934,6 +4966,10 @@
    "short",
    "2026-12-21"
   ],
+  "kLmnfsu0zYo": [
+   "skip",
+   "2026-12-24"
+  ],
   "kagljFtNkkk": [
    "skip",
    "2026-12-02",
@@ -6101,6 +6137,10 @@
   "xlPNF1ktesQ": [
    "posted",
    "2026-12-02"
+  ],
+  "xlranjFF1MI": [
+   "skip",
+   "2026-12-24"
   ],
   "xlyE9_hfhpo": [
    "short",
