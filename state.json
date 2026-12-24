@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-24T13:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-24T13:59:37Z",
+  "th19 esports|": "2026-12-24T17:00:31Z",
   "th19 scrim|": "2026-12-24T14:15:31Z",
   "th19 war|completed": "2026-12-24T16:45:29Z",
   "th19|completed": "2026-12-24T16:45:29Z",
-  "th19|live": "2026-12-24T13:59:37Z"
+  "th19|live": "2026-12-24T17:00:31Z"
  },
  "quota": {
   "day": "2026-12-24",
-  "used": 1509
+  "used": 1710
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -136,6 +136,12 @@
    "CLASHLORD SAZID",
    "nessuna parola esports nel titolo"
   ],
+  "5LSTIfIKZss": [
+   "2026-12-24",
+   "🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
+   "Anime SuperStar",
+   "nessuna parola esports nel titolo"
+  ],
   "6Qezt1Spapo": [
    "2026-12-18",
    "Base and Clan Visit #review #visit #th19 #doomsday #coc #clanwar",
@@ -195,6 +201,12 @@
    "Mẹo Hay Rìu Bão Tuyết + Ngựa Gậy Gỗ: King Phá Nát Lõi Base TH19 | Clash of Clans | Akari Gaming",
    "Akari Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "BBaQI6doF18": [
+   "2026-12-24",
+   "🔴 DAY 261 COC LIVE | Ranked Attack ⚔️ TH19 Legend 2 Hits + New Event 🏆 | Full Base Visits",
+   "Choton Mukherje",
+   "escluso da 'ranked'"
   ],
   "CQva0FBtdFA": [
    "2026-12-24",
@@ -513,6 +525,12 @@
    "Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#23)",
    "Franche",
    "escluso da 'ranked'"
+  ],
+  "dc4tY2ndpHc": [
+   "2026-12-24",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
   ],
   "dul7jv2sDVk": [
    "2026-12-23",
@@ -1257,6 +1275,10 @@
    "2026-12-02",
    2
   ],
+  "5LSTIfIKZss": [
+   "skip",
+   "2026-12-24"
+  ],
   "5MNPqpu_F6o": [
    "skip",
    "2026-12-14",
@@ -1747,6 +1769,10 @@
    "skip",
    "2026-12-04",
    2
+  ],
+  "BBaQI6doF18": [
+   "skip",
+   "2026-12-24"
   ],
   "BE3iyyerk8s": [
    "skip",
@@ -4279,6 +4305,10 @@
    "skip",
    "2026-12-21",
    2
+  ],
+  "dc4tY2ndpHc": [
+   "skip",
+   "2026-12-24"
   ],
   "ddNTdOcGsYM": [
    "skip",

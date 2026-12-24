@@ -14,11 +14,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 | 17/12 | [🔴 LIVE / DUELO de COMUNIDADES - 50 vs 50 AYUNTAMIENTOS 19: COMUNIDAD HISPANA 🆚 COMUNIDAD FRANCESA](https://youtu.be/1S_3VAyGpkE) | Style_coc | war 50v50, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (33)
+## Esclusi da una parola di exclude_in_title (35)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 24/12 | [🔴TH19 KOTH LIVE / Massive Giveaway / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CQva0FBtdFA) | TechnoTitan Gaming | escluso da 'koth' |
+| 24/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/dc4tY2ndpHc) | Tamil Clash Legends | escluso da 'legend league' |
+| 24/12 | [🔴 DAY 261 COC LIVE / Ranked Attack ⚔️ TH19 Legend 2 Hits + New Event 🏆 / Full Base Visits](https://youtu.be/BBaQI6doF18) | Choton Mukherje | escluso da 'ranked' |
 | 24/12 | [TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆/ IGN MoRtaL Coc #clashofclans #supercell](https://youtu.be/c8zRDSVg3zQ) | IGN MoRtaL Coc | escluso da 'koth' |
 | 23/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/hvFlg5GdryA) | Tamil Clash Legends | escluso da 'legend league' |
 | 23/12 | [🔴 DAY 260 COC LIVE / Ranked Attack ⚔️ TH19 + TH15 / Legend League 2 🏆 / Full Base Visits](https://youtu.be/Cparg54Qvv8) | Choton Mukherje | escluso da 'legend league' |
@@ -52,11 +54,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 17/12 | [TH19 KOTH // #Kakashi #Clashofclans #coc](https://youtu.be/G5IozN22lDM) | Clash with kakashi | escluso da 'koth' |
 | 17/12 | [Koth Th19 Finals / Prize- Gold Pass, Future Scenery💥 / Master Tushar #clashofclans #coc](https://youtu.be/9hUCPQKPG70) | Master Tushar | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (76)
+## Nessuna parola esports nel titolo (77)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 24/12 | [🔥 EL ATAQUE FAVORITO de los CHINOS que ESTÁ DOMINANDO el META](https://youtu.be/VcC-vc1lHS4) | Style_coc | nessuna parola esports nel titolo |
+| 24/12 | [🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/5LSTIfIKZss) | Anime SuperStar | nessuna parola esports nel titolo |
 | 24/12 | [【クラクラ】使用率激減のドラドライダーで驚異の全壊率!?この編成まだまだ強かった🐲Hydra Is BACK?! Insane 3-Star Rate #clashofclans](https://youtu.be/k3sxDSs6q2s) | PLACEBO CoC | nessuna parola esports nel titolo |
 | 24/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/Kvxme4vhx4U) | Eagle | nessuna parola esports nel titolo |
 | 24/12 | [Rank Attack TH19 - ADA GIVEAWAY](https://youtu.be/XyxQFjvot7c) | Aco Vio | nessuna parola esports nel titolo |
