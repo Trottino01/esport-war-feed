@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-24T13:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-24T11:00:29Z",
+  "th19 esports|": "2026-12-24T13:59:37Z",
   "th19 scrim|": "2026-12-24T11:15:28Z",
   "th19 war|completed": "2026-12-24T13:45:30Z",
   "th19|completed": "2026-12-24T13:45:30Z",
-  "th19|live": "2026-12-24T11:00:29Z"
+  "th19|live": "2026-12-24T13:59:37Z"
  },
  "quota": {
   "day": "2026-12-24",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -190,6 +190,12 @@
    "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "CQva0FBtdFA": [
+   "2026-12-24",
+   "🔴TH19 KOTH LIVE | Massive Giveaway | Base Visiting | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
+  ],
   "Cparg54Qvv8": [
    "2026-12-23",
    "🔴 DAY 260 COC LIVE | Ranked Attack ⚔️ TH19 + TH15 | Legend League 2 🏆 | Full Base Visits",
@@ -284,6 +290,12 @@
    "2026-12-19",
    "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
    "Eagle ",
+   "nessuna parola esports nel titolo"
+  ],
+  "J1Gy8TJSHTE": [
+   "2026-12-24",
+   "NEW TRICK IS UNSTOPPABLE! Best TH19 Strongest Attack Strategy I Clash of Clans",
+   "CLASH SILU",
    "nessuna parola esports nel titolo"
   ],
   "K-w-V7R6UMg": [
@@ -460,6 +472,12 @@
    "Union E - Clash of Clans",
    "nessuna parola esports nel titolo"
   ],
+  "c8zRDSVg3zQ": [
+   "2026-12-24",
+   "TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆| IGN MoRtaL Coc #clashofclans #supercell",
+   "IGN MoRtaL Coc",
+   "escluso da 'koth'"
+  ],
   "cG5lMQSBL_o": [
    "2026-12-21",
    "Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans",
@@ -548,6 +566,12 @@
    "2026-12-21",
    "TH19 FW ගහලා තෑගි දිනමු | Knightfall COC x Azura COC Live #SupercellPartner #GiftedBySupercell #coc",
    "Knightfall COC",
+   "nessuna parola esports nel titolo"
+  ],
+  "hY-UuEz6l7o": [
+   "2026-12-24",
+   "Partidos De All Right | TH19",
+   "Lipe Clash Of Clans",
    "nessuna parola esports nel titolo"
   ],
   "hZTx7Q0qZGU": [
@@ -1828,6 +1852,10 @@
    "2026-12-02",
    2
   ],
+  "CQva0FBtdFA": [
+   "skip",
+   "2026-12-24"
+  ],
   "Cb7rbhdoN98": [
    "skip",
    "2026-12-02",
@@ -2399,6 +2427,10 @@
   "IsAE_V79OyE": [
    "posted",
    "2026-12-02"
+  ],
+  "J1Gy8TJSHTE": [
+   "skip",
+   "2026-12-24"
   ],
   "J1Wqfy4bcoM": [
    "short",
@@ -3425,6 +3457,10 @@
    "2026-12-18",
    2
   ],
+  "W33yPeEoiWU": [
+   "short",
+   "2026-12-24"
+  ],
   "W38sKtlHJII": [
    "skip",
    "2026-12-04",
@@ -4065,6 +4101,10 @@
    "2026-12-02",
    2
   ],
+  "c8zRDSVg3zQ": [
+   "skip",
+   "2026-12-24"
+  ],
   "cBo57tBVADk": [
    "skip",
    "2026-12-02",
@@ -4604,6 +4644,10 @@
    "posted",
    "2026-12-02"
   ],
+  "hY-UuEz6l7o": [
+   "skip",
+   "2026-12-24"
+  ],
   "hZTx7Q0qZGU": [
    "skip",
    "2026-12-17",
@@ -4790,6 +4834,10 @@
   "k21PEYPqvek": [
    "posted",
    "2026-12-02"
+  ],
+  "k2T8b2ZOPLM": [
+   "short",
+   "2026-12-24"
   ],
   "k3sxDSs6q2s": [
    "skip",
@@ -5898,6 +5946,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "wqRpfiY6Tnc": [
+   "short",
+   "2026-12-24"
   ],
   "wtK5yrPw1mg": [
    "short",
