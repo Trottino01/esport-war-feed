@@ -15,7 +15,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (37)
+## Esclusi da una parola di exclude_in_title (38)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 25/12 | [🔴Mega Giveaway & Th19 KOTH / Win GP, Scenary, Skins / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/I5EbqoSJ2JY) | TechnoTitan Gaming | escluso da 'koth' |
 | 25/12 | [🔴 UNLIMITED BASE VISIT LIVE! 🏰 Best TH19 & TH18 Bases / Clash of Clans @ClashApprenticeOP](https://youtu.be/-yRktrjYn6w) | Clash Apprentice OP | escluso da 'base visit' |
 | 25/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/eFGX1ttRS2k) | Tamil Clash Legends | escluso da 'legend league' |
+| 25/12 | [🔴 CoC Live / Day 111: TH17 vs TH18 & TH19 Trophy Push! 🏆 All Base Visit (Drop Player Tag) 🏰](https://youtu.be/9U6EqgpZv5E) | CoC Gaming Anil | escluso da 'trophy push' |
 | 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
 | 24/12 | [🔴TH19 KOTH LIVE / Massive Giveaway / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CQva0FBtdFA) | TechnoTitan Gaming | escluso da 'koth' |
 | 24/12 | [🔴Merry Christmas🥳Base Visiting & TH19 Live Pushing - Clash Of Clans!](https://youtu.be/Gvzl0DKXylA) | INVINCIBLES COC | escluso da 'base visiting' |
