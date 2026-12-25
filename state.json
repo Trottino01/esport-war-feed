@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-25T14:00:31Z",
   "th19 scrim|": "2026-12-25T14:15:31Z",
-  "th19 war|completed": "2026-12-25T13:45:29Z",
-  "th19|completed": "2026-12-25T13:45:29Z",
+  "th19 war|completed": "2026-12-25T16:45:26Z",
+  "th19|completed": "2026-12-25T16:45:26Z",
   "th19|live": "2026-12-25T14:00:31Z"
  },
  "quota": {
   "day": "2026-12-25",
-  "used": 1307
+  "used": 1508
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -153,6 +153,12 @@
    "LIVE ATTACK IN TH19 WITH NEW EQUIPMENT! 🥶 INSANE NEW STRATEGY & 3 STAR ATTACKS | CLASH OF CLANS",
    "MS Clashers",
    "nessuna parola esports nel titolo"
+  ],
+  "7aLMFF3tH3M": [
+   "2026-12-25",
+   "🔴TH19 Live Pushing & Base Visiting - Clash Of Clans!",
+   "INVINCIBLES COC",
+   "escluso da 'base visiting'"
   ],
   "848cA9XIyKA": [
    "2026-12-20",
@@ -351,6 +357,12 @@
    "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
    "FAY",
    "escluso da 'ranked'"
+  ],
+  "OnFOnwmEko0": [
+   "2026-12-25",
+   "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
   ],
   "QDY7cn_WXXE": [
    "2026-12-24",
@@ -680,6 +692,12 @@
    "2026-12-20",
    "TH19 LIVE 🔥 | New Town Hall Attack & War Strategy | Clash of Clans LIVE",
    "Eagle ",
+   "nessuna parola esports nel titolo"
+  ],
+  "pl8QVw_-Usk": [
+   "2026-12-25",
+   "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
    "nessuna parola esports nel titolo"
   ],
   "qePPU7abrIQ": [
@@ -1416,6 +1434,10 @@
   "7WYKzsQSOjQ": [
    "short",
    "2026-12-04"
+  ],
+  "7aLMFF3tH3M": [
+   "skip",
+   "2026-12-25"
   ],
   "7bMh2x1fBZU": [
    "posted",
@@ -2927,6 +2949,10 @@
    "skip",
    "2026-12-09",
    2
+  ],
+  "OnFOnwmEko0": [
+   "skip",
+   "2026-12-25"
   ],
   "OrPa-_k8Eko": [
    "short",
@@ -5433,6 +5459,10 @@
    "skip",
    "2026-12-13",
    2
+  ],
+  "pl8QVw_-Usk": [
+   "skip",
+   "2026-12-25"
   ],
   "prQVKZ8JuW0": [
    "old",
