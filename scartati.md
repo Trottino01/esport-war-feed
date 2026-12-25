@@ -14,10 +14,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (32)
+## Esclusi da una parola di exclude_in_title (33)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 25/12 | [🔴Mega Giveaway & Th19 KOTH / Win GP, Scenary, Skins / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/I5EbqoSJ2JY) | TechnoTitan Gaming | escluso da 'koth' |
 | 24/12 | [🔴TH19 KOTH LIVE / Massive Giveaway / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CQva0FBtdFA) | TechnoTitan Gaming | escluso da 'koth' |
 | 24/12 | [🔴Merry Christmas🥳Base Visiting & TH19 Live Pushing - Clash Of Clans!](https://youtu.be/Gvzl0DKXylA) | INVINCIBLES COC | escluso da 'base visiting' |
 | 24/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/dc4tY2ndpHc) | Tamil Clash Legends | escluso da 'legend league' |

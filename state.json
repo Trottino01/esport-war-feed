@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-25T07:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-25T05:00:29Z",
+  "th19 esports|": "2026-12-25T08:00:31Z",
   "th19 scrim|": "2026-12-25T05:15:28Z",
   "th19 war|completed": "2026-12-25T07:45:29Z",
   "th19|completed": "2026-12-25T07:45:29Z",
-  "th19|live": "2026-12-25T05:00:29Z"
+  "th19|live": "2026-12-25T08:00:31Z"
  },
  "quota": {
-  "day": "2026-12-24",
-  "used": 4015
+  "day": "2026-12-25",
+  "used": 201
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -261,6 +261,12 @@
    "🔴Base Visiting & Reviews with TH19 Live Farming  - Clash Of Clans",
    "INVINCIBLES COC",
    "escluso da 'farming'"
+  ],
+  "I5EbqoSJ2JY": [
+   "2026-12-25",
+   "🔴Mega Giveaway & Th19 KOTH | Win GP, Scenary, Skins | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "IFQbu4v2Qfo": [
    "2026-12-19",
@@ -2338,6 +2344,10 @@
   "I-qM2MyILJM": [
    "short",
    "2026-12-06"
+  ],
+  "I5EbqoSJ2JY": [
+   "skip",
+   "2026-12-25"
   ],
   "I8qbTwN_oyU": [
    "skip",
