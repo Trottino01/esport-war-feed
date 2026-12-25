@@ -2,10 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (7)
+## Parole esports nel titolo, ma scartati per altro (8)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
 | 24/12 | [🔴LIVE: (E-SPORT) 👉Salz Gaming vs CAMBODIA🔥👉Salz Gaming vs Cam E-sports l Clash of clans](https://youtu.be/oSHcvcjM3eU) | Salz Gaming | non è TH19 / Clash of Clans |
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 | 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |

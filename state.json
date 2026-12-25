@@ -60,14 +60,14 @@
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-25T14:00:31Z",
-  "th19 scrim|": "2026-12-25T11:15:26Z",
+  "th19 scrim|": "2026-12-25T14:15:31Z",
   "th19 war|completed": "2026-12-25T13:45:29Z",
   "th19|completed": "2026-12-25T13:45:29Z",
   "th19|live": "2026-12-25T14:00:31Z"
  },
  "quota": {
   "day": "2026-12-25",
-  "used": 1206
+  "used": 1307
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -627,6 +627,12 @@
    "AKU MAIN COC DARI TH1 SAMPAI TH19 TANPA TOP UP - Clash of clans",
    "Amin Mutohar Murawi",
    "nessuna parola esports nel titolo"
+  ],
+  "m6N4xWz7ZC4": [
+   "2026-12-25",
+   "🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans",
+   "Salz Gaming",
+   "non è TH19 / Clash of Clans"
   ],
   "mZOmNMnwGZQ": [
    "2026-12-22",
@@ -5112,6 +5118,10 @@
    "skip",
    "2026-12-09",
    2
+  ],
+  "m6N4xWz7ZC4": [
+   "skip",
+   "2026-12-25"
   ],
   "mGCKOl2ccwE": [
    "skip",
