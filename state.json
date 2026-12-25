@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-25T07:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-25T08:00:31Z",
+  "th19 esports|": "2026-12-25T11:00:30Z",
   "th19 scrim|": "2026-12-25T08:15:43Z",
   "th19 war|completed": "2026-12-25T10:45:28Z",
   "th19|completed": "2026-12-25T10:45:28Z",
-  "th19|live": "2026-12-25T08:00:31Z"
+  "th19|live": "2026-12-25T11:00:30Z"
  },
  "quota": {
   "day": "2026-12-25",
-  "used": 502
+  "used": 703
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -75,6 +75,12 @@
    "Công Tước Kẹp Bộ Thẻ Vẫn Bá Đạo Khi Đánh Sui Lalo TH19 Clash of clans | Akari Gaming",
    "Akari Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "-yRktrjYn6w": [
+   "2026-12-25",
+   "🔴 UNLIMITED BASE VISIT LIVE! 🏰 Best TH19 & TH18 Bases | Clash of Clans @ClashApprenticeOP",
+   "Clash Apprentice OP",
+   "escluso da 'base visit'"
   ],
   "0_CLQS-z4UY": [
    "2026-12-19",
@@ -478,6 +484,12 @@
    "Geka 25",
    "nessuna parola esports nel titolo"
   ],
+  "eFGX1ttRS2k": [
+   "2026-12-25",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
+  ],
   "eFw4YMESajI": [
    "2026-12-23",
    "BASE VISIT LIVE 🔥 | TH1–TH19 Amazing Bases | Clash of Clans | Hydra Ziya Gaming",
@@ -766,6 +778,10 @@
   "-x2c8cD3qao": [
    "short",
    "2026-12-08"
+  ],
+  "-yRktrjYn6w": [
+   "skip",
+   "2026-12-25"
   ],
   "-zmC2Zygv5Q": [
    "short",
@@ -3192,6 +3208,10 @@
    "2026-12-04",
    2
   ],
+  "T0olEuNgsbs": [
+   "short",
+   "2026-12-25"
+  ],
   "TAlBPWeSQOo": [
    "posted",
    "2026-12-17"
@@ -3295,6 +3315,10 @@
    "skip",
    "2026-12-22",
    2
+  ],
+  "UD0CvN04KU8": [
+   "short",
+   "2026-12-25"
   ],
   "UDkVbQODNp8": [
    "skip",
@@ -4382,6 +4406,10 @@
    "short",
    "2026-12-08"
   ],
+  "eFGX1ttRS2k": [
+   "skip",
+   "2026-12-25"
+  ],
   "eFO2yxIEahk": [
    "skip",
    "2026-12-05",
@@ -5361,6 +5389,10 @@
   "q6CnBiOU6_g": [
    "posted",
    "2026-12-02"
+  ],
+  "q7hTD1t5CLM": [
+   "short",
+   "2026-12-25"
   ],
   "q8zmGhy0ZmU": [
    "posted",
