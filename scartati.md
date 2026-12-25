@@ -14,13 +14,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 | 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (35)
+## Esclusi da una parola di exclude_in_title (36)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 25/12 | [🔴Mega Giveaway & Th19 KOTH / Win GP, Scenary, Skins / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/I5EbqoSJ2JY) | TechnoTitan Gaming | escluso da 'koth' |
 | 25/12 | [🔴 UNLIMITED BASE VISIT LIVE! 🏰 Best TH19 & TH18 Bases / Clash of Clans @ClashApprenticeOP](https://youtu.be/-yRktrjYn6w) | Clash Apprentice OP | escluso da 'base visit' |
 | 25/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/eFGX1ttRS2k) | Tamil Clash Legends | escluso da 'legend league' |
+| 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
 | 24/12 | [🔴TH19 KOTH LIVE / Massive Giveaway / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CQva0FBtdFA) | TechnoTitan Gaming | escluso da 'koth' |
 | 24/12 | [🔴Merry Christmas🥳Base Visiting & TH19 Live Pushing - Clash Of Clans!](https://youtu.be/Gvzl0DKXylA) | INVINCIBLES COC | escluso da 'base visiting' |
 | 24/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/dc4tY2ndpHc) | Tamil Clash Legends | escluso da 'legend league' |
@@ -54,10 +55,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 18/12 | [TH19 KOTH // #kakashi #clashofclans #coc](https://youtu.be/eWBvhuXWog0) | Clash with kakashi | escluso da 'koth' |
 | 18/12 | [ROAD TO LEGEND LEAGUE I! P.E.K.K.A Titan Squad in Action! / TH19 / Clash of Clans / Esports Training](https://youtu.be/EQ8zrfFyqN0) | Miță | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (66)
+## Nessuna parola esports nel titolo (67)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 25/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến Cọp chuỗi 66 - TH19 War - Clash of Clans](https://youtu.be/fBuc3uMhj0k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 24/12 | [🔥 EL ATAQUE FAVORITO de los CHINOS que ESTÁ DOMINANDO el META](https://youtu.be/VcC-vc1lHS4) | Style_coc | nessuna parola esports nel titolo |
 | 24/12 | [🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/5LSTIfIKZss) | Anime SuperStar | nessuna parola esports nel titolo |
 | 24/12 | [【クラクラ】使用率激減のドラドライダーで驚異の全壊率!?この編成まだまだ強かった🐲Hydra Is BACK?! Insane 3-Star Rate #clashofclans](https://youtu.be/k3sxDSs6q2s) | PLACEBO CoC | nessuna parola esports nel titolo |
