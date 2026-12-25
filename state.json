@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-25T13:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-25T11:00:30Z",
+  "th19 esports|": "2026-12-25T14:00:31Z",
   "th19 scrim|": "2026-12-25T11:15:26Z",
   "th19 war|completed": "2026-12-25T13:45:29Z",
   "th19|completed": "2026-12-25T13:45:29Z",
-  "th19|live": "2026-12-25T11:00:30Z"
+  "th19|live": "2026-12-25T14:00:31Z"
  },
  "quota": {
   "day": "2026-12-25",
-  "used": 1005
+  "used": 1206
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -242,6 +242,12 @@
    "2026-12-20",
    "🔴 LIVE! 💰 MILLIONS OF LOOT & EPIC UPGRADES! 🔥 TH19 MAXING JOURNEY! 🏰 | COC",
    "Enos Explores",
+   "nessuna parola esports nel titolo"
+  ],
+  "GOqljPzurvw": [
+   "2026-12-25",
+   "#2 RC Charge Lalo | LG1 #coc #clashofclans #th19 #lalo #royalchampion ",
+   "TuanVu Clash",
    "nessuna parola esports nel titolo"
   ],
   "GaEej9MNoVY": [
@@ -428,6 +434,12 @@
    "2026-12-22",
    "🤯 ¿VOLVIÓ el QUEEN WALK MIXTO en TH19? 🏆 UN DÍA en LEYENDA #2",
    "Style_coc",
+   "nessuna parola esports nel titolo"
+  ],
+  "Z4QXvqXBrf8": [
+   "2026-12-25",
+   "This 80,000 HP Spam Army Is RIDICULOUS at TH19!",
+   "Aky16 Gaming",
    "nessuna parola esports nel titolo"
   ],
   "_-CLZJfDPKM": [
@@ -2016,6 +2028,10 @@
    "short",
    "2026-12-23"
   ],
+  "EArh5yGYavI": [
+   "short",
+   "2026-12-25"
+  ],
   "EEttyGSqyQU": [
    "skip",
    "2026-12-08",
@@ -2213,6 +2229,10 @@
   "GOWyzKgtO8g": [
    "old",
    "2026-12-02"
+  ],
+  "GOqljPzurvw": [
+   "skip",
+   "2026-12-25"
   ],
   "GPtorGIO-a8": [
    "skip",
@@ -3774,6 +3794,10 @@
    "2026-12-02",
    2
   ],
+  "Z4QXvqXBrf8": [
+   "skip",
+   "2026-12-25"
+  ],
   "ZEsP36y37IE": [
    "posted",
    "2026-12-02"
@@ -4138,6 +4162,10 @@
   "bx-P2aJHPA4": [
    "posted",
    "2026-12-02"
+  ],
+  "bzwxFHu98FQ": [
+   "short",
+   "2026-12-25"
   ],
   "c1HNi3KVgW0": [
    "posted",

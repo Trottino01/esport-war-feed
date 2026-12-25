@@ -55,11 +55,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 18/12 | [TH19 KOTH // #kakashi #clashofclans #coc](https://youtu.be/eWBvhuXWog0) | Clash with kakashi | escluso da 'koth' |
 | 18/12 | [ROAD TO LEGEND LEAGUE I! P.E.K.K.A Titan Squad in Action! / TH19 / Clash of Clans / Esports Training](https://youtu.be/EQ8zrfFyqN0) | Miță | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (67)
+## Nessuna parola esports nel titolo (69)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 25/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến Cọp chuỗi 66 - TH19 War - Clash of Clans](https://youtu.be/fBuc3uMhj0k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 25/12 | [This 80,000 HP Spam Army Is RIDICULOUS at TH19!](https://youtu.be/Z4QXvqXBrf8) | Aky16 Gaming | nessuna parola esports nel titolo |
+| 25/12 | [#2 RC Charge Lalo / LG1 #coc #clashofclans #th19 #lalo #royalchampion](https://youtu.be/GOqljPzurvw) | TuanVu Clash | nessuna parola esports nel titolo |
 | 24/12 | [🔥 EL ATAQUE FAVORITO de los CHINOS que ESTÁ DOMINANDO el META](https://youtu.be/VcC-vc1lHS4) | Style_coc | nessuna parola esports nel titolo |
 | 24/12 | [🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/5LSTIfIKZss) | Anime SuperStar | nessuna parola esports nel titolo |
 | 24/12 | [【クラクラ】使用率激減のドラドライダーで驚異の全壊率!?この編成まだまだ強かった🐲Hydra Is BACK?! Insane 3-Star Rate #clashofclans](https://youtu.be/k3sxDSs6q2s) | PLACEBO CoC | nessuna parola esports nel titolo |
