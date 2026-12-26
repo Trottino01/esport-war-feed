@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-26T20:00:39Z",
   "th19 scrim|": "2026-12-26T20:15:30Z",
-  "th19 war|completed": "2026-12-26T19:45:26Z",
-  "th19|completed": "2026-12-26T19:45:26Z",
+  "th19 war|completed": "2026-12-26T22:45:28Z",
+  "th19|completed": "2026-12-26T22:45:28Z",
   "th19|live": "2026-12-26T20:00:39Z"
  },
  "quota": {
   "day": "2026-12-26",
-  "used": 2311
+  "used": 2512
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -387,6 +387,12 @@
    "TH19 QC Super Bowler: Legend League Live! 🎳🔥",
    "Arpit Ck",
    "escluso da 'legend league'"
+  ],
+  "T4c23SI7BqA": [
+   "2026-12-26",
+   "LONG TIME NO SEE COC | TH19 IS HERE SO WE KEEP GRINDING | SHORT STREAM | CLASH OF CLANS LIVE 🔴",
+   "GoD X GamerZ",
+   "nessuna parola esports nel titolo"
   ],
   "UBy7iODB1s8": [
    "2026-12-22",
@@ -3310,6 +3316,10 @@
   "T0olEuNgsbs": [
    "short",
    "2026-12-25"
+  ],
+  "T4c23SI7BqA": [
+   "skip",
+   "2026-12-26"
   ],
   "TAlBPWeSQOo": [
    "posted",
