@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-26T01:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-26T02:00:28Z",
+  "th19 esports|": "2026-12-26T05:00:28Z",
   "th19 scrim|": "2026-12-26T02:15:46Z",
   "th19 war|completed": "2026-12-26T04:45:28Z",
   "th19|completed": "2026-12-26T04:45:28Z",
-  "th19|live": "2026-12-26T02:00:28Z"
+  "th19|live": "2026-12-26T05:00:28Z"
  },
  "quota": {
   "day": "2026-12-25",
-  "used": 3512
+  "used": 3713
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -117,6 +117,12 @@
    "🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
    "Anime SuperStar",
    "nessuna parola esports nel titolo"
+  ],
+  "6TfMskCRprE": [
+   "2026-12-26",
+   "🔥LIVE || TH - 19 🐦‍🔥 1 VS 1 || SUNDAY 🏆 || Clash of Clans தமிழ் #clashofclans #tamil #supercell",
+   "TAMIZHAN YT - COC",
+   "war 1v1, non 5v5"
   ],
   "6p0f9F1c-2U": [
    "2026-12-22",
@@ -1259,6 +1265,10 @@
    "2026-12-15",
    2
   ],
+  "6TfMskCRprE": [
+   "skip",
+   "2026-12-26"
+  ],
   "6hjirLvjvrc": [
    "skip",
    "2026-12-02",
@@ -1528,6 +1538,10 @@
    "skip",
    "2026-12-25",
    1
+  ],
+  "9UO1Smnpg68": [
+   "posted",
+   "2026-12-26"
   ],
   "9UW4aRVkY_Y": [
    "skip",
@@ -3287,6 +3301,10 @@
   "U69nHTxV8LY": [
    "short",
    "2026-12-02"
+  ],
+  "UAZYUkJlGso": [
+   "short",
+   "2026-12-26"
   ],
   "UBy7iODB1s8": [
    "skip",
