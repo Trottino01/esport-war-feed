@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-26T08:00:31Z",
   "th19 scrim|": "2026-12-26T08:15:27Z",
-  "th19 war|completed": "2026-12-26T07:45:28Z",
-  "th19|completed": "2026-12-26T07:45:28Z",
+  "th19 war|completed": "2026-12-26T10:45:47Z",
+  "th19|completed": "2026-12-26T10:45:47Z",
   "th19|live": "2026-12-26T08:00:31Z"
  },
  "quota": {
   "day": "2026-12-26",
-  "used": 301
+  "used": 502
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -159,6 +159,12 @@
    "Rank Attack TH18-19",
    "Aco Vio",
    "nessuna parola esports nel titolo"
+  ],
+  "94WG1knP7KA": [
+   "2026-12-26",
+   "🔴 CoC Live | Best TH17 Attack Strategy All Base Visit  DAY 111: 🎯",
+   "CoC Gaming Anil",
+   "escluso da 'base visit'"
   ],
   "9F9aENHmm5c": [
    "2026-12-21",
@@ -1494,6 +1500,10 @@
    "skip",
    "2026-12-05",
    2
+  ],
+  "94WG1knP7KA": [
+   "skip",
+   "2026-12-26"
   ],
   "985HMQG0MA8": [
    "skip",
