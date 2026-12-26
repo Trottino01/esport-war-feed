@@ -58,10 +58,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 19/12 | [THE GREAT HOLIDAY DELIVERY - Hay Day🔥/ #HayDay #HolidayDelivery](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'hay day' |
 | 19/12 | [One Month at TH19: Ranked Hits + Checking My Day 1 Plan / Clash of Clans Stream](https://youtu.be/K-w-V7R6UMg) | Spekkie | escluso da 'ranked' |
 
-## Nessuna parola esports nel titolo (58)
+## Nessuna parola esports nel titolo (59)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 26/12 | [🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS](https://youtu.be/I6HgvuylBQQ) | Style_coc | nessuna parola esports nel titolo |
 | 26/12 | [SUNDAY PREPARATIONS🛑// #kakashi #Clashofclans #coc](https://youtu.be/3CRgvvG3Bvs) | Clash with kakashi | nessuna parola esports nel titolo |
 | 25/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến Cọp chuỗi 66 - TH19 War - Clash of Clans](https://youtu.be/fBuc3uMhj0k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 25/12 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/OnFOnwmEko0) | Geka 25 | nessuna parola esports nel titolo |
