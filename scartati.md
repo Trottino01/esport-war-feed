@@ -65,7 +65,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 |---|---|---|---|
 | 26/12 | [🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS](https://youtu.be/I6HgvuylBQQ) | Style_coc | nessuna parola esports nel titolo |
 | 26/12 | [😱 NOBODY CAN STOP THIS PEKKA ARMY! TH19 META IS INSANE!](https://youtu.be/rjyySWxLass) | PATLANisLIVE | nessuna parola esports nel titolo |
-| 26/12 | [SUNDAY PREPARATIONS🛑// #kakashi #Clashofclans #coc](https://youtu.be/3CRgvvG3Bvs) | Clash with kakashi | nessuna parola esports nel titolo |
+| 26/12 | [SUNDAY PREPARATION🛑// #kakashi #Clashofclans #coc](https://youtu.be/3CRgvvG3Bvs) | Clash with kakashi | nessuna parola esports nel titolo |
 | 26/12 | [No Squads Required! This EASY TH19 Attack Strategy Feels BROKEN!](https://youtu.be/Lodk3sRjLQw) | Sir Moose Gaming | nessuna parola esports nel titolo |
 | 25/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến Cọp chuỗi 66 - TH19 War - Clash of Clans](https://youtu.be/fBuc3uMhj0k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 25/12 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/OnFOnwmEko0) | Geka 25 | nessuna parola esports nel titolo |
