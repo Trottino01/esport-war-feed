@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-26T13:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-26T14:00:29Z",
+  "th19 esports|": "2026-12-26T17:00:39Z",
   "th19 scrim|": "2026-12-26T14:15:28Z",
   "th19 war|completed": "2026-12-26T16:45:28Z",
   "th19|completed": "2026-12-26T16:45:28Z",
-  "th19|live": "2026-12-26T14:00:29Z"
+  "th19|live": "2026-12-26T17:00:39Z"
  },
  "quota": {
   "day": "2026-12-26",
-  "used": 1508
+  "used": 1709
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -322,6 +322,12 @@
    "Eagle ",
    "nessuna parola esports nel titolo"
   ],
+  "Lodk3sRjLQw": [
+   "2026-12-26",
+   "No Squads Required! This EASY TH19 Attack Strategy Feels BROKEN!",
+   "Sir Moose Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "MBrqXmXaxj0": [
    "2026-12-23",
    "🔥$70 Dólares Mini Torneo Th19, Patrocinadoras Fressi, DamadeGuerra y China | Clash of Clans",
@@ -429,6 +435,12 @@
    "This 80,000 HP Spam Army Is RIDICULOUS at TH19!",
    "Aky16 Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "ZyL_wNrj4EY": [
+   "2026-12-26",
+   "🔴 CoC Live | Day 112: TH17 vs TH18 & TH19 Attacks! All Base & Clan Visit ⚔️🏰",
+   "CoC Gaming Anil",
+   "escluso da 'vs th18'"
   ],
   "_-CLZJfDPKM": [
    "2026-12-24",
@@ -2724,6 +2736,10 @@
    "2026-12-02",
    2
   ],
+  "Lodk3sRjLQw": [
+   "skip",
+   "2026-12-26"
+  ],
   "LqtACLYGPIM": [
    "skip",
    "2026-12-02",
@@ -3216,6 +3232,10 @@
    "skip",
    "2026-12-18",
    2
+  ],
+  "SKofaYsdL18": [
+   "posted",
+   "2026-12-26"
   ],
   "SN2CtNQqNIo": [
    "skip",
@@ -3906,6 +3926,10 @@
   "Zsq57732SqA": [
    "short",
    "2026-12-17"
+  ],
+  "ZyL_wNrj4EY": [
+   "skip",
+   "2026-12-26"
   ],
   "_-CLZJfDPKM": [
    "skip",
