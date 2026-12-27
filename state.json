@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-27T08:00:32Z",
   "th19 scrim|": "2026-12-27T08:15:26Z",
-  "th19 war|completed": "2026-12-27T07:45:28Z",
-  "th19|completed": "2026-12-27T07:45:28Z",
+  "th19 war|completed": "2026-12-27T10:45:27Z",
+  "th19|completed": "2026-12-27T10:45:27Z",
   "th19|live": "2026-12-27T08:00:32Z"
  },
  "quota": {
   "day": "2026-12-27",
-  "used": 302
+  "used": 503
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -111,6 +111,12 @@
    "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
    "nessuna parola esports nel titolo"
+  ],
+  "5BNf_LpCAYg": [
+   "2026-12-27",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
   ],
   "5LSTIfIKZss": [
    "2026-12-24",
@@ -423,6 +429,12 @@
    "This 80,000 HP Spam Army Is RIDICULOUS at TH19!",
    "Aky16 Gaming",
    "nessuna parola esports nel titolo"
+  ],
+  "ZRVadmyCYk8": [
+   "2026-12-27",
+   "ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit | Clash of Clans Live | Target 200 sub",
+   "Shubham",
+   "escluso da 'base visit'"
   ],
   "ZyL_wNrj4EY": [
    "2026-12-26",
@@ -1172,6 +1184,10 @@
    "skip",
    "2026-12-14",
    2
+  ],
+  "5BNf_LpCAYg": [
+   "skip",
+   "2026-12-27"
   ],
   "5EFIrJL_G58": [
    "skip",
@@ -3869,6 +3885,10 @@
   "ZPMqBdgSZjs": [
    "posted",
    "2026-12-02"
+  ],
+  "ZRVadmyCYk8": [
+   "skip",
+   "2026-12-27"
   ],
   "ZRsEx5v4QY4": [
    "skip",
