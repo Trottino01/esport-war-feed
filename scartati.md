@@ -65,7 +65,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
 | 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (60)
+## Nessuna parola esports nel titolo (61)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -75,6 +75,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/LrqKK0glboA) | Clash with kakashi | nessuna parola esports nel titolo |
 | 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/P3wNztDrF84) | Clash with kakashi | nessuna parola esports nel titolo |
 | 27/12 | [LEGEND 2 PUSH! Broken E-Drag Army at TH19 ⚡ LIVE](https://youtu.be/MqbTjGOz748) | DRAGON SLAYER YT | nessuna parola esports nel titolo |
+| 27/12 | [Giveaways and TH19 Grind #RushToMax and Yapping!](https://youtu.be/IhJIuWYITGE) | Praby | nessuna parola esports nel titolo |
 | 26/12 | [🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS](https://youtu.be/I6HgvuylBQQ) | Style_coc | nessuna parola esports nel titolo |
 | 26/12 | [😱 NOBODY CAN STOP THIS PEKKA ARMY! TH19 META IS INSANE!](https://youtu.be/rjyySWxLass) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 26/12 | [🔴TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/NXoxpAEgVPY) | Ranaji Gaming | nessuna parola esports nel titolo |
