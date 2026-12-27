@@ -18,7 +18,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (42)
+## Esclusi da una parola di exclude_in_title (43)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -29,6 +29,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [Secrets EXPOSED! EFFORTLESS Triples for TH18 vs TH19: IMMORTAL Duke Super Yeti Attack Strategy!](https://youtu.be/GEu2J-7QHSw) | MCDUFFY GAMING | escluso da 'th18 vs' |
 | 27/12 | [ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit / Clash of Clans Live / Target 200 sub](https://youtu.be/PWIqYbP9tRs) | Shubham | escluso da 'base visit' |
 | 27/12 | [ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit / Clash of Clans Live / Target 200 sub](https://youtu.be/ZRVadmyCYk8) | Shubham | escluso da 'base visit' |
+| 27/12 | [Farming in Clash of Clans at TH19](https://youtu.be/ctwfn4BUPmI) | Master Hat ~ Clash of Clans | escluso da 'farming' |
 | 26/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/a681v_Z4A3M) | Tamil Clash Legends | escluso da 'legend league' |
 | 26/12 | [🔴 CoC Live / Day 112: TH17 vs TH18 & TH19 Attacks! All Base & Clan Visit ⚔️🏰](https://youtu.be/ZyL_wNrj4EY) | CoC Gaming Anil | escluso da 'vs th18' |
 | 26/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 111: 🎯](https://youtu.be/94WG1knP7KA) | CoC Gaming Anil | escluso da 'base visit' |
@@ -65,11 +66,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
 | 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (61)
+## Nessuna parola esports nel titolo (62)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 27/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/PQ5xWqHvz3o) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 27/12 | [🔴BASE REVIEWS TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/4KkwETCmwgE) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 27/12 | [🔴 🔴 TH19 Tournament LIVE / Win Doomed Scenery / Winner + Runner / Clash of Clans Tamil / RK's COC](https://youtu.be/2-BcFeMIWqU) | RK's COC | nessuna parola esports nel titolo |
 | 27/12 | [Rank Attack TH19 TH18](https://youtu.be/V_1ATNCSFns) | Aco Vio | nessuna parola esports nel titolo |
 | 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/LrqKK0glboA) | Clash with kakashi | nessuna parola esports nel titolo |
