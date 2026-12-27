@@ -39,13 +39,17 @@ jobs:
 
       # L'archivio (screenshot già analizzati) viene tenuto nella cache di GitHub
       # e ricostruito da zero ogni settimana, così le basi cancellate spariscono.
+      # Il lunedì si riparte dall'archivio della settimana prima, che resta in uso
+      # finché quello nuovo non è completo (weekly_rebuild in cerca_base.py).
       - name: Recupera l'archivio
         if: ${{ !inputs.rebuild }}
         uses: actions/cache/restore@v4
         with:
           path: base_index
           key: base-index-v1-${{ steps.week.outputs.week }}-${{ github.run_id }}
-          restore-keys: base-index-v1-${{ steps.week.outputs.week }}-
+          restore-keys: |
+            base-index-v1-${{ steps.week.outputs.week }}-
+            base-index-v1-
 
       # Elenco dei video YouTube già esaminati: resta tra una settimana e l'altra
       - name: Recupera il catalogo YouTube

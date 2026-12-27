@@ -27,6 +27,7 @@ import json
 import tempfile
 import os
 import re
+import shutil
 import sys
 import time
 import tomllib
@@ -526,6 +527,7 @@ class Index:
         p = root / "meta.json"
         self.meta = json.loads(p.read_text()) if p.exists() else {"version": 1, "entries": {}, "channels": {}}
         self.changed = False
+        self.partial = False                 # True se il giro si è fermato prima di aver visto tutte le immagini
         self._cache = None
         self.outdated = bool(self.meta["entries"]) and self.meta.get("fv") != FEATURE_VERSION
         if not self.meta["entries"]:
@@ -680,6 +682,7 @@ def update_index(idx: Index, token, archive_ids, deadline):
         for cont_id, after, is_thread in containers:
             if time.time() > deadline:
                 log("⏱️  Tempo quasi finito: continuo l'archivio al prossimo giro")
+                idx.partial = True
                 return added
             try:
                 msgs = fetch_after(token, cont_id, after)
@@ -1169,6 +1172,7 @@ def index_youtube(idx: Index, cat: Catalog, deadline, th_ok=("TH19",)):
                 continue
             if time.time() > deadline:
                 log("⏱️  Tempo quasi finito: continuo con le immagini al prossimo giro")
+                idx.partial = True
                 return added
             img, used = None, None
             for u in (url if isinstance(url, list) else [url]):
@@ -1832,11 +1836,13 @@ def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), onl
                 continue
             if time.time() > deadline:
                 log("⏱️  Tempo quasi finito: continuo con le immagini di Telegram al prossimo giro")
+                idx.partial = True
                 return added
             used = photos[n][1]
             img, got = fetch(used)
             if not got and source == "tg":
                 if not _tg_refresh(cat, it["chan"], it["post"], refreshed):
+                    idx.partial = True
                     return added                       # Telegram non risponde: niente scarti, si riprova dopo
                 if it["photos"][n][1] != used:
                     used = it["photos"][n][1]
@@ -1868,6 +1874,55 @@ def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), onl
             if added % 25 == 0:
                 idx.save()
     return added
+
+# ═════════════════════ Ricostruzione settimanale ═════════════════════
+
+def this_week():
+    """Settimana corrente, scritta come nel nome della cache (cerca-base.yml)."""
+    return datetime.now(timezone.utc).strftime("%G-%V")
+
+
+def weekly_rebuild(idx: Index, build, deadline):
+    """Una volta a settimana rifà l'archivio da zero, così le basi cancellate spariscono.
+    La copia nuova cresce in base_index/next, anche in più giri: finché non è completa resta in uso
+    quella vecchia, intera (per /findbase, per il canale di ricerca e per Bastion).
+    Ritorna l'archivio da usare da qui in poi."""
+    week, new_root = this_week(), idx.root / "next"
+    if idx.meta.setdefault("week", week) == week:
+        shutil.rmtree(new_root, ignore_errors=True)
+        return idx
+    if time.time() > deadline:
+        return idx
+    new = Index(new_root)
+    if new.outdated:
+        new.reset()
+    new.meta.setdefault("week", week)
+    new.meta["post_rules"] = 2
+    build(new)
+    new.save()
+    idx.changed = idx.changed or new.changed              # salva anche la copia a metà
+    n_old, n_new = len(idx.meta["entries"]), len(new.meta["entries"])
+    if new.partial:
+        log(f"♻️  Ricostruzione settimanale: {n_new} basi pronte, continuo al prossimo giro. "
+            f"Intanto resta in uso l'archivio completo ({n_old} basi)")
+        return idx
+    if n_new < n_old * 0.9:                                # es. YouTube non dava le miniature: meglio non fidarsi
+        log(f"⚠️  Ricostruzione settimanale scartata: solo {n_new} basi contro {n_old}. Tengo l'archivio che c'è")
+        idx.meta["week"] = new.meta["week"]
+        idx.changed = True
+        shutil.rmtree(new_root, ignore_errors=True)
+        return idx
+    for name in ("feats", "bastion_frames"):
+        shutil.rmtree(idx.root / name, ignore_errors=True)
+        if (new_root / name).exists():
+            (new_root / name).rename(idx.root / name)
+    (new_root / "meta.json").replace(idx.root / "meta.json")
+    shutil.rmtree(new_root, ignore_errors=True)
+    log(f"♻️  Ricostruzione settimanale finita: {n_new} basi (prima {n_old})")
+    new = Index(idx.root)
+    new.changed = True
+    return new
+
 
 # ═════════════════════════════ Ricerca ═════════════════════════════
 
@@ -2359,10 +2414,19 @@ def main():
             del idx.meta["failed"][k]
         idx.meta["post_rules"] = 2
         idx.changed = True
-    added += index_telegram(idx, cat, idx_deadline, tcfg.get("town_halls", th_ok))
-    added += index_posts(idx, cat, "x", idx_deadline, th_ok)          # basi da X
-    added += index_posts(idx, cat, "m", idx_deadline, th_ok)          # screenshot + link aggiunti con /addbase
-    added += index_youtube(idx, cat, idx_deadline, th_ok)
+
+    def fill(target):
+        n = index_telegram(target, cat, idx_deadline, tcfg.get("town_halls", th_ok))
+        n += index_posts(target, cat, "x", idx_deadline, th_ok)       # basi da X
+        n += index_posts(target, cat, "m", idx_deadline, th_ok)       # screenshot + link aggiunti con /addbase
+        return n + index_youtube(target, cat, idx_deadline, th_ok)
+
+    def rebuild(target):
+        if archive:
+            update_index(target, token, archive, idx_deadline)
+        fill(target)
+
+    added += fill(idx)
     cat.save()
     idx.save()
     n_yt = sum(1 for k in idx.meta["entries"] if k.startswith("yt_"))
@@ -2371,6 +2435,7 @@ def main():
     log(f"📚 Archivio: {len(idx.meta['entries'])} basi ({n_yt} da YouTube, {n_tg} da Telegram, "
         f"{n_x} da X o /addbase, +{added} nuove)")
     n = answer_queries(idx, token, searchc, cfg, deadline, cat, th_ok)
+    idx = weekly_rebuild(idx, rebuild, idx_deadline)   # dopo le risposte, così nessuno aspetta
     idx.save()
     cat.save()
     log(f"Fatto: {n} richieste risposte in {time.time() - t0:.0f}s")
