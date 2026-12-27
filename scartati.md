@@ -2,11 +2,12 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (10)
+## Parole esports nel titolo, ma scartati per altro (11)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 27/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/odK8zhM8l5M) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
+| 27/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/ZjBHILlfcGQ) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
@@ -60,10 +61,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
 | 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (57)
+## Nessuna parola esports nel titolo (58)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 27/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/PQ5xWqHvz3o) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 27/12 | [🔴 🔴 TH19 Tournament LIVE / Win Doomed Scenery / Winner + Runner / Clash of Clans Tamil / RK's COC](https://youtu.be/2-BcFeMIWqU) | RK's COC | nessuna parola esports nel titolo |
 | 27/12 | [Rank Attack TH19 TH18](https://youtu.be/V_1ATNCSFns) | Aco Vio | nessuna parola esports nel titolo |
 | 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/LrqKK0glboA) | Clash with kakashi | nessuna parola esports nel titolo |
