@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-27T07:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-27T08:00:32Z",
+  "th19 esports|": "2026-12-27T11:00:31Z",
   "th19 scrim|": "2026-12-27T08:15:26Z",
   "th19 war|completed": "2026-12-27T10:45:27Z",
   "th19|completed": "2026-12-27T10:45:27Z",
-  "th19|live": "2026-12-27T08:00:32Z"
+  "th19|live": "2026-12-27T11:00:31Z"
  },
  "quota": {
   "day": "2026-12-27",
-  "used": 503
+  "used": 704
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -267,6 +267,12 @@
    "🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS",
    "Style_coc",
    "nessuna parola esports nel titolo"
+  ],
+  "J-fLeqqP5ic": [
+   "2026-12-27",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
   ],
   "J1Gy8TJSHTE": [
    "2026-12-24",
@@ -2483,6 +2489,10 @@
    "posted",
    "2026-12-02"
   ],
+  "J-fLeqqP5ic": [
+   "skip",
+   "2026-12-27"
+  ],
   "J1Gy8TJSHTE": [
    "skip",
    "2026-12-24",
@@ -4459,6 +4469,10 @@
    "short",
    "2026-12-02"
   ],
+  "dpNND3ujvJY": [
+   "short",
+   "2026-12-27"
+  ],
   "dqAj0DxWMw8": [
    "skip",
    "2026-12-07",
@@ -5659,6 +5673,10 @@
    "2026-12-02",
    2
   ],
+  "r7R3byza5hE": [
+   "short",
+   "2026-12-27"
+  ],
   "r8fDDLnIMs8": [
    "skip",
    "2026-12-02",
@@ -5892,6 +5910,10 @@
   "u7OT7d9VcWM": [
    "posted",
    "2026-12-02"
+  ],
+  "u7zsGClZ0_I": [
+   "short",
+   "2026-12-27"
   ],
   "uDuNwYMHUSM": [
    "posted",

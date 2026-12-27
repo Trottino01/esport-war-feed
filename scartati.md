@@ -17,11 +17,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (37)
+## Esclusi da una parola di exclude_in_title (38)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 27/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/5BNf_LpCAYg) | Tamil Clash Legends | escluso da 'legend league' |
+| 27/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/J-fLeqqP5ic) | Tamil Clash Legends | escluso da 'legend league' |
 | 27/12 | [ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit / Clash of Clans Live / Target 200 sub](https://youtu.be/ZRVadmyCYk8) | Shubham | escluso da 'base visit' |
 | 26/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/a681v_Z4A3M) | Tamil Clash Legends | escluso da 'legend league' |
 | 26/12 | [🔴 CoC Live / Day 112: TH17 vs TH18 & TH19 Attacks! All Base & Clan Visit ⚔️🏰](https://youtu.be/ZyL_wNrj4EY) | CoC Gaming Anil | escluso da 'vs th18' |
