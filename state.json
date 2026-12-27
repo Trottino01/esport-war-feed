@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-27T13:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-27T11:00:31Z",
+  "th19 esports|": "2026-12-27T14:00:27Z",
   "th19 scrim|": "2026-12-27T11:15:45Z",
   "th19 war|completed": "2026-12-27T13:45:28Z",
   "th19|completed": "2026-12-27T13:45:28Z",
-  "th19|live": "2026-12-27T11:00:31Z"
+  "th19|live": "2026-12-27T14:00:27Z"
  },
  "quota": {
   "day": "2026-12-27",
-  "used": 1007
+  "used": 1208
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -195,6 +195,12 @@
    "🔴 DAY 261 COC LIVE | Ranked Attack ⚔️ TH19 Legend 2 Hits + New Event 🏆 | Full Base Visits",
    "Choton Mukherje",
    "escluso da 'ranked'"
+  ],
+  "BHMPr8WpSK8": [
+   "2026-12-27",
+   "🔴TH19 KOTH LIVE | Base Visiting | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "CQva0FBtdFA": [
    "2026-12-24",
@@ -333,6 +339,12 @@
    "🔥$70 Dólares Mini Torneo Th19, Patrocinadoras Fressi, DamadeGuerra y China | Clash of Clans",
    "shioN WU CoC",
    "escluso da 'mini torneo'"
+  ],
+  "MqbTjGOz748": [
+   "2026-12-27",
+   "LEGEND 2 PUSH! Broken E-Drag Army at TH19 ⚡ LIVE",
+   "DRAGON SLAYER YT",
+   "nessuna parola esports nel titolo"
   ],
   "NXoxpAEgVPY": [
    "2026-12-26",
@@ -555,6 +567,12 @@
    "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
    "nessuna parola esports nel titolo"
+  ],
+  "fi6ZX83GGxA": [
+   "2026-12-27",
+   "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
+   "FAY",
+   "escluso da 'ranked'"
   ],
   "g8EWc3ADgl8": [
    "2026-12-21",
@@ -1466,6 +1484,10 @@
    "2026-12-10",
    2
   ],
+  "8J7Nrel1q98": [
+   "posted",
+   "2026-12-27"
+  ],
   "8MNYVcynd_o": [
    "posted",
    "2026-12-19"
@@ -1761,6 +1783,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "BHMPr8WpSK8": [
+   "skip",
+   "2026-12-27"
   ],
   "BIl4DrKgqsE": [
    "posted",
@@ -2842,6 +2868,10 @@
    "short",
    "2026-12-15"
   ],
+  "MqbTjGOz748": [
+   "skip",
+   "2026-12-27"
+  ],
   "MqwPmdjvO-E": [
    "skip",
    "2026-12-16",
@@ -3130,6 +3160,10 @@
    "2026-12-14",
    2
   ],
+  "QVBN5nf-6uI": [
+   "short",
+   "2026-12-27"
+  ],
   "QXRR6kQzCSg": [
    "posted",
    "2026-12-02"
@@ -3274,6 +3308,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "SUKH-X-z44s": [
+   "short",
+   "2026-12-27"
   ],
   "SYOHSy3-LcQ": [
    "posted",
@@ -4752,6 +4790,10 @@
   "fhf2BD2Nb8w": [
    "short",
    "2026-11-24"
+  ],
+  "fi6ZX83GGxA": [
+   "skip",
+   "2026-12-27"
   ],
   "fkbjcGD-jXk": [
    "posted",

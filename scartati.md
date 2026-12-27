@@ -6,8 +6,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
-| 27/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/odK8zhM8l5M) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 27/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/ZjBHILlfcGQ) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
+| 27/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/odK8zhM8l5M) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
@@ -18,12 +18,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (38)
+## Esclusi da una parola di exclude_in_title (40)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 27/12 | [🔴TH19 KOTH LIVE / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/BHMPr8WpSK8) | TechnoTitan Gaming | escluso da 'koth' |
 | 27/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/5BNf_LpCAYg) | Tamil Clash Legends | escluso da 'legend league' |
 | 27/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/J-fLeqqP5ic) | Tamil Clash Legends | escluso da 'legend league' |
+| 27/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/fi6ZX83GGxA) | FAY | escluso da 'ranked' |
 | 27/12 | [ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit / Clash of Clans Live / Target 200 sub](https://youtu.be/ZRVadmyCYk8) | Shubham | escluso da 'base visit' |
 | 26/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/a681v_Z4A3M) | Tamil Clash Legends | escluso da 'legend league' |
 | 26/12 | [🔴 CoC Live / Day 112: TH17 vs TH18 & TH19 Attacks! All Base & Clan Visit ⚔️🏰](https://youtu.be/ZyL_wNrj4EY) | CoC Gaming Anil | escluso da 'vs th18' |
@@ -61,7 +63,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
 | 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (58)
+## Nessuna parola esports nel titolo (59)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -69,6 +71,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [🔴 🔴 TH19 Tournament LIVE / Win Doomed Scenery / Winner + Runner / Clash of Clans Tamil / RK's COC](https://youtu.be/2-BcFeMIWqU) | RK's COC | nessuna parola esports nel titolo |
 | 27/12 | [Rank Attack TH19 TH18](https://youtu.be/V_1ATNCSFns) | Aco Vio | nessuna parola esports nel titolo |
 | 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/LrqKK0glboA) | Clash with kakashi | nessuna parola esports nel titolo |
+| 27/12 | [LEGEND 2 PUSH! Broken E-Drag Army at TH19 ⚡ LIVE](https://youtu.be/MqbTjGOz748) | DRAGON SLAYER YT | nessuna parola esports nel titolo |
 | 26/12 | [🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS](https://youtu.be/I6HgvuylBQQ) | Style_coc | nessuna parola esports nel titolo |
 | 26/12 | [😱 NOBODY CAN STOP THIS PEKKA ARMY! TH19 META IS INSANE!](https://youtu.be/rjyySWxLass) | PATLANisLIVE | nessuna parola esports nel titolo |
 | 26/12 | [🔴TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/NXoxpAEgVPY) | Ranaji Gaming | nessuna parola esports nel titolo |
