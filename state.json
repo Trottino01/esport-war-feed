@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-27T13:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-27T14:00:27Z",
+  "th19 esports|": "2026-12-27T17:00:28Z",
   "th19 scrim|": "2026-12-27T14:15:27Z",
   "th19 war|completed": "2026-12-27T16:45:28Z",
   "th19|completed": "2026-12-27T16:45:28Z",
-  "th19|live": "2026-12-27T14:00:27Z"
+  "th19|live": "2026-12-27T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-27",
-  "used": 1508
+  "used": 1709
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -238,6 +238,12 @@
    "Enos Explores",
    "nessuna parola esports nel titolo"
   ],
+  "GEu2J-7QHSw": [
+   "2026-12-27",
+   "Secrets EXPOSED! EFFORTLESS Triples for TH18 vs TH19: IMMORTAL Duke Super Yeti Attack Strategy!",
+   "MCDUFFY GAMING",
+   "escluso da 'th18 vs'"
+  ],
   "GOqljPzurvw": [
    "2026-12-25",
    "#2 RC Charge Lalo | LG1 #coc #clashofclans #th19 #lalo #royalchampion ",
@@ -381,6 +387,12 @@
    "🔴LIVE: VIETKING LEGEND Đại Chiến  TH19 War - Clash of Clans",
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
+  ],
+  "PWIqYbP9tRs": [
+   "2026-12-27",
+   "ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit | Clash of Clans Live | Target 200 sub",
+   "Shubham",
+   "escluso da 'base visit'"
   ],
   "QDY7cn_WXXE": [
    "2026-12-24",
@@ -2255,6 +2267,10 @@
    "2026-12-16",
    2
   ],
+  "GEu2J-7QHSw": [
+   "skip",
+   "2026-12-27"
+  ],
   "GGdSog0QNtI": [
    "posted",
    "2026-12-18"
@@ -3081,6 +3097,10 @@
    2
   ],
   "PQ5xWqHvz3o": [
+   "skip",
+   "2026-12-27"
+  ],
+  "PWIqYbP9tRs": [
    "skip",
    "2026-12-27"
   ],
