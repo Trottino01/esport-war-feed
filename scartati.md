@@ -2,7 +2,7 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (9)
+## Parole esports nel titolo, ma scartati per altro (8)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -14,9 +14,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/3-7wukkIhg8) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [🔥 TH15 vs TH19! Can I 3 STAR a TH19 in E32 League? / Clash of Clans](https://youtu.be/qePPU7abrIQ) | SHIVAAY gaming | nel titolo c'è TH15 e TH19 |
 | 20/12 | [Live Th19 1v1 #clashofclans #giftedbysupercell #supercellcreator](https://youtu.be/EoAdyx7Vvjk) | Endurably gamic | war 1v1, non 5v5 |
-| 19/12 | [🔴 LIVE / ESPECIAL CUMPLE CARBONFIN 🎂 GUERRA 50vs50 THs19 ENTRE los MEJORES JUGADORES del MUNDO](https://youtu.be/WxnvS2Gm_zw) | Style_coc | war 50v50, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (38)
+## Esclusi da una parola di exclude_in_title (35)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -55,11 +54,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 21/12 | [KOTH AND FW WITH SUBSCRIBERS⚡️// #kakashi #clashofclans #coc](https://youtu.be/eg396co4w3Q) | Clash with kakashi | escluso da 'koth' |
 | 20/12 | [Th19 Legend Ranked Attacks and Base visit Live #supercell #clashofclans](https://youtu.be/K8Vftyq-PDI) | YashiClashYT | escluso da 'ranked' |
 | 20/12 | [TH19 QC Super Bowler: Legend League Live! 🎳🔥](https://youtu.be/QrTRfl4eHYA) | Arpit Ck | escluso da 'legend league' |
-| 19/12 | [🔴LIVE TH19 KOTH / GIVEAWAYS / Base Visits / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/vIbIxiKqxPA) | TechnoTitan Gaming | escluso da 'koth' |
-| 19/12 | [THE GREAT HOLIDAY DELIVERY - Hay Day🔥/ #HayDay #HolidayDelivery](https://youtu.be/1QV-3QyDrWw) | INDIAN CLASHER | escluso da 'hay day' |
-| 19/12 | [One Month at TH19: Ranked Hits + Checking My Day 1 Plan / Clash of Clans Stream](https://youtu.be/K-w-V7R6UMg) | Spekkie | escluso da 'ranked' |
 
-## Nessuna parola esports nel titolo (63)
+## Nessuna parola esports nel titolo (54)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -117,12 +113,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 20/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/pfh-RWphCrY) | Eagle | nessuna parola esports nel titolo |
 | 20/12 | [Rank Attack TH18-19](https://youtu.be/8rss3A4eAhE) | Aco Vio | nessuna parola esports nel titolo |
 | 20/12 | [Rank Attack TH18-19](https://youtu.be/HEWTb0yfja0) | Aco Vio | nessuna parola esports nel titolo |
-| 19/12 | [🔴TH 19 ESPOR MOD TURNUVA ALTIN BİLET ÖDÜL - GALATASARAY SON PİŞMANLIK KLAN ÇEKİLİŞİ - Clash of Clans](https://youtu.be/0_CLQS-z4UY) | CBA Game | nessuna parola esports nel titolo |
-| 19/12 | [🔥 TH19 HEROES ONLY TOURNAMENT! ⚔️ No Troops, Only Heroes! / Clash of Clans Tamil / NK GAMING LIVE](https://youtu.be/n_NQ8a8QQPs) | NK Gaming live | nessuna parola esports nel titolo |
-| 19/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/IFQbu4v2Qfo) | Eagle | nessuna parola esports nel titolo |
-| 19/12 | [SUPER YETI IS TOO OP! 😈 Easy 3 Star at TH19?](https://youtu.be/oK17l94uHOI) | BRAVO Gaming | nessuna parola esports nel titolo |
-| 19/12 | [New TH19 Base Thủ Tốt Rank Huyền Thoại 1 Sao Tháng 12 2026 Clash of clans / Akari Gaming](https://youtu.be/QeUTs6GzljA) | Akari Gaming | nessuna parola esports nel titolo |
-| 19/12 | [LEGEND LIVE HITS ! 😱🔥 / TH19 First Upgrade LIVE / #ClashofClans #live](https://youtu.be/xIl2kPCPDlo) | CLASHLORD SAZID | nessuna parola esports nel titolo |
-| 19/12 | [LEGEND HITS LIVE🛑// #Kakashi #clashofclans #coc](https://youtu.be/n2Ungzj8U54) | Clash with kakashi | nessuna parola esports nel titolo |
-| 19/12 | [LE SMASHER EST BEAUCOUP TROP FORT EN HDV19 !](https://youtu.be/QZBImd2XG_A) | LEX - COC | nessuna parola esports nel titolo |
-| 19/12 | [FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 10 - CLASH OF CLANS](https://youtu.be/g_1aR7yKW_0) | SUCRAM COC BR | nessuna parola esports nel titolo |
