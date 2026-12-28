@@ -15,10 +15,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 | 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (41)
+## Esclusi da una parola di exclude_in_title (42)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 28/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#24)](https://youtu.be/8Qee6al46nI) | Franche | escluso da 'ranked' |
 | 27/12 | [🔴TH19 KOTH LIVE / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/BHMPr8WpSK8) | TechnoTitan Gaming | escluso da 'koth' |
 | 27/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/5BNf_LpCAYg) | Tamil Clash Legends | escluso da 'legend league' |
 | 27/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/J-fLeqqP5ic) | Tamil Clash Legends | escluso da 'legend league' |
