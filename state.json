@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-28T13:00:30Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-28T11:00:32Z",
+  "th19 esports|": "2026-12-28T14:00:27Z",
   "th19 scrim|": "2026-12-28T11:15:44Z",
   "th19 war|completed": "2026-12-28T13:45:29Z",
   "th19|completed": "2026-12-28T13:45:29Z",
-  "th19|live": "2026-12-28T11:00:32Z"
+  "th19|live": "2026-12-28T14:00:27Z"
  },
  "quota": {
   "day": "2026-12-28",
-  "used": 1004
+  "used": 1205
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -453,6 +453,12 @@
    "🔥LIVE || TH - 19 🐦‍🔥 1 VS 1 || SUNDAY 🏆 || Clash of Clans தமிழ் #clashofclans #tamil #supercell",
    "TAMIZHAN YT - COC",
    "war 1v1, non 5v5"
+  ],
+  "ZjZxz1fr7dE": [
+   "2026-12-28",
+   "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
+   "FAY",
+   "escluso da 'ranked'"
   ],
   "ZyL_wNrj4EY": [
    "2026-12-26",
@@ -2786,6 +2792,10 @@
    "2026-12-02",
    2
   ],
+  "Ljn6QgnjWis": [
+   "short",
+   "2026-12-28"
+  ],
   "LlPxNxJ3mzA": [
    "short",
    "2026-11-28"
@@ -4034,6 +4044,10 @@
    "skip",
    "2026-12-27",
    2
+  ],
+  "ZjZxz1fr7dE": [
+   "skip",
+   "2026-12-28"
   ],
   "ZmD3cp6g9Tc": [
    "skip",
