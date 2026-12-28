@@ -69,8 +69,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [🔴BASE REVIEWS TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/4KkwETCmwgE) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 27/12 | [🔴 🔴 TH19 Tournament LIVE / Win Doomed Scenery / Winner + Runner / Clash of Clans Tamil / RK's COC](https://youtu.be/2-BcFeMIWqU) | RK's COC | nessuna parola esports nel titolo |
 | 27/12 | [Rank Attack TH19 TH18](https://youtu.be/V_1ATNCSFns) | Aco Vio | nessuna parola esports nel titolo |
+| 27/12 | [PART-2 OF 15 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/P3wNztDrF84) | Clash with kakashi | nessuna parola esports nel titolo |
 | 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/LrqKK0glboA) | Clash with kakashi | nessuna parola esports nel titolo |
-| 27/12 | [NON-STOP 12 HOURS STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/P3wNztDrF84) | Clash with kakashi | nessuna parola esports nel titolo |
 | 27/12 | [LEGEND 2 PUSH! Broken E-Drag Army at TH19 ⚡ LIVE](https://youtu.be/MqbTjGOz748) | DRAGON SLAYER YT | nessuna parola esports nel titolo |
 | 27/12 | [Giveaways and TH19 Grind #RushToMax and Yapping!](https://youtu.be/IhJIuWYITGE) | Praby | nessuna parola esports nel titolo |
 | 26/12 | [🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS](https://youtu.be/I6HgvuylBQQ) | Style_coc | nessuna parola esports nel titolo |
