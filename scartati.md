@@ -63,10 +63,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 21/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#23)](https://youtu.be/dbbCzZa5w34) | Franche | escluso da 'ranked' |
 | 21/12 | [KOTH AND FW WITH SUBSCRIBERS⚡️// #kakashi #clashofclans #coc](https://youtu.be/eg396co4w3Q) | Clash with kakashi | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (54)
+## Nessuna parola esports nel titolo (55)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 28/12 | [🔴 LIVE: TH19 TOURNAMENT PRACTICE! ⚔️ Mastering New TH19 Attacks / Clash of Clans](https://youtu.be/GlHQsxlS9kU) | Rusher Gaming | nessuna parola esports nel titolo |
 | 27/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/PQ5xWqHvz3o) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 27/12 | [🔴BASE REVIEWS TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/4KkwETCmwgE) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 27/12 | [🔴 🔴 TH19 Tournament LIVE / Win Doomed Scenery / Winner + Runner / Clash of Clans Tamil / RK's COC](https://youtu.be/2-BcFeMIWqU) | RK's COC | nessuna parola esports nel titolo |

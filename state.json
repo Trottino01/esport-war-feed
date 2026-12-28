@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-28T07:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-28T05:00:26Z",
+  "th19 esports|": "2026-12-28T08:00:29Z",
   "th19 scrim|": "2026-12-28T05:15:43Z",
   "th19 war|completed": "2026-12-28T07:45:39Z",
   "th19|completed": "2026-12-28T07:45:39Z",
-  "th19|live": "2026-12-28T05:00:26Z"
+  "th19|live": "2026-12-28T08:00:29Z"
  },
  "quota": {
-  "day": "2026-12-27",
-  "used": 4019
+  "day": "2026-12-28",
+  "used": 201
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -224,6 +224,12 @@
    "2026-12-25",
    "#2 RC Charge Lalo | LG1 #coc #clashofclans #th19 #lalo #royalchampion ",
    "TuanVu Clash",
+   "nessuna parola esports nel titolo"
+  ],
+  "GlHQsxlS9kU": [
+   "2026-12-28",
+   "🔴 LIVE: TH19 TOURNAMENT PRACTICE! ⚔️ Mastering New TH19 Attacks | Clash of Clans",
+   "Rusher Gaming ",
    "nessuna parola esports nel titolo"
   ],
   "Gvzl0DKXylA": [
@@ -2317,6 +2323,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "GlHQsxlS9kU": [
+   "skip",
+   "2026-12-28"
   ],
   "GmRFA2Ty2is": [
    "skip",
