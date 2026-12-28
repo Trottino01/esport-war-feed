@@ -61,13 +61,13 @@
  "query_runs": {
   "th19 esports|": "2026-12-28T05:00:26Z",
   "th19 scrim|": "2026-12-28T05:15:43Z",
-  "th19 war|completed": "2026-12-28T04:45:25Z",
-  "th19|completed": "2026-12-28T04:45:25Z",
+  "th19 war|completed": "2026-12-28T07:45:39Z",
+  "th19|completed": "2026-12-28T07:45:39Z",
   "th19|live": "2026-12-28T05:00:26Z"
  },
  "quota": {
   "day": "2026-12-27",
-  "used": 3818
+  "used": 4019
  },
  "rejected": {
   "-Xlct8k7yu4": [
@@ -87,6 +87,12 @@
    "🔴 🔴 TH19 Tournament LIVE | Win Doomed Scenery | Winner + Runner | Clash of Clans Tamil | RK's COC",
    "RK's COC",
    "nessuna parola esports nel titolo"
+  ],
+  "2CHXv0rvAl0": [
+   "2026-12-28",
+   "【クラクラ】 クラクラ忘年会🥳DAY2 2026年 今年もお世話になりました！TH19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰松坂牛は誰の手に!?全員参加ルーレット行います🤩",
+   "PLACEBO CoC",
+   "war 50v50, non 5v5"
   ],
   "3CRgvvG3Bvs": [
    "2026-12-26",
@@ -951,6 +957,10 @@
   "29JyiPrwmwQ": [
    "posted",
    "2026-12-27"
+  ],
+  "2CHXv0rvAl0": [
+   "skip",
+   "2026-12-28"
   ],
   "2E1i0X42Jj8": [
    "posted",
