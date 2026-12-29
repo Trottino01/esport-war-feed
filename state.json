@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-29T07:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-29T05:00:27Z",
+  "th19 esports|": "2026-12-29T08:00:29Z",
   "th19 scrim|": "2026-12-29T05:15:30Z",
-  "th19 war|completed": "2026-12-29T05:00:27Z",
-  "th19|completed": "2026-12-29T05:00:27Z",
-  "th19|live": "2026-12-29T05:00:27Z"
+  "th19 war|completed": "2026-12-29T08:00:29Z",
+  "th19|completed": "2026-12-29T08:00:29Z",
+  "th19|live": "2026-12-29T08:00:29Z"
  },
  "quota": {
-  "day": "2026-12-28",
-  "used": 3815
+  "day": "2026-12-29",
+  "used": 401
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -436,6 +436,12 @@
    "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
+  "YIkxEfL4R6w": [
+   "2026-12-29",
+   "🔴 Can I Master TH19 Before the Tournament? ⚔️ LIVE Attack Practice | Clash of Clans",
+   "Rusher Gaming ",
+   "nessuna parola esports nel titolo"
+  ],
   "YKqm-7UPf_w": [
    "2026-12-22",
    "🤯 ¿VOLVIÓ el QUEEN WALK MIXTO en TH19? 🏆 UN DÍA en LEYENDA #2",
@@ -621,6 +627,12 @@
    "LEGEND 2 IS GETTING SWEATY! CAN WE REACH LEGEND 1? | TH19 LIVE",
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
+  ],
+  "lp9r6VeovYI": [
+   "2026-12-29",
+   "🔴 CoC Live Stream | Non-Stop 3-Star Challenge: TH17 vs Max TH17, TH18 & TH19 Attacks + All Base Vis",
+   "CoC Gaming Anil",
+   "escluso da 'th17 vs'"
   ],
   "lqFq6TXysdM": [
    "2026-12-23",
@@ -1834,6 +1846,10 @@
    "skip",
    "2026-12-11",
    2
+  ],
+  "Bn3Ca_FcaG8": [
+   "short",
+   "2026-12-29"
   ],
   "BoaheH61dDU": [
    "skip",
@@ -3925,6 +3941,10 @@
    "short",
    "2026-11-24"
   ],
+  "YIkxEfL4R6w": [
+   "skip",
+   "2026-12-29"
+  ],
   "YKkPh0EmWP0": [
    "skip",
    "2026-12-06",
@@ -5379,6 +5399,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "lp9r6VeovYI": [
+   "skip",
+   "2026-12-29"
   ],
   "lqFq6TXysdM": [
    "skip",

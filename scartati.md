@@ -18,10 +18,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 | 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (39)
+## Esclusi da una parola di exclude_in_title (40)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 29/12 | [🔴 CoC Live Stream / Non-Stop 3-Star Challenge: TH17 vs Max TH17, TH18 & TH19 Attacks + All Base Vis](https://youtu.be/lp9r6VeovYI) | CoC Gaming Anil | escluso da 'th17 vs' |
 | 28/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/_Q1X7T3gLkE) | Tamil Clash Legends | escluso da 'legend league' |
 | 28/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/ZjZxz1fr7dE) | FAY | escluso da 'ranked' |
 | 28/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#24)](https://youtu.be/8Qee6al46nI) | Franche | escluso da 'ranked' |
@@ -62,11 +63,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 22/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/OMdb7591vSQ) | FAY | escluso da 'ranked' |
 | 22/12 | [TH19 KOTH NIGHT 2x SPOOKY SCENERY PRIZES🎁 IGN MoRtaL Coc / Clash of clans #clashofclans #supercell](https://youtu.be/UBy7iODB1s8) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (56)
+## Nessuna parola esports nel titolo (57)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 29/12 | [🔴 LIVE / Can Bowlers Destroy TH19 War Bases? 🔥 Bowler Smash Attack Strategy / Clas](https://youtu.be/ObrSL4PX7Vs) | Wizard Gaming | nessuna parola esports nel titolo |
+| 29/12 | [🔴 Can I Master TH19 Before the Tournament? ⚔️ LIVE Attack Practice / Clash of Clans](https://youtu.be/YIkxEfL4R6w) | Rusher Gaming | nessuna parola esports nel titolo |
 | 29/12 | [FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 12 - CLASH OF CLANS](https://youtu.be/cm7uaD4knkA) | SUCRAM COC BR | nessuna parola esports nel titolo |
 | 28/12 | [🤯 LA NUEVA ESTRATEGIA que SOLO 1 JUGADOR del TOP MUNDIAL CONOCE](https://youtu.be/k4FfrJ2y4TY) | Style_coc | nessuna parola esports nel titolo |
 | 28/12 | [🔴LIVE+GIVEAWAY - SHOOK GAMING, ZENITH ALMIGHTY, NGAWI TRAINEE, ETC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/--BMvV9LNTA) | Geka 25 | nessuna parola esports nel titolo |
