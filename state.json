@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-29T13:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-29T11:00:31Z",
+  "th19 esports|": "2026-12-29T14:00:41Z",
   "th19 scrim|": "2026-12-29T11:15:29Z",
-  "th19 war|completed": "2026-12-29T11:00:31Z",
-  "th19|completed": "2026-12-29T11:00:31Z",
-  "th19|live": "2026-12-29T11:00:31Z"
+  "th19 war|completed": "2026-12-29T14:00:41Z",
+  "th19|completed": "2026-12-29T14:00:41Z",
+  "th19|live": "2026-12-29T14:00:41Z"
  },
  "quota": {
   "day": "2026-12-29",
-  "used": 1004
+  "used": 1405
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -382,6 +382,12 @@
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
+  "PSz6FQtunAI": [
+   "2026-12-29",
+   "TH19 GoldPass Challange | 3 Star The Base & Win GP | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "PWIqYbP9tRs": [
    "2026-12-27",
    "ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit | Clash of Clans Live | Target 200 sub",
@@ -394,10 +400,22 @@
    "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
+  "RVWVVBBF2bs": [
+   "2026-12-29",
+   "#151 | WALL GRIND TO LEVEL 20 + Treasure Hunt 🧱💰 | TH19 CoC !giveaway !discord #supercellcreator",
+   "Spekkie",
+   "nessuna parola esports nel titolo"
+  ],
   "T4c23SI7BqA": [
    "2026-12-26",
    "LONG TIME NO SEE COC | TH19 IS HERE SO WE KEEP GRINDING | SHORT STREAM | CLASH OF CLANS LIVE 🔴",
    "GoD X GamerZ",
+   "nessuna parola esports nel titolo"
+  ],
+  "TW9PhoccquY": [
+   "2026-12-29",
+   "🔴LIVE: VIETKING LEGEND Đại Chiến  TH19 War - Clash of Clans",
+   "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
   ],
   "UBy7iODB1s8": [
@@ -676,6 +694,12 @@
    "TAMIZHAN YT - COC",
    "war 1v1, non 5v5"
   ],
+  "oi_2L_ChrbI": [
+   "2026-12-29",
+   "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
+   "FAY",
+   "escluso da 'ranked'"
+  ],
   "pVjv7rdJ87U": [
    "2026-12-22",
    "🔴LIVE - TOURNAMENT COC INDONESIA ( NWS TOURNAMENT ) - TH19 PRO MATCH - CLASH OF CLANS",
@@ -686,6 +710,12 @@
    "2026-12-25",
    "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
+  "rEcKldl_5cY": [
+   "2026-12-29",
+   "Rank Attack TH19",
+   "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
   "rjyySWxLass": [
@@ -3023,6 +3053,10 @@
    "posted",
    "2026-12-02"
   ],
+  "OB-Zecr-VI0": [
+   "short",
+   "2026-12-29"
+  ],
   "OCc9eo_SfNQ": [
    "skip",
    "2026-12-06",
@@ -3151,6 +3185,10 @@
    "skip",
    "2026-12-27",
    2
+  ],
+  "PSz6FQtunAI": [
+   "skip",
+   "2026-12-29"
   ],
   "PWIqYbP9tRs": [
    "skip",
@@ -3307,6 +3345,10 @@
   "RTJ5U2UjfPg": [
    "short",
    "2026-12-02"
+  ],
+  "RVWVVBBF2bs": [
+   "skip",
+   "2026-12-29"
   ],
   "RVuMBWJJntM": [
    "posted",
@@ -3483,6 +3525,10 @@
    "skip",
    "2026-12-15",
    2
+  ],
+  "TW9PhoccquY": [
+   "skip",
+   "2026-12-29"
   ],
   "TWpuGV3UdG8": [
    "short",
@@ -5686,6 +5732,10 @@
    "2026-12-02",
    2
   ],
+  "oi_2L_ChrbI": [
+   "skip",
+   "2026-12-29"
+  ],
   "ome-TzTHNa8": [
    "skip",
    "2026-12-04",
@@ -5910,6 +5960,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "rEcKldl_5cY": [
+   "skip",
+   "2026-12-29"
   ],
   "rFkS2x3TIew": [
    "skip",
@@ -6273,6 +6327,10 @@
    "skip",
    "2026-12-19",
    2
+  ],
+  "vJ-NGoxEXkg": [
+   "short",
+   "2026-12-29"
   ],
   "vK2Ya8sRMws": [
    "skip",
