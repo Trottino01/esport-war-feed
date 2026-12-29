@@ -29,8 +29,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 29/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/oi_2L_ChrbI) | FAY | escluso da 'ranked' |
 | 29/12 | [ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit / Clash of Clans Live / Target 200 sub](https://youtu.be/C-FsgwHKwqI) | Shubham | escluso da 'base visit' |
 | 29/12 | [Base Visit LIVE 🔥 / TH1 to TH19 Best Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/l8xm-7ucF_o) | Hydra ziya Gaming | escluso da 'base visit' |
-| 29/12 | [2 Gold Pass Prize KOTH TH19 best attacks ll New Year Special 💪🏻💪🏻#Clashofclans #coc #supercell #aura](https://youtu.be/wTsCTdWHse4) | Aura is live | escluso da 'koth' |
 | 29/12 | [2 Gold Pass Prize KOTH TH19 best attacks ll New Year Special 💪🏻💪🏻#Clashofclans #coc #supercell #aura](https://youtu.be/bXQFlDImBJo) | Aura is live | escluso da 'koth' |
+| 29/12 | [2 Gold Pass Prize KOTH TH19 best attacks ll New Year Special 💪🏻💪🏻#Clashofclans #coc #supercell #aura](https://youtu.be/wTsCTdWHse4) | Aura is live | escluso da 'koth' |
 | 28/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/_Q1X7T3gLkE) | Tamil Clash Legends | escluso da 'legend league' |
 | 28/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/ZjZxz1fr7dE) | FAY | escluso da 'ranked' |
 | 28/12 | [Ranked TH19 Attacks on 3 Accounts - Clash Of Clans (#24)](https://youtu.be/8Qee6al46nI) | Franche | escluso da 'ranked' |
