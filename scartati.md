@@ -63,10 +63,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 22/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/OMdb7591vSQ) | FAY | escluso da 'ranked' |
 | 22/12 | [TH19 KOTH NIGHT 2x SPOOKY SCENERY PRIZES🎁 IGN MoRtaL Coc / Clash of clans #clashofclans #supercell](https://youtu.be/UBy7iODB1s8) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (57)
+## Nessuna parola esports nel titolo (58)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 29/12 | [🔴 LIVE / DESPIDIENDO el AÑO con GUERRAZAS JUNTO a TRIBE GAMING, ICE CREAM BROS, GOD´S ACADEMY Y MÁS](https://youtu.be/f4OCFvsyrCg) | Style_coc | nessuna parola esports nel titolo |
 | 29/12 | [🔴 LIVE / Can Bowlers Destroy TH19 War Bases? 🔥 Bowler Smash Attack Strategy / Clas](https://youtu.be/ObrSL4PX7Vs) | Wizard Gaming | nessuna parola esports nel titolo |
 | 29/12 | [🔴 Can I Master TH19 Before the Tournament? ⚔️ LIVE Attack Practice / Clash of Clans](https://youtu.be/YIkxEfL4R6w) | Rusher Gaming | nessuna parola esports nel titolo |
 | 29/12 | [FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 12 - CLASH OF CLANS](https://youtu.be/cm7uaD4knkA) | SUCRAM COC BR | nessuna parola esports nel titolo |
