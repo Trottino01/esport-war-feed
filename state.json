@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-29T01:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-29T02:03:25Z",
+  "th19 esports|": "2026-12-29T05:00:27Z",
   "th19 scrim|": "2026-12-29T02:15:26Z",
-  "th19 war|completed": "2026-12-29T02:03:25Z",
-  "th19|completed": "2026-12-29T02:03:25Z",
-  "th19|live": "2026-12-29T02:03:25Z"
+  "th19 war|completed": "2026-12-29T05:00:27Z",
+  "th19|completed": "2026-12-29T05:00:27Z",
+  "th19|live": "2026-12-29T05:00:27Z"
  },
  "quota": {
   "day": "2026-12-28",
-  "used": 3313
+  "used": 3714
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -345,6 +345,12 @@
    "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
    "FAY",
    "escluso da 'ranked'"
+  ],
+  "ObrSL4PX7Vs": [
+   "2026-12-29",
+   "🔴 LIVE | Can Bowlers Destroy TH19 War Bases? 🔥 Bowler Smash Attack Strategy | Clas",
+   "Wizard Gaming ",
+   "nessuna parola esports nel titolo"
   ],
   "OnFOnwmEko0": [
    "2026-12-25",
@@ -3026,6 +3032,10 @@
   "OTR0bT7i7Pc": [
    "short",
    "2026-12-02"
+  ],
+  "ObrSL4PX7Vs": [
+   "skip",
+   "2026-12-29"
   ],
   "OdnNnPjOgTE": [
    "short",
