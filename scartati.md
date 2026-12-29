@@ -62,10 +62,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 22/12 | [WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN / COC](https://youtu.be/OMdb7591vSQ) | FAY | escluso da 'ranked' |
 | 22/12 | [TH19 KOTH NIGHT 2x SPOOKY SCENERY PRIZES🎁 IGN MoRtaL Coc / Clash of clans #clashofclans #supercell](https://youtu.be/UBy7iODB1s8) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (54)
+## Nessuna parola esports nel titolo (55)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 29/12 | [FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 12 - CLASH OF CLANS](https://youtu.be/cm7uaD4knkA) | SUCRAM COC BR | nessuna parola esports nel titolo |
 | 28/12 | [🤯 LA NUEVA ESTRATEGIA que SOLO 1 JUGADOR del TOP MUNDIAL CONOCE](https://youtu.be/k4FfrJ2y4TY) | Style_coc | nessuna parola esports nel titolo |
 | 28/12 | [🔴LIVE+GIVEAWAY - SHOOK GAMING, ZENITH ALMIGHTY, NGAWI TRAINEE, ETC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/--BMvV9LNTA) | Geka 25 | nessuna parola esports nel titolo |
 | 28/12 | [🔴 TH19 Root Rider + Super Miner Attack LIVE! / Healer Support & Hero Gameplay / Clash of Clans](https://youtu.be/76fthvyKXew) | Epic Plays | nessuna parola esports nel titolo |

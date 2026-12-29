@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-29T01:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-28T23:00:33Z",
+  "th19 esports|": "2026-12-29T02:03:25Z",
   "th19 scrim|": "2026-12-28T23:16:21Z",
-  "th19 war|completed": "2026-12-28T22:45:30Z",
-  "th19|completed": "2026-12-28T22:45:30Z",
-  "th19|live": "2026-12-28T23:00:33Z"
+  "th19 war|completed": "2026-12-29T02:03:25Z",
+  "th19|completed": "2026-12-29T02:03:25Z",
+  "th19|live": "2026-12-29T02:03:25Z"
  },
  "quota": {
   "day": "2026-12-28",
-  "used": 2812
+  "used": 3213
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -501,6 +501,12 @@
    "TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆| IGN MoRtaL Coc #clashofclans #supercell",
    "IGN MoRtaL Coc",
    "escluso da 'koth'"
+  ],
+  "cm7uaD4knkA": [
+   "2026-12-29",
+   "FARMANDO E ANALISANDO VILAS - UP 30 CONTAS TH19 - EP. 12 - CLASH OF CLANS",
+   "SUCRAM COC BR",
+   "nessuna parola esports nel titolo"
   ],
   "co2TXXt80_8": [
    "2026-12-23",
@@ -4470,6 +4476,10 @@
   "cf5yzScInn8": [
    "short",
    "2026-12-16"
+  ],
+  "cm7uaD4knkA": [
+   "skip",
+   "2026-12-29"
   ],
   "co2TXXt80_8": [
    "skip",
