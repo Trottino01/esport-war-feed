@@ -60,14 +60,14 @@
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-29T14:00:41Z",
-  "th19 scrim|": "2026-12-29T11:15:29Z",
+  "th19 scrim|": "2026-12-29T14:15:29Z",
   "th19 war|completed": "2026-12-29T14:00:41Z",
   "th19|completed": "2026-12-29T14:00:41Z",
   "th19|live": "2026-12-29T14:00:41Z"
  },
  "quota": {
   "day": "2026-12-29",
-  "used": 1405
+  "used": 1506
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -207,6 +207,12 @@
    "🔴 DAY 260 COC LIVE | Ranked Attack ⚔️ TH19 + TH15 | Legend League 2 🏆 | Full Base Visits",
    "Choton Mukherje",
    "escluso da 'legend league'"
+  ],
+  "DJ80imQNI6s": [
+   "2026-12-29",
+   "🔴LIVE: ប្រកួត Salz Gaming vs SYG E-Sport l Clash of clans",
+   "Salz Gaming",
+   "non è TH19 / Clash of Clans"
   ],
   "DiGL2wSGLe4": [
    "2026-12-22",
@@ -2053,6 +2059,10 @@
   "DIm-56qxGLc": [
    "short",
    "2026-12-02"
+  ],
+  "DJ80imQNI6s": [
+   "skip",
+   "2026-12-29"
   ],
   "DJjymiAhNN0": [
    "skip",
