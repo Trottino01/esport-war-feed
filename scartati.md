@@ -68,10 +68,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/eFw4YMESajI) | Hydra ziya Gaming | escluso da 'base visit' |
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/xpvMjv_8c8k) | Hydra ziya Gaming | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (54)
+## Nessuna parola esports nel titolo (55)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 30/12 | [🚨 SNEAK PEEK: NUEVAS DEFENSAS TEMPORALES ¿CUÁL ES MEJOR?](https://youtu.be/r3iqCC5Nzuo) | Style_coc | nessuna parola esports nel titolo |
 | 29/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/TW9PhoccquY) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 29/12 | [🔴LIVE+GIVEAWAY - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/RHhtGWDshnE) | Geka 25 | nessuna parola esports nel titolo |
 | 29/12 | [🔴 LIVE / DESPIDIENDO el AÑO con GUERRAZAS JUNTO a TRIBE GAMING, ICE CREAM BROS, GOD´S ACADEMY Y MÁS](https://youtu.be/f4OCFvsyrCg) | Style_coc | nessuna parola esports nel titolo |

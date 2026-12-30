@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-26",
- "last_recheck": "2026-12-30T07:00:28Z",
+ "last_recheck": "2026-12-30T13:00:31Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-30T11:00:41Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 1002
+  "used": 1004
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -680,6 +680,12 @@
    "2026-12-25",
    "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
+  "r3iqCC5Nzuo": [
+   "2026-12-30",
+   "🚨 SNEAK PEEK: NUEVAS DEFENSAS TEMPORALES ¿CUÁL ES MEJOR?",
+   "Style_coc",
    "nessuna parola esports nel titolo"
   ],
   "rEcKldl_5cY": [
@@ -2786,7 +2792,7 @@
   "Ksok4R0_gZ0": [
    "skip",
    "2026-12-30",
-   1
+   2
   ],
   "Kvxme4vhx4U": [
    "skip",
@@ -5987,6 +5993,10 @@
    "2026-12-02",
    2
   ],
+  "r3iqCC5Nzuo": [
+   "skip",
+   "2026-12-30"
+  ],
   "r3ryArt_EQc": [
    "skip",
    "2026-12-02",
@@ -6184,7 +6194,8 @@
   ],
   "tVQfUkQjUm8": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "tYzXoShxGZI": [
    "posted",
