@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-30T01:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-30T02:00:30Z",
+  "th19 esports|": "2026-12-30T05:00:28Z",
   "th19 scrim|": "2026-12-30T02:15:30Z",
-  "th19 war|completed": "2026-12-30T02:00:30Z",
-  "th19|completed": "2026-12-30T02:00:30Z",
-  "th19|live": "2026-12-30T02:00:30Z"
+  "th19 war|completed": "2026-12-30T05:00:28Z",
+  "th19|completed": "2026-12-30T05:00:28Z",
+  "th19|live": "2026-12-30T05:00:28Z"
  },
  "quota": {
   "day": "2026-12-29",
-  "used": 3510
+  "used": 3911
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -285,6 +285,12 @@
    "TH19 Base-A 3 Star Panna Mudiyuma? 🔥 | Clash of Clans Tamil Live",
    "𝗧𝗛𝗨𝗡𝗗𝗘𝗥 𝗦𝗛𝗬𝗔𝗠",
    "nessuna parola esports nel titolo"
+  ],
+  "Ksok4R0_gZ0": [
+   "2026-12-30",
+   "🔥$50 Dólares Mini Torneo Th19, Patrocinadoras DamadeGuerra y Chemo | Clash of Clans",
+   "shioN WU CoC",
+   "escluso da 'mini torneo'"
   ],
   "Kvxme4vhx4U": [
    "2026-12-24",
@@ -2770,6 +2776,10 @@
    "skip",
    "2026-12-23",
    2
+  ],
+  "Ksok4R0_gZ0": [
+   "skip",
+   "2026-12-30"
   ],
   "Kvxme4vhx4U": [
    "skip",
