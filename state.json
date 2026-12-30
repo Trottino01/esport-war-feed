@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-30T13:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-30T11:00:41Z",
+  "th19 esports|": "2026-12-30T14:00:42Z",
   "th19 scrim|": "2026-12-30T11:10:42Z",
-  "th19 war|completed": "2026-12-30T11:00:41Z",
-  "th19|completed": "2026-12-30T11:00:41Z",
-  "th19|live": "2026-12-30T11:00:41Z"
+  "th19 war|completed": "2026-12-30T14:00:42Z",
+  "th19|completed": "2026-12-30T14:00:42Z",
+  "th19|live": "2026-12-30T14:00:42Z"
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 1004
+  "used": 1405
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -99,6 +99,12 @@
    "SUNDAY PREPARATION🛑// #kakashi #Clashofclans #coc",
    "Clash with kakashi",
    "nessuna parola esports nel titolo"
+  ],
+  "3VZUlvz4cW8": [
+   "2026-12-30",
+   "Base Visit LIVE 🔥 | TH1 to TH19 Best Bases  | Clash of Clans | Hydra Ziya Gaming",
+   "Hydra ziya Gaming ",
+   "escluso da 'base visit'"
   ],
   "4KkwETCmwgE": [
    "2026-12-27",
@@ -436,6 +442,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "Wh-r9ZTehhk": [
+   "2026-12-30",
+   "🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
   "XyxQFjvot7c": [
    "2026-12-24",
    "Rank Attack TH19 - ADA GIVEAWAY",
@@ -621,6 +633,12 @@
    "🔴 Clash of Clans LIVE | TH19 Legend League Attacks & Trophy Push",
    "HSN COC",
    "escluso da 'legend league'"
+  ],
+  "kqCyu0pg_sM": [
+   "2026-12-30",
+   "🔴LIVE TH19 KOTH & GIVEAWAY | #coclive #clashofclansbasevisiting #shortslive",
+   "TechnoTitan Gaming",
+   "escluso da 'koth'"
   ],
   "l8xm-7ucF_o": [
    "2026-12-29",
@@ -867,6 +885,10 @@
    "posted",
    "2026-12-20"
   ],
+  "0nGNlU1yPuQ": [
+   "short",
+   "2026-12-30"
+  ],
   "0ufZtnEQsRo": [
    "skip",
    "2026-12-02",
@@ -917,6 +939,10 @@
    "skip",
    "2026-12-19",
    2
+  ],
+  "1RjywuZ6_MY": [
+   "short",
+   "2026-12-30"
   ],
   "1S_3VAyGpkE": [
    "skip",
@@ -1079,6 +1105,10 @@
   "3U-AtPHxkLw": [
    "short",
    "2026-12-02"
+  ],
+  "3VZUlvz4cW8": [
+   "skip",
+   "2026-12-30"
   ],
   "3bq_7j7kN5o": [
    "skip",
@@ -2162,6 +2192,10 @@
    "posted",
    "2026-12-07"
   ],
+  "ENltGAdpTAc": [
+   "short",
+   "2026-12-30"
+  ],
   "EQ8zrfFyqN0": [
    "skip",
    "2026-12-18",
@@ -2387,6 +2421,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "Gkk1hISzRGY": [
+   "short",
+   "2026-12-30"
   ],
   "GlHQsxlS9kU": [
    "skip",
@@ -3884,6 +3922,10 @@
    "posted",
    "2026-12-02"
   ],
+  "Wh-r9ZTehhk": [
+   "skip",
+   "2026-12-30"
+  ],
   "Wmvm3wh2nxc": [
    "skip",
    "2026-12-10",
@@ -5007,6 +5049,10 @@
    "2026-12-12",
    2
   ],
+  "fgSDWTw7rEo": [
+   "short",
+   "2026-12-30"
+  ],
   "fhf2BD2Nb8w": [
    "short",
    "2026-11-24"
@@ -5401,6 +5447,10 @@
    "skip",
    "2026-12-18",
    2
+  ],
+  "kqCyu0pg_sM": [
+   "skip",
+   "2026-12-30"
   ],
   "kqG1ol_Fwvs": [
    "short",

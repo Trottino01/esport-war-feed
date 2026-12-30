@@ -19,12 +19,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 | 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (44)
+## Esclusi da una parola di exclude_in_title (46)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 30/12 | [🔴LIVE TH19 KOTH & GIVEAWAY / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/kqCyu0pg_sM) | TechnoTitan Gaming | escluso da 'koth' |
 | 30/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadoras DamadeGuerra y Chemo / Clash of Clans](https://youtu.be/Ksok4R0_gZ0) | shioN WU CoC | escluso da 'mini torneo' |
 | 30/12 | [Base Visit LIVE 🔥 / TH1 to TH19 Best Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/tVQfUkQjUm8) | Hydra ziya Gaming | escluso da 'base visit' |
+| 30/12 | [Base Visit LIVE 🔥 / TH1 to TH19 Best Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/3VZUlvz4cW8) | Hydra ziya Gaming | escluso da 'base visit' |
 | 29/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/L0OFbtArIfA) | Tamil Clash Legends | escluso da 'legend league' |
 | 29/12 | [🔴 Ranked Battle LIVE / TH19 Attacks Legend Push / Clash of Clans Tamil / RK's COC](https://youtu.be/IUpB4I4639Q) | RK's COC | escluso da 'ranked' |
 | 29/12 | [🔴 CoC Live Stream / Non-Stop 3-Star Challenge: TH17 vs Max TH17, TH18 & TH19 Attacks + All Base Vis](https://youtu.be/lp9r6VeovYI) | CoC Gaming Anil | escluso da 'th17 vs' |
@@ -68,11 +70,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/eFw4YMESajI) | Hydra ziya Gaming | escluso da 'base visit' |
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/xpvMjv_8c8k) | Hydra ziya Gaming | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (55)
+## Nessuna parola esports nel titolo (56)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 30/12 | [🚨 SNEAK PEEK: NUEVAS DEFENSAS TEMPORALES ¿CUÁL ES MEJOR?](https://youtu.be/r3iqCC5Nzuo) | Style_coc | nessuna parola esports nel titolo |
+| 30/12 | [🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/Wh-r9ZTehhk) | Geka 25 | nessuna parola esports nel titolo |
 | 29/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/TW9PhoccquY) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 29/12 | [🔴LIVE+GIVEAWAY - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/RHhtGWDshnE) | Geka 25 | nessuna parola esports nel titolo |
 | 29/12 | [🔴 LIVE / DESPIDIENDO el AÑO con GUERRAZAS JUNTO a TRIBE GAMING, ICE CREAM BROS, GOD´S ACADEMY Y MÁS](https://youtu.be/f4OCFvsyrCg) | Style_coc | nessuna parola esports nel titolo |
