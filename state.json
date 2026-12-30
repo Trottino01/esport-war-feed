@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-30T19:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-30T20:00:29Z",
+  "th19 esports|": "2026-12-30T23:00:28Z",
   "th19 scrim|": "2026-12-30T20:15:29Z",
-  "th19 war|completed": "2026-12-30T20:00:29Z",
-  "th19|completed": "2026-12-30T20:00:29Z",
-  "th19|live": "2026-12-30T20:00:29Z"
+  "th19 war|completed": "2026-12-30T23:00:28Z",
+  "th19|completed": "2026-12-30T23:00:28Z",
+  "th19|live": "2026-12-30T23:00:28Z"
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 2511
+  "used": 2912
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -807,6 +807,12 @@
    "BASE VISIT LIVE 🔥 | TH1–TH19 Amazing Bases | Clash of Clans | Hydra Ziya Gaming",
    "Hydra ziya Gaming ",
    "escluso da 'base visit'"
+  ],
+  "yY73okA2T50": [
+   "2026-12-30",
+   "🔴BASE REVIEWS LEGEND 2 TH19 ATTACKS LIVE FUN CHIT CHAT COC Live",
+   "Ranaji Gaming",
+   "nessuna parola esports nel titolo"
   ]
  },
  "seen": {
@@ -6912,6 +6918,10 @@
    "skip",
    "2026-12-12",
    2
+  ],
+  "yY73okA2T50": [
+   "skip",
+   "2026-12-30"
   ],
   "yZtP2GiodXU": [
    "posted",

@@ -76,12 +76,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/eFw4YMESajI) | Hydra ziya Gaming | escluso da 'base visit' |
 | 23/12 | [BASE VISIT LIVE 🔥 / TH1–TH19 Amazing Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/xpvMjv_8c8k) | Hydra ziya Gaming | escluso da 'base visit' |
 
-## Nessuna parola esports nel titolo (59)
+## Nessuna parola esports nel titolo (60)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 30/12 | [🚨 SNEAK PEEK: NUEVAS DEFENSAS TEMPORALES ¿CUÁL ES MEJOR?](https://youtu.be/r3iqCC5Nzuo) | Style_coc | nessuna parola esports nel titolo |
 | 30/12 | [🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/Wh-r9ZTehhk) | Geka 25 | nessuna parola esports nel titolo |
+| 30/12 | [🔴BASE REVIEWS LEGEND 2 TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/yY73okA2T50) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 30/12 | [Pembukaan Pendaftaran CWK sesi 46 TH 19](https://youtu.be/6YmyWmbG-_A) | Ciduk Warrior | nessuna parola esports nel titolo |
 | 30/12 | [NEW EASY ATTACK STRATEGY! 🔥 INSANE 3 STAR STRATEGIES (TH19 COC)](https://youtu.be/ptWAE7a3oeI) | CLASH SILU | nessuna parola esports nel titolo |
 | 30/12 | [CHILL STREAM⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/q7apa7Y5uvM) | Clash with kakashi | nessuna parola esports nel titolo |
