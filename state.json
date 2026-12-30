@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-30T13:00:31Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-30T14:00:42Z",
+  "th19 esports|": "2026-12-30T17:00:28Z",
   "th19 scrim|": "2026-12-30T14:15:30Z",
-  "th19 war|completed": "2026-12-30T14:00:42Z",
-  "th19|completed": "2026-12-30T14:00:42Z",
-  "th19|live": "2026-12-30T14:00:42Z"
+  "th19 war|completed": "2026-12-30T17:00:28Z",
+  "th19|completed": "2026-12-30T17:00:28Z",
+  "th19|live": "2026-12-30T17:00:28Z"
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 1508
+  "used": 1909
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -141,6 +141,12 @@
    "🔴TH19 Live Pushing & Base Visiting - Clash Of Clans!",
    "INVINCIBLES COC",
    "escluso da 'base visiting'"
+  ],
+  "8NfNa_zhw5M": [
+   "2026-12-30",
+   "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
+   "FAY",
+   "escluso da 'ranked'"
   ],
   "8Qee6al46nI": [
    "2026-12-28",
@@ -532,6 +538,12 @@
    "Aura is live",
    "escluso da 'koth'"
   ],
+  "bsTB8aMqPug": [
+   "2026-12-30",
+   "2 Gold Pass Prize KOTH TH19 best attacks ll New Year Special 💪🏻💪🏻#Clashofclans #coc #supercell #aura",
+   "Aura is live",
+   "escluso da 'koth'"
+  ],
   "c8zRDSVg3zQ": [
    "2026-12-24",
    "TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆| IGN MoRtaL Coc #clashofclans #supercell",
@@ -658,6 +670,12 @@
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
   ],
+  "lE-ao1_Km0E": [
+   "2026-12-30",
+   "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | #clashofclans Tamil",
+   "Tamil Clash Legends",
+   "escluso da 'legend league'"
+  ],
   "lp9r6VeovYI": [
    "2026-12-29",
    "🔴 CoC Live Stream | Non-Stop 3-Star Challenge: TH17 vs Max TH17, TH18 & TH19 Attacks + All Base Vis",
@@ -704,6 +722,12 @@
    "2026-12-25",
    "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
+  "ptWAE7a3oeI": [
+   "2026-12-30",
+   "NEW EASY ATTACK STRATEGY! 🔥 INSANE 3 STAR STRATEGIES (TH19 COC)",
+   "CLASH SILU",
    "nessuna parola esports nel titolo"
   ],
   "q7apa7Y5uvM": [
@@ -1578,6 +1602,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "8NfNa_zhw5M": [
+   "skip",
+   "2026-12-30"
   ],
   "8Om9SgKggvs": [
    "posted",
@@ -4572,6 +4600,10 @@
    "2026-12-07",
    2
   ],
+  "bsTB8aMqPug": [
+   "skip",
+   "2026-12-30"
+  ],
   "bt_SYTkr6Lc": [
    "skip",
    "2026-12-16",
@@ -5520,6 +5552,10 @@
    "2026-12-23",
    2
   ],
+  "lE-ao1_Km0E": [
+   "skip",
+   "2026-12-30"
+  ],
   "lE9JNw7ylxU": [
    "skip",
    "2026-12-18",
@@ -5951,6 +5987,10 @@
   "prQVKZ8JuW0": [
    "old",
    "2026-12-02"
+  ],
+  "ptWAE7a3oeI": [
+   "skip",
+   "2026-12-30"
   ],
   "q1tkIaUWoFs": [
    "skip",
