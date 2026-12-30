@@ -7,7 +7,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 30/12 | [🔴LIVE: ប្រកួត Salz Gaming vs CAMBODIA 837 l Clash of clans](https://youtu.be/P_WJiB06pDM) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
-| 30/12 | [🔴 LIVE / DESPIDIENDO el AÑO: GUERRA 50 vs 50 AYUNTAMIENTOS 19 con MUCHOS PREMIOS y REGALOS](https://youtu.be/s3ZeRWUWaGU) | Style_coc | war 50v50, non 5v5 |
+| 30/12 | [🔴 LIVE / ESPECIAL FIN de AÑO: GUERRA 50 vs 50 AYUNTAMIENTOS 19 con MUCHOS PREMIOS y REGALOS](https://youtu.be/s3ZeRWUWaGU) | Style_coc | war 50v50, non 5v5 |
 | 29/12 | [🔴LIVE: ប្រកួត Salz Gaming vs SYG E-Sport l Clash of clans](https://youtu.be/DJ80imQNI6s) | Salz Gaming | non è TH19 / Clash of Clans |
 | 28/12 | [🔴LIVE: ប្រកួត Salz Gaming vs CBD 837 l Clash of clans](https://youtu.be/oOl5ccMPbjw) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 28/12 | [【クラクラ】 クラクラ忘年会🥳DAY2 2026年 今年もお世話になりました！TH19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰松坂牛は誰の手に!?全員参加ルーレット行います🤩](https://youtu.be/2CHXv0rvAl0) | PLACEBO CoC | war 50v50, non 5v5 |

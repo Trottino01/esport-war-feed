@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-26",
- "last_recheck": "2026-12-30T13:00:31Z",
+ "last_recheck": "2026-12-30T19:00:29Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-30T17:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 2009
+  "used": 2010
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -756,7 +756,7 @@
   ],
   "s3ZeRWUWaGU": [
    "2026-12-30",
-   "🔴 LIVE | DESPIDIENDO el AÑO: GUERRA 50 vs 50 AYUNTAMIENTOS 19 con MUCHOS PREMIOS y REGALOS",
+   "🔴 LIVE | ESPECIAL FIN de AÑO: GUERRA 50 vs 50 AYUNTAMIENTOS 19 con MUCHOS PREMIOS y REGALOS",
    "Style_coc",
    "war 50v50, non 5v5"
   ],
@@ -1150,7 +1150,8 @@
   ],
   "3VZUlvz4cW8": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "3bq_7j7kN5o": [
    "skip",
@@ -1605,7 +1606,8 @@
   ],
   "8NfNa_zhw5M": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "8Om9SgKggvs": [
    "posted",
@@ -3302,7 +3304,8 @@
   ],
   "P_WJiB06pDM": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "PaNytCC5REs": [
    "skip",
@@ -3974,7 +3977,8 @@
   ],
   "Wh-r9ZTehhk": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "Wmvm3wh2nxc": [
    "skip",
@@ -4602,7 +4606,8 @@
   ],
   "bsTB8aMqPug": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "bt_SYTkr6Lc": [
    "skip",
@@ -5504,7 +5509,8 @@
   ],
   "kqCyu0pg_sM": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "kqG1ol_Fwvs": [
    "short",
@@ -5554,7 +5560,8 @@
   ],
   "lE-ao1_Km0E": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "lE9JNw7ylxU": [
    "skip",
@@ -5990,7 +5997,8 @@
   ],
   "ptWAE7a3oeI": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "q1tkIaUWoFs": [
    "skip",
@@ -6007,7 +6015,8 @@
   ],
   "q7apa7Y5uvM": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "q7hTD1t5CLM": [
    "short",
@@ -6111,7 +6120,8 @@
   ],
   "r3iqCC5Nzuo": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "r3ryArt_EQc": [
    "skip",
@@ -6227,7 +6237,8 @@
   ],
   "s3ZeRWUWaGU": [
    "skip",
-   "2026-12-30"
+   "2026-12-30",
+   1
   ],
   "sBkgefw9hx0": [
    "skip",
@@ -6315,7 +6326,7 @@
   "tVQfUkQjUm8": [
    "skip",
    "2026-12-30",
-   1
+   2
   ],
   "tYzXoShxGZI": [
    "posted",
