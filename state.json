@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-30T19:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-30T17:00:28Z",
+  "th19 esports|": "2026-12-30T20:00:29Z",
   "th19 scrim|": "2026-12-30T17:15:28Z",
-  "th19 war|completed": "2026-12-30T17:00:28Z",
-  "th19|completed": "2026-12-30T17:00:28Z",
-  "th19|live": "2026-12-30T17:00:28Z"
+  "th19 war|completed": "2026-12-30T20:00:29Z",
+  "th19|completed": "2026-12-30T20:00:29Z",
+  "th19|live": "2026-12-30T20:00:29Z"
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 2010
+  "used": 2411
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -129,6 +129,12 @@
    "🔥LIVE || TH - 19 🐦‍🔥 1 VS 1 || SUNDAY 🏆 || Clash of Clans தமிழ் #clashofclans #tamil #supercell",
    "TAMIZHAN YT - COC",
    "war 1v1, non 5v5"
+  ],
+  "6YmyWmbG-_A": [
+   "2026-12-30",
+   "Pembukaan Pendaftaran CWK sesi 46 TH 19",
+   "Ciduk Warrior",
+   "nessuna parola esports nel titolo"
   ],
   "76fthvyKXew": [
    "2026-12-28",
@@ -315,6 +321,12 @@
    "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
    "Tamil Clash Legends",
    "escluso da 'legend league'"
+  ],
+  "L7U0A-QjQUE": [
+   "2026-12-30",
+   "2 Gold Pass Prize KOTH TH19 best attacks ll New Year Special 💪🏻💪🏻#Clashofclans #coc #supercell #aura",
+   "Aura is live",
+   "escluso da 'koth'"
   ],
   "Lodk3sRjLQw": [
    "2026-12-26",
@@ -1454,6 +1466,10 @@
    "skip",
    "2026-12-26",
    2
+  ],
+  "6YmyWmbG-_A": [
+   "skip",
+   "2026-12-30"
   ],
   "6hjirLvjvrc": [
    "skip",
@@ -2899,6 +2915,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "L7U0A-QjQUE": [
+   "skip",
+   "2026-12-30"
   ],
   "LAgqmA59gq8": [
    "skip",
@@ -5354,6 +5374,10 @@
   "iYxuBpf10hU": [
    "short",
    "2026-12-11"
+  ],
+  "ieAB6gToebE": [
+   "short",
+   "2026-12-30"
   ],
   "iiD283IdY7w": [
    "skip",
