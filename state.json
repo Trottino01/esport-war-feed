@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-30T07:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-30T05:00:28Z",
+  "th19 esports|": "2026-12-30T08:00:29Z",
   "th19 scrim|": "2026-12-30T05:15:43Z",
-  "th19 war|completed": "2026-12-30T05:00:28Z",
-  "th19|completed": "2026-12-30T05:00:28Z",
-  "th19|live": "2026-12-30T05:00:28Z"
+  "th19 war|completed": "2026-12-30T08:00:29Z",
+  "th19|completed": "2026-12-30T08:00:29Z",
+  "th19|live": "2026-12-30T08:00:29Z"
  },
  "quota": {
-  "day": "2026-12-29",
-  "used": 4012
+  "day": "2026-12-30",
+  "used": 401
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -693,6 +693,12 @@
    "😱 NOBODY CAN STOP THIS PEKKA ARMY! TH19 META IS INSANE!",
    "PATLANisLIVE",
    "nessuna parola esports nel titolo"
+  ],
+  "tVQfUkQjUm8": [
+   "2026-12-30",
+   "Base Visit LIVE 🔥 | TH1 to TH19 Best Bases  | Clash of Clans | Hydra Ziya Gaming",
+   "Hydra ziya Gaming ",
+   "escluso da 'base visit'"
   ],
   "uLBTQehmczE": [
    "2026-12-27",
@@ -6171,6 +6177,10 @@
   "tTUOAHuEXCg": [
    "posted",
    "2026-12-23"
+  ],
+  "tVQfUkQjUm8": [
+   "skip",
+   "2026-12-30"
   ],
   "tYzXoShxGZI": [
    "posted",

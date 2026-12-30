@@ -19,11 +19,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 | 23/12 | [🔴LIVE: (E-SPORT) Salz Gaming vs Ounla COC🔥 Clash of clans](https://youtu.be/eJeoZxMtDrU) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (43)
+## Esclusi da una parola di exclude_in_title (44)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 30/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadoras DamadeGuerra y Chemo / Clash of Clans](https://youtu.be/Ksok4R0_gZ0) | shioN WU CoC | escluso da 'mini torneo' |
+| 30/12 | [Base Visit LIVE 🔥 / TH1 to TH19 Best Bases / Clash of Clans / Hydra Ziya Gaming](https://youtu.be/tVQfUkQjUm8) | Hydra ziya Gaming | escluso da 'base visit' |
 | 29/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/L0OFbtArIfA) | Tamil Clash Legends | escluso da 'legend league' |
 | 29/12 | [🔴 Ranked Battle LIVE / TH19 Attacks Legend Push / Clash of Clans Tamil / RK's COC](https://youtu.be/IUpB4I4639Q) | RK's COC | escluso da 'ranked' |
 | 29/12 | [🔴 CoC Live Stream / Non-Stop 3-Star Challenge: TH17 vs Max TH17, TH18 & TH19 Attacks + All Base Vis](https://youtu.be/lp9r6VeovYI) | CoC Gaming Anil | escluso da 'th17 vs' |
