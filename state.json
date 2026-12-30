@@ -60,14 +60,14 @@
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-30T14:00:42Z",
-  "th19 scrim|": "2026-12-30T11:10:42Z",
+  "th19 scrim|": "2026-12-30T14:15:30Z",
   "th19 war|completed": "2026-12-30T14:00:42Z",
   "th19|completed": "2026-12-30T14:00:42Z",
   "th19|live": "2026-12-30T14:00:42Z"
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 1405
+  "used": 1506
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -393,6 +393,12 @@
    "ROAD TO Legend 1! 🔥TH19 upgrade & Subscriber Base Visit | Clash of Clans Live | Target 200 sub",
    "Shubham",
    "escluso da 'base visit'"
+  ],
+  "P_WJiB06pDM": [
+   "2026-12-30",
+   "🔴LIVE: ប្រកួត Salz Gaming vs CAMBODIA 837 l Clash of clans",
+   "Salz Gaming",
+   "solo 'vs' nel titolo e nessun TH19 scritto"
   ],
   "QDY7cn_WXXE": [
    "2026-12-24",
@@ -3253,6 +3259,10 @@
   "P_Tou5zmfdw": [
    "posted",
    "2026-12-02"
+  ],
+  "P_WJiB06pDM": [
+   "skip",
+   "2026-12-30"
   ],
   "PaNytCC5REs": [
    "skip",
