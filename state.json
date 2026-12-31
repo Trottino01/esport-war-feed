@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-31T01:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T02:00:26Z",
+  "th19 esports|": "2026-12-31T05:00:33Z",
   "th19 scrim|": "2026-12-31T02:15:44Z",
-  "th19 war|completed": "2026-12-31T02:00:26Z",
-  "th19|completed": "2026-12-31T02:00:26Z",
-  "th19|live": "2026-12-31T02:00:26Z"
+  "th19 war|completed": "2026-12-31T05:00:33Z",
+  "th19|completed": "2026-12-31T05:00:33Z",
+  "th19|live": "2026-12-31T05:00:33Z"
  },
  "quota": {
   "day": "2026-12-30",
-  "used": 3513
+  "used": 3914
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -417,6 +417,12 @@
    "🔴LIVE: VIETKING LEGEND Đại Chiến  TH19 War - Clash of Clans",
    "Quang Hiển IDOL",
    "nessuna parola esports nel titolo"
+  ],
+  "UFcy3dzWxvw": [
+   "2026-12-31",
+   "🔥$50 Dólares Mini Torneo Th19, Patrocinadores Chemo y DamadeGuerra | Clash of Clans",
+   "shioN WU CoC",
+   "escluso da 'mini torneo'"
   ],
   "V_1ATNCSFns": [
    "2026-12-27",
@@ -3671,6 +3677,10 @@
   "UEkUeQk6HLI": [
    "short",
    "2026-11-30"
+  ],
+  "UFcy3dzWxvw": [
+   "skip",
+   "2026-12-31"
   ],
   "UJH3m6fQHYI": [
    "skip",
