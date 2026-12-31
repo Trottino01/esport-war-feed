@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-31T07:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T08:00:26Z",
+  "th19 esports|": "2026-12-31T11:00:28Z",
   "th19 scrim|": "2026-12-31T08:15:28Z",
-  "th19 war|completed": "2026-12-31T08:00:26Z",
-  "th19|completed": "2026-12-31T08:00:26Z",
-  "th19|live": "2026-12-31T08:00:26Z"
+  "th19 war|completed": "2026-12-31T11:00:28Z",
+  "th19|completed": "2026-12-31T11:00:28Z",
+  "th19|live": "2026-12-31T11:00:28Z"
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 501
+  "used": 902
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -189,6 +189,12 @@
    "CHILL STREAM⚡️// #KAKASHI #Clashofclans #Coc",
    "Clash with kakashi",
    "nessuna parola esports nel titolo"
+  ],
+  "Am0yteAZIFk": [
+   "2026-12-31",
+   "QUEEN CHARGE PEKKA TITAN SQUAD GUIDE⚡️",
+   "Clash with kakashi",
+   "escluso da 'guide'"
   ],
   "BBaQI6doF18": [
    "2026-12-24",
@@ -346,6 +352,12 @@
    "Wizard Gaming ",
    "nessuna parola esports nel titolo"
   ],
+  "Oh-vGVdieBc": [
+   "2026-12-31",
+   "#152 | WALLS FINALE: 150 Walls to Level 20?! + LAST GIVEAWAY 🎁 | TH19 | !giveaway #supercellcreator",
+   "Spekkie",
+   "nessuna parola esports nel titolo"
+  ],
   "OnFOnwmEko0": [
    "2026-12-25",
    "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
@@ -496,6 +508,12 @@
    "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "_HSKWx_Z_L0": [
+   "2026-12-31",
+   "🔴 Clash of Clans LIVE | TH19 Legend League Attacks & Trophy Push",
+   "HSN COC",
+   "escluso da 'legend league'"
+  ],
   "_Q1X7T3gLkE": [
    "2026-12-28",
    "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
@@ -579,6 +597,12 @@
    "Partidos De All Right | TH19",
    "Lipe Clash Of Clans",
    "nessuna parola esports nel titolo"
+  ],
+  "i7BfniQXnz4": [
+   "2026-12-31",
+   "🔥 3 GIVEAWAY IN ONE STREAM 🎁 | TH16 & TH19 KOTH 🏆 | GOLD PASS + SPIN WHEEL | HYDRA ZIYA LIVE",
+   "Hydra ziya Gaming ",
+   "escluso da 'koth'"
   ],
   "k3sxDSs6q2s": [
    "2026-12-24",
@@ -1801,6 +1825,10 @@
    "2026-12-08",
    2
   ],
+  "Am0yteAZIFk": [
+   "skip",
+   "2026-12-31"
+  ],
   "AqTXpsYxLYM": [
    "short",
    "2026-12-02"
@@ -1892,6 +1920,10 @@
   "Bn3Ca_FcaG8": [
    "short",
    "2026-12-29"
+  ],
+  "BoYo5bV-ymY": [
+   "short",
+   "2026-12-31"
   ],
   "BoaheH61dDU": [
    "skip",
@@ -3147,6 +3179,10 @@
    "2026-12-09",
    2
   ],
+  "Oh-vGVdieBc": [
+   "skip",
+   "2026-12-31"
+  ],
   "OnFOnwmEko0": [
    "skip",
    "2026-12-25",
@@ -4275,6 +4311,10 @@
    "2026-12-10",
    2
   ],
+  "_HSKWx_Z_L0": [
+   "skip",
+   "2026-12-31"
+  ],
   "_HkfS6XAOlE": [
    "posted",
    "2026-11-24"
@@ -4419,6 +4459,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "aQz16dfwzKc": [
+   "short",
+   "2026-12-31"
   ],
   "aRL5Dpv9E9U": [
    "short",
@@ -5276,6 +5320,10 @@
    "2026-12-02",
    2
   ],
+  "i7BfniQXnz4": [
+   "skip",
+   "2026-12-31"
+  ],
   "i7uwmoO0uss": [
    "old",
    "2026-12-02"
@@ -5330,6 +5378,10 @@
   "itmrK__6g_E": [
    "short",
    "2026-12-19"
+  ],
+  "iuUj2ieRTBk": [
+   "posted",
+   "2026-12-31"
   ],
   "j0cdoRA-a0Y": [
    "skip",
