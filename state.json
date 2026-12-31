@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-26",
- "last_recheck": "2026-12-31T07:00:28Z",
+ "last_recheck": "2026-12-31T13:00:29Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2026-12-31T11:00:28Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 1002
+  "used": 1004
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -422,6 +422,12 @@
    "2026-12-29",
    "#151 | WALL GRIND TO LEVEL 20 + Treasure Hunt 🧱💰 | TH19 CoC !giveaway !discord #supercellcreator",
    "Spekkie",
+   "nessuna parola esports nel titolo"
+  ],
+  "RWX2T0Qp15E": [
+   "2026-12-31",
+   "🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO",
+   "Style_coc",
    "nessuna parola esports nel titolo"
   ],
   "T4c23SI7BqA": [
@@ -1335,7 +1341,8 @@
   ],
   "5dEK74A1dGk": [
    "skip",
-   "2026-12-31"
+   "2026-12-31",
+   1
   ],
   "5gJLiLF0tE8": [
    "posted",
@@ -1827,7 +1834,8 @@
   ],
   "Am0yteAZIFk": [
    "skip",
-   "2026-12-31"
+   "2026-12-31",
+   1
   ],
   "AqTXpsYxLYM": [
    "short",
@@ -3181,7 +3189,8 @@
   ],
   "Oh-vGVdieBc": [
    "skip",
-   "2026-12-31"
+   "2026-12-31",
+   1
   ],
   "OnFOnwmEko0": [
    "skip",
@@ -3445,6 +3454,10 @@
   "RVuMBWJJntM": [
    "posted",
    "2026-12-12"
+  ],
+  "RWX2T0Qp15E": [
+   "skip",
+   "2026-12-31"
   ],
   "RXKCnzxIsmE": [
    "posted",
@@ -3727,7 +3740,7 @@
   "UFcy3dzWxvw": [
    "skip",
    "2026-12-31",
-   1
+   2
   ],
   "UJH3m6fQHYI": [
    "skip",
@@ -4313,7 +4326,8 @@
   ],
   "_HSKWx_Z_L0": [
    "skip",
-   "2026-12-31"
+   "2026-12-31",
+   1
   ],
   "_HkfS6XAOlE": [
    "posted",
@@ -5322,7 +5336,8 @@
   ],
   "i7BfniQXnz4": [
    "skip",
-   "2026-12-31"
+   "2026-12-31",
+   1
   ],
   "i7uwmoO0uss": [
    "old",
