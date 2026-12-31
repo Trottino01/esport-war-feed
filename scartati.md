@@ -76,11 +76,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/xlranjFF1MI) | HSN COC | escluso da 'legend league' |
 | 24/12 | [TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆/ IGN MoRtaL Coc #clashofclans #supercell](https://youtu.be/c8zRDSVg3zQ) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (59)
+## Nessuna parola esports nel titolo (60)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 31/12 | [🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO](https://youtu.be/RWX2T0Qp15E) | Style_coc | nessuna parola esports nel titolo |
+| 31/12 | [🔴YILBAŞI ÖZEL ! TH19 TURNUVA İLE YENİ YILA BERABER GİRİYORUZ - 10 ADET BİLET - 2027 - Clash of Clans](https://youtu.be/rZ2ygQJRx7s) | CBA Game | nessuna parola esports nel titolo |
 | 31/12 | [🔴LIVE: Chốt sổ 2026 - VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/AUOvgGDUh54) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 31/12 | [🔴LIVE+GIVEAWAY GOLD PASS - TOURNAMENT COC GLOBAL - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/7psBe2vujMM) | Geka 25 | nessuna parola esports nel titolo |
 | 31/12 | [🔴BASE REVIEWS LEGEND 2 TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/Gv3MSRhcIls) | Ranaji Gaming | nessuna parola esports nel titolo |

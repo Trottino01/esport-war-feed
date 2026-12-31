@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-31T19:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T20:00:28Z",
+  "th19 esports|": "2026-12-31T23:00:46Z",
   "th19 scrim|": "2026-12-31T20:15:24Z",
-  "th19 war|completed": "2026-12-31T20:00:28Z",
-  "th19|completed": "2026-12-31T20:00:28Z",
-  "th19|live": "2026-12-31T20:00:28Z"
+  "th19 war|completed": "2026-12-31T23:00:46Z",
+  "th19|completed": "2026-12-31T23:00:46Z",
+  "th19|live": "2026-12-31T23:00:46Z"
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 2510
+  "used": 2911
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -752,6 +752,12 @@
    "2026-12-29",
    "Rank Attack TH19",
    "Aco Vio",
+   "nessuna parola esports nel titolo"
+  ],
+  "rZ2ygQJRx7s": [
+   "2026-12-31",
+   "🔴YILBAŞI ÖZEL ! TH19 TURNUVA İLE YENİ YILA BERABER GİRİYORUZ - 10 ADET BİLET - 2027 - Clash of Clans",
+   "CBA Game",
    "nessuna parola esports nel titolo"
   ],
   "rjyySWxLass": [
@@ -6314,6 +6320,10 @@
    "skip",
    "2026-12-10",
    2
+  ],
+  "rZ2ygQJRx7s": [
+   "skip",
+   "2026-12-31"
   ],
   "rixj2ZBukvQ": [
    "short",
