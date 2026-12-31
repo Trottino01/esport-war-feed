@@ -2,10 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (13)
+## Parole esports nel titolo, ma scartati per altro (14)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 31/12 | [🔴LIVE: ប្រកួត Takeo vs Prey Veng l Clash of clans](https://youtu.be/zb_3QbBx3cM) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 30/12 | [🔴LIVE: ប្រកួត Salz Gaming vs CAMBODIA 837 l Clash of clans](https://youtu.be/P_WJiB06pDM) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 30/12 | [🔴 LIVE / ESPECIAL FIN de AÑO: GUERRA 50 vs 50 AYUNTAMIENTOS 19 con MUCHOS PREMIOS y REGALOS](https://youtu.be/s3ZeRWUWaGU) | Style_coc | war 50v50, non 5v5 |
 | 29/12 | [🔴LIVE: ប្រកួត Salz Gaming vs SYG E-Sport l Clash of clans](https://youtu.be/DJ80imQNI6s) | Salz Gaming | non è TH19 / Clash of Clans |
