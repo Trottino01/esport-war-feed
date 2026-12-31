@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-31T13:00:29Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T11:00:28Z",
+  "th19 esports|": "2026-12-31T14:00:28Z",
   "th19 scrim|": "2026-12-31T11:15:24Z",
-  "th19 war|completed": "2026-12-31T11:00:28Z",
-  "th19|completed": "2026-12-31T11:00:28Z",
-  "th19|live": "2026-12-31T11:00:28Z"
+  "th19 war|completed": "2026-12-31T14:00:28Z",
+  "th19|completed": "2026-12-31T14:00:28Z",
+  "th19|live": "2026-12-31T14:00:28Z"
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 1004
+  "used": 1405
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -190,6 +190,12 @@
    "Clash with kakashi",
    "nessuna parola esports nel titolo"
   ],
+  "AUOvgGDUh54": [
+   "2026-12-31",
+   "🔴LIVE: Chốt sổ 2026 - VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans",
+   "Quang Hiển IDOL",
+   "nessuna parola esports nel titolo"
+  ],
   "Am0yteAZIFk": [
    "2026-12-31",
    "QUEEN CHARGE PEKKA TITAN SQUAD GUIDE⚡️",
@@ -242,6 +248,12 @@
    "2026-12-28",
    "🔴 LIVE: TH19 TOURNAMENT PRACTICE! ⚔️ Mastering New TH19 Attacks | Clash of Clans",
    "Rusher Gaming ",
+   "nessuna parola esports nel titolo"
+  ],
+  "Gv3MSRhcIls": [
+   "2026-12-31",
+   "🔴BASE REVIEWS LEGEND 2 TH19 ATTACKS LIVE FUN CHIT CHAT COC Live",
+   "Ranaji Gaming",
    "nessuna parola esports nel titolo"
   ],
   "Gvzl0DKXylA": [
@@ -1804,6 +1816,10 @@
    "2026-12-05",
    2
   ],
+  "AUOvgGDUh54": [
+   "skip",
+   "2026-12-31"
+  ],
   "AX2cPJsrEPw": [
    "posted",
    "2026-12-02"
@@ -2464,6 +2480,10 @@
   "Gqr1vBNh6fY": [
    "posted",
    "2026-12-21"
+  ],
+  "Gv3MSRhcIls": [
+   "skip",
+   "2026-12-31"
   ],
   "Gvzl0DKXylA": [
    "skip",
@@ -5101,6 +5121,10 @@
    "2026-12-03",
    2
   ],
+  "fYDp3A7tEG8": [
+   "posted",
+   "2026-12-31"
+  ],
   "fd_p-WXAK4g": [
    "skip",
    "2026-12-02",
@@ -5501,6 +5525,10 @@
    "skip",
    "2026-12-24",
    2
+  ],
+  "kSaom2p3qUw": [
+   "short",
+   "2026-12-31"
   ],
   "k_NOIjx5QJM": [
    "short",
@@ -6367,6 +6395,10 @@
    "posted",
    "2026-12-23"
   ],
+  "tkRrrRFT6KU": [
+   "short",
+   "2026-12-31"
+  ],
   "tr7QfE4es3Q": [
    "skip",
    "2026-12-10",
@@ -6891,6 +6923,10 @@
    "skip",
    "2026-12-13",
    2
+  ],
+  "ySetCaXPKTQ": [
+   "short",
+   "2026-12-31"
   ],
   "ySiR5ALIibQ": [
    "skip",

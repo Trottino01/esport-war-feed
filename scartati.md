@@ -74,11 +74,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/xlranjFF1MI) | HSN COC | escluso da 'legend league' |
 | 24/12 | [TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆/ IGN MoRtaL Coc #clashofclans #supercell](https://youtu.be/c8zRDSVg3zQ) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (52)
+## Nessuna parola esports nel titolo (54)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 31/12 | [🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO](https://youtu.be/RWX2T0Qp15E) | Style_coc | nessuna parola esports nel titolo |
+| 31/12 | [🔴LIVE: Chốt sổ 2026 - VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/AUOvgGDUh54) | Quang Hiển IDOL | nessuna parola esports nel titolo |
+| 31/12 | [🔴BASE REVIEWS LEGEND 2 TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/Gv3MSRhcIls) | Ranaji Gaming | nessuna parola esports nel titolo |
 | 31/12 | [#152 / WALLS FINALE: 150 Walls to Level 20?! + LAST GIVEAWAY 🎁 / TH19 / !giveaway #supercellcreator](https://youtu.be/Oh-vGVdieBc) | Spekkie | nessuna parola esports nel titolo |
 | 30/12 | [🚨 SNEAK PEEK: NUEVAS DEFENSAS TEMPORALES ¿CUÁL ES MEJOR?](https://youtu.be/r3iqCC5Nzuo) | Style_coc | nessuna parola esports nel titolo |
 | 30/12 | [🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/Wh-r9ZTehhk) | Geka 25 | nessuna parola esports nel titolo |
