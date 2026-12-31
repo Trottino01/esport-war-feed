@@ -20,11 +20,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [🔴LIVE: (E-SPORT) 👉Salz Gaming vs CAMBODIA🔥👉Salz Gaming vs Cam E-sports l Clash of clans](https://youtu.be/oSHcvcjM3eU) | Salz Gaming | non è TH19 / Clash of Clans |
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (45)
+## Esclusi da una parola di exclude_in_title (46)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 31/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadores Chemo y DamadeGuerra / Clash of Clans](https://youtu.be/UFcy3dzWxvw) | shioN WU CoC | escluso da 'mini torneo' |
+| 31/12 | [🔥 3 GIVEAWAY IN ONE STREAM 🎁 / TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/5dEK74A1dGk) | Hydra ziya Gaming | escluso da 'koth' |
 | 30/12 | [🔴LIVE TH19 KOTH & GIVEAWAY / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/kqCyu0pg_sM) | TechnoTitan Gaming | escluso da 'koth' |
 | 30/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / #clashofclans Tamil](https://youtu.be/lE-ao1_Km0E) | Tamil Clash Legends | escluso da 'legend league' |
 | 30/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadoras DamadeGuerra y Chemo / Clash of Clans](https://youtu.be/Ksok4R0_gZ0) | shioN WU CoC | escluso da 'mini torneo' |

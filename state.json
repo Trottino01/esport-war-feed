@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-31T07:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T05:00:33Z",
+  "th19 esports|": "2026-12-31T08:00:26Z",
   "th19 scrim|": "2026-12-31T05:15:26Z",
-  "th19 war|completed": "2026-12-31T05:00:33Z",
-  "th19|completed": "2026-12-31T05:00:33Z",
-  "th19|live": "2026-12-31T05:00:33Z"
+  "th19 war|completed": "2026-12-31T08:00:26Z",
+  "th19|completed": "2026-12-31T08:00:26Z",
+  "th19|live": "2026-12-31T08:00:26Z"
  },
  "quota": {
-  "day": "2026-12-30",
-  "used": 4015
+  "day": "2026-12-31",
+  "used": 401
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -123,6 +123,12 @@
    "🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze  | COC Tamil LIVE",
    "Anime SuperStar",
    "nessuna parola esports nel titolo"
+  ],
+  "5dEK74A1dGk": [
+   "2026-12-31",
+   "🔥 3 GIVEAWAY IN ONE STREAM 🎁 | TH16 & TH19 KOTH 🏆 | GOLD PASS + SPIN WHEEL | HYDRA ZIYA LIVE",
+   "Hydra ziya Gaming ",
+   "escluso da 'koth'"
   ],
   "6TfMskCRprE": [
    "2026-12-26",
@@ -1302,6 +1308,10 @@
   "5aihkx4ppS4": [
    "short",
    "2026-12-26"
+  ],
+  "5dEK74A1dGk": [
+   "skip",
+   "2026-12-31"
   ],
   "5gJLiLF0tE8": [
    "posted",
@@ -4455,6 +4465,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "aroW9-enSbA": [
+   "short",
+   "2026-12-31"
   ],
   "aySLNZB84-U": [
    "skip",
