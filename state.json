@@ -59,15 +59,15 @@
  "last_recheck": "2026-12-31T19:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T17:00:45Z",
+  "th19 esports|": "2026-12-31T20:00:28Z",
   "th19 scrim|": "2026-12-31T17:15:23Z",
-  "th19 war|completed": "2026-12-31T17:00:45Z",
-  "th19|completed": "2026-12-31T17:00:45Z",
-  "th19|live": "2026-12-31T17:00:45Z"
+  "th19 war|completed": "2026-12-31T20:00:28Z",
+  "th19|completed": "2026-12-31T20:00:28Z",
+  "th19|live": "2026-12-31T20:00:28Z"
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 2009
+  "used": 2410
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -81,6 +81,12 @@
    "🔴 UNLIMITED BASE VISIT LIVE! 🏰 Best TH19 & TH18 Bases | Clash of Clans @ClashApprenticeOP",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "1z2VXObbGHQ": [
+   "2026-12-31",
+   "🔴 Clash of Clans LIVE – New Year 2027 Special! | TH19 Legend Push & Base Visits",
+   "Ranaji Gaming",
+   "escluso da 'base visits'"
   ],
   "2-BcFeMIWqU": [
    "2026-12-27",
@@ -622,6 +628,12 @@
    "FAY",
    "escluso da 'ranked'"
   ],
+  "hIxHRMrGlsM": [
+   "2026-12-31",
+   "Mega Giveaway Night, Countdown to 2027 with TH19 Grind!",
+   "Praby ",
+   "nessuna parola esports nel titolo"
+  ],
   "hY-UuEz6l7o": [
    "2026-12-24",
    "Partidos De All Right | TH19",
@@ -681,6 +693,12 @@
    "🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans",
    "Salz Gaming",
    "non è TH19 / Clash of Clans"
+  ],
+  "nDtUwOQpKUY": [
+   "2026-12-31",
+   "TH19 Legend 2 Full Set Live Clash of Clans",
+   "TheyComing",
+   "nessuna parola esports nel titolo"
   ],
   "oOl5ccMPbjw": [
    "2026-12-28",
@@ -1042,6 +1060,10 @@
    "skip",
    "2026-12-05",
    2
+  ],
+  "1z2VXObbGHQ": [
+   "skip",
+   "2026-12-31"
   ],
   "2-4RDLwmnEI": [
    "posted",
@@ -2197,6 +2219,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "DZocYBCsejw": [
+   "short",
+   "2026-12-31"
   ],
   "DdcJBa8GO9k": [
    "posted",
@@ -3384,6 +3410,10 @@
   "Ptr22wnsLWM": [
    "short",
    "2026-11-24"
+  ],
+  "PzNqSYasQAE": [
+   "short",
+   "2026-12-31"
   ],
   "Q2-IaIZMiPY": [
    "old",
@@ -5312,6 +5342,10 @@
    "2026-12-10",
    2
   ],
+  "hIxHRMrGlsM": [
+   "skip",
+   "2026-12-31"
+  ],
   "hJb1_jGOvn0": [
    "skip",
    "2026-12-13",
@@ -5871,6 +5905,10 @@
   "nDREBIL_5us": [
    "posted",
    "2026-11-24"
+  ],
+  "nDtUwOQpKUY": [
+   "skip",
+   "2026-12-31"
   ],
   "nTsnkpu1ajo": [
    "skip",

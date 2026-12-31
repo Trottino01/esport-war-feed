@@ -21,10 +21,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [🔴LIVE: (E-SPORT) 👉Salz Gaming vs CAMBODIA🔥👉Salz Gaming vs Cam E-sports l Clash of clans](https://youtu.be/oSHcvcjM3eU) | Salz Gaming | non è TH19 / Clash of Clans |
 | 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (49)
+## Esclusi da una parola di exclude_in_title (50)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 31/12 | [🔴 Clash of Clans LIVE – New Year 2027 Special! / TH19 Legend Push & Base Visits](https://youtu.be/1z2VXObbGHQ) | Ranaji Gaming | escluso da 'base visits' |
 | 31/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/_HSKWx_Z_L0) | HSN COC | escluso da 'legend league' |
 | 31/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadores Chemo y DamadeGuerra / Clash of Clans](https://youtu.be/UFcy3dzWxvw) | shioN WU CoC | escluso da 'mini torneo' |
 | 31/12 | [🔥 3 GIVEAWAY IN ONE STREAM 🎁 / TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/5dEK74A1dGk) | Hydra ziya Gaming | escluso da 'koth' |
@@ -75,7 +76,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/xlranjFF1MI) | HSN COC | escluso da 'legend league' |
 | 24/12 | [TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆/ IGN MoRtaL Coc #clashofclans #supercell](https://youtu.be/c8zRDSVg3zQ) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (57)
+## Nessuna parola esports nel titolo (59)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -83,6 +84,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 31/12 | [🔴LIVE: Chốt sổ 2026 - VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/AUOvgGDUh54) | Quang Hiển IDOL | nessuna parola esports nel titolo |
 | 31/12 | [🔴LIVE+GIVEAWAY GOLD PASS - TOURNAMENT COC GLOBAL - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/7psBe2vujMM) | Geka 25 | nessuna parola esports nel titolo |
 | 31/12 | [🔴BASE REVIEWS LEGEND 2 TH19 ATTACKS LIVE FUN CHIT CHAT COC Live](https://youtu.be/Gv3MSRhcIls) | Ranaji Gaming | nessuna parola esports nel titolo |
+| 31/12 | [TH19 Legend 2 Full Set Live Clash of Clans](https://youtu.be/nDtUwOQpKUY) | TheyComing | nessuna parola esports nel titolo |
+| 31/12 | [Mega Giveaway Night, Countdown to 2027 with TH19 Grind!](https://youtu.be/hIxHRMrGlsM) | Praby | nessuna parola esports nel titolo |
 | 31/12 | [HAPPY NEW YEAR CLASHERS⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/upjTuJFXkiE) | Clash with kakashi | nessuna parola esports nel titolo |
 | 31/12 | [COMMENT C'EST POSSIBLE DE PERF AUSSI VITE EN HDV19 ?!](https://youtu.be/3_A1tqW5e6E) | LEX - COC | nessuna parola esports nel titolo |
 | 31/12 | [#152 / WALLS FINALE: 150 Walls to Level 20?! + LAST GIVEAWAY 🎁 / TH19 / !giveaway #supercellcreator](https://youtu.be/Oh-vGVdieBc) | Spekkie | nessuna parola esports nel titolo |
