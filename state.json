@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 1506
+  "used": 1507
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -141,6 +141,12 @@
    "🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE | Clash of Clans Tamil",
    "Tamil Clash Legends",
    "escluso da 'legend league'"
+  ],
+  "5E9HCai8V04": [
+   "2027-01-01",
+   "🎁 LAS MEJORES BASES GRATIS con las NUEVAS DEFENSAS TEMPORALES para CWL y RANKED",
+   "Style_coc",
+   "escluso da 'ranked'"
   ],
   "5dEK74A1dGk": [
    "2026-12-31",
@@ -1311,6 +1317,10 @@
    "skip",
    "2026-12-27",
    2
+  ],
+  "5E9HCai8V04": [
+   "skip",
+   "2027-01-01"
   ],
   "5EFIrJL_G58": [
    "skip",

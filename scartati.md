@@ -21,11 +21,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (45)
+## Esclusi da una parola di exclude_in_title (46)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 01/01 | [🔥 5 GIVEAWAY IN ONE STREAM 🎁 / TH15 TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/XnMIlWoX8sc) | Hydra ziya Gaming | escluso da 'koth' |
+| 01/01 | [🎁 LAS MEJORES BASES GRATIS con las NUEVAS DEFENSAS TEMPORALES para CWL y RANKED](https://youtu.be/5E9HCai8V04) | Style_coc | escluso da 'ranked' |
 | 01/01 | [NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN](https://youtu.be/RuUruylDVH8) | FAY | escluso da 'ranked' |
 | 31/12 | [🔴 Clash of Clans LIVE – New Year 2027 Special! / TH19 Legend Push & Base Visits](https://youtu.be/1z2VXObbGHQ) | Ranaji Gaming | escluso da 'base visits' |
 | 31/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/_HSKWx_Z_L0) | HSN COC | escluso da 'legend league' |
