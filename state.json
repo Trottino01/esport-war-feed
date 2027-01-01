@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 1507
+  "used": 1508
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -645,6 +645,12 @@
    "🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans",
    "Salz Gaming",
    "non è TH19 / Clash of Clans"
+  ],
+  "n3TFU26G904": [
+   "2027-01-01",
+   "LEGEND HITS LIVE🛑// #Kakashi #Clashofclans #Coc",
+   "Clash with kakashi",
+   "nessuna parola esports nel titolo"
   ],
   "nDtUwOQpKUY": [
    "2026-12-31",
@@ -5906,6 +5912,10 @@
    "skip",
    "2026-12-19",
    2
+  ],
+  "n3TFU26G904": [
+   "skip",
+   "2027-01-01"
   ],
   "n5IfUAftGRA": [
    "posted",
