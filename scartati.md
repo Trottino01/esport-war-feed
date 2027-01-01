@@ -74,7 +74,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 25/12 | [🔴 CoC Live / Day 111: TH17 vs TH18 & TH19 Trophy Push! 🏆 All Base Visit (Drop Player Tag) 🏰](https://youtu.be/9U6EqgpZv5E) | CoC Gaming Anil | escluso da 'trophy push' |
 | 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (56)
+## Nessuna parola esports nel titolo (57)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -83,6 +83,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 01/01 | [Rank Attack TH17 - TH19](https://youtu.be/oXxcYmu5ODs) | Aco Vio | nessuna parola esports nel titolo |
 | 01/01 | [LIVE / TH19 New Year's Challenge - Clash of Clans](https://youtu.be/1EBwCg9rfKs) | TWOTY | nessuna parola esports nel titolo |
 | 01/01 | [LEGEND HITS LIVE🛑// #Kakashi #Clashofclans #Coc](https://youtu.be/n3TFU26G904) | Clash with kakashi | nessuna parola esports nel titolo |
+| 01/01 | [LEGEND HITS LIVE🛑// #Kakashi #Clashofclans #Coc](https://youtu.be/dUjBVMGl8jc) | Clash with kakashi | nessuna parola esports nel titolo |
 | 01/01 | [Clash of Clans from TH1 to TH19 but I'll have unlimited gems💎🔥](https://youtu.be/GPrlLq5kXeI) | YoungerLahan | nessuna parola esports nel titolo |
 | 31/12 | [🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO](https://youtu.be/RWX2T0Qp15E) | Style_coc | nessuna parola esports nel titolo |
 | 31/12 | [🔴YILBAŞI ÖZEL ! TH19 TURNUVA İLE YENİ YILA BERABER GİRİYORUZ - 10 ADET BİLET - 2027 - Clash of Clans](https://youtu.be/rZ2ygQJRx7s) | CBA Game | nessuna parola esports nel titolo |
