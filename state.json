@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-01T01:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2026-12-31T23:00:46Z",
+  "th19 esports|": "2027-01-01T02:00:23Z",
   "th19 scrim|": "2026-12-31T23:15:26Z",
-  "th19 war|completed": "2026-12-31T23:00:46Z",
-  "th19|completed": "2026-12-31T23:00:46Z",
-  "th19|live": "2026-12-31T23:00:46Z"
+  "th19 war|completed": "2027-01-01T02:00:23Z",
+  "th19|completed": "2027-01-01T02:00:23Z",
+  "th19|live": "2027-01-01T02:00:23Z"
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 3012
+  "used": 3413
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -166,6 +166,12 @@
    "Geka 25",
    "nessuna parola esports nel titolo"
   ],
+  "7vq8aNMinps": [
+   "2027-01-01",
+   "CHELLENGE MODE ESPORT TH 17! TH 19!  LEGENDARY AXE #30",
+   "EdwardGemoy",
+   "nel titolo c'è TH17 e TH19"
+  ],
   "8NfNa_zhw5M": [
    "2026-12-30",
    "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
@@ -183,6 +189,12 @@
    "🔴 CoC Live | Best TH17 Attack Strategy All Base Visit  DAY 111: 🎯",
    "CoC Gaming Anil",
    "escluso da 'base visit'"
+  ],
+  "9BLOUZSwRME": [
+   "2027-01-01",
+   "Torneo TH19 | Feliz Fin De 2026",
+   "Lipe Clash Of Clans",
+   "nessuna parola esports nel titolo"
   ],
   "9U6EqgpZv5E": [
    "2026-12-25",
@@ -603,6 +615,12 @@
    "🔴LIVE: ប្រកួត Salz Gaming vs CBD 837 l Clash of clans",
    "Salz Gaming",
    "solo 'vs' nel titolo e nessun TH19 scritto"
+  ],
+  "oXxcYmu5ODs": [
+   "2027-01-01",
+   "Rank Attack TH17 - TH19",
+   "Aco Vio",
+   "nessuna parola esports nel titolo"
   ],
   "odK8zhM8l5M": [
    "2026-12-27",
@@ -1481,6 +1499,10 @@
    "2026-12-31",
    2
   ],
+  "7vq8aNMinps": [
+   "skip",
+   "2027-01-01"
+  ],
   "848cA9XIyKA": [
    "skip",
    "2026-12-20",
@@ -1639,6 +1661,10 @@
   "98nP__SYcTk": [
    "short",
    "2026-11-26"
+  ],
+  "9BLOUZSwRME": [
+   "skip",
+   "2027-01-01"
   ],
   "9F9aENHmm5c": [
    "skip",
@@ -5903,6 +5929,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "oXxcYmu5ODs": [
+   "skip",
+   "2027-01-01"
   ],
   "oZ6dNNtculs": [
    "skip",
