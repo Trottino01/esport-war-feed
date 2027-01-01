@@ -2,7 +2,7 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (14)
+## Parole esports nel titolo, ma scartati per altro (12)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -18,10 +18,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
-| 24/12 | [🔴LIVE: (E-SPORT) 👉Salz Gaming vs CAMBODIA🔥👉Salz Gaming vs Cam E-sports l Clash of clans](https://youtu.be/oSHcvcjM3eU) | Salz Gaming | non è TH19 / Clash of Clans |
-| 24/12 | [Coc war Attatck th 19 vs 19 🔥🔥🔥🔥💪🫡#live please like and sub , i👏👏👏](https://youtu.be/OIclz9DfO9s) | fun facts (kivi)gaming | war 19v19, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (50)
+## Esclusi da una parola di exclude_in_title (43)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -68,15 +66,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 25/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/eFGX1ttRS2k) | Tamil Clash Legends | escluso da 'legend league' |
 | 25/12 | [🔴 CoC Live / Day 111: TH17 vs TH18 & TH19 Trophy Push! 🏆 All Base Visit (Drop Player Tag) 🏰](https://youtu.be/9U6EqgpZv5E) | CoC Gaming Anil | escluso da 'trophy push' |
 | 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
-| 24/12 | [🔴TH19 KOTH LIVE / Massive Giveaway / Base Visiting / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/CQva0FBtdFA) | TechnoTitan Gaming | escluso da 'koth' |
-| 24/12 | [🔴Merry Christmas🥳Base Visiting & TH19 Live Pushing - Clash Of Clans!](https://youtu.be/Gvzl0DKXylA) | INVINCIBLES COC | escluso da 'base visiting' |
-| 24/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/dc4tY2ndpHc) | Tamil Clash Legends | escluso da 'legend league' |
-| 24/12 | [🔴 DAY 261 COC LIVE / Ranked Attack ⚔️ TH19 Legend 2 Hits + New Event 🏆 / Full Base Visits](https://youtu.be/BBaQI6doF18) | Choton Mukherje | escluso da 'ranked' |
-| 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/kLmnfsu0zYo) | HSN COC | escluso da 'legend league' |
-| 24/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/xlranjFF1MI) | HSN COC | escluso da 'legend league' |
-| 24/12 | [TH17 & TH19 KOTH NIGHT 🔥 LEGENDARY HERO SKIN PRIZE 🪎🏆/ IGN MoRtaL Coc #clashofclans #supercell](https://youtu.be/c8zRDSVg3zQ) | IGN MoRtaL Coc | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (60)
+## Nessuna parola esports nel titolo (50)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -130,13 +121,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 25/12 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/pl8QVw_-Usk) | Geka 25 | nessuna parola esports nel titolo |
 | 25/12 | [This 80,000 HP Spam Army Is RIDICULOUS at TH19!](https://youtu.be/Z4QXvqXBrf8) | Aky16 Gaming | nessuna parola esports nel titolo |
 | 25/12 | [#2 RC Charge Lalo / LG1 #coc #clashofclans #th19 #lalo #royalchampion](https://youtu.be/GOqljPzurvw) | TuanVu Clash | nessuna parola esports nel titolo |
-| 24/12 | [🔥 EL ATAQUE FAVORITO de los CHINOS que ESTÁ DOMINANDO el META](https://youtu.be/VcC-vc1lHS4) | Style_coc | nessuna parola esports nel titolo |
-| 24/12 | [🏰 TH0 to TH19 Journey Start! Day-15 Mudikka Mudiyuma?! 😈@sathyaverze / COC Tamil LIVE](https://youtu.be/5LSTIfIKZss) | Anime SuperStar | nessuna parola esports nel titolo |
-| 24/12 | [【クラクラ】使用率激減のドラドライダーで驚異の全壊率!?この編成まだまだ強かった🐲Hydra Is BACK?! Insane 3-Star Rate #clashofclans](https://youtu.be/k3sxDSs6q2s) | PLACEBO CoC | nessuna parola esports nel titolo |
-| 24/12 | [TH19 LIVE 🔥 / New Town Hall Attack & War Strategy / Clash of Clans LIVE](https://youtu.be/Kvxme4vhx4U) | Eagle | nessuna parola esports nel titolo |
-| 24/12 | [Rank Attack TH19 - ADA GIVEAWAY](https://youtu.be/XyxQFjvot7c) | Aco Vio | nessuna parola esports nel titolo |
-| 24/12 | [Rank Attack TH18-19](https://youtu.be/QDY7cn_WXXE) | Aco Vio | nessuna parola esports nel titolo |
-| 24/12 | [Partidos De All Right / TH19](https://youtu.be/hY-UuEz6l7o) | Lipe Clash Of Clans | nessuna parola esports nel titolo |
-| 24/12 | [NEW TRICK IS UNSTOPPABLE! Best TH19 Strongest Attack Strategy I Clash of Clans](https://youtu.be/J1Gy8TJSHTE) | CLASH SILU | nessuna parola esports nel titolo |
-| 24/12 | [King Kẹp Rìu Bão Tuyết Mở Base Làm Trùm TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/_-CLZJfDPKM) | Akari Gaming | nessuna parola esports nel titolo |
-| 24/12 | [FW WITH SUBSCRIBERS🛑// #kakashi #Clashofclans #coc](https://youtu.be/9SBAFCBdeMg) | Clash with kakashi | nessuna parola esports nel titolo |
