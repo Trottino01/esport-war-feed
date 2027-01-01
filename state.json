@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-01T13:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-01T14:00:23Z",
+  "th19 esports|": "2027-01-01T17:00:22Z",
   "th19 scrim|": "2027-01-01T14:15:23Z",
-  "th19 war|completed": "2027-01-01T14:00:23Z",
-  "th19|completed": "2027-01-01T14:00:23Z",
-  "th19|live": "2027-01-01T14:00:23Z"
+  "th19 war|completed": "2027-01-01T17:00:22Z",
+  "th19|completed": "2027-01-01T17:00:22Z",
+  "th19|live": "2027-01-01T17:00:22Z"
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 1508
+  "used": 1909
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -448,6 +448,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "RqqhN6T0L8g": [
+   "2027-01-01",
+   "ROAD TO Legend 1! 🔥 TH19 Base Visit & Chit-Chat | Clash of Clans Live | Play with Shubham",
+   "Shubham",
+   "escluso da 'base visit'"
+  ],
   "RuUruylDVH8": [
    "2027-01-01",
    "NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN ",
@@ -488,6 +494,12 @@
    "2027-01-01",
    "🔥 5 GIVEAWAY IN ONE STREAM 🎁 | TH15 TH16 & TH19 KOTH 🏆 | GOLD PASS + SPIN WHEEL | HYDRA ZIYA LIVE",
    "Hydra ziya Gaming ",
+   "escluso da 'koth'"
+  ],
+  "Y8chTPIJuTw": [
+   "2027-01-01",
+   "TH19 KOTH 🔥 PRIZE DOOMDED SCENERY || HAPPY NEW YEAR",
+   " SHRI GAMING ",
    "escluso da 'koth'"
   ],
   "YIkxEfL4R6w": [
@@ -2287,6 +2299,10 @@
    "short",
    "2026-12-30"
   ],
+  "EOLQG86YKBg": [
+   "short",
+   "2027-01-01"
+  ],
   "EQ8zrfFyqN0": [
    "skip",
    "2026-12-18",
@@ -3591,6 +3607,10 @@
    "posted",
    "2026-12-02"
   ],
+  "RqqhN6T0L8g": [
+   "skip",
+   "2027-01-01"
+  ],
   "RuUruylDVH8": [
    "skip",
    "2027-01-01"
@@ -4226,6 +4246,10 @@
   "Y55_prmWTQs": [
    "short",
    "2026-11-24"
+  ],
+  "Y8chTPIJuTw": [
+   "skip",
+   "2027-01-01"
   ],
   "YIkxEfL4R6w": [
    "skip",
@@ -6115,6 +6139,10 @@
   "pAgnQ_gbG2U": [
    "short",
    "2026-12-24"
+  ],
+  "pBbE-IWCehw": [
+   "short",
+   "2027-01-01"
   ],
   "pEiDnfQFyrY": [
    "skip",
