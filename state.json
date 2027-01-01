@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-01T19:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-01T20:00:23Z",
+  "th19 esports|": "2027-01-01T23:00:24Z",
   "th19 scrim|": "2027-01-01T20:15:25Z",
-  "th19 war|completed": "2027-01-01T20:00:23Z",
-  "th19|completed": "2027-01-01T20:00:23Z",
-  "th19|live": "2027-01-01T20:00:23Z"
+  "th19 war|completed": "2027-01-01T23:00:24Z",
+  "th19|completed": "2027-01-01T23:00:24Z",
+  "th19|live": "2027-01-01T23:00:24Z"
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 2512
+  "used": 2913
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -128,6 +128,12 @@
    "2026-12-31",
    "COMMENT C'EST POSSIBLE DE PERF AUSSI VITE EN HDV19 ?!",
    "LEX - COC",
+   "nessuna parola esports nel titolo"
+  ],
+  "4IeRj_J_2rE": [
+   "2027-01-01",
+   "🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
    "nessuna parola esports nel titolo"
   ],
   "4KkwETCmwgE": [
@@ -537,6 +543,12 @@
    "🔴 CoC Live | Day 112: TH17 vs TH18 & TH19 Attacks! All Base & Clan Visit ⚔️🏰",
    "CoC Gaming Anil",
    "escluso da 'vs th18'"
+  ],
+  "_7oryyqAn2Q": [
+   "2027-01-01",
+   "TH19 Walls Maxed Out… Now TH17?! | 1st Clash of Clans LIVE",
+   "AA YO BOY",
+   "nessuna parola esports nel titolo"
   ],
   "_HSKWx_Z_L0": [
    "2026-12-31",
@@ -1252,6 +1264,10 @@
   "4EurV4B8cbI": [
    "posted",
    "2026-12-02"
+  ],
+  "4IeRj_J_2rE": [
+   "skip",
+   "2027-01-01"
   ],
   "4KkwETCmwgE": [
    "skip",
@@ -4464,6 +4480,10 @@
   "_7L43KQo03g": [
    "short",
    "2026-11-24"
+  ],
+  "_7oryyqAn2Q": [
+   "skip",
+   "2027-01-01"
   ],
   "_9I6JwXHffs": [
    "short",
