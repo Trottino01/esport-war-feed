@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-01T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-01T05:00:38Z",
+  "th19 esports|": "2027-01-01T08:00:24Z",
   "th19 scrim|": "2027-01-01T05:15:23Z",
-  "th19 war|completed": "2027-01-01T05:00:38Z",
-  "th19|completed": "2027-01-01T05:00:38Z",
-  "th19|live": "2027-01-01T05:00:38Z"
+  "th19 war|completed": "2027-01-01T08:00:24Z",
+  "th19|completed": "2027-01-01T08:00:24Z",
+  "th19|live": "2027-01-01T08:00:24Z"
  },
  "quota": {
-  "day": "2026-12-31",
-  "used": 4015
+  "day": "2027-01-01",
+  "used": 401
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -453,6 +453,12 @@
    "🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
    "nessuna parola esports nel titolo"
+  ],
+  "XnMIlWoX8sc": [
+   "2027-01-01",
+   "🔥 5 GIVEAWAY IN ONE STREAM 🎁 | TH15 TH16 & TH19 KOTH 🏆 | GOLD PASS + SPIN WHEEL | HYDRA ZIYA LIVE",
+   "Hydra ziya Gaming ",
+   "escluso da 'koth'"
   ],
   "YIkxEfL4R6w": [
    "2026-12-29",
@@ -4113,6 +4119,10 @@
    "2026-12-02",
    2
   ],
+  "XnMIlWoX8sc": [
+   "skip",
+   "2027-01-01"
+  ],
   "XpR3oAglujg": [
    "skip",
    "2026-12-02",
@@ -5730,6 +5740,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "mIGvmRpiEjw": [
+   "posted",
+   "2027-01-01"
   ],
   "mMQ_z9ByF48": [
    "skip",

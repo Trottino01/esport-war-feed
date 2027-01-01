@@ -21,10 +21,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (43)
+## Esclusi da una parola di exclude_in_title (44)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 01/01 | [🔥 5 GIVEAWAY IN ONE STREAM 🎁 / TH15 TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/XnMIlWoX8sc) | Hydra ziya Gaming | escluso da 'koth' |
 | 31/12 | [🔴 Clash of Clans LIVE – New Year 2027 Special! / TH19 Legend Push & Base Visits](https://youtu.be/1z2VXObbGHQ) | Ranaji Gaming | escluso da 'base visits' |
 | 31/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/_HSKWx_Z_L0) | HSN COC | escluso da 'legend league' |
 | 31/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadores Chemo y DamadeGuerra / Clash of Clans](https://youtu.be/UFcy3dzWxvw) | shioN WU CoC | escluso da 'mini torneo' |
