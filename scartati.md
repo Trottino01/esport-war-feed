@@ -71,10 +71,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 25/12 | [🔴 CoC Live / Day 111: TH17 vs TH18 & TH19 Trophy Push! 🏆 All Base Visit (Drop Player Tag) 🏰](https://youtu.be/9U6EqgpZv5E) | CoC Gaming Anil | escluso da 'trophy push' |
 | 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (54)
+## Nessuna parola esports nel titolo (55)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 01/01 | [🔴LIVE: Clash of Clans Chill Game play l Clash of clans](https://youtu.be/1U-nh8sIFmQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 01/01 | [Torneo TH19 / Feliz Fin De 2026](https://youtu.be/9BLOUZSwRME) | Lipe Clash Of Clans | nessuna parola esports nel titolo |
 | 01/01 | [Rank Attack TH17 - TH19](https://youtu.be/oXxcYmu5ODs) | Aco Vio | nessuna parola esports nel titolo |
 | 01/01 | [LIVE / TH19 New Year's Challenge - Clash of Clans](https://youtu.be/1EBwCg9rfKs) | TWOTY | nessuna parola esports nel titolo |
