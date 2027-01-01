@@ -21,11 +21,12 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (44)
+## Esclusi da una parola di exclude_in_title (45)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 01/01 | [🔥 5 GIVEAWAY IN ONE STREAM 🎁 / TH15 TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/XnMIlWoX8sc) | Hydra ziya Gaming | escluso da 'koth' |
+| 01/01 | [NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN](https://youtu.be/RuUruylDVH8) | FAY | escluso da 'ranked' |
 | 31/12 | [🔴 Clash of Clans LIVE – New Year 2027 Special! / TH19 Legend Push & Base Visits](https://youtu.be/1z2VXObbGHQ) | Ranaji Gaming | escluso da 'base visits' |
 | 31/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/_HSKWx_Z_L0) | HSN COC | escluso da 'legend league' |
 | 31/12 | [🔥$50 Dólares Mini Torneo Th19, Patrocinadores Chemo y DamadeGuerra / Clash of Clans](https://youtu.be/UFcy3dzWxvw) | shioN WU CoC | escluso da 'mini torneo' |
@@ -70,12 +71,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 25/12 | [🔴 CoC Live / Day 111: TH17 vs TH18 & TH19 Trophy Push! 🏆 All Base Visit (Drop Player Tag) 🏰](https://youtu.be/9U6EqgpZv5E) | CoC Gaming Anil | escluso da 'trophy push' |
 | 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (52)
+## Nessuna parola esports nel titolo (54)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 01/01 | [Torneo TH19 / Feliz Fin De 2026](https://youtu.be/9BLOUZSwRME) | Lipe Clash Of Clans | nessuna parola esports nel titolo |
 | 01/01 | [Rank Attack TH17 - TH19](https://youtu.be/oXxcYmu5ODs) | Aco Vio | nessuna parola esports nel titolo |
+| 01/01 | [LIVE / TH19 New Year's Challenge - Clash of Clans](https://youtu.be/1EBwCg9rfKs) | TWOTY | nessuna parola esports nel titolo |
+| 01/01 | [Clash of Clans from TH1 to TH19 but I'll have unlimited gems💎🔥](https://youtu.be/GPrlLq5kXeI) | YoungerLahan | nessuna parola esports nel titolo |
 | 31/12 | [🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO](https://youtu.be/RWX2T0Qp15E) | Style_coc | nessuna parola esports nel titolo |
 | 31/12 | [🔴YILBAŞI ÖZEL ! TH19 TURNUVA İLE YENİ YILA BERABER GİRİYORUZ - 10 ADET BİLET - 2027 - Clash of Clans](https://youtu.be/rZ2ygQJRx7s) | CBA Game | nessuna parola esports nel titolo |
 | 31/12 | [🔴LIVE: Chốt sổ 2026 - VIETKING LEGEND Đại Chiến TH19 War - Clash of Clans](https://youtu.be/AUOvgGDUh54) | Quang Hiển IDOL | nessuna parola esports nel titolo |

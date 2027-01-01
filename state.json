@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-01T13:00:27Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-01T11:00:23Z",
+  "th19 esports|": "2027-01-01T14:00:23Z",
   "th19 scrim|": "2027-01-01T11:15:22Z",
-  "th19 war|completed": "2027-01-01T11:00:23Z",
-  "th19|completed": "2027-01-01T11:00:23Z",
-  "th19|live": "2027-01-01T11:00:23Z"
+  "th19 war|completed": "2027-01-01T14:00:23Z",
+  "th19|completed": "2027-01-01T14:00:23Z",
+  "th19|live": "2027-01-01T14:00:23Z"
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 1004
+  "used": 1405
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -81,6 +81,12 @@
    "🔴 UNLIMITED BASE VISIT LIVE! 🏰 Best TH19 & TH18 Bases | Clash of Clans @ClashApprenticeOP",
    "Clash Apprentice OP",
    "escluso da 'base visit'"
+  ],
+  "1EBwCg9rfKs": [
+   "2027-01-01",
+   "LIVE | TH19 New Year's Challenge - Clash of Clans",
+   "TWOTY",
+   "nessuna parola esports nel titolo"
   ],
   "1z2VXObbGHQ": [
    "2026-12-31",
@@ -256,6 +262,12 @@
    "TuanVu Clash",
    "nessuna parola esports nel titolo"
   ],
+  "GPrlLq5kXeI": [
+   "2027-01-01",
+   "Clash of Clans from TH1 to TH19 but I'll have unlimited gems💎🔥",
+   "YoungerLahan",
+   "nessuna parola esports nel titolo"
+  ],
   "GlHQsxlS9kU": [
    "2026-12-28",
    "🔴 LIVE: TH19 TOURNAMENT PRACTICE! ⚔️ Mastering New TH19 Attacks | Clash of Clans",
@@ -423,6 +435,12 @@
    "🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO",
    "Style_coc",
    "nessuna parola esports nel titolo"
+  ],
+  "RuUruylDVH8": [
+   "2027-01-01",
+   "NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN ",
+   "FAY",
+   "escluso da 'ranked'"
   ],
   "T4c23SI7BqA": [
    "2026-12-26",
@@ -897,6 +915,10 @@
    "short",
    "2026-12-02"
   ],
+  "1EBwCg9rfKs": [
+   "skip",
+   "2027-01-01"
+  ],
   "1EQ27aywxSU": [
    "skip",
    "2026-12-16",
@@ -1054,6 +1076,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "2sJA6fn8ujs": [
+   "short",
+   "2027-01-01"
   ],
   "2tEoIrKcPjA": [
    "skip",
@@ -2424,6 +2450,10 @@
    "2026-12-25",
    2
   ],
+  "GPrlLq5kXeI": [
+   "skip",
+   "2027-01-01"
+  ],
   "GPtorGIO-a8": [
    "skip",
    "2026-12-02",
@@ -3535,6 +3565,10 @@
    "posted",
    "2026-12-02"
   ],
+  "RuUruylDVH8": [
+   "skip",
+   "2027-01-01"
+  ],
   "Rv2OzA58iRQ": [
    "posted",
    "2026-12-23"
@@ -4136,6 +4170,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "Xq8hx83CtxQ": [
+   "short",
+   "2027-01-01"
   ],
   "Xqd4a1XnvYY": [
    "short",
@@ -5901,6 +5939,10 @@
   "ngi_Zirzokw": [
    "posted",
    "2026-12-04"
+  ],
+  "nhiRA1igggQ": [
+   "short",
+   "2027-01-01"
   ],
   "nnn5rEpIDso": [
    "skip",
