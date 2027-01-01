@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-01T01:00:28Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-01T02:00:23Z",
+  "th19 esports|": "2027-01-01T05:00:38Z",
   "th19 scrim|": "2027-01-01T02:15:23Z",
-  "th19 war|completed": "2027-01-01T02:00:23Z",
-  "th19|completed": "2027-01-01T02:00:23Z",
-  "th19|live": "2027-01-01T02:00:23Z"
+  "th19 war|completed": "2027-01-01T05:00:38Z",
+  "th19|completed": "2027-01-01T05:00:38Z",
+  "th19|live": "2027-01-01T05:00:38Z"
  },
  "quota": {
   "day": "2026-12-31",
-  "used": 3513
+  "used": 3914
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -237,6 +237,12 @@
    "🔴LIVE: ប្រកួត Salz Gaming vs SYG E-Sport l Clash of clans",
    "Salz Gaming",
    "non è TH19 / Clash of Clans"
+  ],
+  "Eg9arB4AUU8": [
+   "2027-01-01",
+   "🔥 TH19 1 VS 1 TMT LIVE 🏆 | PRIZE : CHESS SCENERY + BOAT COPTER 🎁 | HAPPY NEW YEAR 2027 🧨 | தமிழ்",
+   "TAMIZHAN YT - COC",
+   "war 1v1, non 5v5"
   ],
   "GEu2J-7QHSw": [
    "2026-12-27",
@@ -2231,6 +2237,10 @@
    "2026-12-02",
    2
   ],
+  "Eg9arB4AUU8": [
+   "skip",
+   "2027-01-01"
+  ],
   "EhF2AhZOPII": [
    "skip",
    "2026-12-04",
@@ -3490,6 +3500,10 @@
   "ResPoJexsak": [
    "short",
    "2026-12-02"
+  ],
+  "Rk7N-oN9VGI": [
+   "short",
+   "2027-01-01"
   ],
   "RkI8YwQyZDs": [
    "skip",

@@ -2,10 +2,11 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (13)
+## Parole esports nel titolo, ma scartati per altro (14)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 01/01 | [🔥 TH19 1 VS 1 TMT LIVE 🏆 / PRIZE : CHESS SCENERY + BOAT COPTER 🎁 / HAPPY NEW YEAR 2027 🧨 / தமிழ்](https://youtu.be/Eg9arB4AUU8) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 01/01 | [CHELLENGE MODE ESPORT TH 17! TH 19! LEGENDARY AXE #30](https://youtu.be/7vq8aNMinps) | EdwardGemoy | nel titolo c'è TH17 e TH19 |
 | 31/12 | [🔴LIVE: ប្រកួត Takeo vs Prey Veng l Clash of clans](https://youtu.be/zb_3QbBx3cM) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
 | 30/12 | [🔴LIVE: ប្រកួត Salz Gaming vs CAMBODIA 837 l Clash of clans](https://youtu.be/P_WJiB06pDM) | Salz Gaming | solo 'vs' nel titolo e nessun TH19 scritto |
