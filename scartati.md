@@ -78,7 +78,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 111: 🎯](https://youtu.be/94WG1knP7KA) | CoC Gaming Anil | escluso da 'base visit' |
 | 26/12 | [🎄 Christmas Special LIVE / TH19 KOTH & Base Visits / Clash of Clans 🔴](https://youtu.be/P8XL39oS_ro) | SHRI GAMING | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (58)
+## Nessuna parola esports nel titolo (59)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -86,6 +86,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/01 | [🔴LIVE - JSWFY, REAPER CREW, AND NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/SemuUToLx3Y) | Geka 25 | nessuna parola esports nel titolo |
 | 02/01 | [TH19 attack practice 😎 🎯 Clash of Clans Live #clashofclans](https://youtu.be/1qN8R3ivRWE) | 2wins_vibe | nessuna parola esports nel titolo |
 | 02/01 | [Qc Hyrid Đang Trở Lại Từng Ngày TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/4yYOKrnrloY) | Akari Gaming | nessuna parola esports nel titolo |
+| 02/01 | [DAY 1 BWC CWL @sumit007yt / Kakashi #Clashofclans #Coc](https://youtu.be/9D56kC8708E) | Clash with kakashi | nessuna parola esports nel titolo |
 | 02/01 | [#1 / OPERATION MAX 'EM ALL: every village to TH19 🚀 / 1st stream of 2027 !discord #supercellcreator](https://youtu.be/NPVtxzXe6xw) | Spekkie | nessuna parola esports nel titolo |
 | 01/01 | [🔴LIVE: Clash of Clans Chill Game play l Clash of clans](https://youtu.be/1U-nh8sIFmQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 01/01 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/4IeRj_J_2rE) | Geka 25 | nessuna parola esports nel titolo |
