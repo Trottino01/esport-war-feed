@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-26",
- "last_recheck": "2027-01-02T13:00:23Z",
+ "last_recheck": "2027-01-02T19:00:24Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2027-01-02T16:56:40Z",
@@ -68,7 +68,7 @@
  "quota": {
   "day": "2027-01-02",
   "searches": 20,
-  "used": 2007,
+  "used": 2008,
   "version": 2
  },
  "rejected": {
@@ -182,9 +182,9 @@
   ],
   "6uoH9U1PGy8": [
    "2027-01-02",
-   "Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks | Clash of Clans | Play with Shubham",
+   "LIVE CWL Attacks with My Clan! ⚔️ TH19 Clan War League | Clash of Clans | Play with Shubham",
    "Shubham",
-   "escluso da 'base visits'"
+   "nessuna parola esports nel titolo"
   ],
   "76fthvyKXew": [
    "2026-12-28",
@@ -506,9 +506,9 @@
   ],
   "WSZ3LaDpPmw": [
    "2027-01-02",
-   "TH19 Legend Attacks & Base Visits❤ | Official Stream | Clash of Clans Live",
+   "Clash to the Finish-Countdown!❤ | Official Stream | Clash Royale #ClashRoyale #ClashToTheFinish",
    "INDIAN CLASHER",
-   "escluso da 'base visits'"
+   "escluso da 'clash royale'"
   ],
   "Wh-r9ZTehhk": [
    "2026-12-30",
@@ -1370,7 +1370,8 @@
   ],
   "4yYOKrnrloY": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "51q-1Z7aljw": [
    "posted",
@@ -1573,7 +1574,8 @@
   ],
   "6uoH9U1PGy8": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "6yiDzgO7mxw": [
    "skip",
@@ -1823,7 +1825,8 @@
   ],
   "9D56kC8708E": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "9F9aENHmm5c": [
    "skip",
@@ -1991,7 +1994,7 @@
   "AnWNsOApik4": [
    "skip",
    "2027-01-02",
-   1
+   2
   ],
   "AqTXpsYxLYM": [
    "short",
@@ -2677,7 +2680,7 @@
   "H83njl2fZoE": [
    "skip",
    "2027-01-02",
-   1
+   2
   ],
   "HA_9pTSEDbg": [
    "skip",
@@ -2711,7 +2714,7 @@
   "HKgwg84zzkU": [
    "skip",
    "2027-01-02",
-   1
+   2
   ],
   "HMK1ljJViOc": [
    "skip",
@@ -3279,7 +3282,8 @@
   ],
   "NPVtxzXe6xw": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "NPxUuZR78AQ": [
    "skip",
@@ -3789,7 +3793,8 @@
   ],
   "SemuUToLx3Y": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "Sfve1p1OPO8": [
    "posted",
@@ -4193,7 +4198,8 @@
   ],
   "WSZ3LaDpPmw": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "WSjsYLoL70Q": [
    "short",
@@ -4291,7 +4297,7 @@
   "XN15Y7-JRTU": [
    "skip",
    "2027-01-02",
-   1
+   2
   ],
   "XPziAxvwPFk": [
    "short",
@@ -4876,7 +4882,8 @@
   ],
   "beM-OQRkPT0": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "bi_yNWNyMxs": [
    "skip",
@@ -5338,7 +5345,7 @@
   "f4UvwjOEXyU": [
    "skip",
    "2027-01-02",
-   1
+   2
   ],
   "f6QkRoUzAN0": [
    "skip",
@@ -5736,7 +5743,8 @@
   ],
   "jWnWEkvQvuA": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "jc2TglngMZI": [
    "short",
@@ -6161,7 +6169,8 @@
   ],
   "nmCkiagRZno": [
    "skip",
-   "2027-01-02"
+   "2027-01-02",
+   1
   ],
   "nnn5rEpIDso": [
    "skip",
@@ -6371,7 +6380,7 @@
   "pzizNEvpc-Q": [
    "skip",
    "2027-01-02",
-   1
+   2
   ],
   "q1tkIaUWoFs": [
    "skip",
