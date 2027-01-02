@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-02T01:00:25Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-02T02:00:23Z",
+  "th19 esports|": "2027-01-02T05:00:36Z",
   "th19 scrim|": "2027-01-02T02:15:25Z",
-  "th19 war|completed": "2027-01-02T02:00:23Z",
-  "th19|completed": "2027-01-02T02:00:23Z",
-  "th19|live": "2027-01-02T02:00:23Z"
+  "th19 war|completed": "2027-01-02T05:00:36Z",
+  "th19|completed": "2027-01-02T05:00:36Z",
+  "th19|live": "2027-01-02T05:00:36Z"
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 3514
+  "used": 3915
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -86,6 +86,12 @@
    "2027-01-01",
    "🔴LIVE: Clash of Clans Chill Game play l Clash of clans",
    "Salz Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "1qN8R3ivRWE": [
+   "2027-01-02",
+   "TH19 attack practice 😎 🎯 Clash of Clans Live #clashofclans",
+   "2wins_vibe",
    "nessuna parola esports nel titolo"
   ],
   "1z2VXObbGHQ": [
@@ -982,6 +988,10 @@
    "2026-12-02",
    2
   ],
+  "1qN8R3ivRWE": [
+   "skip",
+   "2027-01-02"
+  ],
   "1s8uhNvqajY": [
    "posted",
    "2026-11-27"
@@ -1536,6 +1546,10 @@
    "skip",
    "2026-12-31",
    2
+  ],
+  "7ucA3lBqrn4": [
+   "short",
+   "2027-01-02"
   ],
   "7vq8aNMinps": [
    "skip",

@@ -68,10 +68,11 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 111: 🎯](https://youtu.be/94WG1knP7KA) | CoC Gaming Anil | escluso da 'base visit' |
 | 26/12 | [🎄 Christmas Special LIVE / TH19 KOTH & Base Visits / Clash of Clans 🔴](https://youtu.be/P8XL39oS_ro) | SHRI GAMING | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (53)
+## Nessuna parola esports nel titolo (54)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 02/01 | [TH19 attack practice 😎 🎯 Clash of Clans Live #clashofclans](https://youtu.be/1qN8R3ivRWE) | 2wins_vibe | nessuna parola esports nel titolo |
 | 01/01 | [🔴LIVE: Clash of Clans Chill Game play l Clash of clans](https://youtu.be/1U-nh8sIFmQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 01/01 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/4IeRj_J_2rE) | Geka 25 | nessuna parola esports nel titolo |
 | 01/01 | [Torneo TH19 / Feliz Fin De 2026](https://youtu.be/9BLOUZSwRME) | Lipe Clash Of Clans | nessuna parola esports nel titolo |
