@@ -2,7 +2,7 @@
 
 Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila a `esports_keywords` (o togli quella che l'ha esclusa) e al giro dopo il bot la ripesca da solo.
 
-## Parole esports nel titolo, ma scartati per altro (14)
+## Parole esports nel titolo, ma scartati per altro (13)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -19,9 +19,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/odK8zhM8l5M) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
-| 25/12 | [🔴LIVE: ប្រកួត Salz Gaming vs Khmer E-sports l Clash of clans](https://youtu.be/m6N4xWz7ZC4) | Salz Gaming | non è TH19 / Clash of Clans |
 
-## Esclusi da una parola di exclude_in_title (48)
+## Esclusi da una parola di exclude_in_title (42)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -67,14 +66,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔴 CoC Live / Day 112: TH17 vs TH18 & TH19 Attacks! All Base & Clan Visit ⚔️🏰](https://youtu.be/ZyL_wNrj4EY) | CoC Gaming Anil | escluso da 'vs th18' |
 | 26/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 111: 🎯](https://youtu.be/94WG1knP7KA) | CoC Gaming Anil | escluso da 'base visit' |
 | 26/12 | [🎄 Christmas Special LIVE / TH19 KOTH & Base Visits / Clash of Clans 🔴](https://youtu.be/P8XL39oS_ro) | SHRI GAMING | escluso da 'koth' |
-| 25/12 | [🔴TH19 Live Pushing & Base Visiting - Clash Of Clans!](https://youtu.be/7aLMFF3tH3M) | INVINCIBLES COC | escluso da 'base visiting' |
-| 25/12 | [🔴Mega Giveaway & Th19 KOTH / Win GP, Scenary, Skins / #coclive #clashofclansbasevisiting #shortslive](https://youtu.be/I5EbqoSJ2JY) | TechnoTitan Gaming | escluso da 'koth' |
-| 25/12 | [🔴 UNLIMITED BASE VISIT LIVE! 🏰 Best TH19 & TH18 Bases / Clash of Clans @ClashApprenticeOP](https://youtu.be/-yRktrjYn6w) | Clash Apprentice OP | escluso da 'base visit' |
-| 25/12 | [🔴 SUPER YETI ATTACK in TH19! 🔥 Legend League 2 LIVE / Clash of Clans Tamil](https://youtu.be/eFGX1ttRS2k) | Tamil Clash Legends | escluso da 'legend league' |
-| 25/12 | [🔴 CoC Live / Day 111: TH17 vs TH18 & TH19 Trophy Push! 🏆 All Base Visit (Drop Player Tag) 🏰](https://youtu.be/9U6EqgpZv5E) | CoC Gaming Anil | escluso da 'trophy push' |
-| 25/12 | [🔴 Clash of Clans LIVE / TH19 Legend League Attacks & Trophy Push](https://youtu.be/Jp1OvURXfa8) | HSN COC | escluso da 'legend league' |
 
-## Nessuna parola esports nel titolo (59)
+## Nessuna parola esports nel titolo (54)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -132,8 +125,3 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [SUNDAY PREPARATION🛑// #kakashi #Clashofclans #coc](https://youtu.be/3CRgvvG3Bvs) | Clash with kakashi | nessuna parola esports nel titolo |
 | 26/12 | [No Squads Required! This EASY TH19 Attack Strategy Feels BROKEN!](https://youtu.be/Lodk3sRjLQw) | Sir Moose Gaming | nessuna parola esports nel titolo |
 | 26/12 | [LONG TIME NO SEE COC / TH19 IS HERE SO WE KEEP GRINDING / SHORT STREAM / CLASH OF CLANS LIVE 🔴](https://youtu.be/T4c23SI7BqA) | GoD X GamerZ | nessuna parola esports nel titolo |
-| 25/12 | [🔴LIVE: VIETKING LEGEND Đại Chiến Cọp chuỗi 66 - TH19 War - Clash of Clans](https://youtu.be/fBuc3uMhj0k) | Quang Hiển IDOL | nessuna parola esports nel titolo |
-| 25/12 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/OnFOnwmEko0) | Geka 25 | nessuna parola esports nel titolo |
-| 25/12 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/pl8QVw_-Usk) | Geka 25 | nessuna parola esports nel titolo |
-| 25/12 | [This 80,000 HP Spam Army Is RIDICULOUS at TH19!](https://youtu.be/Z4QXvqXBrf8) | Aky16 Gaming | nessuna parola esports nel titolo |
-| 25/12 | [#2 RC Charge Lalo / LG1 #coc #clashofclans #th19 #lalo #royalchampion](https://youtu.be/GOqljPzurvw) | TuanVu Clash | nessuna parola esports nel titolo |
