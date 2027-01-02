@@ -20,10 +20,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (43)
+## Esclusi da una parola di exclude_in_title (46)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/H83njl2fZoE) | TAMIZHAN YT - COC | escluso da 'ranked' |
+| 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/HKgwg84zzkU) | TAMIZHAN YT - COC | escluso da 'ranked' |
+| 02/01 | [TH19 - KING OF THE HILL 🏆 NEW YEAR SPECIAL GIVEAWAY CLASH OF CLANS 🔥 🤩](https://youtu.be/XN15Y7-JRTU) | ZED 19.4 | escluso da 'king of the hill' |
 | 01/01 | [🔥 5 GIVEAWAY IN ONE STREAM 🎁 / TH15 TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/XnMIlWoX8sc) | Hydra ziya Gaming | escluso da 'koth' |
 | 01/01 | [🎁 LAS MEJORES BASES GRATIS con las NUEVAS DEFENSAS TEMPORALES para CWL y RANKED](https://youtu.be/5E9HCai8V04) | Style_coc | escluso da 'ranked' |
 | 01/01 | [TH19 KOTH⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/n3TFU26G904) | Clash with kakashi | escluso da 'koth' |

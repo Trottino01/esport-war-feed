@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-02T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-02T05:00:36Z",
+  "th19 esports|": "2027-01-02T08:00:24Z",
   "th19 scrim|": "2027-01-02T05:15:25Z",
-  "th19 war|completed": "2027-01-02T05:00:36Z",
-  "th19|completed": "2027-01-02T05:00:36Z",
-  "th19|live": "2027-01-02T05:00:36Z"
+  "th19 war|completed": "2027-01-02T08:00:24Z",
+  "th19|completed": "2027-01-02T08:00:24Z",
+  "th19|live": "2027-01-02T08:00:24Z"
  },
  "quota": {
-  "day": "2027-01-01",
-  "used": 4016
+  "day": "2027-01-02",
+  "used": 401
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -280,6 +280,18 @@
    "Ranaji Gaming",
    "nessuna parola esports nel titolo"
   ],
+  "H83njl2fZoE": [
+   "2027-01-02",
+   "🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? | CLASH OF CLANS LIVE | தமிழ் #basereview",
+   "TAMIZHAN YT - COC",
+   "escluso da 'ranked'"
+  ],
+  "HKgwg84zzkU": [
+   "2027-01-02",
+   "🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? | CLASH OF CLANS LIVE | தமிழ் #basereview",
+   "TAMIZHAN YT - COC",
+   "escluso da 'ranked'"
+  ],
   "I6HgvuylBQQ": [
    "2026-12-26",
    "🤯 STARS DOMINA el TOP MUNDIAL: ASÍ ATACA el MEJOR JUGADOR de TODOS los TIEMPOS",
@@ -459,6 +471,12 @@
    "🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS",
    "Geka 25",
    "nessuna parola esports nel titolo"
+  ],
+  "XN15Y7-JRTU": [
+   "2027-01-02",
+   "TH19 - KING OF THE HILL 🏆 NEW YEAR SPECIAL GIVEAWAY CLASH OF CLANS 🔥 🤩",
+   "ZED 19.4 ",
+   "escluso da 'king of the hill'"
   ],
   "XnMIlWoX8sc": [
    "2027-01-01",
@@ -2561,6 +2579,10 @@
    "2026-12-02",
    2
   ],
+  "H83njl2fZoE": [
+   "skip",
+   "2027-01-02"
+  ],
   "HA_9pTSEDbg": [
    "skip",
    "2026-12-16",
@@ -2589,6 +2611,10 @@
    "skip",
    "2026-12-03",
    2
+  ],
+  "HKgwg84zzkU": [
+   "skip",
+   "2027-01-02"
   ],
   "HMK1ljJViOc": [
    "skip",
@@ -3634,6 +3660,10 @@
    "2026-12-02",
    2
   ],
+  "SSs7qxADvm0": [
+   "posted",
+   "2027-01-02"
+  ],
   "SUKH-X-z44s": [
    "short",
    "2026-12-27"
@@ -4144,6 +4174,10 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "XN15Y7-JRTU": [
+   "skip",
+   "2027-01-02"
   ],
   "XR3HajzSFTc": [
    "skip",
