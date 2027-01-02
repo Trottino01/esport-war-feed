@@ -21,7 +21,6 @@ Comandi:
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import re
 import shutil
@@ -1437,7 +1436,6 @@ def video_recent(v, days):
 
 def collect_attacks(ai, days):
     """Attacchi con esercito (carte riconosciute) e risultato letti, degli ultimi `days` giorni."""
-    now = time.time()
     out = []
     for k, sg in ai.meta["segments"].items():
         v = ai.meta["videos"].get(sg["video"], {})

@@ -1,14 +1,18 @@
 # Esports War Feed
 
-Bot che controlla YouTube ogni 15 minuti e pubblica in un canale del tuo server Discord
-i video delle guerre di Clash of Clans giocate in **modalità Esports**: World Championship,
-Monthly Qualifier/Final, LCQ, Town Hall Cup, scrim e tornei della community.
+Il progetto include il feed Discord delle guerre esports TH19, la ricerca di basi,
+la biblioteca di Bastion e l'archivio degli attacchi. I workflow hanno code e archivi distinti.
 
-- **Gratis e sempre acceso**: gira su GitHub Actions, quindi non serve tenere acceso il PC.
-- **Niente doppioni e niente buchi**: si ricorda i video già inoltrati e, se Discord non
-  risponde, li tiene in coda per il giro successivo.
-- **Dirette incluse**: le live programmate vengono inoltrate subito; il link diventa il VOD a fine diretta.
-- **Forum opzionale**: se il canale è un Forum, ogni guerra diventa un post dove commentarla con la squadra.
+| Workflow | Dati e funzione |
+|---|---|
+| Esports War Feed | Legge RSS e YouTube Data API v3. Conserva la coda Discord e i video inviati in `state.json`. |
+| Cerca Base | Indicizza immagini di YouTube, Telegram e basi aggiunte. Salva `base_index` e `yt_catalog`. |
+| Bastion Base Library | Dopo Cerca Base su `main` produce l'artefatto cifrato `bastion-bases`. |
+| War Video Archive | Legge i video pubblicati dal feed con yt-dlp e FFmpeg. Salva `attack_index`, usato da Find Attacks e Army Stats. |
+
+Per aggiornare un'installazione esistente, applicare le modifiche a codice, configurazioni e workflow
+insieme, incluso `youtube_api.py`. Conservare lo stato corrente, le basi aggiunte, le cache e la chiave
+pubblica configurata. Non caricare file di chiavi private, cookie o file `.env` nel repository.
 
 Esempio di messaggio:
 
@@ -48,7 +52,7 @@ https://www.youtube.com/watch?v=...      ← Discord mostra il player del video
 ### 4. Prima prova
 1. Scheda **Actions** → a sinistra **Esports War Feed** → **Run workflow**.
 2. Spunta *Invia solo un messaggio di prova* → **Run workflow**: nel canale deve comparire un messaggio di conferma.
-3. Rilancialo senza spunta: pubblica le guerre esports degli ultimi 14 giorni.
+3. Rilancialo senza spunta: pubblica gli elementi nuovi che superano il filtro entro `max_age_days`.
 
 Da qui in poi parte da solo ogni 15 minuti.
 
@@ -59,17 +63,21 @@ Da qui in poi parte da solo ogni 15 minuti.
 Senza chiave il bot legge solo i canali elencati in `config.toml`. Con una chiave gratuita
 della YouTube Data API trova anche i video di canali che non conosci: cerca "TH19" ma anche le partite
 di tornei che non lo scrivono nel titolo (es. "Angel vs TEAM FLEX 🏆 Zeus Cup"), in più lingue.
-Ogni canale che trasmette una war esports viene poi **seguito da solo** per un mese (feed RSS, gratis),
-così le sue dirette successive arrivano anche se la ricerca non le trova.
+Per seguire automaticamente nuovi canali, imposta `auto_follow = true`. La configurazione fornita lo disattiva.
 
 1. Vai su [console.cloud.google.com](https://console.cloud.google.com) e crea un progetto.
 2. **API e servizi → Libreria** → cerca **YouTube Data API v3** → **Abilita**.
 3. **Credenziali → Crea credenziali → Chiave API**. Conviene limitarla alla sola *YouTube Data API v3*.
 4. Su GitHub aggiungi un secondo segreto: `YOUTUBE_API_KEY` = la chiave.
 
-Il limite gratuito è di 10.000 unità al giorno: `daily_quota` (9.000) ferma il bot prima, e le ricerche
-rimandate recuperano da sole il giorno dopo. Con la chiave il bot scarta anche i video sotto i 4 minuti
-(clip e Shorts), mentre le dirette restano, e riguarda i video scartati da poco (le dirette cambiano titolo).
+Google conta separatamente le pagine di `search.list` e le altre letture. I limiti
+predefiniti per progetto sono 100 ricerche e 10.000 unità per le altre chiamate al giorno,
+con reset a mezzanotte del Pacifico. Consulta [le quote di YouTube](https://developers.google.com/youtube/v3/determine_quota_cost).
+I limiti locali sono `max_searches_per_day` e `daily_quota`. Il feed usa 90 pagine e 9.000 unità al massimo
+per il ciclo ordinario. La configurazione Cerca Base prevede 90 pagine e 9.500 unità con un progetto separato.
+Se la chiave coincide o manca `YOUTUBE_API_KEY_BASI`, Cerca Base limita il proprio consumo a 10 pagine e
+1.000 unità. Due chiavi diverse possono appartenere allo stesso progetto. Verifica nella console il totale
+disponibile e ripartiscilo tra i due file TOML in quel caso. Le prove manuali con chiave consumano quota.
 
 **Controllare cosa scarta:** il file `scartati.md` nel repository elenca i video scartati negli ultimi
 7 giorni, con il motivo. Se ci vedi una war esports, aggiungi la parola che manca a `esports_keywords`.
@@ -79,7 +87,7 @@ rimandate recuperano da sole il giorno dopo. Con la chiave il bot scarta anche i
 GitHub avvia i workflow programmati con ritardi anche di molte ore (a volte 2–3 volte al giorno invece
 che ogni 15 minuti). Il Worker dei comandi Discord può avviarli lui, puntuale:
 Cloudflare → il tuo Worker → **Settings → Triggers → Cron Triggers → Add** → `*/15 * * * *`.
-Cosa parte e quando è scritto nella tabella `SCHEDULE` in cima a `cloudflare-worker.js`.
+Il codice del Worker è esterno a questa cartella. Verifica le pianificazioni nella configurazione Cloudflare.
 
 ---
 
@@ -97,14 +105,49 @@ Puoi modificarlo direttamente su GitHub (apri il file → icona matita → *Comm
 | Avvisare un ruolo | `mention = "<@&ID_DEL_RUOLO>"` (tasto destro sul ruolo → Copia ID, con la modalità sviluppatore attiva) |
 | Recuperare più storico | alza `max_age_days` |
 
-Canali già inclusi: Clash of Clans ufficiale (dove vanno in onda Worlds, Monthly Final e Town Hall Cup),
-Blueprint CoC, CarbonFin Gaming e Judo Sloth Gaming.
+I canali predefiniti sono elencati nei blocchi `[[channels]]` di `config.toml`.
+
+## Biblioteca di Bastion
+
+Cerca Base richiede `DISCORD_BOT_TOKEN` e un canale in `cerca_base.toml`. Il segreto
+`YOUTUBE_API_KEY_BASI` abilita la raccolta YouTube dedicata. L'esportatore usa la chiave
+pubblica già presente in `.github/workflows/bastion-bases.yml`. La chiave privata resta
+esclusivamente nel client Bastion. Per un'installazione indipendente usa la tua coppia di chiavi.
+
+La ricostruzione settimanale o manuale usa una seconda copia dell'indice. Se resta incompleta o
+scende sotto il 90% della dimensione precedente si continua a usare l'indice esistente.
+Un catalogo assente o più piccolo rispetto ai conteggi salvati impedisce la pubblicazione.
+Verifica il ripristino delle cache prima di avviare altre ricostruzioni. Conserva un ultimo
+export valido separatamente dalle cache di Actions.
+
+Il formato esterno resta `bastion-encrypted-1` e quello interno `bastion-base-feed-1`.
+Le immagini con abbinamento incerto sono segnalate per la revisione. La presenza di un link
+sintatticamente valido non garantisce che il gioco consenta ancora di copiare quella base.
+
+## Prove senza segreti
+
+Con Python 3.12, Node.js 24 e FFmpeg disponibili, da un ambiente virtuale esegui
+
+```bash
+python -m pip install opencv-python-headless numpy pillow
+python -m unittest discover -s tests -v
+node --test tests/bastion.test.cjs
+```
+
+La suite usa archivi temporanei e chiavi generate per la prova. Il test di decodifica video
+richiede anche ffprobe, altrimenti viene saltato. Il workflow di test gira sulle pull request che modificano codice, configurazioni, workflow o prove.
+Per verificare i soli feed pubblici, esegui `python bot.py --dry-run -v` senza chiavi e senza `.env`.
+
+Se War Video Archive termina con codice 3, YouTube non ha reso disponibile il player.
+La coda rimane in archivio fino al controllo programmato successivo. Controlla l'accesso
+autorizzato del runner, i log di yt-dlp e l'eventuale configurazione `YT_COOKIES`.
+Il blocco riguarda le nuove analisi degli attacchi. La sincronizzazione delle basi usa un percorso separato.
 
 ---
 
 ## In alternativa: sul tuo PC
 
-Serve Python 3.11 o successivo, senza librerie da installare.
+Per il solo feed servono Python 3.11 o successivo e i file del progetto. Su Windows può servire il pacchetto `tzdata`.
 
 ```bash
 cp .env.example .env        # su Windows: copy .env.example .env
@@ -114,7 +157,7 @@ python bot.py --dry-run -v  # mostra cosa pubblicherebbe e perché scarta il res
 python bot.py --loop 15     # resta acceso e controlla ogni 15 minuti
 ```
 
-Funziona solo finché il PC è acceso e connesso a internet; per questo GitHub è la scelta consigliata.
+Funziona solo finché il PC è acceso e connesso a internet.
 
 ---
 
@@ -141,4 +184,4 @@ Funziona solo finché il PC è acceso e connesso a internet; per questo GitHub �
 | `Canale '...': non trovo l'ID` | controlla l'handle oppure metti direttamente `id = "UC..."` |
 | errore `git push` / permessi | Settings → Actions → General → Workflow permissions → *Read and write* |
 
-Per rivedere tutto da capo cancella `state.json` dal repository: al giro dopo ripubblica le guerre degli ultimi `max_age_days` giorni.
+Se `state.json` è illeggibile, ripristina una copia valida. Cancellarlo può provocare invii duplicati e interrompere la coda degli attacchi.

@@ -39,29 +39,72 @@ jobs:
           if(pub.asymmetricKeyType!=='rsa'||pub.asymmetricKeyDetails.modulusLength<2048)throw Error('Generate this workflow in Library first');
           function read(dir,name){
             const f=dir+'/'+name;
-            if(!fs.existsSync(f))return {};
+            if(!fs.existsSync(f))throw Error('Missing cache: '+f+'. Run Cerca Base first.');
             if(!fs.lstatSync(dir).isDirectory()||!fs.lstatSync(f).isFile()||fs.statSync(f).size>268435456)throw Error('Invalid cache file');
             return JSON.parse(fs.readFileSync(f,'utf8'));
           }
           const base=read('base_index','meta.json'),catalog=read('yt_catalog','catalog.json');
-          if(base.entries&&base.version!==1)throw Error('Unexpected base index version');
+          const map=v=>v&&typeof v==='object'&&!Array.isArray(v);
+          if(base.version!==1||!map(base.entries)||base.building||!Object.keys(base.entries).length)
+            throw Error('Incomplete or unsupported base index. Keep the last valid snapshot.');
+          if(!map(catalog.items)||(catalog.v!=null&&![1,2].includes(catalog.v)))
+            throw Error('Unexpected catalog format');
+          for(const [name,count] of Object.entries(base.catalog_counts||{})){
+            if(!map(catalog[name])||Object.keys(catalog[name]).length<count)
+              throw Error('Catalog older than index: '+name);
+          }
           const out={format:'bastion-base-feed-1',exportedAt:new Date().toISOString(),entries:Object.create(null),items:Object.create(null)};
           const pick=(obj,names)=>Object.fromEntries(names.filter(k=>Object.hasOwn(obj,k)).map(k=>[k,obj[k]]));
-          const is19=s=>typeof s==='string'&&/^https?:\/\/link\.clashofclans\.com\//i.test(s)&&/id=TH19(?:%3A|:|_|-)/i.test(s);
-          for(const [key,e] of Object.entries(base.entries||{})){
-            if(!e||!/^[a-zA-Z0-9_-]{1,150}$/.test(key)||!(is19(e.link)||e.links?.some?.(is19)))continue;
-            const r=pick(e,['th','link','jump','ts','guess','video_only']);
-            if(Array.isArray(e.links))r.links=e.links.filter(is19);
-            if(/^https:\/\/(?:i\.ytimg\.com|img\.youtube\.com|cdn\d+\.cdn-telegram\.org|cdn\d+\.telegram-cdn\.org|pbs\.twimg\.com)\//.test(e.img||''))r.img=e.img;
+          function layout(value){
+            if(typeof value!=='string'||value.length>2000||/[\x00-\x20]/.test(value))return null;
+            // Telegram can double-escape separators. Preserve IDs ending in underscores.
+            value=value.replace(/&(?:amp;)+(?=(?:id|action)=)/gi,'&').replace(/[\u2060\u200b\ufeff]+$/u,'');
+            let u;
+            try{u=new URL(value)}catch{return null}
+            if(!['https:','http:'].includes(u.protocol)||u.hostname!=='link.clashofclans.com'||u.username||u.password||u.port)return null;
+            const params=new URLSearchParams();
+            for(const [k,v] of u.searchParams)params.append(k.toLowerCase(),v);
+            const id=params.get('id');
+            if(params.getAll('id').length!==1||params.getAll('action').length!==1||
+               !/^openlayout$/i.test(params.get('action')||'')||!/^TH19[:_-][a-zA-Z0-9_:+/=-]{1,400}$/.test(id||''))return null;
+            return 'https://link.clashofclans.com/en?action=OpenLayout&id='+encodeURIComponent(id);
+          }
+          function image(value,vid){
+            if(typeof value!=='string'||value.length>2000)return '';
+            if(vid){
+              const match=/^https:\/\/(?:i\.ytimg\.com|img\.youtube\.com)(\/vi(?:_webp)?\/([a-zA-Z0-9_-]{11})\/[\w-]+\.(?:jpg|webp|png))(?:\?[^#]*)?$/.exec(value);
+              return match&&match[2]===vid?'https://i.ytimg.com'+match[1]:'';
+            }
+            return /^https:\/\/(?:cdn\d+\.cdn-telegram\.org\/|cdn\d+\.telegram-cdn\.org\/|pbs\.twimg\.com\/media\/)/.test(value)?value:'';
+          }
+          for(const [key,e] of Object.entries(base.entries)){
+            if(!map(e)||!/^[a-zA-Z0-9_-]{1,150}$/.test(key)||(e.th&&!/^(TH)?19$/i.test(e.th)))continue;
+            const direct=layout(e.link),links=Array.isArray(e.links)?e.links.map(layout).filter(Boolean):[];
+            if(!direct&&!links.length)continue;
+            const r=pick(e,['th','ts','guess','video_only']);
+            if(direct)r.link=direct;
+            if(links.length)r.links=links;
+            if(typeof e.jump==='string'&&/^https:\/\/(?:(?:www\.)?youtube\.com\/watch\?|t\.me\/|(?:x|twitter)\.com\/|discord\.com\/channels\/)/.test(e.jump))
+              r.jump=e.jump.slice(0,2000);
+            const yt=/^yt_([\w-]{11})(?:_(t|f[123]))?$/.exec(key);
+            const post=/^(tg|x|m)_(.+)-\d+$/.exec(key);
+            const origin=yt?catalog.items[yt[1]]:post?catalog[post[1]+'_items']?.[post[2]]:null;
+            // Vecchie cache: il filtro TH19 poteva nascondere le altre basi del post.
+            if(yt?.[2]==='t')r.video_only=true;
+            if((post||yt?.[2])&&origin?.links?.length>1&&!Array.isArray(e.links))r.guess=true;
+            if(yt?.[2]?.startsWith('f')&&!origin?.dur)r.guess=true;
+            const img=image(e.img,yt?.[1]);
+            if(img)r.img=img;
             out.entries[key]=r;
           }
           for(const [key,v] of Object.entries(catalog.items||{})){
             if(!v||!/^[a-zA-Z0-9_-]{11}$/.test(key))continue;
             const all=Array.isArray(v.links)&&v.links.length?v.links:[[v.link,null]];
-            const links=all.filter(p=>is19(Array.isArray(p)?p[0]:p));
+            const links=all.map(p=>[layout(Array.isArray(p)?p[0]:p),
+              Array.isArray(p)&&Number.isSafeInteger(p[1])&&p[1]>=0?p[1]:null]).filter(p=>p[0]);
             if(!links.length)continue;
             const r=pick(v,['title','channel','ts']);
-            if(all.length===1)r.thumb=v.thumb;
+            if(all.length===1&&image(v.thumb,key))r.thumb=image(v.thumb,key);
             // Length in seconds. The automatic stills 1, 2 and 3 are at 25, 50 and 75% of it.
             if(Number.isInteger(v.dur)&&v.dur>0)r.dur=v.dur;
             out.items[key]={...r,links};
@@ -71,13 +114,14 @@ jobs:
           for(const name of ['tg_items','x_items','m_items']){
             out[name]=Object.create(null);
             for(const [key,p] of Object.entries(catalog[name]||{})){
-              if(!/^[a-zA-Z0-9_-]{1,120}$/.test(key)||!Array.isArray(p?.links)||p.links.length!==1||!is19(p.links[0]))continue;
+              if(!/^[a-zA-Z0-9_-]{1,120}$/.test(key)||!Array.isArray(p?.links)||p.links.length!==1||!layout(p.links[0]))continue;
               const url=name==='tg_items'&&/^\w{1,64}$/.test(p.chan)&&Number.isInteger(p.post)?'https://t.me/'+p.chan+'/'+p.post
                 :name==='x_items'&&/^https:\/\/(?:x|twitter)\.com\/\w{1,20}\/status\/\d{5,25}$/.test(p.url||'')?p.url:'';
-              out[name][key]={...pick(p,['chan','ts','links']),url};
+              out[name][key]={...pick(p,['chan','ts']),links:[layout(p.links[0])],url};
             }
           }
           if(!['entries','items','tg_items','x_items','m_items'].some(k=>Object.keys(out[k]).length))throw Error('No TH19 layouts in cache. Run Cerca Base first.');
+          console.log('TH19 index and videos:',Object.keys(out.entries).length,Object.keys(out.items).length);
           console.log('Catalog posts with one link:',['tg_items','x_items','m_items'].map(k=>k.slice(0,-6)+' '+Object.keys(out[k]).length).join(' · '));
           // Cap the recurring transfer. A manual run can include the full weekly cache.
           let remaining=(process.env.BASTION_EVENT==='workflow_dispatch'?36:3)*1024*1024;
@@ -89,12 +133,13 @@ jobs:
             const used=new Set();
             for(const id of ids){
               const e=base.entries[id],hash=e.bastion_sha;
-              if(!(e.bastion_time>=cutoff)||!/^[a-f0-9]{64}$/.test(hash)||used.has(hash)||e.guess||e.video_only||e.links?.length||!is19(e.link))continue;
+              if(!(e.bastion_time>=cutoff)||!/^[a-f0-9]{64}$/.test(hash)||used.has(hash)||out.entries[id].guess||out.entries[id].video_only||e.links?.length||!layout(e.link))continue;
               const file=folder+'/'+hash+'.jpg';
               if(!fs.existsSync(file))continue;
               const stat=fs.lstatSync(file);
               if(!stat.isFile()||stat.size>Math.min(remaining,1048576))continue;
               const data=fs.readFileSync(file);
+              if(data.length<4||data.readUInt16BE()!==0xffd8||data.readUInt16BE(data.length-2)!==0xffd9)continue;
               if(crypto.createHash('sha256').update(data).digest('hex')!==hash)continue;
               out.entries[id].crop=data.toString('base64');
               used.add(hash);remaining-=data.length;

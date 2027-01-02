@@ -79,4 +79,5 @@ jobs:
         if: success() && hashFiles('more_work.txt') != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run attack-index.yml --ref "${{ github.ref_name }}"
+          BRANCH: ${{ github.ref_name }}
+        run: gh workflow run attack-index.yml --ref "$BRANCH"

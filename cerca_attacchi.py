@@ -7,8 +7,8 @@ Come funziona
   1. Raccolta (--index, avviata da GitHub Actions ogni ora):
      • prende i video pubblicati dal bot delle guerre (state.json) e quelli
        elencati in cerca_attacchi.toml (anche VOD di Twitch);
-     • per ogni video guarda un fotogramma ogni N secondi (senza scaricare il
-       video intero: yt-dlp trova l'indirizzo, ffmpeg salta al secondo giusto);
+     • per ogni video guarda un fotogramma ogni N secondi (senza
+       necessità di conservarlo dopo l'analisi con yt-dlp e ffmpeg);
      • raggruppa i fotogrammi consecutivi che mostrano la stessa base in un
        "momento" (scouting o attacco) e salva l'immagine e le feature della base.
   2. Ricerca (/findattacks su Discord → Worker → GitHub Actions --interaction):
@@ -30,7 +30,6 @@ import tempfile
 import time
 import tomllib
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
 from pathlib import Path
 
 import cv2
@@ -62,6 +61,8 @@ class AttackIndex:
         p = root / "meta.json"
         self.meta = json.loads(p.read_text()) if p.exists() else {"version": 4, "videos": {}, "segments": {}}
         self.changed = False
+        if self.meta.get("version", 1) > 4:
+            raise ValueError("Versione dell'archivio attacchi non supportata")
         if self.meta.get("version", 1) < 4:          # versioni vecchie: altre regole per le guerre, si rifà
             for f in list((root / "feats").glob("*.npz")) + list((root / "thumbs").glob("*.jpg")) + list((root / "armies").glob("*")):
                 f.unlink()
@@ -103,8 +104,8 @@ class AttackIndex:
         for skey in self.meta["segments"]:
             f = self.root / "feats" / f"{skey}.npz"
             if f.exists():
-                z = np.load(f)
-                out[skey] = (z["p"], z["d"], z["s"].astype(np.float32))
+                with np.load(f, allow_pickle=False) as z:
+                    out[skey] = (z["p"], z["d"], z["s"].astype(np.float32))
         return out
 
 
@@ -164,6 +165,12 @@ class Blocked(Exception):
     """YouTube chiede di dimostrare di non essere un bot: inutile insistere in questo giro."""
 
 
+def provider_unavailable(message):
+    text = message.lower()
+    return ("sign in to confirm" in text or ("confirm you" in text and "bot" in text)
+            or "failed to extract any player response" in text)
+
+
 def stream_info(url, cookies=None):
     """Indirizzo diretto del video (max 720p), durata, titolo. Con yt-dlp, senza scaricare nulla."""
     if os.path.exists(url):                               # file locale (prove)
@@ -181,7 +188,7 @@ def stream_info(url, cookies=None):
             info = ydl.extract_info(url, download=False)
     except Exception as e:
         msg = str(e)
-        if ("confirm you" in msg and "bot" in msg) or "Sign in to confirm" in msg:
+        if provider_unavailable(msg):
             raise Blocked(msg) from None
         raise
     live = info.get("is_live") or info.get("live_status") in ("is_live", "is_upcoming", "post_live")
@@ -215,7 +222,7 @@ def download_video(url, cookies, workdir):
             info = ydl.extract_info(url, download=True)
     except Exception as e:
         msg = str(e)
-        if ("confirm you" in msg and "bot" in msg) or "Sign in to confirm" in msg:
+        if provider_unavailable(msg):
             raise Blocked(msg) from None
         raise
     for d in info.get("requested_downloads") or []:
@@ -943,10 +950,9 @@ def apply_filters(ai, acfg):
 
 def war_feed_videos(state_path: Path):
     """Video pubblicati dal bot delle guerre (state.json, nello stesso repository)."""
-    try:
-        st = json.loads(state_path.read_text(encoding="utf-8"))
-    except Exception:
-        return []
+    st = json.loads(state_path.read_text(encoding="utf-8"))
+    if not isinstance(st.get("seen"), dict):
+        raise ValueError("Stato del feed non valido")
     out = []
     for vid, val in (st.get("seen") or {}).items():
         if isinstance(val, list) and val and val[0] == "posted":
@@ -967,9 +973,9 @@ def backfill_starts(ai: AttackIndex, cookies, days, deadline, limit=30):
         try:
             vids[k]["start"] = stream_info(vids[k]["url"], cookies).get("start")
         except Blocked:
-            break
+            raise
         except Exception:
-            vids[k]["start"] = None
+            continue
         ai.changed = True
         n += 1
     if n:
@@ -1018,6 +1024,27 @@ def redo_videos(ai: AttackIndex, spec):
 
 
 def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
+    # La directory privata viene rimossa anche in caso di errore o uscita anticipata.
+    with tempfile.TemporaryDirectory(prefix="war-feed-") as directory:
+        cookies = None
+        if os.environ.get("YT_COOKIES", "").strip():
+            cookies = str(Path(directory) / "cookies.txt")
+            Path(cookies).write_text(os.environ["YT_COOKIES"], encoding="utf-8")
+        try:
+            return _run_index(acfg, ai, state_path, minutes, cookies)
+        except Blocked:
+            ai.save()
+            Path("more_work.txt").unlink(missing_ok=True)
+            reason = ("Accesso al player YouTube temporaneamente indisponibile. Coda conservata, "
+                      "nuovo tentativo al prossimo giro programmato. Verificare l'accesso autorizzato "
+                      "del runner e la versione di yt-dlp. La Data API delle basi è separata.")
+            log("⛔ " + reason)
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                print("::error::" + reason)
+            return 3
+
+
+def _run_index(acfg, ai, state_path, minutes, cookies):
     t_end = time.time() + minutes * 60
     n_new = collect(ai, acfg, state_path)
     redo_videos(ai, os.environ.get("REDO", ""))
@@ -1026,11 +1053,13 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
     not_war = acfg.get("not_war_words", DEFAULT_NOT_WAR)
     step = float(acfg.get("step_seconds", 15))
     max_min = float(acfg.get("max_video_minutes", 480))
-    cookies = None
-    if os.environ.get("YT_COOKIES", "").strip():          # facoltativo: cookie di un account YouTube
-        cookies = str(Path(tempfile.mkdtemp()) / "cookies.txt")
-        Path(cookies).write_text(os.environ["YT_COOKIES"])
     vids = ai.meta["videos"]
+    # Recupera le vecchie letture del player finite per errore fra gli scarti.
+    for v in vids.values():
+        if v.get("status") == "error" and provider_unavailable(v.get("error", "")):
+            v.update(status="retry", tries=0)
+            v.pop("error", None)
+            ai.changed = True
     order = sorted([k for k, v in vids.items() if v["status"] in ("todo", "partial", "live", "retry")],
                    key=lambda k: (vids[k]["status"] != "partial", -vids[k].get("added", 0)))
     log(f"⚔️  Video delle guerre: {len(vids)} in archivio, {n_new} nuovi, {len(order)} da analizzare")
@@ -1072,10 +1101,11 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
         try:
             info = stream_info(v["url"], cookies)
         except Blocked:
-            log("⛔ YouTube chiede di confermare di non essere un bot: riprovo al prossimo giro. "
-                "Se succede sempre, leggi la nota su YT_COOKIES in cerca_attacchi.toml.")
-            break
+            raise
         except Exception as e:
+            if stats_only:
+                log(f"⚠️  Metadati per le statistiche non disponibili per {k}. Attacchi conservati.")
+                continue
             v["tries"] = v.get("tries", 0) + 1
             v["status"] = "error" if v["tries"] >= 3 else "retry"
             v["error"] = str(e)[:200]
@@ -1084,7 +1114,7 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             continue
         v.update(title=info["title"] or v.get("title", ""), channel=info["channel"], duration=info["duration"],
                  date=info["date"], desc_th=th_levels(info.get("description", "")), start=info.get("start"))
-        why = not_wanted(v, th, not_war)
+        why = not_wanted(v, th, not_war, int(acfg.get("team_size", 5)))
         if why:                                           # TH sbagliato o non è una guerra: niente download
             clear_segments(ai, k)
             v.update(status="excluded", why=why, segments=0, pos=0, dropped=0)
@@ -1128,8 +1158,7 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
                     log(f"⚠️  {info['title'][:60]}: eserciti non letti ({e})")
         except Blocked:
             shutil.rmtree(workdir, ignore_errors=True)
-            log("⛔ YouTube ha bloccato il download: riprovo al prossimo giro.")
-            break
+            raise
         except Exception as e:
             shutil.rmtree(workdir, ignore_errors=True)
             if stats_only:                                # gli attacchi restano: si riprova solo la lettura degli eserciti
@@ -1314,7 +1343,7 @@ def run_interaction(ai: AttackIndex, acfg=None):
             return 0
         t = time.time()
         res, n_seg = find_attacks(ai, cb.feats(img), min_match=int((acfg or {}).get("min_match", MIN_MATCH)))
-        log(f"🔎 /findattacks: " + ", ".join(f"{r['pct']}% {r['video']}" for r in res) + f" in {time.time() - t:.0f}s")
+        log("🔎 /findattacks: " + ", ".join(f"{r['pct']}% {r['video']}" for r in res) + f" in {time.time() - t:.0f}s")
         content, embeds, files, rows = build_reply(ai, res, n_seg, n_videos)
         reply_with_buttons(app_id, token, content, embeds, files, rows)
     except Exception as e:
@@ -1353,8 +1382,8 @@ def main():
         v = ai.meta["videos"].setdefault(k, {"url": args.video, "status": "todo", "added": time.time(), "tries": 0})
         info = stream_info(args.video)
         v.update(title=info["title"], duration=info["duration"])
-        index_video(ai, k, v, info, float(acfg.get("step_seconds", 15)), time.time() + args.max_minutes * 60)
-        v["status"] = "done"
+        finished = index_video(ai, k, v, info, float(acfg.get("step_seconds", 15)), time.time() + args.max_minutes * 60)
+        v["status"] = "done" if finished else "partial"
         ai.save()
         log(f"🎬 {info['title']}: {v.get('segments', 0)} basi viste")
         return 0

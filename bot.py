@@ -43,6 +43,8 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from youtube_api import Quota
+
 try:
     import tomllib
 except ModuleNotFoundError:  # Python < 3.11
@@ -50,7 +52,6 @@ except ModuleNotFoundError:  # Python < 3.11
 
 BASE_DIR = Path(__file__).resolve().parent
 FEED = "https://www.youtube.com/feeds/videos.xml"
-API = "https://www.googleapis.com/youtube/v3"
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 DISCORD_UA = "DiscordBot (https://github.com, 1.0) EsportsWarFeed"
@@ -62,7 +63,6 @@ NS = {
 SEEN_RETENTION_DAYS = 400   # dopo quanto dimenticare un video già visto
 HEARTBEAT_DAYS = 7          # aggiorna lo stato almeno ogni tanto (tiene vivo il cron di GitHub)
 REJECTS_DAYS = 7            # per quanti giorni scartati.md elenca i video scartati
-SEARCH_COST, VIDEOS_COST = 100, 1   # unità di quota YouTube: una pagina di ricerca / 50 video
 CHANNEL_INFO_DAYS = 30      # ogni quanto si riguarda la descrizione di un canale (è di Clash of Clans?)
 # Livello del municipio scritto nel titolo ("TH14", "Town Hall 17", "HDV 19", "19本"...)
 TH_LEVEL_RE = re.compile(
@@ -104,27 +104,6 @@ def parse_dt(s) -> datetime:
 def norm(s: str) -> str:
     """Testo confrontabile: caratteri a larghezza piena come normali (ＴＨ１９ → TH19, ｸﾗｸﾗ → クラクラ)."""
     return unicodedata.normalize("NFKC", s or "")
-
-
-class Quota:
-    """Unità della YouTube API spese oggi (il limite si azzera a mezzanotte, ora del Pacifico)."""
-
-    def __init__(self, state: dict, limit: int):
-        day = (datetime.now(timezone.utc) - timedelta(hours=8)).date().isoformat()
-        q = state.get("quota") or {}
-        if q.get("day") != day:
-            q = {"day": day, "used": 0}
-        state["quota"] = q
-        self.q, self.limit = q, limit
-
-    def can(self, units: int) -> bool:
-        return self.q["used"] + units <= self.limit
-
-    def spend(self, units: int) -> None:
-        self.q["used"] += units
-
-    def exhausted(self) -> None:          # la API dice che è finita: niente altre chiamate fino a domani
-        self.q["used"] = max(self.q["used"], self.limit)
 
 
 def iso(dt: datetime) -> str:
@@ -178,24 +157,6 @@ def http_get(url: str, *, retries: int = 3, timeout: int = 20) -> bytes:
             time.sleep(2 * (attempt + 1))
     assert last is not None
     raise last
-
-
-def api_get(endpoint: str, params: dict, key: str) -> dict:
-    q = dict(params)
-    q["key"] = key
-    url = f"{API}/{endpoint}?{urllib.parse.urlencode(q)}"
-    try:
-        return json.loads(http_get(url, retries=2))
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", "replace")
-        reason = ""
-        try:
-            reason = json.loads(body)["error"]["errors"][0]["reason"]
-        except Exception:
-            pass
-        hint = " (quota giornaliera esaurita: riprova domani o riduci le query)" \
-            if reason in ("quotaExceeded", "dailyLimitExceeded") else ""
-        raise RuntimeError(f"YouTube API '{endpoint}': HTTP {e.code} {reason}{hint}") from None
 
 
 # ───────────────────────────── modello ─────────────────────────────
@@ -257,7 +218,7 @@ def parse_feed(xml_bytes: bytes, source: str, trusted: bool = False,
     return out
 
 
-def resolve_handle(handle: str, state: dict, api_key: str) -> str | None:
+def resolve_handle(handle: str, state: dict, api_key: str, quota: Quota) -> str | None:
     """Trasforma @nomecanale nell'ID del canale (UC...), con cache in state.json."""
     handle = handle.strip()
     if not handle.startswith("@"):
@@ -268,7 +229,7 @@ def resolve_handle(handle: str, state: dict, api_key: str) -> str | None:
     cid = None
     if api_key:
         try:
-            data = api_get("channels", {"part": "id", "forHandle": handle}, api_key)
+            data = quota.call("channels", {"part": "id", "forHandle": handle}, api_key)
             if data.get("items"):
                 cid = data["items"][0]["id"]
         except Exception as e:
@@ -323,7 +284,7 @@ def read_channel(cid: str, src: str, trusted: bool, fwd: bool, skip_shorts: bool
     return got, shorts, err
 
 
-def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool):
+def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool, quota: Quota):
     videos: list[Video] = []
     shorts: set[str] = set()
     flags: dict[str, tuple[bool, bool]] = {}   # channel_id -> (clash_only, forward_all)
@@ -331,7 +292,7 @@ def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool):
 
     for ch in cfg.get("channels", []):
         name = ch.get("name") or ch.get("handle") or ch.get("id") or "?"
-        cid = ch.get("id") or (resolve_handle(ch["handle"], state, api_key) if ch.get("handle") else None)
+        cid = ch.get("id") or (resolve_handle(ch["handle"], state, api_key, quota) if ch.get("handle") else None)
         if not cid:
             log(f"⚠️  Canale '{name}': non trovo l'ID, lo salto. Controlla 'handle' o metti 'id' in config.toml")
             continue
@@ -354,7 +315,8 @@ def collect_rss(cfg: dict, state: dict, api_key: str, skip_shorts: bool):
         return job, read_channel(cid, src, trusted, fwd, skip_shorts, full)
 
     with ThreadPoolExecutor(max_workers=8) as ex:
-        for (cid, name, src, trusted, fwd, full), (got, sh, err) in ex.map(run, jobs):
+        for job, (got, sh, err) in ex.map(run, jobs):
+            name = job[1]
             if err and not got:
                 log(f"⚠️  Feed di '{name}' non raggiungibile ({err}); riprovo al prossimo giro")
             videos.extend(got.values())
@@ -453,7 +415,7 @@ def search_api(cfg: dict, state: dict, api_key: str, now: datetime, max_age: tim
         if last and now - parse_dt(last) < e["every"] - timedelta(minutes=5):
             continue
         label = f"'{e['q']}'" + (f" ({event_names.get(e['event'], e['event'])})" if e["event"] else "")
-        if not quota.can(SEARCH_COST):
+        if not quota.can("search"):
             skipped += 1
             continue
         since = max(parse_dt(last) - e["lookback"], now - max_age) if last else now - max_age
@@ -465,16 +427,13 @@ def search_api(cfg: dict, state: dict, api_key: str, now: datetime, max_age: tim
             params["relevanceLanguage"] = s["relevance_language"]
         n_before, ok = len(items_all), True
         for _ in range(e["pages"]):
-            if not quota.can(SEARCH_COST):
+            if not quota.can("search"):
                 ok = False
                 break
-            quota.spend(SEARCH_COST)
             try:
-                data = api_get("search", params, api_key)
+                data = quota.call("search", params, api_key)
             except Exception as err:
                 log(f"⚠️  Ricerca {label} non riuscita: {err}")
-                if "quota" in str(err).lower():
-                    quota.exhausted()
                 ok = False
                 break
             items_all += [(it, label, e["event"]) for it in data.get("items", [])]
@@ -503,9 +462,8 @@ def search_api(cfg: dict, state: dict, api_key: str, now: datetime, max_age: tim
             live="" if live == "none" else live,
         ))
     if done or skipped:
-        log(f"🔎 Ricerca YouTube: {done} query, {len(out)} risultati"
-            + (f"; {skipped} rimandate (quota del giorno quasi finita: {quota.q['used']}/{quota.limit})"
-               if skipped else f" · quota usata oggi ≈ {quota.q['used']}/{quota.limit}"))
+        log(f"🔎 Ricerca YouTube: {done} query, {len(out)} risultati, {skipped} rimandate. "
+            f"Pagine oggi {quota.q['searches']}/{quota.search_limit}, altre unità {quota.q['used']}/{quota.limit}")
     return out
 
 
@@ -513,11 +471,10 @@ def api_videos(ids: list[str], api_key: str, quota: Quota) -> dict[str, dict]:
     """Dettagli dei video dalla API (1 unità di quota ogni 50 video)."""
     info = {}
     for i in range(0, len(ids), 50):
-        if not quota.can(VIDEOS_COST):
+        if not quota.can("videos"):
             break
-        quota.spend(VIDEOS_COST)
-        data = api_get("videos", {"part": "snippet,contentDetails,liveStreamingDetails",
-                                  "id": ",".join(ids[i:i + 50]), "maxResults": 50}, api_key)
+        data = quota.call("videos", {"part": "snippet,contentDetails,liveStreamingDetails",
+                                  "id": ",".join(ids[i:i + 50])}, api_key)
         for it in data.get("items", []):
             info[it["id"]] = it
     return info
@@ -562,8 +519,8 @@ def recheck_skipped(state: dict, seen: dict, api_key: str, now: datetime, quota:
     cutoff = (now - timedelta(days=days)).date().isoformat()
     ids = [k for k, val in seen.items() if isinstance(val, list) and val and val[0] == "skip"
            and len(val) > 1 and val[1] >= cutoff and (len(val) < 3 or int(val[2]) < 2)]
-    state["last_recheck"] = iso(now)
     if not ids:
+        state["last_recheck"] = iso(now)
         return []
     try:
         info = api_videos(ids, api_key, quota)
@@ -571,18 +528,20 @@ def recheck_skipped(state: dict, seen: dict, api_key: str, now: datetime, quota:
         log(f"⚠️  Ricontrollo degli scartati non riuscito: {e}")
         return []
     out = []
+    if info:
+        state["last_recheck"] = iso(now)
     for k in ids:
-        val = seen[k]
-        seen[k] = [val[0], val[1], (int(val[2]) if len(val) > 2 else 0) + 1]
         it = info.get(k)
         if not it:
             continue
+        val = seen[k]
+        seen[k] = [val[0], val[1], (int(val[2]) if len(val) > 2 else 0) + 1]
         sn = it.get("snippet") or {}
         v = Video(id=k, title="", description="", channel="", channel_id="",
                   published=parse_dt(sn.get("publishedAt")), source="ricontrollo di un video scartato")
         apply_api_info(v, it)
         out.append(v)
-    log(f"🔁 Ricontrollati {len(ids)} video scartati negli ultimi {days:g} giorni (titoli cambiati?)")
+    log(f"🔁 Ricontrollati {len(out)} video scartati negli ultimi {days:g} giorni (titoli cambiati?)")
     return out
 
 
@@ -595,11 +554,10 @@ def coc_channels(state: dict, cids: set[str], api_key: str, quota: Quota, matche
     cutoff = (now - timedelta(days=CHANNEL_INFO_DAYS)).date().isoformat()
     todo = [c for c in cids if c.startswith("UC") and (c not in cache or cache[c][1] < cutoff)]
     for i in range(0, len(todo), 50):
-        if not api_key or not quota.can(VIDEOS_COST):
+        if not api_key or not quota.can("channels"):
             break
-        quota.spend(VIDEOS_COST)
         try:
-            data = api_get("channels", {"part": "snippet,brandingSettings", "id": ",".join(todo[i:i + 50]),
+            data = quota.call("channels", {"part": "snippet,brandingSettings", "id": ",".join(todo[i:i + 50]),
                                         "maxResults": 50}, api_key)
         except Exception as e:
             log(f"⚠️  Descrizioni dei canali non disponibili: {e}")
@@ -716,7 +674,7 @@ class Matcher:
 
 def safe(s: str) -> str:
     s = re.sub(r"([*_~|`>\\])", r"\\\1", s)
-    return s.replace("@", "@​")   # niente ping involontari dai titoli
+    return s.replace("@", "@\u200b")   # niente ping involontari dai titoli
 
 
 def discord_send(webhook: str, payload: dict, retries: int = 4) -> None:
@@ -832,12 +790,13 @@ def build_payload(item: dict, dcfg: dict, tag_ids: list[str] | None = None) -> d
 # ───────────────────────────── stato ─────────────────────────────
 
 def load_state(path: Path) -> dict:
-    if path.exists():
-        try:
-            return json.loads(path.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            log("⚠️  state.json illeggibile: riparto da zero")
-    return {"seen": {}, "pending": {}, "channel_ids": {}}
+    if not path.exists():
+        return {"seen": {}, "pending": {}, "channel_ids": {}}
+    state = json.loads(path.read_text(encoding="utf-8"))
+    if (not isinstance(state, dict) or not isinstance(state.get("seen"), dict)
+            or not isinstance(state.get("pending", {}), dict)):
+        raise ValueError(f"{path}: stato non valido. Ripristinare la copia precedente prima di pubblicare.")
+    return state
 
 
 def save_state(path: Path, state: dict) -> None:
@@ -898,10 +857,11 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     auto_follow = bool(beh.get("auto_follow", True))
     matcher = Matcher(cfg.get("filter", {}), bool(beh.get("match_description", True)),
                       bool(beh.get("esports_words_in_title_only", True)))
-    quota = Quota(state, int(scfg.get("daily_quota", 9000)))
+    quota = Quota(state, int(scfg.get("daily_quota", 9000)), int(scfg.get("max_searches_per_day", 90)))
 
     # Se filtro o ricerche sono cambiati, rivaluta i video scartati prima e rifà la ricerca da capo
-    fhash = hashlib.sha1(json.dumps([cfg.get("filter", {}), scfg, beh], sort_keys=True,
+    fhash = hashlib.sha1(json.dumps([cfg.get("filter", {}),
+                                    {k: v for k, v in scfg.items() if k != "max_searches_per_day"}, beh], sort_keys=True,
                                     default=str).encode()).hexdigest()[:12]
     if state.get("filter_hash") != fhash:
         dropped = [k for k, val in seen.items() if isinstance(val, list) and val[0] in ("skip", "old")]
@@ -914,7 +874,7 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
         if n_auto != len(state.get("auto_channels") or {}):
             log(f"📡 Canali scoperti: ne restano {len(state.get('auto_channels') or {})} di {n_auto} "
                 f"(gli altri si riprendono se la ricerca ritrova una loro war)")
-        if pending:   # la coda va rifatta con il nuovo filtro
+        if pending and state.get("filter_hash"):   # la coda va rifatta con il nuovo filtro
             log(f"♻️  Svuoto la coda ({len(pending)} video): verranno ricontrollati con il nuovo filtro")
             pending.clear()
         if dropped or had_search:
@@ -928,7 +888,7 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
         return 2
 
     # 1) raccolta
-    found, shorts, flags = collect_rss(cfg, state, api_key, skip_shorts)
+    found, shorts, flags = collect_rss(cfg, state, api_key, skip_shorts, quota)
     try:
         found += search_api(cfg, state, api_key, now, max_age, quota)
     except Exception as e:
@@ -996,7 +956,7 @@ def run_once(cfg: dict, state_path: Path, dry_run: bool = False) -> int:
     ask = {v.channel_id for v, ok, _, why in todo if not ok and why == "non è Clash of Clans"}
     if ask:
         coc = coc_channels(state, ask, api_key, quota, matcher, now)
-        for i, (v, ok, hits, why) in enumerate(todo):
+        for i, (v, ok, _, why) in enumerate(todo):
             if not ok and why == "non è Clash of Clans" and v.channel_id in coc:
                 v.coc_channel = True
                 todo[i] = (v, *matcher.check(v))
@@ -1136,14 +1096,15 @@ def repost(cfg: dict, state_path: Path, days: float, dry_run: bool = False) -> i
     beh = cfg.get("behavior", {})
     matcher = Matcher(cfg.get("filter", {}), bool(beh.get("match_description", True)),
                       bool(beh.get("esports_words_in_title_only", True)))
+    quota = Quota(state, int(cfg.get("search", {}).get("daily_quota", 9000)))
     flags = {}
     for ch in cfg.get("channels", []):
-        cid = ch.get("id") or (resolve_handle(ch["handle"], state, api_key) if ch.get("handle") else None)
+        cid = ch.get("id") or (resolve_handle(ch["handle"], state, api_key, quota) if ch.get("handle") else None)
         if cid:
             flags[cid] = (bool(ch.get("clash_only", True)), bool(ch.get("forward_all", False)))
     known = set(state.get("auto_channels") or {})
     game = state.get("channel_game") or {}
-    info = api_videos(ids, api_key, Quota(state, int(cfg.get("search", {}).get("daily_quota", 9000))))
+    info = api_videos(ids, api_key, quota)
     items = []
     for k in ids:
         it = info.get(k)

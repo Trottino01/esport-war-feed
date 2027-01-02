@@ -41,7 +41,8 @@ discover_featured     = true    # cerca nuovi creator tra i "canali in evidenza"
 candidate_probes_per_run = 200  # canali nuovi da provare a ogni giro (1 unità l'uno)
 max_quota_per_run     = 8000    # tetto per singolo giro
 daily_quota           = 9500    # tetto giornaliero (limite gratuito: 10.000 unità al giorno)
-# Ogni ricerca costa 100 unità: 32 ricerche ≈ 3.200 unità al giorno. I creator costano ~1 unità l'uno a controllo.
+# search.list ha un limite separato. Ogni pagina consuma una richiesta.
+max_searches_per_day = 90
 queries = [
   # inglese
   "th19 base link", "th19 war base link", "town hall 19 base link", "th19 base",
