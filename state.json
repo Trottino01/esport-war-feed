@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-02T13:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-02T14:00:25Z",
+  "th19 esports|": "2027-01-02T16:56:40Z",
   "th19 scrim|": "2027-01-02T14:15:23Z",
-  "th19 war|completed": "2027-01-02T14:00:25Z",
-  "th19|completed": "2027-01-02T14:00:25Z",
-  "th19|live": "2027-01-02T14:00:25Z"
+  "th19 war|completed": "2027-01-02T16:56:40Z",
+  "th19|completed": "2027-01-02T16:56:40Z",
+  "th19|live": "2027-01-02T16:56:40Z"
  },
  "quota": {
   "day": "2027-01-02",
-  "used": 1505
+  "used": 1906
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -177,6 +177,12 @@
    "Pembukaan Pendaftaran CWK sesi 46 TH 19",
    "Ciduk Warrior",
    "nessuna parola esports nel titolo"
+  ],
+  "6uoH9U1PGy8": [
+   "2027-01-02",
+   "Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks | Clash of Clans | Play with Shubham",
+   "Shubham",
+   "escluso da 'base visits'"
   ],
   "76fthvyKXew": [
    "2026-12-28",
@@ -460,6 +466,12 @@
    "FAY",
    "escluso da 'ranked'"
   ],
+  "SemuUToLx3Y": [
+   "2027-01-02",
+   "🔴LIVE - JSWFY, REAPER CREW, AND NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS",
+   "Geka 25",
+   "nessuna parola esports nel titolo"
+  ],
   "T4c23SI7BqA": [
    "2026-12-26",
    "LONG TIME NO SEE COC | TH19 IS HERE SO WE KEEP GRINDING | SHORT STREAM | CLASH OF CLANS LIVE 🔴",
@@ -687,6 +699,12 @@
    "TH19 Legend 2 Full Set Live Clash of Clans",
    "TheyComing",
    "nessuna parola esports nel titolo"
+  ],
+  "nmCkiagRZno": [
+   "2027-01-02",
+   "CoC Live Stream | Day 114: TH17 vs Max TH19 Trophy Push 🏆 + Non-Stop 3-Star Challenge & All Base Vi",
+   "CoC Gaming Anil",
+   "escluso da 'trophy push'"
   ],
   "oOl5ccMPbjw": [
    "2026-12-28",
@@ -1545,6 +1563,10 @@
    "posted",
    "2026-12-16"
   ],
+  "6uoH9U1PGy8": [
+   "skip",
+   "2027-01-02"
+  ],
   "6yiDzgO7mxw": [
    "skip",
    "2026-12-03",
@@ -2036,6 +2058,10 @@
    "skip",
    "2026-12-11",
    2
+  ],
+  "BcJHasuRQxY": [
+   "short",
+   "2027-01-02"
   ],
   "BcY-V30Plt4": [
    "skip",
@@ -3749,6 +3775,10 @@
    "2026-12-17",
    2
   ],
+  "SemuUToLx3Y": [
+   "skip",
+   "2027-01-02"
+  ],
   "Sfve1p1OPO8": [
    "posted",
    "2026-12-02"
@@ -4314,6 +4344,10 @@
   "XtTPutYenlc": [
    "short",
    "2026-12-07"
+  ],
+  "XwPjnPmX9is": [
+   "posted",
+   "2027-01-02"
   ],
   "Xym2PuPvKMw": [
    "skip",
@@ -6112,6 +6146,10 @@
   "nhiRA1igggQ": [
    "short",
    "2027-01-01"
+  ],
+  "nmCkiagRZno": [
+   "skip",
+   "2027-01-02"
   ],
   "nnn5rEpIDso": [
    "skip",
