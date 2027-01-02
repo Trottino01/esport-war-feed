@@ -1,11 +1,10 @@
 name: War Video Archive
 
-# Every hour: takes the war videos posted by the esports feed (state.json),
-# looks at one frame every few seconds and remembers every base on screen.
-# Used by /findattacks.
+# Il Worker esterno può ancora inviare richieste. Durante la pausa nessun job parte.
 on:
-  schedule:
-    - cron: "41 * * * *"
+  # Orario di riserva da ripristinare insieme all'archivio, se necessario.
+  # schedule:
+  #   - cron: "41 * * * *"
   workflow_dispatch:
     inputs:
       check_youtube:
@@ -26,7 +25,7 @@ concurrency:
 
 jobs:
   diagnose:
-    if: github.event_name == 'workflow_dispatch' && inputs.check_youtube != ''
+    if: vars.WAR_VIDEO_ENABLED == 'true' && github.event_name == 'workflow_dispatch' && inputs.check_youtube != ''
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -47,7 +46,7 @@ jobs:
         run: python video_source.py --check-youtube="$VIDEO_ID"
 
   index:
-    if: github.event_name != 'workflow_dispatch' || inputs.check_youtube == ''
+    if: vars.WAR_VIDEO_ENABLED == 'true' && inputs.check_youtube == ''
     permissions:
       contents: read
       actions: write
@@ -82,6 +81,8 @@ jobs:
 
       - name: Analyse new war videos
         env:
+          WAR_VIDEO_ENABLED: ${{ vars.WAR_VIDEO_ENABLED }}
+          ARMY_STATS_ENABLED: ${{ vars.ARMY_STATS_ENABLED }}
           YOUTUBE_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.YOUTUBE_API_KEY || '' }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
           REDO: ${{ inputs.redo }}

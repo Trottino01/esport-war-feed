@@ -2370,7 +2370,10 @@ def run_interaction(idx: Index, cfg):
 
 
 def register_commands(token):
+    from war_settings import load_war_settings
+    attacks, _ = load_war_settings()
     app = dapi("GET", "/oauth2/applications/@me", token)
+    path = f"/applications/{app['id']}/commands"
     cmds = [
         {"name": "findbase", "type": 1,
          "description": "Find the link of a Clash of Clans base from a screenshot",
@@ -2390,6 +2393,8 @@ def register_commands(token):
          ],
          "integration_types": [0], "contexts": [0]},
         {"name": "Add to base archive", "type": 3, "integration_types": [0], "contexts": [0]},
+    ]
+    video_cmds = [
         {"name": "findattacks", "type": 1,
          "description": "Find the war videos where this base was attacked",
          "options": [
@@ -2398,9 +2403,19 @@ def register_commands(token):
          "integration_types": [0], "contexts": [0]},
         {"name": "Find attacks on this base", "type": 3, "integration_types": [0], "contexts": [0]},
     ]
-    dapi("PUT", f"/applications/{app['id']}/commands", token, body=cmds)
-    log(f"✅ Comandi registrati per {app.get('name', app['id'])}: /findbase, /addbase, /findattacks, "
-        "'Find base link', 'Add to base archive' e 'Find attacks on this base'")
+    # Discord aggiorna per coppia nome/tipo. Evita la sostituzione globale
+    # della lista, che può cancellare i comandi di altre funzioni.
+    if attacks["enabled"]:
+        cmds.extend(video_cmds)
+    for cmd in cmds:
+        dapi("POST", path, token, body=cmd)
+    if not attacks["enabled"]:
+        paused = {(cmd["type"], cmd["name"]) for cmd in video_cmds}
+        for cmd in dapi("GET", path, token):
+            if (cmd["type"], cmd["name"]) in paused:
+                dapi("DELETE", f"{path}/{cmd['id']}", token)
+    log("✅ Comandi registrati per " + str(app.get("name", app["id"])) + " — "
+        + ", ".join(cmd["name"] for cmd in cmds))
     return 0
 
 

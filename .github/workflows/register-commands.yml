@@ -1,7 +1,6 @@
 name: Register Discord commands
 
-# Run this ONCE (Actions → Register Discord commands → Run workflow)
-# to add /findbase and "Find base link" to your server.
+# Registrazione manuale. Durante la pausa rimuove solo le due voci Find Attacks.
 on:
   workflow_dispatch: {}
 
@@ -21,5 +20,6 @@ jobs:
         run: pip install --quiet opencv-python-headless numpy
       - name: Register commands
         env:
+          WAR_VIDEO_ENABLED: ${{ vars.WAR_VIDEO_ENABLED }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
         run: python cerca_base.py --register-commands

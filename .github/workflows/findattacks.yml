@@ -23,12 +23,10 @@ jobs:
   answer:
     runs-on: ubuntu-latest
     timeout-minutes: 12
-    env:
-      INTERACTION_APP_ID: ${{ inputs.app_id }}
-      INTERACTION_TOKEN: ${{ inputs.token }}
-      INTERACTION_IMAGES: ${{ inputs.images }}
     steps:
       - name: Hide the interaction token
+        env:
+          INTERACTION_TOKEN: ${{ inputs.token }}
         run: echo "::add-mask::$INTERACTION_TOKEN"
 
       - uses: actions/checkout@v5
@@ -41,11 +39,17 @@ jobs:
         run: pip install --quiet opencv-python-headless numpy
 
       - name: Restore war-video archive
+        if: vars.WAR_VIDEO_ENABLED == 'true'
         uses: actions/cache/restore@v4
         with:
           path: attack_index
           key: attack-index-v1-none
           restore-keys: attack-index-v1-
 
-      - name: Search and reply on Discord
+      - name: Search or reply with the pause notice
+        env:
+          INTERACTION_APP_ID: ${{ inputs.app_id }}
+          INTERACTION_TOKEN: ${{ inputs.token }}
+          WAR_VIDEO_ENABLED: ${{ vars.WAR_VIDEO_ENABLED }}
+          INTERACTION_IMAGES: ${{ vars.WAR_VIDEO_ENABLED == 'true' && inputs.images || '[]' }}
         run: python cerca_attacchi.py --interaction

@@ -28,7 +28,6 @@ import subprocess
 import sys
 import tempfile
 import time
-import tomllib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
@@ -38,6 +37,7 @@ import numpy as np
 
 import cerca_base as cb
 from video_source import Blocked, download_video, provider_unavailable, stream_info
+from war_settings import load_war_settings
 from youtube_api import Quota, YouTubeError
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -1416,11 +1416,22 @@ def main():
     ap.add_argument("--video", help="prova: analizza un solo video (link o file)")
     ap.add_argument("--image", help="prova: cerca uno screenshot nell'archivio e stampa i risultati")
     args = ap.parse_args()
-    acfg = {}
-    if Path(args.config).exists():
-        with open(args.config, "rb") as f:
-            cfg = tomllib.load(f)
-        acfg = dict(cfg.get("attacchi", {}), _stats=cfg.get("statistiche", {}))
+    acfg, stats = load_war_settings(args.config)
+    if not acfg["enabled"]:
+        log("ℹ️  Archivio video e Find Attacks in pausa")
+        if args.interaction:
+            # Un comando già registrato può restare nel menu Discord durante la pausa.
+            app_id = os.environ.get("INTERACTION_APP_ID", "").strip()
+            token = os.environ.get("INTERACTION_TOKEN", "").strip()
+            if not app_id or not token:
+                return 2
+            try:
+                cb.interaction_reply(app_id, token, "Find Attacks is paused. Base search is available with /findbase.", [])
+            except Exception:
+                log("⚠️  Impossibile comunicare la pausa a Discord")
+                return 1
+        return 0
+    acfg["_stats"] = stats
     ai = AttackIndex(Path(args.archive))
     if args.interaction:
         return run_interaction(ai, acfg)
@@ -1441,9 +1452,6 @@ def main():
             print(f"  {r['pct']:3d}%  {r['title']}  " + ", ".join(hms(a["t"]) + " " + result_text(a) for a in r["attacks"]))
         return 0
     if args.index:
-        if not acfg.get("enabled", True):
-            log("ℹ️  Cerca Attacchi spento in cerca_attacchi.toml")
-            return 0
         if not shutil.which("ffmpeg"):
             log("❌ Manca ffmpeg")
             return 2

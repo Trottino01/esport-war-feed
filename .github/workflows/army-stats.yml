@@ -4,8 +4,9 @@ name: Army Stats
 # (troop cards, attacks, 3-star rate, average %), posted in the Discord channel
 # set in cerca_attacchi.toml ([statistiche] channel_id).
 on:
-  schedule:
-    - cron: "17 7 * * *"
+  # Orario di riserva da ripristinare insieme ai report, se necessario.
+  # schedule:
+  #   - cron: "17 7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,6 +18,7 @@ concurrency:
 
 jobs:
   stats:
+    if: vars.WAR_VIDEO_ENABLED == 'true' && vars.ARMY_STATS_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -38,6 +40,8 @@ jobs:
 
       - name: Build and post the table
         env:
+          WAR_VIDEO_ENABLED: ${{ vars.WAR_VIDEO_ENABLED }}
+          ARMY_STATS_ENABLED: ${{ vars.ARMY_STATS_ENABLED }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
         run: python statistiche.py --post
 

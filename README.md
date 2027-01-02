@@ -8,10 +8,10 @@ la biblioteca di Bastion e l'archivio degli attacchi. I workflow hanno code e ar
 | Esports War Feed | Legge RSS e YouTube Data API v3. Conserva la coda Discord e i video inviati in `state.json`. |
 | Cerca Base | Indicizza immagini di YouTube, Telegram e basi aggiunte. Salva `base_index` e `yt_catalog`. |
 | Bastion Base Library | Dopo Cerca Base su `main` produce l'artefatto cifrato `bastion-bases`. |
-| War Video Archive | Legge i video pubblicati dal feed con yt-dlp e FFmpeg. Salva `attack_index`, usato da Find Attacks e Army Stats. |
+| War Video Archive, Find Attacks e Army Stats | In pausa. Usano soltanto l’archivio video `attack_index`. |
 
 Per aggiornare un'installazione esistente, applicare le modifiche a codice, configurazioni e workflow
-insieme, inclusi `youtube_api.py` e `video_source.py`. Conservare lo stato corrente, le basi aggiunte, le cache e la chiave
+insieme, inclusi `youtube_api.py`, `video_source.py` e `war_settings.py`. Conservare lo stato corrente, le basi aggiunte, le cache e la chiave
 pubblica configurata. Non caricare file di chiavi private, cookie o file `.env` nel repository.
 
 Esempio di messaggio:
@@ -76,7 +76,7 @@ con reset a mezzanotte del Pacifico. Consulta [le quote di YouTube](https://deve
 I limiti locali sono `max_searches_per_day` e `daily_quota`. Il feed usa 90 pagine e 9.000 unità al massimo
 per il ciclo ordinario. La configurazione Cerca Base prevede 90 pagine e 9.500 unità con un progetto separato.
 Se la chiave coincide o manca `YOUTUBE_API_KEY_BASI`, Cerca Base limita il proprio consumo a 10 pagine e
-950 unità. Per l'archivio attacchi sono previste fino a 48 letture al giorno sul progetto del feed.
+950 unità. L'archivio attacchi consuma zero letture in pausa e fino a 48 al giorno quando è attivo.
 Due chiavi diverse possono appartenere allo stesso progetto. In quel caso, ripartisci il totale disponibile
 tra i due file TOML tenendo conto anche delle 48 letture. Le prove manuali con chiave consumano quota.
 
@@ -125,6 +125,36 @@ Il formato esterno resta `bastion-encrypted-1` e quello interno `bastion-base-fe
 Le immagini con abbinamento incerto sono segnalate per la revisione. La presenza di un link
 sintatticamente valido non garantisce che il gioco consenta ancora di copiare quella base.
 
+## Pausa di Find Attacks e Army Stats
+
+Il feed, `/findbase`, `/addbase`, Cerca Base e l’esportazione cifrata per Bastion continuano
+a funzionare indipendentemente dall’archivio video. Le esclusioni in `cerca_attacchi.toml`
+restano disponibili per gli eventuali reinvii del feed.
+
+Gli orari di riserva dell’archivio e dei report sono commentati nei due workflow. Il Worker
+esterno può ancora inviare richieste. Durante la pausa GitHub salta i job di indicizzazione,
+diagnosi e pubblicazione prima di avviare un runner. Un comando Find Attacks già visibile
+su Discord riceve un avviso di pausa, senza leggere immagini o ripristinare la cache.
+
+| Funzione | In locale, in `cerca_attacchi.toml` | Su GitHub, variabili di Actions |
+|---|---|---|
+| Archivio video e Find Attacks | `[attacchi]` con `enabled = true` | `WAR_VIDEO_ENABLED=true` |
+| Army Stats | Entrambe le sezioni `[attacchi]` e `[statistiche]` abilitate | Sia `WAR_VIDEO_ENABLED=true` sia `ARMY_STATS_ENABLED=true` |
+
+Le variabili su GitHub sono facoltative. Se assenti, le funzioni restano in pausa anche con
+un avvio manuale. Per riprendere, abilita solo le funzioni desiderate nell’ambiente indicato.
+Per riattivare anche gli orari di riserva, ripristina `schedule` in `attack-index.yml` e,
+se necessario, in `army-stats.yml`.
+
+Il merge non modifica da solo il menu Discord. Il workflow manuale **Register Discord commands**
+aggiorna i comandi delle basi. In pausa rimuove solo `/findattacks` e **Find attacks on this base**.
+Dopo la riattivazione, lo stesso workflow li registra di nuovo. La pausa funziona anche senza eseguirlo.
+
+**Storico degli attacchi.** Nessun file viene cancellato dalla sospensione. GitHub può rimuovere
+la [cache di Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching#usage-limits-and-eviction-policy)
+dopo sette giorni di inattività. Se lo storico è necessario, conservarne una copia prima della pausa.
+L’archivio di Bastion usa `base_index` e `yt_catalog` e continua a essere aggiornato da Cerca Base.
+
 ## Prove senza segreti
 
 Con Python 3.12, Node.js 24 e FFmpeg disponibili, da un ambiente virtuale esegui
@@ -139,13 +169,13 @@ La suite usa archivi temporanei e chiavi generate per la prova. Il test di decod
 richiede anche ffprobe, altrimenti viene saltato. Il workflow di test gira sulle pull request che modificano codice, configurazioni, workflow o prove.
 Per verificare i soli feed pubblici, esegui `python bot.py --dry-run -v` senza chiavi e senza `.env`.
 
-### Diagnosi di War Video Archive
+### Diagnosi di War Video Archive dopo la riattivazione
 
 La [Data API](https://developers.google.com/youtube/v3/docs/videos/list) fornisce metadati.
 L'analisi delle basi e degli eserciti richiede anche i fotogrammi. La biblioteca delle basi
 di Bastion usa un percorso separato.
 
-- Per la sola diagnosi del player apri **War Video Archive → Run workflow** e indica in
+- Con `WAR_VIDEO_ENABLED=true`, per la sola diagnosi del player apri **War Video Archive → Run workflow** e indica in
   `check_youtube` un ID pubblico di 11 caratteri. In locale, con Deno 2 disponibile, esegui
   `python video_source.py --check-youtube=VIDEO_ID`. Questa modalità esclude l'indicizzazione,
   le chiavi del bot, i cookie, le cache dell'archivio e il download del video. La lettura
