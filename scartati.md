@@ -20,12 +20,13 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (42)
+## Esclusi da una parola di exclude_in_title (43)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 01/01 | [🔥 5 GIVEAWAY IN ONE STREAM 🎁 / TH15 TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/XnMIlWoX8sc) | Hydra ziya Gaming | escluso da 'koth' |
 | 01/01 | [🎁 LAS MEJORES BASES GRATIS con las NUEVAS DEFENSAS TEMPORALES para CWL y RANKED](https://youtu.be/5E9HCai8V04) | Style_coc | escluso da 'ranked' |
+| 01/01 | [TH19 KOTH⚡️// #Kakashi #Clashofclans #Coc](https://youtu.be/n3TFU26G904) | Clash with kakashi | escluso da 'koth' |
 | 01/01 | [TH19 KOTH 🔥 PRIZE DOOMDED SCENERY // HAPPY NEW YEAR](https://youtu.be/Y8chTPIJuTw) | SHRI GAMING | escluso da 'koth' |
 | 01/01 | [ROAD TO Legend 1! 🔥 TH19 Base Visit & Chit-Chat / Clash of Clans Live / Play with Shubham](https://youtu.be/RqqhN6T0L8g) | Shubham | escluso da 'base visit' |
 | 01/01 | [NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN](https://youtu.be/RuUruylDVH8) | FAY | escluso da 'ranked' |
@@ -67,7 +68,7 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 111: 🎯](https://youtu.be/94WG1knP7KA) | CoC Gaming Anil | escluso da 'base visit' |
 | 26/12 | [🎄 Christmas Special LIVE / TH19 KOTH & Base Visits / Clash of Clans 🔴](https://youtu.be/P8XL39oS_ro) | SHRI GAMING | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (54)
+## Nessuna parola esports nel titolo (53)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
@@ -78,7 +79,6 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 01/01 | [Rank Attack TH17 - TH19](https://youtu.be/oXxcYmu5ODs) | Aco Vio | nessuna parola esports nel titolo |
 | 01/01 | [LIVE / TH19 New Year's Challenge - Clash of Clans](https://youtu.be/1EBwCg9rfKs) | TWOTY | nessuna parola esports nel titolo |
 | 01/01 | [LEGEND HITS LIVE🛑// #Kakashi #Clashofclans #Coc](https://youtu.be/dUjBVMGl8jc) | Clash with kakashi | nessuna parola esports nel titolo |
-| 01/01 | [LEGEND HITS LIVE🛑// #Kakashi #Clashofclans #Coc](https://youtu.be/n3TFU26G904) | Clash with kakashi | nessuna parola esports nel titolo |
 | 01/01 | [Clash of Clans from TH1 to TH19 but I'll have unlimited gems💎🔥](https://youtu.be/GPrlLq5kXeI) | YoungerLahan | nessuna parola esports nel titolo |
 | 31/12 | [🚨 SNEAK PEEK: VUELVE el MEJOR EVENTO de CARTAS COLECCIONABLES con la NUEVA TEMPORADA de ENERO](https://youtu.be/RWX2T0Qp15E) | Style_coc | nessuna parola esports nel titolo |
 | 31/12 | [🔴YILBAŞI ÖZEL ! TH19 TURNUVA İLE YENİ YILA BERABER GİRİYORUZ - 10 ADET BİLET - 2027 - Clash of Clans](https://youtu.be/rZ2ygQJRx7s) | CBA Game | nessuna parola esports nel titolo |

@@ -56,7 +56,7 @@
  "channel_ids": {},
  "filter_hash": "a921c5596e84",
  "heartbeat": "2026-12-26",
- "last_recheck": "2027-01-01T19:00:24Z",
+ "last_recheck": "2027-01-02T01:00:25Z",
  "pending": {},
  "query_runs": {
   "th19 esports|": "2027-01-01T23:00:24Z",
@@ -67,7 +67,7 @@
  },
  "quota": {
   "day": "2027-01-01",
-  "used": 3013
+  "used": 3014
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -612,9 +612,9 @@
   ],
   "n3TFU26G904": [
    "2027-01-01",
-   "LEGEND HITS LIVE🛑// #Kakashi #Clashofclans #Coc",
+   "TH19 KOTH⚡️// #Kakashi #Clashofclans #Coc",
    "Clash with kakashi",
-   "nessuna parola esports nel titolo"
+   "escluso da 'koth'"
   ],
   "nDtUwOQpKUY": [
    "2026-12-31",
@@ -894,7 +894,7 @@
   "1EBwCg9rfKs": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "1EQ27aywxSU": [
    "skip",
@@ -935,7 +935,7 @@
   "1U-nh8sIFmQ": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "1Uc7JIA5XQk": [
    "skip",
@@ -1195,7 +1195,8 @@
   ],
   "4IeRj_J_2rE": [
    "skip",
-   "2027-01-01"
+   "2027-01-01",
+   1
   ],
   "4KkwETCmwgE": [
    "skip",
@@ -1295,7 +1296,7 @@
   "5E9HCai8V04": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "5EFIrJL_G58": [
    "skip",
@@ -2452,7 +2453,7 @@
   "GPrlLq5kXeI": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "GPtorGIO-a8": [
    "skip",
@@ -3568,12 +3569,12 @@
   "RqqhN6T0L8g": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "RuUruylDVH8": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "Rv2OzA58iRQ": [
    "posted",
@@ -4210,7 +4211,7 @@
   "Y8chTPIJuTw": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "YIkxEfL4R6w": [
    "skip",
@@ -4411,7 +4412,8 @@
   ],
   "_7oryyqAn2Q": [
    "skip",
-   "2027-01-01"
+   "2027-01-01",
+   1
   ],
   "_9I6JwXHffs": [
    "short",
@@ -4897,7 +4899,8 @@
   ],
   "dUjBVMGl8jc": [
    "skip",
-   "2027-01-01"
+   "2027-01-01",
+   1
   ],
   "dVNjQkG39ww": [
    "posted",
@@ -5909,7 +5912,7 @@
   "n3TFU26G904": [
    "skip",
    "2027-01-01",
-   1
+   2
   ],
   "n5IfUAftGRA": [
    "posted",
