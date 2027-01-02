@@ -20,13 +20,15 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (49)
+## Esclusi da una parola di exclude_in_title (51)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 02/01 | [🔴 Clash of Clans LIVE – TH19 Legend Push & Base Visits](https://youtu.be/f4UvwjOEXyU) | Ranaji Gaming | escluso da 'base visits' |
 | 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/H83njl2fZoE) | TAMIZHAN YT - COC | escluso da 'ranked' |
 | 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/HKgwg84zzkU) | TAMIZHAN YT - COC | escluso da 'ranked' |
+| 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/jWnWEkvQvuA) | TAMIZHAN YT - COC | escluso da 'ranked' |
+| 02/01 | [TH19 Legend Attacks & Base Visits❤ / Official Stream / Clash of Clans Live](https://youtu.be/WSZ3LaDpPmw) | INDIAN CLASHER | escluso da 'base visits' |
 | 02/01 | [TH19 - KING OF THE HILL 🏆 NEW YEAR SPECIAL GIVEAWAY CLASH OF CLANS 🔥 🤩](https://youtu.be/XN15Y7-JRTU) | ZED 19.4 | escluso da 'king of the hill' |
 | 02/01 | [Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks / Clash of Clans / Play with Shubham](https://youtu.be/pzizNEvpc-Q) | Shubham | escluso da 'base visits' |
 | 02/01 | [NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN](https://youtu.be/AnWNsOApik4) | FAY | escluso da 'ranked' |
@@ -74,11 +76,14 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 26/12 | [🔴 CoC Live / Best TH17 Attack Strategy All Base Visit DAY 111: 🎯](https://youtu.be/94WG1knP7KA) | CoC Gaming Anil | escluso da 'base visit' |
 | 26/12 | [🎄 Christmas Special LIVE / TH19 KOTH & Base Visits / Clash of Clans 🔴](https://youtu.be/P8XL39oS_ro) | SHRI GAMING | escluso da 'koth' |
 
-## Nessuna parola esports nel titolo (54)
+## Nessuna parola esports nel titolo (57)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
+| 02/01 | [🔴LIVE: Clash of Clans CWL Day 01 l Clash of clans](https://youtu.be/beM-OQRkPT0) | Salz Gaming | nessuna parola esports nel titolo |
 | 02/01 | [TH19 attack practice 😎 🎯 Clash of Clans Live #clashofclans](https://youtu.be/1qN8R3ivRWE) | 2wins_vibe | nessuna parola esports nel titolo |
+| 02/01 | [Qc Hyrid Đang Trở Lại Từng Ngày TH19 Attack Clash of clans / Akari Gaming](https://youtu.be/4yYOKrnrloY) | Akari Gaming | nessuna parola esports nel titolo |
+| 02/01 | [#1 / OPERATION MAX 'EM ALL: every village to TH19 🚀 / 1st stream of 2027 !discord #supercellcreator](https://youtu.be/NPVtxzXe6xw) | Spekkie | nessuna parola esports nel titolo |
 | 01/01 | [🔴LIVE: Clash of Clans Chill Game play l Clash of clans](https://youtu.be/1U-nh8sIFmQ) | Salz Gaming | nessuna parola esports nel titolo |
 | 01/01 | [🔴LIVE - NWS TOURNAMENT INDONESIA - TH19 PRO MATCH - CLASH OF CLANS](https://youtu.be/4IeRj_J_2rE) | Geka 25 | nessuna parola esports nel titolo |
 | 01/01 | [Torneo TH19 / Feliz Fin De 2026](https://youtu.be/9BLOUZSwRME) | Lipe Clash Of Clans | nessuna parola esports nel titolo |

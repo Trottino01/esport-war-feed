@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-02T13:00:23Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-02T11:00:26Z",
+  "th19 esports|": "2027-01-02T14:00:25Z",
   "th19 scrim|": "2027-01-02T11:15:23Z",
-  "th19 war|completed": "2027-01-02T11:00:26Z",
-  "th19|completed": "2027-01-02T11:00:26Z",
-  "th19|live": "2027-01-02T11:00:26Z"
+  "th19 war|completed": "2027-01-02T14:00:25Z",
+  "th19|completed": "2027-01-02T14:00:25Z",
+  "th19|live": "2027-01-02T14:00:25Z"
  },
  "quota": {
   "day": "2027-01-02",
-  "used": 1004
+  "used": 1405
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -140,6 +140,12 @@
    "2026-12-27",
    "🔴BASE REVIEWS TH19 ATTACKS LIVE FUN CHIT CHAT COC Live",
    "Ranaji Gaming",
+   "nessuna parola esports nel titolo"
+  ],
+  "4yYOKrnrloY": [
+   "2027-01-02",
+   "Qc Hyrid Đang Trở Lại Từng Ngày TH19 Attack Clash of clans | Akari Gaming",
+   "Akari Gaming",
    "nessuna parola esports nel titolo"
   ],
   "5BNf_LpCAYg": [
@@ -358,6 +364,12 @@
    "DRAGON SLAYER YT",
    "nessuna parola esports nel titolo"
   ],
+  "NPVtxzXe6xw": [
+   "2027-01-02",
+   "#1 | OPERATION MAX 'EM ALL: every village to TH19 🚀 | 1st stream of 2027 !discord #supercellcreator",
+   "Spekkie",
+   "nessuna parola esports nel titolo"
+  ],
   "NXoxpAEgVPY": [
    "2026-12-26",
    "🔴TH19 ATTACKS LIVE FUN CHIT CHAT COC Live",
@@ -472,6 +484,12 @@
    "Aco Vio",
    "nessuna parola esports nel titolo"
   ],
+  "WSZ3LaDpPmw": [
+   "2027-01-02",
+   "TH19 Legend Attacks & Base Visits❤ | Official Stream | Clash of Clans Live",
+   "INDIAN CLASHER",
+   "escluso da 'base visits'"
+  ],
   "Wh-r9ZTehhk": [
    "2026-12-30",
    "🔴LIVE+GIVEAWAY - SPARK ASSASSIN, 2LATE4SPLIT, NWS TOURNAMENT, ETC - TH19 PRO MATCH - CLASH OF CLANS",
@@ -562,6 +580,12 @@
    "Aura is live",
    "escluso da 'koth'"
   ],
+  "beM-OQRkPT0": [
+   "2027-01-02",
+   "🔴LIVE: Clash of Clans CWL Day 01 l Clash of clans",
+   "Salz Gaming",
+   "nessuna parola esports nel titolo"
+  ],
   "bsTB8aMqPug": [
    "2026-12-30",
    "2 Gold Pass Prize KOTH TH19 best attacks ll New Year Special 💪🏻💪🏻#Clashofclans #coc #supercell #aura",
@@ -615,6 +639,12 @@
    "🔥 3 GIVEAWAY IN ONE STREAM 🎁 | TH16 & TH19 KOTH 🏆 | GOLD PASS + SPIN WHEEL | HYDRA ZIYA LIVE",
    "Hydra ziya Gaming ",
    "escluso da 'koth'"
+  ],
+  "jWnWEkvQvuA": [
+   "2027-01-02",
+   "🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? | CLASH OF CLANS LIVE | தமிழ் #basereview",
+   "TAMIZHAN YT - COC",
+   "escluso da 'ranked'"
   ],
   "k4FfrJ2y4TY": [
    "2026-12-28",
@@ -1311,6 +1341,10 @@
    "skip",
    "2026-12-03",
    2
+  ],
+  "4yYOKrnrloY": [
+   "skip",
+   "2027-01-02"
   ],
   "51q-1Z7aljw": [
    "posted",
@@ -3205,6 +3239,10 @@
    "short",
    "2026-12-09"
   ],
+  "NPVtxzXe6xw": [
+   "skip",
+   "2027-01-02"
+  ],
   "NPxUuZR78AQ": [
    "skip",
    "2026-12-02",
@@ -4111,6 +4149,10 @@
    "2026-12-02",
    2
   ],
+  "WSZ3LaDpPmw": [
+   "skip",
+   "2027-01-02"
+  ],
   "WSjsYLoL70Q": [
    "short",
    "2026-12-18"
@@ -4785,6 +4827,10 @@
   "bdehplJLRjg": [
    "old",
    "2026-12-02"
+  ],
+  "beM-OQRkPT0": [
+   "skip",
+   "2027-01-02"
   ],
   "bi_yNWNyMxs": [
    "skip",
@@ -5641,6 +5687,14 @@
    "skip",
    "2026-12-02",
    2
+  ],
+  "jWnWEkvQvuA": [
+   "skip",
+   "2027-01-02"
+  ],
+  "jc2TglngMZI": [
+   "short",
+   "2027-01-02"
   ],
   "jer1b6CBuyw": [
    "posted",
