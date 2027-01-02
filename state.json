@@ -67,7 +67,9 @@
  },
  "quota": {
   "day": "2027-01-02",
-  "used": 2007
+  "searches": 20,
+  "used": 2007,
+  "version": 2
  },
  "rejected": {
   "--BMvV9LNTA": [
