@@ -59,15 +59,15 @@
  "last_recheck": "2027-01-02T07:00:24Z",
  "pending": {},
  "query_runs": {
-  "th19 esports|": "2027-01-02T08:00:24Z",
+  "th19 esports|": "2027-01-02T11:00:26Z",
   "th19 scrim|": "2027-01-02T08:15:24Z",
-  "th19 war|completed": "2027-01-02T08:00:24Z",
-  "th19|completed": "2027-01-02T08:00:24Z",
-  "th19|live": "2027-01-02T08:00:24Z"
+  "th19 war|completed": "2027-01-02T11:00:26Z",
+  "th19|completed": "2027-01-02T11:00:26Z",
+  "th19|live": "2027-01-02T11:00:26Z"
  },
  "quota": {
   "day": "2027-01-02",
-  "used": 501
+  "used": 902
  },
  "rejected": {
   "--BMvV9LNTA": [
@@ -231,6 +231,12 @@
    "QUEEN CHARGE PEKKA TITAN SQUAD GUIDE⚡️",
    "Clash with kakashi",
    "escluso da 'guide'"
+  ],
+  "AnWNsOApik4": [
+   "2027-01-02",
+   "NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN ",
+   "FAY",
+   "escluso da 'ranked'"
   ],
   "BHMPr8WpSK8": [
    "2026-12-27",
@@ -586,6 +592,12 @@
    "Style_coc",
    "nessuna parola esports nel titolo"
   ],
+  "f4UvwjOEXyU": [
+   "2027-01-02",
+   "🔴 Clash of Clans LIVE – TH19 Legend Push & Base Visits",
+   "Ranaji Gaming",
+   "escluso da 'base visits'"
+  ],
   "fi6ZX83GGxA": [
    "2026-12-27",
    "WATCH ME BUILD STRONGEST TH19 BASE in 2026! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN | COC",
@@ -675,6 +687,12 @@
    "NEW EASY ATTACK STRATEGY! 🔥 INSANE 3 STAR STRATEGIES (TH19 COC)",
    "CLASH SILU",
    "nessuna parola esports nel titolo"
+  ],
+  "pzizNEvpc-Q": [
+   "2027-01-02",
+   "Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks | Clash of Clans | Play with Shubham",
+   "Shubham",
+   "escluso da 'base visits'"
   ],
   "q7apa7Y5uvM": [
    "2026-12-30",
@@ -1901,6 +1919,10 @@
    "skip",
    "2026-12-31",
    2
+  ],
+  "AnWNsOApik4": [
+   "skip",
+   "2027-01-02"
   ],
   "AqTXpsYxLYM": [
    "short",
@@ -4179,6 +4201,10 @@
    "skip",
    "2027-01-02"
   ],
+  "XPziAxvwPFk": [
+   "short",
+   "2027-01-02"
+  ],
   "XR3HajzSFTc": [
    "skip",
    "2026-12-02",
@@ -5209,6 +5235,10 @@
    "2026-12-29",
    2
   ],
+  "f4UvwjOEXyU": [
+   "skip",
+   "2027-01-02"
+  ],
   "f6QkRoUzAN0": [
    "skip",
    "2026-12-15",
@@ -6224,6 +6254,10 @@
    "skip",
    "2026-12-30",
    2
+  ],
+  "pzizNEvpc-Q": [
+   "skip",
+   "2027-01-02"
   ],
   "q1tkIaUWoFs": [
    "skip",
