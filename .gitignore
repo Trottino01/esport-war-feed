@@ -1,3 +1,15 @@
 .env
 __pycache__/
 *.tmp
+.ruff_cache/
+.venv/
+base_index/
+yt_catalog/
+attack_index/
+attack_debug/
+army_debug/
+army_stats.png
+more_work.txt
+add_reply.json
+bastion-bases*.json
+cookies.txt

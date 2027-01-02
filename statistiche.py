@@ -21,14 +21,12 @@ Comandi:
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import re
 import shutil
 import subprocess
 import sys
 import time
-import tomllib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -36,6 +34,7 @@ import cv2
 import numpy as np
 
 import cerca_attacchi as ca
+from war_settings import load_war_settings
 import cerca_base as cb
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -1437,7 +1436,6 @@ def video_recent(v, days):
 
 def collect_attacks(ai, days):
     """Attacchi con esercito (carte riconosciute) e risultato letti, degli ultimi `days` giorni."""
-    now = time.time()
     out = []
     for k, sg in ai.meta["segments"].items():
         v = ai.meta["videos"].get(sg["video"], {})
@@ -2362,16 +2360,12 @@ def main():
     ap.add_argument("--post", action="store_true", help="invia la tabella su Discord")
     ap.add_argument("--preview", action="store_true", help="scrive solo army_stats.png")
     args = ap.parse_args()
-    cfg = {}
-    if Path(args.config).exists():
-        with open(args.config, "rb") as f:
-            cfg = tomllib.load(f)
-    acfg, scfg = cfg.get("attacchi", {}), cfg.get("statistiche", {})
+    acfg, scfg = load_war_settings(args.config)
+    if not scfg["enabled"]:
+        log("ℹ️  Army Stats in pausa")
+        return 0
     ai = ca.AttackIndex(Path(args.archive))
     if args.post:
-        if not scfg.get("enabled", True):
-            log("ℹ️  Statistiche spente in cerca_attacchi.toml")
-            return 0
         return run_stats(acfg, scfg, ai, post=True)
     if args.preview:
         return run_stats(acfg, scfg, ai, post=False)

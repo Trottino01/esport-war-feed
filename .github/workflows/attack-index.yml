@@ -1,13 +1,16 @@
 name: War Video Archive
 
-# Every hour: takes the war videos posted by the esports feed (state.json),
-# looks at one frame every few seconds and remembers every base on screen.
-# Used by /findattacks.
+# Il Worker esterno può ancora inviare richieste. Durante la pausa nessun job parte.
 on:
-  schedule:
-    - cron: "41 * * * *"
+  # Orario di riserva da ripristinare insieme all'archivio, se necessario.
+  # schedule:
+  #   - cron: "41 * * * *"
   workflow_dispatch:
     inputs:
+      check_youtube:
+        description: "Solo diagnosi dei metadati pubblici. ID YouTube di 11 caratteri, vuoto per il normale archivio"
+        required: false
+        default: ""
       redo:
         description: "Analyse again from scratch: 'all', or video links/IDs separated by commas (leave empty normally)"
         required: false
@@ -15,14 +18,38 @@ on:
 
 permissions:
   contents: read
-  actions: write      # to start the next run right away while videos are still waiting
 
 concurrency:
-  group: attack-index
+  group: ${{ inputs.check_youtube && 'diagnose-youtube' || 'attack-index' }}
   cancel-in-progress: false
 
 jobs:
+  diagnose:
+    if: vars.WAR_VIDEO_ENABLED == 'true' && github.event_name == 'workflow_dispatch' && inputs.check_youtube != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Install yt-dlp
+        run: python -m pip install --no-cache-dir --quiet --upgrade "yt-dlp[default]"
+      - name: Read public metadata only
+        env:
+          VIDEO_ID: ${{ inputs.check_youtube }}
+        run: python video_source.py --check-youtube="$VIDEO_ID"
+
   index:
+    if: vars.WAR_VIDEO_ENABLED == 'true' && inputs.check_youtube == ''
+    permissions:
+      contents: read
+      actions: write
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -54,6 +81,9 @@ jobs:
 
       - name: Analyse new war videos
         env:
+          WAR_VIDEO_ENABLED: ${{ vars.WAR_VIDEO_ENABLED }}
+          ARMY_STATS_ENABLED: ${{ vars.ARMY_STATS_ENABLED }}
+          YOUTUBE_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.YOUTUBE_API_KEY || '' }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
           REDO: ${{ inputs.redo }}
         run: python cerca_attacchi.py --index --max-minutes 40
@@ -79,4 +109,5 @@ jobs:
         if: success() && hashFiles('more_work.txt') != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run attack-index.yml --ref "${{ github.ref_name }}"
+          BRANCH: ${{ github.ref_name }}
+        run: gh workflow run attack-index.yml --ref "$BRANCH"

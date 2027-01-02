@@ -34,11 +34,13 @@ import tomllib
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 import cv2
 import numpy as np
+
+from youtube_api import Quota, YouTubeError
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -463,12 +465,38 @@ def dapi(method, path, token, body=None, query=None, retries=6):
     raise DiscordError(429, "troppi tentativi")
 
 
+MAX_DOWNLOAD = 24 * 1024 * 1024
+
+
+def _read_limited(response):
+    body = response.read(MAX_DOWNLOAD + 1)
+    if len(body) > MAX_DOWNLOAD:
+        raise ValueError("File troppo grande")
+    return body
+
+
+def _https_only(url):
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        raise ValueError("Indirizzo HTTPS non valido")
+
+
+def _manual_photo(url):
+    if not re.fullmatch(r"file:added_bases/[a-zA-Z0-9_-]+\.jpg", url):
+        return None
+    path = (BASE_DIR / url[5:]).resolve()
+    if path.parent != BASE_DIR / "added_bases":
+        return None
+    return cv2.imread(str(path))
+
+
 def download(url, retries=3):
+    _https_only(url)
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read()
+                return _read_limited(r)
         except Exception:
             if attempt == retries - 1:
                 raise
@@ -476,6 +504,8 @@ def download(url, retries=3):
 
 
 def decode_image(data):
+    if not data:
+        return None
     img = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
     if img is None or min(img.shape[:2]) < 200:
         return None
@@ -497,19 +527,24 @@ def message_images(m):
     return out
 
 
+def clean_layout(link):
+    """Ripara solo separatori HTML e caratteri invisibili finali, senza tagliare ID validi."""
+    return re.sub(r"&(?:amp;)+(?=(?:id|action)=)", "&", link, flags=re.I).rstrip("\u2060\u200b\ufeff")
+
+
 def message_links(m):
     text = m.get("content", "") + " " + " ".join(
         (e.get("url") or "") + " " + (e.get("description") or "") for e in m.get("embeds", []))
     seen, out = set(), []
     for l in LINK_RE.findall(text):
-        l = l.rstrip(".,;:!*_~|")
+        l = clean_layout(l.rstrip(".,;:!*~|"))
         if l not in seen:
             seen.add(l); out.append(l)
     return out
 
 
 def th_of(link):
-    m = re.search(r"id=([TB]H)(\d+)", urllib.parse.unquote(link), re.I)
+    m = re.match(r"([TB]H)(\d+)[:_-]", layout_id(link) or "", re.I)
     return f"{m.group(1).upper()}{m.group(2)}" if m else None
 
 
@@ -526,7 +561,20 @@ class Index:
         self.fdir.mkdir(parents=True, exist_ok=True)
         p = root / "meta.json"
         self.meta = json.loads(p.read_text()) if p.exists() else {"version": 1, "entries": {}, "channels": {}}
+        if self.meta.get("version") != 1 or not isinstance(self.meta.get("entries"), dict):
+            raise ValueError("Indice basi non compatibile, non verrà sovrascritto")
         self.changed = False
+        for entry in self.meta["entries"].values():
+            if entry.get("link"):
+                fixed = clean_layout(entry["link"])
+                if fixed != entry["link"]:
+                    entry["link"] = fixed
+                    self.changed = True
+            if entry.get("links"):
+                fixed_links = [clean_layout(l) for l in entry["links"]]
+                if fixed_links != entry["links"]:
+                    entry["links"] = fixed_links
+                    self.changed = True
         self.partial = False                 # True se il giro si è fermato prima di aver visto tutte le immagini
         self._cache = None
         self.outdated = bool(self.meta["entries"]) and self.meta.get("fv") != FEATURE_VERSION
@@ -572,8 +620,8 @@ class Index:
             for key in self.meta["entries"]:
                 f = self.fdir / f"{key}.npz"
                 if f.exists():
-                    z = np.load(f)
-                    self._cache[key] = (z["p"], z["d"], z["s"].astype(np.float32))
+                    with np.load(f, allow_pickle=False) as z:
+                        self._cache[key] = (z["p"], z["d"], z["s"].astype(np.float32))
         return self._cache
 
 
@@ -724,20 +772,11 @@ def update_index(idx: Index, token, archive_ids, deadline):
 # commento del canale stesso) e mostrano la base nella miniatura: il bot li usa
 # per riempire l'archivio da solo.
 
-YT_API = "https://www.googleapis.com/youtube/v3"
-
-
 def layout_id(link):
-    q = urllib.parse.parse_qs(urllib.parse.urlparse(link).query)
-    return (q.get("id") or [None])[0]
-
-
-def yt_get(endpoint, params, key):
-    q = dict(params); q["key"] = key
-    try:
-        return json.loads(download(f"{YT_API}/{endpoint}?{urllib.parse.urlencode(q)}", retries=2))
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"YouTube API {endpoint}: HTTP {e.code}") from None
+    q = urllib.parse.parse_qsl(urllib.parse.urlparse(clean_layout(link)).query, keep_blank_values=True)
+    ids = [v for k, v in q if k.lower() == "id"]
+    actions = [v.lower() for k, v in q if k.lower() == "action"]
+    return ids[0] if len(ids) == 1 and actions == ["openlayout"] else None
 
 
 class Catalog:
@@ -751,6 +790,9 @@ class Catalog:
         self.data = json.loads(p.read_text()) if p.exists() else {"items": {}, "seen": {}, "last_run": None}
         self.changed = False
         (root / "CHANGED").unlink(missing_ok=True)
+        if (self.data.get("v", 1) not in (1, self.VERSION)
+                or not all(isinstance(self.data.get(k), dict) for k in ("items", "seen"))):
+            raise ValueError("Catalogo non compatibile, non verrà sovrascritto")
         self._migrate()
 
     def _migrate(self):
@@ -772,6 +814,14 @@ class Catalog:
             d["recheck"] = sorted({v for v, st in d["seen"].items() if st == "multi"} | set(d["recheck"]))
             d["v"] = 2
             self.changed = True
+        for section in ("items", "tg_items", "x_items", "m_items"):
+            for record in d.get(section, {}).values():
+                links = record.get("links", [])
+                fixed = ([[clean_layout(l), t] for l, t in links] if section == "items"
+                         else [clean_layout(l) for l in links])
+                if links != fixed:
+                    record["links"] = fixed
+                    self.changed = True
 
     def save(self):
         (self.root / "catalog.json.tmp").write_text(json.dumps(self.data, ensure_ascii=False))
@@ -805,7 +855,7 @@ def links_with_times(text):
         if tss:
             last_ts, last_line = _secs(tss[0]), n
         for l in LINK_RE.findall(line):
-            l = l.rstrip(".,;:!*_~|")
+            l = clean_layout(l.rstrip(".,;:!*~|"))
             lid = layout_id(l)
             if not lid or lid in seen:
                 continue
@@ -819,7 +869,7 @@ def _video_record(vid, sn, extra_links=()):
     links = links_with_times(text)
     have = {layout_id(l) for l, _ in links}
     for l in extra_links:                                   # link trovati nei commenti del creator
-        l = l.rstrip(".,;:!*_~|")
+        l = clean_layout(l.rstrip(".,;:!*~|"))
         if layout_id(l) and layout_id(l) not in have:
             have.add(layout_id(l)); links.append([l, None])
     thumb = best_thumb(sn.get("thumbnails"))
@@ -831,24 +881,16 @@ TH19_TITLE_RE = re.compile(r"(?:\bth|\bcv|\bhdv|тх|town\s*hall|ayuntamiento|ra
                            r"|19\s*(?:本|홀|級|级)", re.I)
 
 
-def _creator_comment_links(vid, channel_id, key):
+def _creator_comment_links(vid, channel_id, call):
     """Link di basi scritti dal creator nei commenti (spesso nel commento fissato). Costa 1 unità."""
     out = []
-    cm = yt_get("commentThreads", {"part": "snippet", "videoId": vid, "maxResults": 20,
-                                   "order": "relevance", "textFormat": "plainText"}, key)
+    cm = call("commentThreads", part="snippet", videoId=vid, maxResults=20,
+              order="relevance", textFormat="plainText")
     for c in cm.get("items", []):
         top = ((c.get("snippet") or {}).get("topLevelComment") or {}).get("snippet") or {}
         if (top.get("authorChannelId") or {}).get("value") == channel_id:
             out += LINK_RE.findall(top.get("textDisplay", "") + " " + top.get("textOriginal", ""))
     return out
-
-
-def _pacific_day():
-    try:
-        from zoneinfo import ZoneInfo
-        return datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
-    except Exception:
-        return datetime.now(timezone(timedelta(hours=-8))).strftime("%Y-%m-%d")
 
 
 def _accept(cat, vid, rec, th_ok):
@@ -868,252 +910,237 @@ def _accept(cat, vid, rec, th_ok):
     return True
 
 
-def youtube_collect(ycfg: dict, cat: Catalog, key: str):
+def youtube_collect(ycfg: dict, cat: Catalog, key: str, deadline=None):
+    """Aggiorna il catalogo. Avanza i cursori solo dopo una risposta valida."""
     if not ycfg.get("enabled", True):
         return 0
     if not key:
         log("ℹ️  Raccolta da YouTube spenta: manca YOUTUBE_API_KEY_BASI (o YOUTUBE_API_KEY)")
         return 0
-    now = time.time()
-    last = cat.data.get("last_run")                     # ultimo giro di ricerche
-    last_c = cat.data.get("last_creators")              # ultimo controllo dei creator
-    pending = (set(ycfg.get("queries", [])) - set(cat.data.get("queries_done", []))) or cat.data.get("recheck")
-    qd0 = cat.data.get("quota_day") or {}
-    blocked_today = bool(qd0.get("searches_blocked")) and qd0.get("day") == _pacific_day()
-    do_search = (not last) or now - last >= float(ycfg.get("every_hours", 24)) * 3600 - 300 or (
-        bool(pending) and not blocked_today)
-    do_creators = (do_search or not last_c
-                   or now - last_c >= float(ycfg.get("creators_every_hours", 3)) * 3600 - 300)
-    if not (do_search or do_creators):
-        return 0
-    # tetto giornaliero (la quota di YouTube si azzera a mezzanotte, ora del Pacifico)
-    day = _pacific_day()
-    qd = cat.data.setdefault("quota_day", {"day": day, "used": 0})
-    if qd.get("day") != day:
-        qd.clear()
-        qd.update(day=day, used=0, searches=0)
-    back_iso = datetime.fromtimestamp(now - float(ycfg.get("backfill_days", 365)) * 86400,
-                                      timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    recent_iso = datetime.fromtimestamp((last or now) - 2 * 86400, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    done_q = set(cat.data.get("queries_done", []))
+    now, d = time.time(), cat.data
+    seen, items, creators = d["seen"], d["items"], d["creators"]
     th_ok = {t.upper() for t in ycfg.get("town_halls", ["TH19"])}
-    seen, items, creators = cat.data["seen"], cat.data["items"], cat.data["creators"]
-    quota, added = 0, 0
-    if qd.get("searches_blocked") and qd.get("day") == day:
-        do_search_now = False                           # Google ha già detto basta per oggi
-    else:
-        do_search_now = do_search
-    max_searches = int(ycfg.get("max_searches_per_day", 90))   # Google: 100 ricerche al giorno per progetto
-    budget = min(int(ycfg.get("max_quota_per_run", 8000)), int(ycfg.get("daily_quota", 9500)) - int(qd.get("used", 0)))
-    if budget < 20:
-        log(f"ℹ️  YouTube: quota di oggi quasi finita ({qd.get('used')} unità usate), riprendo domani")
+    check_cm = ycfg.get("check_creator_comments", True)
+    quota = Quota(d, int(ycfg.get("daily_quota", 9500)), int(ycfg.get("max_searches_per_day", 90)),
+                  field="quota_day", per_run=int(ycfg.get("max_quota_per_run", 8000)))
+    qd = quota.q
+    last = d.get("last_run") or 0
+    interval = float(ycfg.get("every_hours", 24)) * 3600 - 300
+    done = set(d["queries_done"])
+    runs = d.setdefault("query_runs", {q: last for q in done})
+    due = [q for q in dict.fromkeys(ycfg.get("queries", []))
+           if q not in done or now - runs.get(q, 0) >= interval]
+    # Se il limite interrompe un giro, le ricerche più arretrate hanno la precedenza.
+    due.sort(key=lambda q: runs.get(q, 0))
+    do_creators = now - (d.get("last_creators") or 0) >= float(ycfg.get("creators_every_hours", 3)) * 3600 - 300
+    pending = dict.fromkeys(d.get("recheck", []))
+    if not (pending or do_creators or (due and quota.can("search"))):
         return 0
-    stop = False
 
-    # 1) ricerche (tutte le lingue)
-    new_ids = []
-    for qtext in (ycfg.get("queries", []) if do_search_now else []):
-        if stop:
+    def available(endpoint):
+        return quota.can(endpoint) and (deadline is None or time.time() < deadline)
+
+    def call(endpoint, **params):
+        cat.changed = True
+        return quota.call(endpoint, params, key)
+
+    def stamp(t):
+        return datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    added = 0
+    first = stamp(now - float(ycfg.get("backfill_days", 365)) * 86400)
+    for q in due:
+        if not available("search") or not available("videos"):
             break
-        fresh_q = qtext not in done_q                       # ricerca nuova: guarda indietro di un anno
-        orders = ["date", "relevance"] if fresh_q else ["date"]
-        pages = int(ycfg.get("backfill_pages" if fresh_q else "pages", 1))
-        ok_q = True
-        for order in orders:
-            params = {"part": "id", "q": qtext, "type": "video", "order": order, "maxResults": 50}
+        fresh = q not in done
+        pages = max(1, int(ycfg.get("backfill_pages" if fresh else "pages", 1)))
+        ok = True
+        for order in (["date", "relevance"] if fresh else ["date"]):
+            params = dict(part="snippet", q=q, type="video", order=order, maxResults=50,
+                          fields="nextPageToken,items(id/videoId)")
             if order == "date":
-                params["publishedAfter"] = back_iso if fresh_q else recent_iso
-            for _ in range(max(1, pages)):
-                if quota + 100 > budget or int(qd.get("searches", 0)) >= max_searches:
-                    stop = True
+                params["publishedAfter"] = first if fresh else stamp((runs.get(q) or now) - 2 * 86400)
+            for _ in range(pages):
+                if not available("search"):
+                    ok = False
                     break
                 try:
-                    data = yt_get("search", params, key)
-                except Exception as e:
-                    if "HTTP 429" in str(e) or "HTTP 403" in str(e):
-                        # limite giornaliero delle ricerche raggiunto: inutile insistere fino a domani
-                        qd["searches_blocked"] = True
-                        log("ℹ️  YouTube: ricerche di oggi finite (Google ne concede circa 100 al giorno). "
-                            "Le ricerche mancanti ripartono domani; creator e archivio continuano.")
-                        stop = True
-                    else:
-                        log(f"⚠️  Ricerca YouTube '{qtext}' non riuscita: {e}")
-                    ok_q = False
+                    data = call("search", **params)
+                except YouTubeError as err:
+                    log(f"⚠️  Ricerca '{q}' rimandata: {err}")
+                    ok = False
                     break
-                quota += 100
-                qd["searches"] = int(qd.get("searches", 0)) + 1
-                for it in data.get("items", []):
+                for it in data["items"]:
                     vid = (it.get("id") or {}).get("videoId")
-                    if vid and vid not in seen and vid not in new_ids:
-                        new_ids.append(vid)
+                    if vid and vid not in seen:
+                        pending[vid] = None
                 if not data.get("nextPageToken"):
                     break
                 params["pageToken"] = data["nextPageToken"]
-            if stop:
-                ok_q = False
+            if not ok:
                 break
-        if ok_q:
-            done_q.add(qtext)
-    cat.data["queries_done"] = sorted(done_q)
-    if do_search:
-        new_ids += [v for v in cat.data.get("recheck", []) if v not in new_ids]
-        cat.data["recheck"] = []
-
-    # 2) dettagli dei video trovati (1 unità ogni 50 video)
-    for i in range(0, len(new_ids), 50):
-        try:
-            data = yt_get("videos", {"part": "snippet", "id": ",".join(new_ids[i:i + 50])}, key)
-        except Exception as e:
-            log(f"⚠️  Dettagli video non disponibili: {e}")
+        if ok:
+            done.add(q)
+            runs[q] = d["last_run"] = now
+            do_creators = True
+        else:
             break
-        quota += 1
-        for v in data.get("items", []):
-            sn = v.get("snippet") or {}
-            extra = []
-            if not LINK_RE.search(sn.get("title", "") + sn.get("description", "")) and ycfg.get("check_creator_comments", True):
-                try:
-                    quota += 1
-                    extra = _creator_comment_links(v["id"], sn.get("channelId"), key)
-                except Exception:
-                    pass                      # commenti disattivati
-            rec = _video_record(v["id"], sn, extra)
-            if rec["links"] and rec["channel_id"]:          # conta i video con link per canale
-                c = creators.setdefault(rec["channel_id"], {"name": rec["channel"], "hits": 0})
-                c["hits"] = c.get("hits", 0) + 1
-            if _accept(cat, v["id"], rec, th_ok):
-                added += 1
-    for vid in new_ids:
-        seen.setdefault(vid, "skip")
+    d["queries_done"] = sorted(done)
 
-    # 3) creator di basi: leggi tutto il loro archivio di video (1 unità ogni 50 video)
-    min_hits = int(ycfg.get("creator_min_videos", 2))
-    crawl_pages = int(ycfg.get("creator_pages_per_run", 120))
-    check_cm = ycfg.get("check_creator_comments", True)
-    used_pages = 0
-
-    def take(vid, sn, cid, c):
-        """Un video dall'archivio di un canale: salvalo se ha link TH19 (anche nei commenti del creator)."""
-        nonlocal quota, added
-        sn = dict(sn); sn.setdefault("channelId", cid)
+    def take(vid, sn, cid, *, from_search=False):
+        nonlocal added
         extra = []
         text = sn.get("title", "") + " " + sn.get("description", "")
-        if check_cm and not LINK_RE.search(text) and TH19_TITLE_RE.search(sn.get("title", "")) and quota + 1 <= budget:
+        if (check_cm and cid and not LINK_RE.search(text)
+                and (from_search or TH19_TITLE_RE.search(sn.get("title", "")))):
+            if not available("commentThreads"):
+                pending[vid] = None
+                return
             try:
-                quota += 1
-                extra = _creator_comment_links(vid, cid, key)
-            except Exception:
-                pass
-        if _accept(cat, vid, _video_record(vid, sn, extra), th_ok):
+                extra = _creator_comment_links(vid, cid, call)
+            except YouTubeError as err:
+                if err.reason not in ("commentsDisabled", "videoNotFound"):
+                    pending[vid] = None
+                    if err.daily or quota.stopped:
+                        log(f"⚠️  Commenti rimandati: {err}")
+                    return
+        rec = _video_record(vid, sn, extra)
+        if _accept(cat, vid, rec, th_ok):
             added += 1
-            c["hits"] = c.get("hits", 0) + 1
-            if not c.get("name"):
-                c["name"] = sn.get("channelTitle") or None
-        else:
-            seen.setdefault(vid, "skip")
+            if cid:
+                creator = creators.setdefault(cid, {"name": rec["channel"], "hits": 0})
+                creator["hits"] = creator.get("hits", 0) + 1
+                creator["name"] = creator.get("name") or rec["channel"] or cid
+        pending.pop(vid, None)
 
-    # a rotazione: prima i canali controllati da più tempo (i nuovi per primi)
-    for cid, c in sorted(creators.items(), key=lambda kv: (kv[1].get("checked", 0), -kv[1].get("hits", 0))):
-        if c.get("hits", 0) < min_hits or not cid.startswith("UC") or not do_creators:
-            continue
-        if stop or used_pages >= crawl_pages or quota + 1 > budget:
+    # Una pagina fallita rimane nella coda. Solo una risposta valida dimostra
+    # che un ID assente non è pubblico. Nessuno "skip" per gli ID non richiesti.
+    ids = list(pending)
+    for i in range(0, len(ids), 50):
+        if not available("videos"):
             break
-        token = c.get("next") if not c.get("done") else None
-        pages_here = 0
-        while True:
-            params = {"part": "snippet", "playlistId": "UU" + cid[2:], "maxResults": 50}
-            if token:
-                params["pageToken"] = token
+        batch = ids[i:i + 50]
+        try:
+            data = call("videos", part="snippet", id=",".join(batch))
+        except YouTubeError as err:
+            log(f"⚠️  Dettagli video rimandati: {err}")
+            break
+        by_id = {v["id"]: v for v in data["items"]}
+        for vid in batch:
+            if vid not in by_id:
+                seen.setdefault(vid, "skip")
+                pending.pop(vid, None)
+                continue
+            sn = by_id[vid].get("snippet")
+            if sn:
+                take(vid, sn, sn.get("channelId"), from_search=True)
+
+    min_hits = int(ycfg.get("creator_min_videos", 2))
+    pages_left = int(ycfg.get("creator_pages_per_run", 120))
+    checked = 0
+
+    def playlist(cid, c, token=None):
+        pid = c.get("uploads") or "UU" + cid[2:]
+        params = dict(part="snippet", playlistId=pid, maxResults=50)
+        if token:
+            params["pageToken"] = token
+        try:
+            return call("playlistItems", **params)
+        except YouTubeError as err:
+            if err.code != 404 or not available("channels"):
+                raise
+            # Non tutti i canali hanno una playlist pubblica ricavabile dall'ID.
+            channels = call("channels", part="contentDetails", id=cid)["items"]
+            uploads = (channels[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+                       if channels else None)
+            if not uploads or uploads == pid or not available("playlistItems"):
+                raise
+            c["uploads"] = uploads
+            c.pop("next", None)
+            return call("playlistItems", part="snippet", playlistId=uploads, maxResults=50)
+
+    def crawl(cid, c, probe=False):
+        nonlocal pages_left, checked
+        token = c.get("next")
+        while available("playlistItems") and (probe or pages_left > 0):
+            if not probe:
+                pages_left -= 1
             try:
-                data = yt_get("playlistItems", params, key)
-            except Exception as e:
-                log(f"⚠️  Archivio del canale {c.get('name', cid)} non leggibile: {e}")
-                c["done"] = True
-                break
-            quota += 1; used_pages += 1; pages_here += 1
-            fresh = 0
-            for it in data.get("items", []):
+                data = playlist(cid, c, token)
+            except YouTubeError as err:
+                if err.code == 404:
+                    c["retry_after"] = now + 86400
+                elif err.reason == "invalidPageToken":
+                    c.pop("next", None)
+                log(f"⚠️  Archivio del canale {c.get('name') or cid} rimandato: {err}")
+                return
+            checked += 1
+            c.pop("retry_after", None)
+            c["checked"] = now
+            if probe:
+                c["probed"] = True
+            fresh = False
+            for it in data["items"]:
                 sn = it.get("snippet") or {}
                 vid = (sn.get("resourceId") or {}).get("videoId")
-                if not vid or vid in seen:
-                    continue
-                fresh += 1
-                take(vid, sn, cid, c)
+                if vid and vid not in seen and vid not in pending:
+                    fresh = True
+                    take(vid, sn, cid)
             token = data.get("nextPageToken")
-            if c.get("done") and fresh == 0:                # già letto tutto: basta la prima pagina
-                break
-            if not token:
-                c["done"], c["next"] = True, None
-                break
-            if used_pages >= crawl_pages or quota + 1 > budget:
-                c["next"] = token                            # si riprende al giro successivo
-                break
-        c["name"] = c.get("name") or cid
-        c["checked"] = now
+            if not token or (c.get("done") and not fresh):
+                c.update(done=True, next=None)
+                return
+            c["next"] = token
+            if probe:
+                return
 
-    # 3b) nuovi creator: i canali "in evidenza" dei creator già seguiti (spesso altri base builder)
-    found_c = 0
+    if do_creators:
+        for cid, c in sorted(creators.items(), key=lambda pair: pair[1].get("checked", 0)):
+            if not available("playlistItems") or pages_left <= 0:
+                break
+            if cid.startswith("UC") and c.get("hits", 0) >= min_hits and c.get("retry_after", 0) <= now:
+                crawl(cid, c)
+        if checked:
+            d["last_creators"] = now
+
     if ycfg.get("discover_featured", True) and do_creators:
         for cid, c in list(creators.items()):
+            if not available("channelSections"):
+                break
             if c.get("hits", 0) < min_hits or not cid.startswith("UC") or c.get("fc"):
                 continue
-            if quota + 1 > budget:
-                break
-            c["fc"] = True
             try:
-                quota += 1
-                data = yt_get("channelSections", {"part": "contentDetails", "channelId": cid}, key)
-            except Exception:
+                data = call("channelSections", part="contentDetails", channelId=cid)
+            except YouTubeError:
                 continue
-            for sec in data.get("items", []):
+            c["fc"] = True
+            for sec in data["items"]:
                 for ch in ((sec.get("contentDetails") or {}).get("channels") or []):
                     if isinstance(ch, str) and ch.startswith("UC") and ch not in creators:
                         creators[ch] = {"name": None, "hits": 0, "cand": True, "via": cid}
-                        found_c += 1
-        # prova i candidati: basta la prima pagina dei loro video per capire se pubblicano basi TH19
-        probes = 0
+        probes = int(ycfg.get("candidate_probes_per_run", 200))
         for cid, c in list(creators.items()):
-            if not c.get("cand") or c.get("probed"):
-                continue
-            if probes >= int(ycfg.get("candidate_probes_per_run", 200)) or quota + 1 > budget:
+            if probes <= 0 or not available("playlistItems"):
                 break
-            c["probed"] = True
-            try:
-                quota += 1; probes += 1
-                data = yt_get("playlistItems", {"part": "snippet", "playlistId": "UU" + cid[2:], "maxResults": 50}, key)
-            except Exception:
-                continue
-            for it in data.get("items", []):
-                sn = it.get("snippet") or {}
-                vid = (sn.get("resourceId") or {}).get("videoId")
-                if vid and vid not in seen:
-                    take(vid, sn, cid, c)
-            if data.get("nextPageToken"):
-                c["next"] = data["nextPageToken"]            # il resto dell'archivio al giro dopo
-            else:
-                c["done"] = True
+            if c.get("cand") and not c.get("probed") and c.get("retry_after", 0) <= now:
+                probes -= 1
+                crawl(cid, c, probe=True)
 
-    # 4) durata dei video con più basi (serve per abbinare i fotogrammi ai link)
+    d["recheck"] = list(pending)
     need = [v for v, it in items.items() if len(it["links"]) > 1 and "dur" not in it]
     for i in range(0, len(need), 50):
-        try:
-            data = yt_get("videos", {"part": "contentDetails", "id": ",".join(need[i:i + 50])}, key)
-        except Exception:
+        if not available("videos"):
             break
-        quota += 1
-        for v in data.get("items", []):
+        try:
+            data = call("videos", part="contentDetails", id=",".join(need[i:i + 50]))
+        except YouTubeError as err:
+            log(f"⚠️  Durate video rimandate: {err}")
+            break
+        for v in data["items"]:
             items[v["id"]]["dur"] = iso_duration_seconds((v.get("contentDetails") or {}).get("duration"))
-
-    if do_search_now and not qd.get("searches_blocked"):
-        cat.data["last_run"] = now
-    if do_creators:
-        cat.data["last_creators"] = now
-    qd["used"] = int(qd.get("used", 0)) + quota
-    cat.changed = True
-    n_creators = sum(1 for c in creators.values() if c.get("hits", 0) >= min_hits)
-    what = "ricerche + creator" if do_search else "solo creator"
-    log(f"▶️  YouTube ({what}): {len(new_ids)} video dalle ricerche, {added} con link TH19 aggiunti, "
-        f"{n_creators} creator seguiti" + (f", {found_c} canali nuovi da provare" if found_c else "") +
-        f" (quota ≈ {quota} unità, oggi {qd['used']})")
+    log(f"▶️  YouTube: {added} video con link aggiunti, {len(pending)} da riprovare, "
+        f"{checked} pagine dei creator. Oggi {qd['searches']}/{quota.search_limit} ricerche, "
+        f"{qd['used']}/{quota.limit} altre unità")
     return added
 
 
@@ -1133,13 +1160,13 @@ def frame_urls(vid, n):
 def _pick_link(links, frac, dur):
     """Quale link corrisponde al fotogramma a 'frac' del video."""
     timed = [(t, l) for l, t in links if t is not None]
-    if dur and len(timed) >= max(2, len(links) // 2):
+    if dur and len(timed) == len(links) and len({t for t, _ in timed}) == len(links):
         t_f = frac * dur
         best = None
         for t, l in sorted(timed):
             if t <= t_f + 3:
                 best = l
-        return (best or sorted(timed)[0][1]), int(t_f), False
+        return (best or sorted(timed)[0][1]), int(t_f), best is None
     idx = min(len(links) - 1, int(frac * len(links)))  # niente minuti: si stima dall'ordine
     return links[idx][0], (int(frac * dur) if dur else None), True
 
@@ -1148,6 +1175,7 @@ def index_youtube(idx: Index, cat: Catalog, deadline, th_ok=("TH19",)):
     added = 0
     th_ok = {t.upper() for t in th_ok}
     failed = idx.meta.setdefault("failed", {})
+    retry = idx.meta.setdefault("retry_images", {})
     for vid, it in cat.data["items"].items():
         links = it.get("links") or ([[it["link"], None]] if it.get("link") else [])
         if not links:
@@ -1168,21 +1196,39 @@ def index_youtube(idx: Index, cat: Catalog, deadline, th_ok=("TH19",)):
                 jump = watch + (f"&t={t}s" if t else "")
                 jobs.append((f"yt_{vid}_f{n}", frame_urls(vid, n), link, jump, ok_links, guess, True))
         for key, url, link, jump, all_links, guess, need_area in jobs:
-            if key in idx.meta["entries"] or key in failed:
+            existing = idx.meta["entries"].get(key)
+            if existing is not None:
+                # Ripristina la segnalazione di incertezza anche nei vecchi indici.
+                if all_links and (guess or link is None) and not existing.get("guess"):
+                    existing.update(links=all_links, guess=True)
+                    if link is None:
+                        existing["video_only"] = True
+                    idx.changed = True
+                continue
+            if key in failed or retry.get(key, 0) > time.time():
                 continue
             if time.time() > deadline:
                 log("⏱️  Tempo quasi finito: continuo con le immagini al prossimo giro")
                 idx.partial = True
                 return added
-            img, used = None, None
+            img, used, transient = None, None, False
             for u in (url if isinstance(url, list) else [url]):
                 try:
                     img = decode_image(download(u, retries=1))
-                except Exception:
+                except urllib.error.HTTPError as err:
+                    transient |= err.code in (408, 429) or err.code >= 500
+                except (OSError, TimeoutError):
+                    transient = True
+                except (ValueError, cv2.error):
                     img = None
                 if img is not None:
                     used = u
                     break
+            if img is None and transient:
+                retry[key] = int(time.time()) + 1800
+                idx.changed = True
+                continue
+            retry.pop(key, None)
             # un fotogramma senza area di gioco (intro, facecam...) non è una base
             if img is None or (need_area and play_area_box(img) is None) or not idx.add(
                     key, img, link or all_links[0], jump, time.time(), img_url=used):
@@ -1190,7 +1236,7 @@ def index_youtube(idx: Index, cat: Catalog, deadline, th_ok=("TH19",)):
                 idx.changed = True
                 continue
             e = idx.meta["entries"][key]
-            if all_links and len(all_links) > 1:
+            if all_links:
                 e["links"] = all_links
                 e["guess"] = bool(guess)
                 if link is None:
@@ -1215,11 +1261,12 @@ TG_TIME_RE = re.compile(r'<time[^>]*datetime="([^"]+)"')
 
 
 def tg_get(url, retries=2):
+    _https_only(url)
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": TG_UA, "Accept-Language": "en"})
             with urllib.request.urlopen(req, timeout=40) as r:
-                return r.read()
+                return _read_limited(r)
         except urllib.error.HTTPError as e:
             if e.code == 429 or attempt == retries - 1:
                 raise
@@ -1267,7 +1314,7 @@ def tg_parse(page):
         text = html.unescape(block)
         links, have = [], set()
         for l in LINK_RE.findall(text):
-            l = l.rstrip(".,;:!*_~|")
+            l = clean_layout(l.rstrip(".,;:!*~|"))
             lid = layout_id(l) or l
             if lid not in have:
                 have.add(lid); links.append(l)
@@ -1498,7 +1545,7 @@ def _links_in(texts):
     out, have = [], set()
     for t in texts:
         for l in LINK_RE.findall(html.unescape(t)):
-            l = l.rstrip(".,;:!*_~|")
+            l = clean_layout(l.rstrip(".,;:!*~|"))
             lid = layout_id(l) or l
             if lid not in have:
                 have.add(lid); out.append(l)
@@ -1638,17 +1685,18 @@ class MemCatalog:
 
 
 def load_added():
-    try:
-        d = json.loads(ADDED_FILE.read_text(encoding="utf-8"))
-    except Exception:
-        d = {}
+    d = json.loads(ADDED_FILE.read_text(encoding="utf-8")) if ADDED_FILE.exists() else {}
+    if not isinstance(d, dict) or any(not isinstance(d.get(k, {}), dict) for k in ("x", "manual")):
+        raise ValueError("added_bases.json non valido, salvataggio annullato")
     d.setdefault("x", {})
     d.setdefault("manual", {})
     return d
 
 
 def save_added(d):
-    ADDED_FILE.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp = ADDED_FILE.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(ADDED_FILE)
 
 
 def sync_added(cat):
@@ -1805,7 +1853,7 @@ def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), onl
     def fetch(url):
         try:
             if url.startswith("file:"):                  # immagine salvata nel repository (/addbase)
-                img = cv2.imread(str(BASE_DIR / url[5:]))
+                img = _manual_photo(url)
                 return (img if img is not None and min(img.shape[:2]) >= 200 else None), True
             return decode_image(get(url, retries=1)), True
         except Exception:
@@ -1832,7 +1880,13 @@ def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), onl
                     report.append((n, "th:" + (th_of(link) or "?")))
                 continue
             ekey = f"{source}_{key}-{n}"
-            if ekey in idx.meta["entries"] or ekey in failed:
+            existing = idx.meta["entries"].get(ekey)
+            if existing is not None:
+                if all_links and (guess or vonly) and not (existing.get("guess") or existing.get("video_only")):
+                    existing.update(links=all_links, guess=guess, video_only=vonly)
+                    idx.changed = True
+                continue
+            if ekey in failed:
                 continue
             if time.time() > deadline:
                 log("⏱️  Tempo quasi finito: continuo con le immagini di Telegram al prossimo giro")
@@ -1865,7 +1919,7 @@ def index_posts(idx: Index, cat: Catalog, source, deadline, th_ok=("TH19",), onl
             _bastion_capture(idx, source, it, e, img, used)
             if source == "tg":
                 e["tg"] = [it["chan"], it["post"], n]
-            if all_links and len(all_links) > 1:
+            if all_links:
                 e["links"] = all_links
                 e["guess"] = bool(guess)
                 if vonly:
@@ -1888,7 +1942,10 @@ def weekly_rebuild(idx: Index, build, deadline):
     quella vecchia, intera (per /findbase, per il canale di ricerca e per Bastion).
     Ritorna l'archivio da usare da qui in poi."""
     week, new_root = this_week(), idx.root / "next"
-    if idx.meta.setdefault("week", week) == week:
+    if "week" not in idx.meta:
+        idx.meta["week"] = week
+        idx.changed = True
+    if idx.meta["week"] == week:
         shutil.rmtree(new_root, ignore_errors=True)
         return idx
     if time.time() > deadline:
@@ -2062,7 +2119,7 @@ def card_image(qf, bf, r):
         return None
     try:
         if r["img"].startswith("file:"):
-            img = cv2.imread(str(BASE_DIR / r["img"][5:]))
+            img = _manual_photo(r["img"])
         else:
             img = decode_image(download(r["img"]))
     except Exception:
@@ -2110,7 +2167,10 @@ def build_reply(per_image, n_archive, cfg):
         desc = (f"**[📋 Copy base in game]({r['link']})**\n"
                 + (f"[{src}]({r['jump']}) · {kind}" if r["jump"] else f"➕ Added with /addbase · {kind}"))
         many = [l for l in (r.get("links") or []) if l]
-        if r.get("video_only") and len(many) > 1:
+        if (r.get("video_only") or r.get("guess")) and len(many) == 1:
+            desc = (f"⚠️ This {what} has several layouts. The TH19 link is a candidate only.\n"
+                    + f"[Compare the source]({r['jump']}) · [TH19 candidate]({many[0]})")
+        elif r.get("video_only") and len(many) > 1:
             # miniatura di un video con più basi: non si sa quale sia, mostra tutti i link
             desc = (f"This {what} shows **{len(many)} bases** and the picture matches one of them:\n"
                     + " · ".join(f"[Base {i}]({l})" for i, l in enumerate(many[:12], 1))
@@ -2125,7 +2185,9 @@ def build_reply(per_image, n_archive, cfg):
                 f"[{x['pct']}%]({x['link']})" for x in results[1:])
         title = f"{r['pct']}% match" + (f" · {r['th']}" if r.get("th") else "")
         title += " · pick the base below" if (r.get("video_only") and len(many) > 1) else " · tap to copy"
-        emb = {"title": title, "url": r["jump"] if (r.get("video_only") and len(many) > 1) else r["link"],
+        if (r.get("video_only") or r.get("guess")) and len(many) == 1:
+            title = f"{r['pct']}% match · verify the source"
+        emb = {"title": title, "url": r["jump"] if (r.get("video_only") or r.get("guess")) else r["link"],
                "description": desc[:4000], "color": COLORS[level(r["pct"])]}
         if r.get("crop"):
             name = f"base_{k + 1}.jpg"
@@ -2294,7 +2356,7 @@ def run_interaction(idx: Index, cfg):
             t = time.time()
             results, n_arch = search(idx, feats(img), th, int(cfg.get("max_results", 3)))
             per_image.append((results, confidence(results, cfg)))
-            log(f"🔎 /findbase: " + ", ".join(f"{r['pct']}%" for r in results) + f" in {time.time() - t:.0f}s")
+            log("🔎 /findbase: " + ", ".join(f"{r['pct']}%" for r in results) + f" in {time.time() - t:.0f}s")
         content, embeds, files = build_reply(per_image, n_arch, cfg)
         interaction_reply(app_id, token, content, embeds, files)
     except Exception as e:
@@ -2308,7 +2370,10 @@ def run_interaction(idx: Index, cfg):
 
 
 def register_commands(token):
+    from war_settings import load_war_settings
+    attacks, _ = load_war_settings()
     app = dapi("GET", "/oauth2/applications/@me", token)
+    path = f"/applications/{app['id']}/commands"
     cmds = [
         {"name": "findbase", "type": 1,
          "description": "Find the link of a Clash of Clans base from a screenshot",
@@ -2328,6 +2393,8 @@ def register_commands(token):
          ],
          "integration_types": [0], "contexts": [0]},
         {"name": "Add to base archive", "type": 3, "integration_types": [0], "contexts": [0]},
+    ]
+    video_cmds = [
         {"name": "findattacks", "type": 1,
          "description": "Find the war videos where this base was attacked",
          "options": [
@@ -2336,9 +2403,19 @@ def register_commands(token):
          "integration_types": [0], "contexts": [0]},
         {"name": "Find attacks on this base", "type": 3, "integration_types": [0], "contexts": [0]},
     ]
-    dapi("PUT", f"/applications/{app['id']}/commands", token, body=cmds)
-    log(f"✅ Comandi registrati per {app.get('name', app['id'])}: /findbase, /addbase, /findattacks, "
-        "'Find base link', 'Add to base archive' e 'Find attacks on this base'")
+    # Discord aggiorna per coppia nome/tipo. Evita la sostituzione globale
+    # della lista, che può cancellare i comandi di altre funzioni.
+    if attacks["enabled"]:
+        cmds.extend(video_cmds)
+    for cmd in cmds:
+        dapi("POST", path, token, body=cmd)
+    if not attacks["enabled"]:
+        paused = {(cmd["type"], cmd["name"]) for cmd in video_cmds}
+        for cmd in dapi("GET", path, token):
+            if (cmd["type"], cmd["name"]) in paused:
+                dapi("DELETE", f"{path}/{cmd['id']}", token)
+    log("✅ Comandi registrati per " + str(app.get("name", app["id"])) + " — "
+        + ", ".join(cmd["name"] for cmd in cmds))
     return 0
 
 
@@ -2347,6 +2424,7 @@ def main():
     ap.add_argument("--config", default=str(BASE_DIR / "cerca_base.toml"))
     ap.add_argument("--index", default=str(BASE_DIR / "base_index"))
     ap.add_argument("--catalog", default=str(BASE_DIR / "yt_catalog"))
+    ap.add_argument("--rebuild", action="store_true", help="ricostruisce mantenendo attivo il vecchio indice")
     ap.add_argument("--max-minutes", type=float, default=45)
     ap.add_argument("--image", help="prova locale: confronta un'immagine con l'archivio e stampa i risultati")
     ap.add_argument("--interaction", action="store_true", help="risponde a un comando /findbase (avviato dal Worker)")
@@ -2370,10 +2448,6 @@ def main():
     (idx.root / "CHANGED").unlink(missing_ok=True)
     if args.interaction:
         return run_interaction(idx, cfg)
-    if idx.outdated:
-        log("♻️  Metodo di confronto aggiornato: ricostruisco l'archivio (nessuna quota YouTube usata)")
-        idx.reset()
-
     if args.image:
         img = cv2.imread(args.image)
         res, n = search(idx, feats(img), None, int(cfg.get("max_results", 3)))
@@ -2393,9 +2467,20 @@ def main():
         return 2
     idx_deadline = t0 + args.max_minutes * 60 * 0.8
     added = update_index(idx, token, archive, idx_deadline) if archive else 0
+    if any(k.startswith(("yt_", "tg_", "x_")) for k in idx.meta["entries"]) and not (Path(args.catalog) / "catalog.json").is_file():
+        raise RuntimeError("Catalogo mancante con indice esistente. Ripristinare la cache yt-catalog-v1 prima di procedere.")
     cat = Catalog(Path(args.catalog))
-    ykey = os.environ.get("YOUTUBE_API_KEY_BASI", "").strip() or os.environ.get("YOUTUBE_API_KEY", "").strip()
-    youtube_collect(ycfg, cat, ykey)
+    for section, count in idx.meta.get("catalog_counts", {}).items():
+        if len(cat.data.get(section, {})) < count:
+            raise RuntimeError(f"Catalogo più vecchio dell'indice ({section}), aggiornamento annullato")
+    feed_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    ykey = os.environ.get("YOUTUBE_API_KEY_BASI", "").strip() or feed_key
+    if ykey and ykey == feed_key:
+        # Il feed usa fino a 90 pagine e 9000 letture, gli attacchi fino a 48 letture.
+        log("⚠️  Chiave YouTube condivisa con il feed. Per le basi riservo 10 ricerche e 950 unità.")
+        ycfg = dict(ycfg, max_searches_per_day=min(10, int(ycfg.get("max_searches_per_day", 90))),
+                    daily_quota=min(950, int(ycfg.get("daily_quota", 9500))))
+    youtube_collect(ycfg, cat, ykey, deadline=t0 + args.max_minutes * 30)
     cat.save()
     tcfg = full_cfg.get("telegram", {})
     try:
@@ -2426,7 +2511,23 @@ def main():
             update_index(target, token, archive, idx_deadline)
         fill(target)
 
-    added += fill(idx)
+    if (args.rebuild and idx.meta["entries"] and not idx.meta.get("building")) or idx.outdated:
+        # Come il rinnovo settimanale, anche quello manuale mantiene attivo il vecchio indice.
+        if args.rebuild and (idx.root / "next").is_dir():
+            shutil.rmtree(idx.root / "next")
+        if idx.meta.get("week") != "rebuild":
+            idx.meta["week"] = "rebuild"
+            idx.changed = True
+    initial_build = not (idx.root / "meta.json").exists() or idx.meta.get("building")
+    if not idx.outdated:
+        added += fill(idx)
+    # Dopo un avvio a freddo il primo archivio parziale serve a riprendere
+    # l'indicizzazione. Bastion aspetta il completamento.
+    if idx.partial and initial_build:
+        idx.meta["building"] = True
+        idx.changed = True
+    elif not idx.partial and idx.meta.pop("building", None):
+        idx.changed = True
     cat.save()
     idx.save()
     n_yt = sum(1 for k in idx.meta["entries"] if k.startswith("yt_"))
@@ -2435,7 +2536,12 @@ def main():
     log(f"📚 Archivio: {len(idx.meta['entries'])} basi ({n_yt} da YouTube, {n_tg} da Telegram, "
         f"{n_x} da X o /addbase, +{added} nuove)")
     n = answer_queries(idx, token, searchc, cfg, deadline, cat, th_ok)
-    idx = weekly_rebuild(idx, rebuild, idx_deadline)   # dopo le risposte, così nessuno aspetta
+    if not idx.meta.get("building") and not idx.partial:
+        idx = weekly_rebuild(idx, rebuild, idx_deadline)   # dopo le risposte, così nessuno aspetta
+    if idx.changed or "catalog_counts" not in idx.meta:
+        idx.changed = True
+        idx.meta["catalog_counts"] = {k: len(cat.data[k]) for k in ("items", "tg_items", "x_items", "m_items")
+                                      if k in cat.data}
     idx.save()
     cat.save()
     log(f"Fatto: {n} richieste risposte in {time.time() - t0:.0f}s")

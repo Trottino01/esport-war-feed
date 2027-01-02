@@ -101,7 +101,8 @@ exclude_in_title = [
 [search]
 # Ricerca su TUTTO YouTube (serve il segreto YOUTUBE_API_KEY), concentrata sulle LIVE
 # (dirette concluse e in corso), in tutte le lingue: si cerca "th19", che quasi tutti scrivono così.
-# Ogni pagina di risultati costa 100 unità; il limite gratuito è 10.000 al giorno.
+# Ogni pagina è una richiesta search.list. Le altre letture hanno un limite separato.
+max_searches_per_day = 90
 enabled     = true
 every_hours = 3
 daily_quota = 9000
