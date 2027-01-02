@@ -8,6 +8,10 @@ on:
     - cron: "41 * * * *"
   workflow_dispatch:
     inputs:
+      check_youtube:
+        description: "Solo diagnosi dei metadati pubblici. ID YouTube di 11 caratteri, vuoto per il normale archivio"
+        required: false
+        default: ""
       redo:
         description: "Analyse again from scratch: 'all', or video links/IDs separated by commas (leave empty normally)"
         required: false
@@ -15,14 +19,38 @@ on:
 
 permissions:
   contents: read
-  actions: write      # to start the next run right away while videos are still waiting
 
 concurrency:
-  group: attack-index
+  group: ${{ inputs.check_youtube && 'diagnose-youtube' || 'attack-index' }}
   cancel-in-progress: false
 
 jobs:
+  diagnose:
+    if: github.event_name == 'workflow_dispatch' && inputs.check_youtube != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Install yt-dlp
+        run: python -m pip install --no-cache-dir --quiet --upgrade "yt-dlp[default]"
+      - name: Read public metadata only
+        env:
+          VIDEO_ID: ${{ inputs.check_youtube }}
+        run: python video_source.py --check-youtube="$VIDEO_ID"
+
   index:
+    if: github.event_name != 'workflow_dispatch' || inputs.check_youtube == ''
+    permissions:
+      contents: read
+      actions: write
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
