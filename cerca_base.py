@@ -2461,10 +2461,10 @@ def main():
     feed_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     ykey = os.environ.get("YOUTUBE_API_KEY_BASI", "").strip() or feed_key
     if ykey and ykey == feed_key:
-        # Il feed usa fino a 90 pagine e 9000 letture. I due job non condividono lo stato.
-        log("⚠️  Chiave YouTube condivisa con il feed. Per le basi riservo 10 ricerche e 1000 unità.")
+        # Il feed usa fino a 90 pagine e 9000 letture, gli attacchi fino a 48 letture.
+        log("⚠️  Chiave YouTube condivisa con il feed. Per le basi riservo 10 ricerche e 950 unità.")
         ycfg = dict(ycfg, max_searches_per_day=min(10, int(ycfg.get("max_searches_per_day", 90))),
-                    daily_quota=min(1000, int(ycfg.get("daily_quota", 9500))))
+                    daily_quota=min(950, int(ycfg.get("daily_quota", 9500))))
     youtube_collect(ycfg, cat, ykey, deadline=t0 + args.max_minutes * 30)
     cat.save()
     tcfg = full_cfg.get("telegram", {})

@@ -82,6 +82,7 @@ jobs:
 
       - name: Analyse new war videos
         env:
+          YOUTUBE_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.YOUTUBE_API_KEY || '' }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
           REDO: ${{ inputs.redo }}
         run: python cerca_attacchi.py --index --max-minutes 40

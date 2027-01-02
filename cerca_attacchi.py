@@ -30,12 +30,15 @@ import tempfile
 import time
 import tomllib
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from pathlib import Path
 
 import cv2
 import numpy as np
 
 import cerca_base as cb
+from video_source import Blocked, download_video, provider_unavailable, stream_info
+from youtube_api import Quota, YouTubeError
 
 BASE_DIR = Path(__file__).resolve().parent
 log = cb.log
@@ -159,79 +162,6 @@ def jump_url(vkey, v, t):
     if vkey.startswith("tw_"):
         return f"https://www.twitch.tv/videos/{vkey[3:]}?t={t // 3600}h{t // 60 % 60}m{t % 60}s"
     return (v or {}).get("url", "")
-
-
-class Blocked(Exception):
-    """YouTube chiede di dimostrare di non essere un bot: inutile insistere in questo giro."""
-
-
-def provider_unavailable(message):
-    text = message.lower()
-    return ("sign in to confirm" in text or ("confirm you" in text and "bot" in text)
-            or "failed to extract any player response" in text)
-
-
-def stream_info(url, cookies=None):
-    """Indirizzo diretto del video (max 720p), durata, titolo. Con yt-dlp, senza scaricare nulla."""
-    if os.path.exists(url):                               # file locale (prove)
-        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                                    "-of", "default=nw=1:nk=1", url], capture_output=True, text=True).stdout or 0)
-        return {"src": url, "headers": {}, "duration": dur, "title": Path(url).stem, "channel": "",
-                "live": False, "date": "", "start": None}
-    import yt_dlp                                         # solo nella raccolta (nel workflow è installato)
-    opts = {"quiet": True, "no_warnings": True, "skip_download": True, "noplaylist": True,
-            "format": "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]/bv*/b"}
-    if cookies:
-        opts["cookiefile"] = cookies
-    try:
-        with yt_dlp.YoutubeDL(opts) as ydl:
-            info = ydl.extract_info(url, download=False)
-    except Exception as e:
-        msg = str(e)
-        if provider_unavailable(msg):
-            raise Blocked(msg) from None
-        raise
-    live = info.get("is_live") or info.get("live_status") in ("is_live", "is_upcoming", "post_live")
-    # diretta finita: quando è iniziata (serve a riconoscere lo stesso attacco trasmesso da più canali)
-    start = info.get("release_timestamp") if info.get("live_status") == "was_live" or info.get("was_live") else None
-    src = info.get("url")
-    if not src and info.get("requested_formats"):
-        src = info["requested_formats"][0].get("url")
-    return {"src": src, "headers": info.get("http_headers") or {}, "duration": float(info.get("duration") or 0),
-            "title": info.get("title") or "", "channel": info.get("channel") or info.get("uploader") or "",
-            "live": bool(live), "date": info.get("upload_date") or "", "description": info.get("description") or "",
-            "start": int(start) if start else None}
-
-
-YTDL_FORMAT = "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]/bv*/b"
-
-
-def download_video(url, cookies, workdir):
-    """Scarica il video (solo immagine, max 720p) sul server di GitHub. È più affidabile che leggerlo
-    a pezzi da YouTube: yt-dlp gestisce tutti i controlli di YouTube. Il file si cancella subito dopo."""
-    if os.path.exists(url):                               # file locale (prove)
-        return url
-    import yt_dlp
-    opts = {"quiet": True, "no_warnings": True, "noplaylist": True, "format": YTDL_FORMAT,
-            "outtmpl": str(Path(workdir) / "%(id)s.%(ext)s"), "noprogress": True,
-            "concurrent_fragment_downloads": 8, "retries": 5, "fragment_retries": 10, "socket_timeout": 30}
-    if cookies:
-        opts["cookiefile"] = cookies
-    try:
-        with yt_dlp.YoutubeDL(opts) as ydl:
-            info = ydl.extract_info(url, download=True)
-    except Exception as e:
-        msg = str(e)
-        if provider_unavailable(msg):
-            raise Blocked(msg) from None
-        raise
-    for d in info.get("requested_downloads") or []:
-        if d.get("filepath") and os.path.exists(d["filepath"]):
-            return d["filepath"]
-    files = sorted(Path(workdir).glob("*"), key=lambda f: f.stat().st_size, reverse=True)
-    if not files:
-        raise RuntimeError("download non riuscito")
-    return str(files[0])
 
 
 def grab(src, t, headers=None):
@@ -934,6 +864,8 @@ def apply_filters(ai, acfg):
     n_out = 0
     for k, v in ai.meta["videos"].items():
         why = "escluso a mano in cerca_attacchi.toml" if k in manual else not_wanted(v, th, not_war, team_size)
+        if why and v.pop("redo_pending", False):
+            ai.changed = True
         if why and v.get("status") != "excluded":
             clear_segments(ai, k)
             v.update(status="excluded", why=why, segments=0, pos=0, dropped=0)
@@ -965,7 +897,8 @@ def backfill_starts(ai: AttackIndex, cookies, days, deadline, limit=30):
     niente download): serve a riconoscere lo stesso attacco trasmesso da più canali."""
     import statistiche as st
     vids = ai.meta["videos"]
-    todo = [k for k, v in vids.items() if v.get("status") == "done" and "start" not in v and st.video_recent(v, days)]
+    todo = [k for k, v in vids.items() if not k.startswith("yt_") and v.get("status") == "done"
+            and "start" not in v and st.video_recent(v, days)]
     n = 0
     for k in todo[:limit]:
         if time.time() > deadline:
@@ -1008,19 +941,82 @@ def redo_videos(ai: AttackIndex, spec):
     n = 0
     for k in keys:
         v = ai.meta["videos"].get(k)
-        if not v:
+        if not v or v.get("status") == "excluded":
             continue
-        for skey in [s for s, sg in ai.meta["segments"].items() if sg["video"] == k]:
-            (ai.root / "feats" / f"{skey}.npz").unlink(missing_ok=True)
-            (ai.root / "thumbs" / f"{skey}.jpg").unlink(missing_ok=True)
-            _unlink_army(ai.root, skey)
-            del ai.meta["segments"][skey]
-        v.pop("stats", None)
-        v.update(status="todo", pos=0, segments=0, dropped=0, tries=0)
+        # L'indice corrente resta leggibile fino alla disponibilità del nuovo file.
+        v["redo_pending"] = True
         n += 1
     ai.changed = ai.changed or bool(n)
     log(f"🔁 Da rianalizzare da capo: {n} video")
     return n
+
+
+def _youtube_metadata(ai, order, api_key, days, max_duration):
+    """Una videos.list per giro. Non usa il player per dirette o orari mancanti."""
+    if not api_key:
+        return set()
+    vids = ai.meta["videos"]
+    missing = []
+    if days:
+        import statistiche as st
+        missing = [k for k, v in vids.items() if v["status"] == "done" and "start" not in v
+                   and st.video_recent(v, days)]
+    keys = list(dict.fromkeys(k for k in order + missing if re.fullmatch(r"yt_[a-zA-Z0-9_-]{11}", k)))[:50]
+    if not keys:
+        return set()
+    quota = Quota(ai.meta, 48, field="metadata_quota", per_run=1)
+    if not quota.can("videos"):
+        return set()
+    ai.changed = True
+    try:
+        data = quota.call("videos", {
+            "part": "snippet,contentDetails,liveStreamingDetails", "id": ",".join(k[3:] for k in keys),
+            "fields": "items(id,snippet/liveBroadcastContent,contentDetails/duration,liveStreamingDetails/actualStartTime)"
+        }, api_key)
+    except YouTubeError as err:
+        log(f"⚠️  Precontrollo facoltativo non disponibile ({err})")
+        return set()
+    deferred = set()
+    for item in data["items"]:
+        k = "yt_" + item.get("id", "")
+        if k not in keys:
+            continue
+        v = vids[k]
+        live = (item.get("snippet") or {}).get("liveBroadcastContent")
+        if live in ("upcoming", "live"):
+            deferred.add(k)
+            if v.get("status") in ("todo", "retry"):
+                v["status"] = "live"
+            continue
+        if live != "none":
+            continue
+        if "start" not in v:
+            stamp = (item.get("liveStreamingDetails") or {}).get("actualStartTime")
+            if not stamp:
+                v["start"] = None
+            else:
+                try:
+                    v["start"] = int(datetime.fromisoformat(stamp.replace("Z", "+00:00")).timestamp())
+                except ValueError:
+                    pass
+        duration = cb.iso_duration_seconds((item.get("contentDetails") or {}).get("duration"))
+        if duration and duration > max_duration and v["status"] in ("todo", "live", "retry") and not v.get("redo_pending"):
+            v.update(status="skipped", duration=duration)
+            deferred.add(k)
+    log(f"ℹ️  YouTube Data API: {len(data['items'])} metadati, {len(deferred)} video da non aprire ora")
+    return deferred
+
+
+def _report_waiting(vids, reason):
+    pending = [k[3:] for k, v in vids.items() if re.fullmatch(r"yt_[a-zA-Z0-9_-]{11}", k)
+               and (v["status"] in ("todo", "partial", "retry", "live") or v.get("redo_pending"))]
+    log(f"📋 {reason}. Video YouTube in attesa: {len(pending)}")
+    target = os.environ.get("GITHUB_STEP_SUMMARY")
+    if target:
+        with open(target, "a", encoding="utf-8") as file:
+            print(f"### Archivio attacchi\n\n{reason}. Video YouTube in attesa: {len(pending)}.\n", file=file)
+            for video_id in pending[:25]:
+                print(f"- [{video_id}](https://www.youtube.com/watch?v={video_id})", file=file)
 
 
 def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
@@ -1032,12 +1028,10 @@ def run_index(acfg, ai: AttackIndex, state_path: Path, minutes):
             Path(cookies).write_text(os.environ["YT_COOKIES"], encoding="utf-8")
         try:
             return _run_index(acfg, ai, state_path, minutes, cookies)
-        except Blocked:
+        except Blocked as exc:
             ai.save()
             Path("more_work.txt").unlink(missing_ok=True)
-            reason = ("Accesso al player YouTube temporaneamente indisponibile. Coda conservata, "
-                      "nuovo tentativo al prossimo giro programmato. Verificare l'accesso autorizzato "
-                      "del runner e la versione di yt-dlp. La Data API delle basi è separata.")
+            reason = f"Accesso al player sospeso ({exc}). Coda conservata."
             log("⛔ " + reason)
             if os.environ.get("GITHUB_ACTIONS") == "true":
                 print("::error::" + reason)
@@ -1060,7 +1054,7 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
             v.update(status="retry", tries=0)
             v.pop("error", None)
             ai.changed = True
-    order = sorted([k for k, v in vids.items() if v["status"] in ("todo", "partial", "live", "retry")],
+    order = sorted([k for k, v in vids.items() if v.get("redo_pending") or v["status"] in ("todo", "partial", "live", "retry")],
                    key=lambda k: (vids[k]["status"] != "partial", -vids[k].get("added", 0)))
     log(f"⚔️  Video delle guerre: {len(vids)} in archivio, {n_new} nuovi, {len(order)} da analizzare")
     # statistiche degli eserciti: anche i video già analizzati prima che ci fossero
@@ -1075,6 +1069,7 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
             log(f"⚠️  Statistiche degli eserciti non disponibili: {e}")
             st = None
     refreshed = refresh_left = 0
+    stats_days = None
     if st:
         try:                                              # nuove carte di riferimento: si rileggono le barre salvate
             refreshed = st.refresh_cards(ai, deadline=time.time() + 12 * 60)
@@ -1085,25 +1080,42 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
             log(f"⚠️  Carte non riconosciute di nuovo: {e}")
         stats_days = float(acfg.get("_stats", {}).get("days", 30)) + 7
         todo_stats = sorted([k for k, v in vids.items() if v["status"] == "done" and v.get("segments")
-                             and v.get("stats") != st.STATS_VERSION and st.video_recent(v, stats_days)],
+                             and not v.get("redo_pending") and v.get("stats") != st.STATS_VERSION and st.video_recent(v, stats_days)],
                             key=lambda k: -vids[k].get("added", 0))
         if todo_stats:
             log(f"📊 Eserciti da leggere nei video già analizzati: {len(todo_stats)}")
         order += todo_stats
-    if st:
-        backfill_starts(ai, cookies, stats_days, time.time() + 3 * 60)
+    retry = ai.meta.get("youtube_retry", {})
+    cooling = retry.get("until", 0) > time.time()
+    # I metadati sono facoltativi. Una pausa del player non deve consumare altra quota.
+    deferred = set() if cooling else _youtube_metadata(
+        ai, order, os.environ.get("YOUTUBE_API_KEY", "").strip(), stats_days, max_min * 60)
+    blocked = None
+    provider = None
+    last_request = 0.0
     done = started = 0
     for k in order:
-        if time.time() > t_end - 6 * 60:                  # meno di 6 minuti: non vale la pena scaricare
+        if time.time() > t_end - 6 * 60:
             break
+        youtube = k.startswith("yt_")
+        if k in deferred or (youtube and (cooling or blocked)) or (not youtube and provider):
+            continue
         v = vids[k]
-        stats_only = v["status"] == "done"                # attacchi già trovati: si leggono solo gli eserciti
+        stats_only = v["status"] == "done" and not v.get("redo_pending")
+        if youtube and last_request:
+            time.sleep(max(0, 6 - (time.monotonic() - last_request)))
         try:
-            info = stream_info(v["url"], cookies)
-        except Blocked:
-            raise
+            if youtube:
+                last_request = time.monotonic()
+            info = stream_info(v["url"], cookies if youtube else None)
+        except Blocked as exc:
+            if youtube:
+                blocked = exc
+            else:
+                provider = exc
+            continue
         except Exception as e:
-            if stats_only:
+            if stats_only or v.get("redo_pending"):
                 log(f"⚠️  Metadati per le statistiche non disponibili per {k}. Attacchi conservati.")
                 continue
             v["tries"] = v.get("tries", 0) + 1
@@ -1113,9 +1125,11 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
             log(f"⚠️  {v['url']}: non leggibile ({str(e)[:120]})")
             continue
         v.update(title=info["title"] or v.get("title", ""), channel=info["channel"], duration=info["duration"],
-                 date=info["date"], desc_th=th_levels(info.get("description", "")), start=info.get("start"))
+                 date=info["date"], desc_th=th_levels(info.get("description", "")),
+                 start=info.get("start") or v.get("start"))
         why = not_wanted(v, th, not_war, int(acfg.get("team_size", 5)))
         if why:                                           # TH sbagliato o non è una guerra: niente download
+            v.pop("redo_pending", None)
             clear_segments(ai, k)
             v.update(status="excluded", why=why, segments=0, pos=0, dropped=0)
             ai.changed = True
@@ -1126,7 +1140,9 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
             ai.changed = True
             continue
         if info["duration"] <= 0 or info["duration"] > max_min * 60:
-            v["status"] = "skipped"
+            v.pop("redo_pending", None)
+            if not v.get("segments"):
+                v["status"] = "skipped"
             ai.changed = True
             continue
         # tempo stimato: ~4 min di download + ~100 s di analisi per ogni ora di video (+ eserciti: ~10 s ad attacco).
@@ -1141,9 +1157,19 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
         t0 = time.time()
         workdir = tempfile.mkdtemp(prefix="vod_")
         try:
-            if acfg.get("download", True) or not info["src"]:
-                info["src"], info["headers"] = download_video(v["url"], cookies, workdir), {}
+            if acfg.get("download", True) or not info["src"] or v.get("redo_pending"):
+                info["src"], info["headers"] = download_video(info, cookies if youtube else None, workdir), {}
                 log(f"⬇️  {info['title'][:60]}: scaricato in {time.time() - t0:.0f}s")
+            if v.get("redo_pending") and v.get("segments") and grab(info["src"], 0) is None:
+                raise RuntimeError("Il nuovo video non ha un primo fotogramma leggibile")
+            if youtube and ai.meta.pop("youtube_retry", None):
+                ai.changed = True
+                retry = {}
+            if v.pop("redo_pending", False):
+                clear_segments(ai, k)
+                v.pop("stats", None)
+                v.update(status="todo", pos=0, segments=0, dropped=0, tries=0)
+                ai.changed = True
             if stats_only:
                 st.analyze_video(ai, k, v, info["src"], info["headers"], deadline=t_end - 30)
                 shutil.rmtree(workdir, ignore_errors=True)
@@ -1156,11 +1182,18 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
                     st.analyze_video(ai, k, v, info["src"], info["headers"], deadline=t_end - 30)
                 except Exception as e:
                     log(f"⚠️  {info['title'][:60]}: eserciti non letti ({e})")
-        except Blocked:
+        except Blocked as exc:
             shutil.rmtree(workdir, ignore_errors=True)
-            raise
+            if youtube:
+                blocked = exc
+            else:
+                provider = exc
+            continue
         except Exception as e:
             shutil.rmtree(workdir, ignore_errors=True)
+            if v.get("redo_pending"):
+                log(f"⚠️  Nuovo file non disponibile per {k}. Indice precedente conservato.")
+                continue
             if stats_only:                                # gli attacchi restano: si riprova solo la lettura degli eserciti
                 v["stats_tries"] = v.get("stats_tries", 0) + 1
                 if v["stats_tries"] >= 3 and st:
@@ -1183,9 +1216,23 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
             + (f", {v['dropped']} momenti scartati (non guerra o non in diretta)" if v.get("dropped") else "")
             + ("" if finished else f", continuo da {hms(v['pos'])} al prossimo giro")
             + f" [{time.time() - t0:.0f}s]")
+    if blocked:
+        failures = min(int(retry.get("failures", 0)) + 1, 4)
+        minutes = 45 * 2 ** (failures - 1)
+        ai.meta["youtube_retry"] = {"failures": failures, "until": int(time.time()) + minutes * 60}
+        ai.changed = True
+        _report_waiting(vids, f"Player YouTube sospeso per {minutes} minuti")
+        raise blocked
+    if cooling:
+        _report_waiting(vids, "Pausa del player YouTube ancora attiva")
+    if provider:
+        raise provider
+    if st and time.time() < t_end - 60:
+        backfill_starts(ai, None, stats_days, min(t_end - 30, time.time() + 180))
     # pulizia: i video più vecchi di keep_days escono dall'archivio
     keep = float(acfg.get("keep_days", 180)) * 86400
-    for k in [k for k, v in vids.items() if time.time() - v.get("added", time.time()) > keep]:
+    for k in [k for k, v in vids.items() if not v.get("redo_pending") and v["status"] not in ("todo", "partial", "retry")
+              and time.time() - v.get("added", time.time()) > keep]:
         ai.drop_video(k)
     ai.save()
     n_seg = len(ai.meta["segments"])
@@ -1195,12 +1242,12 @@ def _run_index(acfg, ai, state_path, minutes, cookies):
         + (f", {n_excl} video esclusi (non TH{th} o non guerre)" if n_excl else ""))
     # ancora lavoro da fare? Il workflow fa partire subito il giro dopo, senza aspettare l'orario
     # (GitHub a volte salta per ore i giri programmati). Solo se questo giro ha fatto qualcosa.
-    left = sum(1 for v in vids.values() if v["status"] in ("todo", "partial", "retry"))
+    left = sum(1 for v in vids.values() if v["status"] in ("todo", "partial", "retry") or v.get("redo_pending"))
     if st:
         left += sum(1 for v in vids.values() if v["status"] == "done" and v.get("segments")
                     and v.get("stats") != st.STATS_VERSION and st.video_recent(v, stats_days))
     more = Path("more_work.txt")
-    if (left and started) or (refresh_left and refreshed):
+    if not cooling and ((left and done) or (refresh_left and refreshed)):
         more.write_text(f"{left + refresh_left}\n")
         log(f"⏩ Restano {left} video e {refresh_left} attacchi da rileggere: parte subito un altro giro")
     else:

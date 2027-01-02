@@ -45,11 +45,10 @@ step_seconds      = 15     # ogni quanti secondi guardare un fotogramma (più ba
 max_video_minutes = 480    # salta i video più lunghi di 8 ore
 keep_days         = 180    # i video più vecchi escono dall'archivio
 
-# Nota su YT_COOKIES (facoltativo).
-# Se nel log compare spesso "YouTube chiede di confermare di non essere un bot",
-# YouTube sta bloccando i server di GitHub. Si può aggiungere il secret
-# YT_COOKIES con i cookie (formato "Netscape") di un account YouTube
-# SECONDARIO, non quello principale: usarlo per un bot può portare a blocchi.
+# In caso di blocco del player controlla il riepilogo di War Video Archive.
+# La diagnosi check_youtube usa solo i metadati pubblici. YT_COOKIES è facoltativo
+# per il lavoro ordinario e non garantisce l'accesso. Non salvare cookie qui.
+# Usa soltanto video di cui è autorizzata l'analisi.
 
 # ═══════════════════════════════════════════════════════════════════
 #  Statistiche degli eserciti (tabella generale su Discord)

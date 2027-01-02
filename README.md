@@ -11,7 +11,7 @@ la biblioteca di Bastion e l'archivio degli attacchi. I workflow hanno code e ar
 | War Video Archive | Legge i video pubblicati dal feed con yt-dlp e FFmpeg. Salva `attack_index`, usato da Find Attacks e Army Stats. |
 
 Per aggiornare un'installazione esistente, applicare le modifiche a codice, configurazioni e workflow
-insieme, incluso `youtube_api.py`. Conservare lo stato corrente, le basi aggiunte, le cache e la chiave
+insieme, inclusi `youtube_api.py` e `video_source.py`. Conservare lo stato corrente, le basi aggiunte, le cache e la chiave
 pubblica configurata. Non caricare file di chiavi private, cookie o file `.env` nel repository.
 
 Esempio di messaggio:
@@ -76,8 +76,9 @@ con reset a mezzanotte del Pacifico. Consulta [le quote di YouTube](https://deve
 I limiti locali sono `max_searches_per_day` e `daily_quota`. Il feed usa 90 pagine e 9.000 unità al massimo
 per il ciclo ordinario. La configurazione Cerca Base prevede 90 pagine e 9.500 unità con un progetto separato.
 Se la chiave coincide o manca `YOUTUBE_API_KEY_BASI`, Cerca Base limita il proprio consumo a 10 pagine e
-1.000 unità. Due chiavi diverse possono appartenere allo stesso progetto. Verifica nella console il totale
-disponibile e ripartiscilo tra i due file TOML in quel caso. Le prove manuali con chiave consumano quota.
+950 unità. Per l'archivio attacchi sono previste fino a 48 letture al giorno sul progetto del feed.
+Due chiavi diverse possono appartenere allo stesso progetto. In quel caso, ripartisci il totale disponibile
+tra i due file TOML tenendo conto anche delle 48 letture. Le prove manuali con chiave consumano quota.
 
 **Controllare cosa scarta:** il file `scartati.md` nel repository elenca i video scartati negli ultimi
 7 giorni, con il motivo. Se ci vedi una war esports, aggiungi la parola che manca a `esports_keywords`.
@@ -129,7 +130,7 @@ sintatticamente valido non garantisce che il gioco consenta ancora di copiare qu
 Con Python 3.12, Node.js 24 e FFmpeg disponibili, da un ambiente virtuale esegui
 
 ```bash
-python -m pip install opencv-python-headless numpy pillow
+python -m pip install opencv-python-headless numpy pillow "yt-dlp[default]"
 python -m unittest discover -s tests -v
 node --test tests/bastion.test.cjs
 ```
@@ -138,10 +139,29 @@ La suite usa archivi temporanei e chiavi generate per la prova. Il test di decod
 richiede anche ffprobe, altrimenti viene saltato. Il workflow di test gira sulle pull request che modificano codice, configurazioni, workflow o prove.
 Per verificare i soli feed pubblici, esegui `python bot.py --dry-run -v` senza chiavi e senza `.env`.
 
-Se War Video Archive termina con codice 3, YouTube non ha reso disponibile il player.
-La coda rimane in archivio fino al controllo programmato successivo. Controlla l'accesso
-autorizzato del runner, i log di yt-dlp e l'eventuale configurazione `YT_COOKIES`.
-Il blocco riguarda le nuove analisi degli attacchi. La sincronizzazione delle basi usa un percorso separato.
+### Diagnosi di War Video Archive
+
+La [Data API](https://developers.google.com/youtube/v3/docs/videos/list) fornisce metadati.
+L'analisi delle basi e degli eserciti richiede anche i fotogrammi. La biblioteca delle basi
+di Bastion usa un percorso separato.
+
+- Per la sola diagnosi del player apri **War Video Archive → Run workflow** e indica in
+  `check_youtube` un ID pubblico di 11 caratteri. In locale, con Deno 2 disponibile, esegui
+  `python video_source.py --check-youtube=VIDEO_ID`. Questa modalità esclude l'indicizzazione,
+  le chiavi del bot, i cookie, le cache dell'archivio e il download del video. La lettura
+  dei metadati non garantisce che l'analisi dei fotogrammi sia possibile.
+- Con `check_youtube` vuoto parte il lavoro ordinario. Su `main`, se configurata,
+  `YOUTUBE_API_KEY` abilita un controllo preliminare con una richiesta `videos.list`
+  per esecuzione per un massimo di 50 ID. Rinvia le dirette, verifica la durata e recupera
+  l'ora di inizio. Se la chiave manca o la chiamata fallisce, il controllo viene saltato.
+- Le richieste al player di YouTube sono distanziate di almeno sei secondi. Il codice 3
+  indica che l'accesso alla fonte è sospeso. Dopo un blocco di YouTube il bot salva la coda,
+  elenca fino a 25 link nel riepilogo di Actions e sospende i tentativi su YouTube per almeno
+  45, 90, 180 e infine 360 minuti in caso di blocchi consecutivi. Dopo la pausa ci riprova
+  alla prima esecuzione utile. Le altre fonti possono proseguire.
+- Con `redo`, gli attacchi esistenti vengono conservati se il player è bloccato o il nuovo
+  file non fornisce un primo fotogramma. Le esclusioni configurate continuano ad avere effetto.
+  Usa solo contenuti autorizzati. Non pubblicare cookie o indirizzi temporanei del player.
 
 ---
 
