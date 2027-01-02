@@ -20,14 +20,16 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 27/12 | [【クラクラ】 クラクラ忘年会🥳DAY1 2026年 今年もお世話になりました！TH18 19 50v50 Esports Mode 豪華賞品大盤振る舞い💰🍖🍰配信時アタックは配信賞をもらえるチャンス🤩](https://youtu.be/uLBTQehmczE) | PLACEBO CoC | war 50v50, non 5v5 |
 | 26/12 | [🔥LIVE // TH - 19 🐦‍🔥 1 VS 1 // SUNDAY 🏆 // Clash of Clans தமிழ் #clashofclans #tamil #supercell](https://youtu.be/6TfMskCRprE) | TAMIZHAN YT - COC | war 1v1, non 5v5 |
 
-## Esclusi da una parola di exclude_in_title (52)
+## Esclusi da una parola di exclude_in_title (54)
 
 | Giorno | Video | Canale | Motivo |
 |---|---|---|---|
 | 02/01 | [🔴 Clash of Clans LIVE – TH19 Legend Push & Base Visits](https://youtu.be/f4UvwjOEXyU) | Ranaji Gaming | escluso da 'base visits' |
+| 02/01 | [🔴 Clash of Clans LIVE – TH19 Legend Push & Base Visits](https://youtu.be/oNku5q0Rx0Q) | Ranaji Gaming | escluso da 'base visits' |
 | 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/H83njl2fZoE) | TAMIZHAN YT - COC | escluso da 'ranked' |
 | 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/HKgwg84zzkU) | TAMIZHAN YT - COC | escluso da 'ranked' |
 | 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/jWnWEkvQvuA) | TAMIZHAN YT - COC | escluso da 'ranked' |
+| 02/01 | [TH19 Legend League 1, 2, 3 Base : 100% UNBEATABLE Layout🔥TOP 10 BEST TH19 BASE for WAR + RANKED MODE](https://youtu.be/2MYn_Nq2ec4) | Gaming Dynasty | escluso da 'legend league' |
 | 02/01 | [TH19 - KING OF THE HILL 🏆 NEW YEAR SPECIAL GIVEAWAY CLASH OF CLANS 🔥 🤩](https://youtu.be/XN15Y7-JRTU) | ZED 19.4 | escluso da 'king of the hill' |
 | 02/01 | [Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks / Clash of Clans / Play with Shubham](https://youtu.be/pzizNEvpc-Q) | Shubham | escluso da 'base visits' |
 | 02/01 | [NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN](https://youtu.be/AnWNsOApik4) | FAY | escluso da 'ranked' |
