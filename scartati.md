@@ -30,8 +30,8 @@ Se qui sotto c'è una war esports, manca una parola in `config.toml`: aggiungila
 | 02/01 | [🔥 TH19 RANKED HITS + VIEWER BASE VISITS! 😈 CAN WE 3 STAR? / CLASH OF CLANS LIVE / தமிழ் #basereview](https://youtu.be/jWnWEkvQvuA) | TAMIZHAN YT - COC | escluso da 'ranked' |
 | 02/01 | [TH19 Legend Attacks & Base Visits❤ / Official Stream / Clash of Clans Live](https://youtu.be/WSZ3LaDpPmw) | INDIAN CLASHER | escluso da 'base visits' |
 | 02/01 | [TH19 - KING OF THE HILL 🏆 NEW YEAR SPECIAL GIVEAWAY CLASH OF CLANS 🔥 🤩](https://youtu.be/XN15Y7-JRTU) | ZED 19.4 | escluso da 'king of the hill' |
-| 02/01 | [Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks / Clash of Clans / Play with Shubham](https://youtu.be/pzizNEvpc-Q) | Shubham | escluso da 'base visits' |
 | 02/01 | [Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks / Clash of Clans / Play with Shubham](https://youtu.be/6uoH9U1PGy8) | Shubham | escluso da 'base visits' |
+| 02/01 | [Rating YOUR Bases LIVE! 🔥 TH19 Base Visits + Attacks / Clash of Clans / Play with Shubham](https://youtu.be/pzizNEvpc-Q) | Shubham | escluso da 'base visits' |
 | 02/01 | [NEW UPDATE! WATCH ME BUILD STRONGEST TH19 BASE in 2027! 🔥 RANKED+WAR BASE TH19! ANTI 3 STAR DESIGN](https://youtu.be/AnWNsOApik4) | FAY | escluso da 'ranked' |
 | 02/01 | [CoC Live Stream / Day 114: TH17 vs Max TH19 Trophy Push 🏆 + Non-Stop 3-Star Challenge & All Base Vi](https://youtu.be/nmCkiagRZno) | CoC Gaming Anil | escluso da 'trophy push' |
 | 01/01 | [🔥 5 GIVEAWAY IN ONE STREAM 🎁 / TH15 TH16 & TH19 KOTH 🏆 / GOLD PASS + SPIN WHEEL / HYDRA ZIYA LIVE](https://youtu.be/XnMIlWoX8sc) | Hydra ziya Gaming | escluso da 'koth' |
